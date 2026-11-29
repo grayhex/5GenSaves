@@ -266,7 +266,12 @@ def build(root=ROOT, artifact_root=None):
         raise ValueError("duplicate cartridge identity")
     saves = []
     ids = set()
-    for manifest in sorted(root.glob("*/*/*/*.json")):
+    # Search catalog regions, keeping dependency and website JSON out of manifests.
+    region_names = REGIONS | {entry["region"] for entry in entries}
+    manifests = []
+    for region in sorted(region_names):
+        manifests.extend(safe_path(root, region).glob("*/*/*.json"))
+    for manifest in sorted(manifests):
         if manifest.parts[-4] not in REGIONS:
             raise ValueError(f"unsupported region in {manifest}")
         if manifest.is_symlink():

@@ -1,6 +1,6 @@
 """Read-only N64 PFS validation and conservative container conversion.
 
-Format references and limitations are documented in docs/formats.md.
+Format references and limitations are documented in docs/maintainers/formats.md.
 """
 
 import hashlib
