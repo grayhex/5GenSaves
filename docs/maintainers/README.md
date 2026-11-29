@@ -24,7 +24,7 @@ npx playwright install chromium
 npm run test:browser
 ```
 
-When using an existing system Chromium locally, set `PLAYWRIGHT_CHROMIUM_EXECUTABLE=/usr/bin/chromium` for the browser test command. CI installs Playwright's browser and system dependencies. Browser traces are uploaded on failures.
+When using an existing system Chromium locally, set `PLAYWRIGHT_CHROMIUM_EXECUTABLE=/usr/bin/chromium` for the browser test command. CI uses Ubuntu 24.04, supported by the pinned Playwright release, and installs its browser and system dependencies. Browser traces are uploaded on failures.
 
 ## Content and presentation
 
