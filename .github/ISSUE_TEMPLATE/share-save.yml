@@ -1,0 +1,88 @@
+name: Share your save
+description: Contribute an original Analogue 3D save with credit.
+title: "Save submission — "
+body:
+  - type: markdown
+    attributes:
+      value: |
+        Thanks for sharing your progress. Attach a ZIP with your original save below. A maintainer will handle file checks and the catalog entry.
+        Submissions are public, so remove personal information through the game first.
+  - type: input
+    id: game
+    attributes:
+      label: Game
+      placeholder: e.g. Mario Kart 64
+    validations:
+      required: true
+  - type: dropdown
+    id: save_type
+    attributes:
+      label: What are you sharing?
+      options:
+        - Original Analogue 3D Memory
+        - Virtual Controller Pak
+        - Cartridge save
+        - I am not sure
+    validations:
+      required: true
+  - type: dropdown
+    id: region
+    attributes:
+      label: Game region
+      options:
+        - USA (NTSC-U)
+        - Europe (PAL)
+        - Japan (NTSC-J)
+        - I am not sure
+    validations:
+      required: true
+  - type: textarea
+    id: progress
+    attributes:
+      label: What does this save unlock?
+      description: Tell players what progress, characters, levels or save slots are available.
+      placeholder: e.g. All characters unlocked. First save slot ready for the final level.
+    validations:
+      required: true
+  - type: textarea
+    id: files
+    attributes:
+      label: Attach your original save ZIP
+      description: Drag the ZIP into this field. A Memory must contain the full original PNG. A virtual pak contains controller_pak.img.
+    validations:
+      required: true
+  - type: input
+    id: author
+    attributes:
+      label: Name to credit
+      description: Your display name, or the original author if you have their permission.
+    validations:
+      required: true
+  - type: input
+    id: firmware
+    attributes:
+      label: 3DOS version and game-folder ID, if known
+      description: For Memories, check your console firmware and the eight-digit ID at the end of the game's SD-card folder. A maintainer can help with these details.
+      placeholder: e.g. 3DOS 1.7.0, game ID 025b1beb
+  - type: dropdown
+    id: testing
+    attributes:
+      label: Have you restored this save on Analogue 3D?
+      options:
+        - Yes, I restored it and checked the progress in-game
+        - I captured it, but have not tested restoring it
+        - I have not tested it on Analogue 3D
+    validations:
+      required: true
+  - type: textarea
+    id: notes
+    attributes:
+      label: Anything else?
+      description: Test steps, cartridge revision, source links, original-author permission or equipment used.
+  - type: checkboxes
+    id: permission
+    attributes:
+      label: Permission to share
+      options:
+        - label: I allow Analogue3DSaves to host and prepare this save with credit to its author, and I have the right to grant this permission.
+          required: true

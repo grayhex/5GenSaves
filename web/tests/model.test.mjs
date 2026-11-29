@@ -1,0 +1,142 @@
+import test from "node:test";
+import assert from "node:assert/strict";
+import { readFileSync } from "node:fs";
+import {
+  delivery,
+  gameTitle,
+  matchesFilters,
+  isHardwareTested,
+} from "../model.mjs";
+import { prepareSave, sha256 } from "../conversion.mjs";
+
+const catalog = JSON.parse(
+  readFileSync(new URL("../../catalog.json", import.meta.url)),
+);
+
+test("delivery distinguishes an SD-card target from a source needing preparation", () => {
+  const save = catalog.saves.find((item) => item.type === "controller-pak");
+  assert.equal(delivery(save), "browser");
+  const ready = structuredClone(save);
+  ready.source.format = "raw";
+  ready.source.sha256 = ready.artifact.sha256;
+  ready.source.size_bytes = ready.artifact.size_bytes;
+  assert.equal(delivery(ready), "ready");
+  const hardware = catalog.saves.find((item) => item.type === "cartridge-save");
+  assert.equal(delivery(hardware), "hardware");
+  const experimental = structuredClone(save);
+  experimental.installation.category = "experimental";
+  assert.equal(delivery(experimental), "experimental");
+});
+
+test("filters combine game, region, save type, delivery and actual evidence", () => {
+  const party = catalog.saves.find((item) => item.id === "gamefaqs-1100");
+  assert.equal(gameTitle(party), "Mario Party");
+  assert.equal(
+    matchesFilters(party, {
+      q: "party 100%",
+      region: "NTSC-U",
+      type: "cartridge-save",
+      delivery: "hardware",
+      compatibility: "format",
+    }),
+    true,
+  );
+  assert.equal(matchesFilters(party, { compatibility: "hardware" }), false);
+  assert.equal(matchesFilters(party, { region: "PAL" }), false);
+  assert.equal(matchesFilters(party, { q: "perfect dark" }), false);
+  assert.equal(isHardwareTested(party), false);
+  assert.equal(catalog.saves.some(isHardwareTested), false);
+});
+
+test("browser preparation rejects a wrong original before conversion", async () => {
+  await assert.rejects(
+    prepareSave(catalog.saves[0], new Uint8Array(1)),
+    /does not match/,
+  );
+});
+
+test("browser conversion validates output and leaves the input untouched", async () => {
+  const input = Uint8Array.from({ length: 32768 }, (_, i) => i % 256);
+  const hash = await sha256(input);
+  const save = {
+    type: "controller-pak",
+    source: { format: "raw", size_bytes: input.length, sha256: hash },
+    artifact: { size_bytes: input.length, sha256: hash },
+    conversion: {},
+  };
+  assert.deepEqual(await prepareSave(save, input), input);
+  assert.equal(await sha256(input), hash);
+  save.artifact.sha256 = "0".repeat(64);
+  await assert.rejects(prepareSave(save, input), /final check/);
+});
+
+test("cartridge profiles preserve known physical byte order and reject undeclared padding", async () => {
+  const physical = Uint8Array.from(
+    { length: 32768 },
+    (_, i) => [1, 35, 69, 103][i % 4],
+  );
+  const project64 = Uint8Array.from(
+    { length: 32768 },
+    (_, i) => [103, 69, 35, 1][i % 4],
+  );
+  const everdrive = Uint8Array.from(
+    { length: 32768 },
+    (_, i) => [35, 1, 103, 69][i % 4],
+  );
+  const srm = new Uint8Array(296960);
+  srm.set(project64, 0x20800);
+  for (const [format, input] of [
+    ["project64", project64],
+    ["everdrive", everdrive],
+    ["wii-vc", physical],
+    ["retroarch", srm],
+  ]) {
+    const save = {
+      type: "cartridge-save",
+      memory_type: "sram",
+      source: { format, size_bytes: input.length, sha256: await sha256(input) },
+      artifact: { size_bytes: physical.length, sha256: await sha256(physical) },
+      conversion: {},
+    };
+    assert.deepEqual(await prepareSave(save, input), physical);
+  }
+  const eeprom = Uint8Array.from({ length: 512 }, (_, i) => i % 256);
+  const padded = new Uint8Array(2048).fill(170);
+  padded.set(eeprom);
+  const save = {
+    type: "cartridge-save",
+    memory_type: "eeprom-4k",
+    source: {
+      format: "project64",
+      size_bytes: padded.length,
+      sha256: await sha256(padded),
+    },
+    artifact: { size_bytes: eeprom.length, sha256: await sha256(eeprom) },
+    conversion: {},
+  };
+  await assert.rejects(prepareSave(save, padded), /Extra data/);
+  save.conversion.padding_byte = 170;
+  assert.deepEqual(await prepareSave(save, padded), eeprom);
+});
+
+test("ZIP preparation extracts only the declared save member", async () => {
+  const { zipSync } = await import("fflate");
+  const raw = Uint8Array.from({ length: 32768 }, (_, i) => i % 256);
+  const archive = zipSync({
+    "source.mpk": raw,
+    "notes.txt": new TextEncoder().encode("Artificial test fixture"),
+  });
+  const save = {
+    type: "controller-pak",
+    source: {
+      format: "raw",
+      size_bytes: archive.length,
+      sha256: await sha256(archive),
+    },
+    artifact: { size_bytes: raw.length, sha256: await sha256(raw) },
+    conversion: { archive_member: "source.mpk" },
+  };
+  assert.deepEqual(await prepareSave(save, archive), raw);
+  save.conversion.archive_member = "missing.mpk";
+  await assert.rejects(prepareSave(save, archive), /missing/);
+});

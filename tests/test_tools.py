@@ -1,6 +1,7 @@
 """Synthetic PFS fixtures exercise corruption handling, never enter the catalog."""
 
 import copy
+import shutil
 from pathlib import Path
 import struct
 import sys
@@ -119,6 +120,16 @@ class CatalogTests(unittest.TestCase):
         self.assertEqual(build(), build())
         self.assertGreaterEqual(len(build()["saves"]), 10)
         self.assertGreaterEqual(len({s["game"] for s in build()["saves"]}), 10)
+
+    def test_dependency_json_is_not_a_save_manifest(self):
+        with tempfile.TemporaryDirectory() as directory:
+            root = Path(directory)
+            for name in ("NTSC-U", "data", "schema"):
+                shutil.copytree(ROOT / name, root / name)
+            dependency = root / "node_modules" / "vendor" / "package" / "package.json"
+            dependency.parent.mkdir(parents=True)
+            dependency.write_text('{"name": "unrelated-package"}')
+            self.assertEqual(build(root), build())
 
     def test_published_schemas(self):
         save_schema = load(ROOT / "schema/save.schema.json")
