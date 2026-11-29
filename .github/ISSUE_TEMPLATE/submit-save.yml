@@ -1,0 +1,100 @@
+name: Share a save
+description: Submit an original Analogue 3D Memory or Virtual Controller Pak for the community catalog.
+title: "[Save] "
+body:
+  - type: markdown
+    attributes:
+      value: |
+        Thank you for contributing! No Git or JSON knowledge is needed.
+        This is a public submission. Read the [quick guide](https://github.com/grayhex/Analogue3DSaves/blob/main/docs/submit-save.md) before uploading. The current catalog focuses on NTSC-U (USA).
+  - type: dropdown
+    id: save_type
+    attributes:
+      label: Save type
+      options:
+        - Original Analogue 3D Memory (PNG)
+        - Virtual Controller Pak (controller_pak.img)
+    validations:
+      required: true
+  - type: input
+    id: game
+    attributes:
+      label: Game title
+      placeholder: Mario Party 2
+    validations:
+      required: true
+  - type: dropdown
+    id: region
+    attributes:
+      label: Cartridge region
+      options:
+        - NTSC-U (USA)
+        - Other / not sure (requires review)
+    validations:
+      required: true
+  - type: input
+    id: folder
+    attributes:
+      label: Exact SD card game folder name
+      description: Include the eight-digit cartridge ID shown in the folder name. If unknown, say so.
+      placeholder: Game title followed by the eight-digit ID
+    validations:
+      required: true
+  - type: input
+    id: revision
+    attributes:
+      label: Cartridge revision (if known)
+      description: A Memory requires an exact revision before publication. Leave blank rather than guessing.
+      placeholder: "1.0"
+  - type: input
+    id: firmware
+    attributes:
+      label: 3DOS version
+      description: Enter the version on which this file was captured. If unknown, say so.
+      placeholder: "1.7.0"
+    validations:
+      required: true
+  - type: textarea
+    id: progress
+    attributes:
+      label: What does this save unlock or contain?
+      description: Mention progress, save slot, characters, boards, levels, minigames or checkpoint.
+      placeholder: All minigames unlocked, captured at the main menu.
+    validations:
+      required: true
+  - type: dropdown
+    id: restore
+    attributes:
+      label: Did you restore this exact file on real Analogue 3D hardware?
+      options:
+        - "Yes, successfully"
+        - "No, not tested"
+        - "Yes, but restoration failed or had issues"
+    validations:
+      required: true
+  - type: textarea
+    id: evidence
+    attributes:
+      label: Test details (if available)
+      description: Describe the restore steps, observed unlocks, any problems and whether normal in-game saving was tested.
+  - type: textarea
+    id: attachment
+    attributes:
+      label: Attach your original save
+      description: ZIP the untouched PNG or IMG and drag the ZIP here. Preserve the filename. If it is too large, add a public download link to a ZIP you control. No ROMs, firmware or private data.
+    validations:
+      required: true
+  - type: input
+    id: credit
+    attributes:
+      label: Credit name (optional)
+      description: Defaults to your GitHub username. If you are not the original author, explain provenance and provide explicit redistribution permission in the test/details field.
+  - type: checkboxes
+    id: permission
+    attributes:
+      label: Permission and privacy
+      options:
+        - label: I have the right to share this file and grant Analogue3DSaves permission to reproduce, validate, convert where applicable and publicly redistribute my contributed save with attribution, including through compatible catalog clients, to the extent of my rights.
+          required: true
+        - label: I understand that this issue and attachment are public. I have checked for private or unrelated data and have not included ROMs or firmware.
+          required: true

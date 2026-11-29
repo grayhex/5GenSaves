@@ -6,6 +6,12 @@ Version 0.2.0 indexes **23 real historical saves**, comprising 13 Controller Pak
 
 **All initial saves remain untested on Analogue 3D hardware.** Completion descriptions come from the source authors. The recorded 3DOS version is `null` until an owner supplies evidence. There are currently no contributed Memories.
 
+## Share your save
+
+**[Submit a save](https://github.com/grayhex/Analogue3DSaves/issues/new?template=submit-save.yml)** · [Quick submission guide](docs/submit-save.md)
+
+Have an Analogue 3D Memory with all characters, tracks, boards or minigames unlocked? A completed game or a useful checkpoint? Help build the library! No coding, Git or JSON knowledge is needed. Attach a ZIP containing your original Memory PNG (or Virtual Controller Pak image), describe your progress and grant permission to share it. A maintainer will review and catalog it. USA (NTSC-U) cartridges are the current focus. Developers can also [submit a pull request](CONTRIBUTING.md).
+
 ## Original Controller Pak collection
 
 | Game | Author | Source description | Save ID |
@@ -114,6 +120,6 @@ Only pass `--repair-dex-checksums` or `--pad-free-pages` after reviewing the dia
 
 ## Contribute and licensing
 
-Owners can submit original Memories, Controller Pak dumps, permission grants and hardware test reports through pull requests. [Contribution guide](CONTRIBUTING.md).
+Owners can [submit saves through an issue](https://github.com/grayhex/Analogue3DSaves/issues/new?template=submit-save.yml) without using Git, or contribute directly through pull requests. [Quick submission guide](docs/submit-save.md) · [Technical contribution guide](CONTRIBUTING.md). Hardware test reports and permission grants are welcome.
 
 Project code is MIT licensed. Individual save files retain their authors' rights and require an explicit redistribution grant or applicable license before bundling. Source attribution and permissions travel with each entry. Cartridge metadata is derived from A3D-Manager under MIT with its notice retained in `LICENSES/A3D-Manager.txt`. ROM files are excluded from submissions.
