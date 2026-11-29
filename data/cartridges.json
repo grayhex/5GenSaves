@@ -1,0 +1,176 @@
+{
+  "schema_version": 1,
+  "cartridges": [
+    {
+      "cartridge_id": "229dd6a9",
+      "game": "Beetle Adventure Racing! (USA) (En,Fr,De)",
+      "game_code": "NNSE",
+      "region": "NTSC-U",
+      "revision": null,
+      "revision_status": "unknown",
+      "source": "https://github.com/TheLeggett/A3D-Manager/blob/e95fb8a2a9444553b53f34730c90c904240f655c/data/cart-names.json"
+    },
+    {
+      "cartridge_id": "40de0109",
+      "game": "Diddy Kong Racing (USA) (En,Fr)",
+      "game_code": "NDYE",
+      "region": "NTSC-U",
+      "revision": null,
+      "revision_status": "unknown",
+      "source": "https://github.com/TheLeggett/A3D-Manager/blob/e95fb8a2a9444553b53f34730c90c904240f655c/data/cart-names.json"
+    },
+    {
+      "cartridge_id": "a2a5229d",
+      "game": "Doom 64 (USA)",
+      "game_code": "NDME",
+      "region": "NTSC-U",
+      "revision": null,
+      "revision_status": "unknown",
+      "source": "https://github.com/TheLeggett/A3D-Manager/blob/e95fb8a2a9444553b53f34730c90c904240f655c/data/cart-names.json"
+    },
+    {
+      "cartridge_id": "e2207801",
+      "game": "Forsaken 64 (USA)",
+      "game_code": "NFOE",
+      "region": "NTSC-U",
+      "revision": null,
+      "revision_status": "unknown",
+      "source": "https://github.com/TheLeggett/A3D-Manager/blob/e95fb8a2a9444553b53f34730c90c904240f655c/data/cart-names.json"
+    },
+    {
+      "cartridge_id": "ac631da0",
+      "game": "GoldenEye 007 (USA)",
+      "game_code": "NGEE",
+      "region": "NTSC-U",
+      "revision": null,
+      "revision_status": "unknown",
+      "source": "https://github.com/TheLeggett/A3D-Manager/blob/e95fb8a2a9444553b53f34730c90c904240f655c/data/cart-names.json"
+    },
+    {
+      "cartridge_id": "8e94f2dd",
+      "game": "Legend of Zelda, The - Majora's Mask (USA)",
+      "game_code": "NZSE",
+      "region": "NTSC-U",
+      "revision": null,
+      "revision_status": "unknown",
+      "source": "https://github.com/TheLeggett/A3D-Manager/blob/e95fb8a2a9444553b53f34730c90c904240f655c/data/cart-names.json"
+    },
+    {
+      "cartridge_id": "fcf7ff34",
+      "game": "Legend of Zelda, The - Ocarina of Time (USA)",
+      "game_code": "CZLE",
+      "region": "NTSC-U",
+      "revision": null,
+      "revision_status": "unknown",
+      "source": "https://github.com/TheLeggett/A3D-Manager/blob/e95fb8a2a9444553b53f34730c90c904240f655c/data/cart-names.json"
+    },
+    {
+      "cartridge_id": "36bc864b",
+      "game": "Mario Kart 64 (USA)",
+      "game_code": "NKTE",
+      "region": "NTSC-U",
+      "revision": null,
+      "revision_status": "unknown",
+      "source": "https://github.com/TheLeggett/A3D-Manager/blob/e95fb8a2a9444553b53f34730c90c904240f655c/data/cart-names.json"
+    },
+    {
+      "cartridge_id": "03cc04ee",
+      "game": "Mario Kart 64 (USA)",
+      "game_code": "NKTE",
+      "region": "NTSC-U",
+      "revision": null,
+      "revision_status": "unknown",
+      "source": "https://github.com/TheLeggett/A3D-Manager/blob/e95fb8a2a9444553b53f34730c90c904240f655c/data/cart-names.json"
+    },
+    {
+      "cartridge_id": "6bb03f80",
+      "game": "Mario Party 2 (USA)",
+      "game_code": "NMWE",
+      "region": "NTSC-U",
+      "revision": null,
+      "revision_status": "unknown",
+      "source": "https://github.com/TheLeggett/A3D-Manager/blob/e95fb8a2a9444553b53f34730c90c904240f655c/data/cart-names.json"
+    },
+    {
+      "cartridge_id": "bc576a02",
+      "game": "Perfect Dark (USA)",
+      "game_code": "NPDE",
+      "region": "NTSC-U",
+      "revision": null,
+      "revision_status": "unknown",
+      "source": "https://github.com/TheLeggett/A3D-Manager/blob/e95fb8a2a9444553b53f34730c90c904240f655c/data/cart-names.json"
+    },
+    {
+      "cartridge_id": "44fc8855",
+      "game": "San Francisco Rush - Extreme Racing (USA) (En,Fr,De)",
+      "game_code": "NSFE",
+      "region": "NTSC-U",
+      "revision": null,
+      "revision_status": "unknown",
+      "source": "https://github.com/TheLeggett/A3D-Manager/blob/e95fb8a2a9444553b53f34730c90c904240f655c/data/cart-names.json"
+    },
+    {
+      "cartridge_id": "72ebd4e4",
+      "game": "South Park (USA)",
+      "game_code": "NDTE",
+      "region": "NTSC-U",
+      "revision": null,
+      "revision_status": "unknown",
+      "source": "https://github.com/TheLeggett/A3D-Manager/blob/e95fb8a2a9444553b53f34730c90c904240f655c/data/cart-names.json"
+    },
+    {
+      "cartridge_id": "b393776d",
+      "game": "Super Mario 64 (USA)",
+      "game_code": "NSME",
+      "region": "NTSC-U",
+      "revision": null,
+      "revision_status": "unknown",
+      "source": "https://github.com/TheLeggett/A3D-Manager/blob/e95fb8a2a9444553b53f34730c90c904240f655c/data/cart-names.json"
+    },
+    {
+      "cartridge_id": "04079b93",
+      "game": "Super Smash Bros. (USA)",
+      "game_code": "NALE",
+      "region": "NTSC-U",
+      "revision": null,
+      "revision_status": "unknown",
+      "source": "https://github.com/TheLeggett/A3D-Manager/blob/e95fb8a2a9444553b53f34730c90c904240f655c/data/cart-names.json"
+    },
+    {
+      "cartridge_id": "49326676",
+      "game": "Turok - Dinosaur Hunter (USA)",
+      "game_code": "NTUE",
+      "region": "NTSC-U",
+      "revision": null,
+      "revision_status": "unknown",
+      "source": "https://github.com/TheLeggett/A3D-Manager/blob/e95fb8a2a9444553b53f34730c90c904240f655c/data/cart-names.json"
+    },
+    {
+      "cartridge_id": "d976e47c",
+      "game": "Turok - Rage Wars (USA)",
+      "game_code": "NRWE",
+      "region": "NTSC-U",
+      "revision": null,
+      "revision_status": "unknown",
+      "source": "https://github.com/TheLeggett/A3D-Manager/blob/e95fb8a2a9444553b53f34730c90c904240f655c/data/cart-names.json"
+    },
+    {
+      "cartridge_id": "54baf797",
+      "game": "Turok 2 - Seeds of Evil (USA)",
+      "game_code": "NT2E",
+      "region": "NTSC-U",
+      "revision": null,
+      "revision_status": "unknown",
+      "source": "https://github.com/TheLeggett/A3D-Manager/blob/e95fb8a2a9444553b53f34730c90c904240f655c/data/cart-names.json"
+    },
+    {
+      "cartridge_id": "96be960f",
+      "game": "Turok 3 - Shadow of Oblivion (USA)",
+      "game_code": "NTKE",
+      "region": "NTSC-U",
+      "revision": null,
+      "revision_status": "unknown",
+      "source": "https://github.com/TheLeggett/A3D-Manager/blob/e95fb8a2a9444553b53f34730c90c904240f655c/data/cart-names.json"
+    }
+  ]
+}

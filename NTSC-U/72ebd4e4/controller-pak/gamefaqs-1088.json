@@ -1,0 +1,51 @@
+{
+  "id": "gamefaqs-1088",
+  "game": "South Park (USA)",
+  "cartridge_id": "72ebd4e4",
+  "region": "NTSC-U",
+  "revision": null,
+  "type": "controller-pak",
+  "description": "Starts you at final save point in the game",
+  "author": "TenebrusoM",
+  "source": {
+    "page_url": "https://gamefaqs.gamespot.com/n64/198710-south-park/saves",
+    "download_url": "https://gamefaqs.gamespot.com/n64/198710-south-park/saves/1088",
+    "format": "dexdrive",
+    "sha256": "a08c192701e4d84ea129eeaf1a8e58cf32ba591fa4bd1ddf3e51f1ced851541a",
+    "size_bytes": 36928
+  },
+  "distribution": {
+    "mode": "external",
+    "permission": "not-established",
+    "evidence_url": null
+  },
+  "artifact": {
+    "path": "NTSC-U/72ebd4e4/controller-pak/gamefaqs-1088/controller_pak.img",
+    "sha256": "adf6972cea69ae4f077df8bd7e8165e8ff0ddbf12ac5b6403b9cd35d80d7e25f",
+    "size_bytes": 32768
+  },
+  "conversion": {
+    "repair_dex_checksums": true,
+    "pad_free_pages": false
+  },
+  "compatibility": {
+    "status": "structurally-validated",
+    "hardware_tested": false,
+    "three_dos_version": null,
+    "evidence_url": null,
+    "notes": "PFS structure and USA note serial verified. Game progress is the source author claim. Cartridge revision and Analogue 3D behavior require owner testing."
+  },
+  "inspection": {
+    "notes": [
+      {
+        "slot": 0,
+        "game_code": "NDTE",
+        "company_code": "51",
+        "pages": 2,
+        "payload_sha256": "17d022850000b0aa7211c5093832167661e9aa62fcae253ccc4bfbfd802f2361"
+      }
+    ],
+    "used_pages": 2,
+    "valid_id_copies": 4
+  }
+}

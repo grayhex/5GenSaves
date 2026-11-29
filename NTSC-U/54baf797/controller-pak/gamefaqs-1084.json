@@ -1,0 +1,51 @@
+{
+  "id": "gamefaqs-1084",
+  "game": "Turok 2 - Seeds of Evil (USA)",
+  "cartridge_id": "54baf797",
+  "region": "NTSC-U",
+  "revision": null,
+  "type": "controller-pak",
+  "description": "All keys, Talismans, and nuke pieces and starts you at final save point in the game",
+  "author": "TenebrusoM",
+  "source": {
+    "page_url": "https://gamefaqs.gamespot.com/n64/199127-turok-2-seeds-of-evil/saves",
+    "download_url": "https://gamefaqs.gamespot.com/n64/199127-turok-2-seeds-of-evil/saves/1084",
+    "format": "dexdrive",
+    "sha256": "54346bfff0e273ec33fab235f53c9289b11d96da4b1c687a10913dc5669f19d9",
+    "size_bytes": 36928
+  },
+  "distribution": {
+    "mode": "external",
+    "permission": "not-established",
+    "evidence_url": null
+  },
+  "artifact": {
+    "path": "NTSC-U/54baf797/controller-pak/gamefaqs-1084/controller_pak.img",
+    "sha256": "05c9f9f18895a3605ed4ba2eaeba876907e28b2804532b44b5ce8b6f4e7e2af3",
+    "size_bytes": 32768
+  },
+  "conversion": {
+    "repair_dex_checksums": true,
+    "pad_free_pages": false
+  },
+  "compatibility": {
+    "status": "structurally-validated",
+    "hardware_tested": false,
+    "three_dos_version": null,
+    "evidence_url": null,
+    "notes": "PFS structure and USA note serial verified. Game progress is the source author claim. Cartridge revision and Analogue 3D behavior require owner testing."
+  },
+  "inspection": {
+    "notes": [
+      {
+        "slot": 0,
+        "game_code": "NT2E",
+        "company_code": "51",
+        "pages": 90,
+        "payload_sha256": "67e70657a44f56aa53ee756fb9b4e7d50ecf7701bae62cd544f60627c2b5f19d"
+      }
+    ],
+    "used_pages": 90,
+    "valid_id_copies": 1
+  }
+}

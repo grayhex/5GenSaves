@@ -1,0 +1,51 @@
+{
+  "id": "gamefaqs-11705",
+  "game": "Turok 3 - Shadow of Oblivion (USA)",
+  "cartridge_id": "96be960f",
+  "region": "NTSC-U",
+  "revision": null,
+  "type": "controller-pak",
+  "description": "Start at Final Boss with Danielle.",
+  "author": "AWing_Pilot",
+  "source": {
+    "page_url": "https://gamefaqs.gamespot.com/n64/199128-turok-3-shadow-of-oblivion/saves",
+    "download_url": "https://gamefaqs.gamespot.com/n64/199128-turok-3-shadow-of-oblivion/saves/11705",
+    "format": "dexdrive",
+    "sha256": "c90852521874226754b7ba84372bb61fd314a0121ad9c71f66b112e82c16d321",
+    "size_bytes": 9536
+  },
+  "distribution": {
+    "mode": "external",
+    "permission": "not-established",
+    "evidence_url": null
+  },
+  "artifact": {
+    "path": "NTSC-U/96be960f/controller-pak/gamefaqs-11705/controller_pak.img",
+    "sha256": "9e4c922e2a400fe1533930819dde4c98a628836f9301c9285fda4c5f1f653de6",
+    "size_bytes": 32768
+  },
+  "conversion": {
+    "repair_dex_checksums": true,
+    "pad_free_pages": true
+  },
+  "compatibility": {
+    "status": "structurally-validated",
+    "hardware_tested": false,
+    "three_dos_version": null,
+    "evidence_url": null,
+    "notes": "PFS structure and USA note serial verified. Game progress is the source author claim. Cartridge revision and Analogue 3D behavior require owner testing."
+  },
+  "inspection": {
+    "notes": [
+      {
+        "slot": 0,
+        "game_code": "NTKE",
+        "company_code": "51",
+        "pages": 16,
+        "payload_sha256": "1389d737f9296512afc08c21bcfb11ede2c34bdef46cd3d9097490f9ce2807bb"
+      }
+    ],
+    "used_pages": 16,
+    "valid_id_copies": 4
+  }
+}

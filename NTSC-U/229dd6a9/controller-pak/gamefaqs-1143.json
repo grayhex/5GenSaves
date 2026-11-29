@@ -1,0 +1,51 @@
+{
+  "id": "gamefaqs-1143",
+  "game": "Beetle Adventure Racing! (USA) (En,Fr,De)",
+  "cartridge_id": "229dd6a9",
+  "region": "NTSC-U",
+  "revision": null,
+  "type": "controller-pak",
+  "description": "The fully unlocked T64 save file.",
+  "author": "ACA",
+  "source": {
+    "page_url": "https://gamefaqs.gamespot.com/n64/196751-beetle-adventure-racing/saves",
+    "download_url": "https://gamefaqs.gamespot.com/n64/196751-beetle-adventure-racing/saves/1143",
+    "format": "dexdrive",
+    "sha256": "031bc70a0f9a3a8eed28e3872d7ce7470ac71c6b0e367f8be50548dc5758e73b",
+    "size_bytes": 36928
+  },
+  "distribution": {
+    "mode": "external",
+    "permission": "not-established",
+    "evidence_url": null
+  },
+  "artifact": {
+    "path": "NTSC-U/229dd6a9/controller-pak/gamefaqs-1143/controller_pak.img",
+    "sha256": "804747435b61adf3d40cbb08f50099f395ab4d045d5372b3b4bc07bd688ca98f",
+    "size_bytes": 32768
+  },
+  "conversion": {
+    "repair_dex_checksums": true,
+    "pad_free_pages": false
+  },
+  "compatibility": {
+    "status": "structurally-validated",
+    "hardware_tested": false,
+    "three_dos_version": null,
+    "evidence_url": null,
+    "notes": "PFS structure and USA note serial verified. Game progress is the source author claim. Cartridge revision and Analogue 3D behavior require owner testing."
+  },
+  "inspection": {
+    "notes": [
+      {
+        "slot": 0,
+        "game_code": "NNSE",
+        "company_code": "69",
+        "pages": 4,
+        "payload_sha256": "6f89e3708bf9d04c2a297a2e44fad7165913bc6e29fc00cb211c98672c4587f8"
+      }
+    ],
+    "used_pages": 4,
+    "valid_id_copies": 1
+  }
+}

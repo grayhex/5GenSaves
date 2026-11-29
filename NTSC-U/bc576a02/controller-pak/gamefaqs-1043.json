@@ -1,0 +1,51 @@
+{
+  "id": "gamefaqs-1043",
+  "game": "Perfect Dark (USA)",
+  "cartridge_id": "bc576a02",
+  "region": "NTSC-U",
+  "revision": null,
+  "type": "controller-pak",
+  "description": "All levels completed on all difficulty, all challenges completed with 4 players.",
+  "author": "Asmodeus733",
+  "source": {
+    "page_url": "https://gamefaqs.gamespot.com/n64/198275-perfect-dark/saves",
+    "download_url": "https://gamefaqs.gamespot.com/n64/198275-perfect-dark/saves/1043",
+    "format": "dexdrive",
+    "sha256": "c435f6a7ee4563d31de776819f6d4a5ea42bd04a2208a8fbd1742af792f6f9b5",
+    "size_bytes": 36928
+  },
+  "distribution": {
+    "mode": "external",
+    "permission": "not-established",
+    "evidence_url": null
+  },
+  "artifact": {
+    "path": "NTSC-U/bc576a02/controller-pak/gamefaqs-1043/controller_pak.img",
+    "sha256": "97b917816ee7b58fb04e872dd4205dafa49a05d846b655ba447a6dd0416c063a",
+    "size_bytes": 32768
+  },
+  "conversion": {
+    "repair_dex_checksums": true,
+    "pad_free_pages": false
+  },
+  "compatibility": {
+    "status": "structurally-validated",
+    "hardware_tested": false,
+    "three_dos_version": null,
+    "evidence_url": null,
+    "notes": "PFS structure and USA note serial verified. Game progress is the source author claim. Cartridge revision and Analogue 3D behavior require owner testing."
+  },
+  "inspection": {
+    "notes": [
+      {
+        "slot": 0,
+        "game_code": "NPDE",
+        "company_code": "4Y",
+        "pages": 28,
+        "payload_sha256": "3f151451a0bca00f1735eda3ac39abf26d6782e84c9bf2991a488b5d0b70e69a"
+      }
+    ],
+    "used_pages": 28,
+    "valid_id_copies": 1
+  }
+}
