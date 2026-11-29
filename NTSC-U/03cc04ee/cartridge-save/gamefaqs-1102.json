@@ -1,0 +1,50 @@
+{
+  "id": "gamefaqs-1102",
+  "game": "Mario Kart 64 (USA)",
+  "cartridge_id": "03cc04ee",
+  "region": "NTSC-U",
+  "revision": null,
+  "type": "cartridge-save",
+  "description": "100% completed",
+  "author": "TenebrusoM",
+  "source": {
+    "page_url": "https://gamefaqs.gamespot.com/n64/197860-mario-kart-64/saves",
+    "download_url": "https://gamefaqs.gamespot.com/n64/197860-mario-kart-64/saves/1102",
+    "format": "dexdrive-gameshark",
+    "sha256": "3e8f6c26e0e894d0c6ddda698874f6986491299da1f7d5011b76a0f90cff6e1e",
+    "size_bytes": 36928
+  },
+  "distribution": {
+    "mode": "external",
+    "permission": "not-established",
+    "evidence_url": null
+  },
+  "conversion": {
+    "repair_dex_checksums": false,
+    "pad_free_pages": false,
+    "note_slot": 0
+  },
+  "memory_type": "eeprom-4k",
+  "artifact": {
+    "path": "NTSC-U/03cc04ee/cartridge-save/gamefaqs-1102/save.eep",
+    "sha256": "98721687058bd938f18f66fe5301e313193c2078e760a8a75e2d8c84ecd814ff",
+    "size_bytes": 512,
+    "byte_order": "big-endian"
+  },
+  "compatibility": {
+    "status": "format-validated",
+    "hardware_tested": false,
+    "three_dos_version": null,
+    "evidence_url": null,
+    "notes": "Source attribution and format conversion checked. Progress, game-specific checksums, exact cartridge revision and Analogue hardware behavior remain unverified."
+  },
+  "installation": {
+    "category": "hardware-required",
+    "method": "programmer-or-flashcart",
+    "requirements": [
+      "Compatible cartridge programmer or flashcart",
+      "Legally owned matching game and verified save-memory type",
+      "Back up and verify original save before writing"
+    ]
+  }
+}

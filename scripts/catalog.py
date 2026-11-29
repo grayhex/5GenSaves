@@ -10,6 +10,8 @@ import zlib
 
 from jsonschema import Draft202012Validator
 from pak import inspect_pak, sha256
+from cartridge import MEMORY_SIZES, EXTENSIONS, FORMATS, validate_raw
+from inspect_memory import inspect_memory
 
 ROOT = Path(__file__).resolve().parents[1]
 REGIONS = {"NTSC-U"}
@@ -83,8 +85,10 @@ def validate_artifact(item, data, cartridge):
             note["game_code"] != cartridge["game_code"] for note in inspection["notes"]
         ):
             raise ValueError("pak contains a different game or region")
+    elif item["type"] == "cartridge-save":
+        validate_raw(data, item["memory_type"])
     else:
-        memory_png(data)
+        inspect_memory(data)
 
 
 def validate_item(item, manifest, root, cartridges, artifact_root=None):
@@ -123,7 +127,44 @@ def validate_item(item, manifest, root, cartridges, artifact_root=None):
         )
     source = item["source"]
     conversion = item["conversion"]
+    installation = item["installation"]
+    if item["type"] == "cartridge-save":
+        if (
+            installation["category"] not in ("hardware-required", "experimental")
+            or installation["method"] != "programmer-or-flashcart"
+            or not installation["requirements"]
+        ):
+            raise ValueError(
+                "cartridge saves require equipment and cannot be directly installed as Memories"
+            )
+    else:
+        method = (
+            "sd-card-controller-pak"
+            if item["type"] == "controller-pak"
+            else "sd-card-memory"
+        )
+        if (
+            installation["category"] not in ("direct", "experimental")
+            or installation["method"] != method
+        ):
+            raise ValueError("installation method disagrees with the save type")
+        if "memory_type" in item or "byte_order" in artifact:
+            raise ValueError("physical memory metadata applies only to cartridge saves")
+    if (
+        compatibility["status"] == "incompatible"
+        and installation["category"] != "experimental"
+    ):
+        raise ValueError(
+            "incompatible saves must have experimental installation status"
+        )
     if item["type"] == "controller-pak":
+        if set(conversion) - {
+            "repair_dex_checksums",
+            "pad_free_pages",
+            "bank",
+            "archive_member",
+        }:
+            raise ValueError("cartridge conversion options used on a native pak")
         if target.name != "controller_pak.img" or artifact["size_bytes"] != 32768:
             raise ValueError(
                 "pak artifact must be controller_pak.img, exactly 32768 bytes"
@@ -145,6 +186,39 @@ def validate_item(item, manifest, root, cartridges, artifact_root=None):
             conversion[k] for k in ("repair_dex_checksums", "pad_free_pages")
         ):
             raise ValueError("DexDrive options used on another format")
+    elif item["type"] == "cartridge-save":
+        memory_type = item.get("memory_type")
+        if memory_type not in MEMORY_SIZES:
+            raise ValueError("cartridge save requires a known physical memory type")
+        if (
+            artifact["size_bytes"] != MEMORY_SIZES[memory_type]
+            or target.name != "save." + EXTENSIONS[memory_type]
+            or artifact.get("byte_order") != "big-endian"
+        ):
+            raise ValueError(
+                "cartridge artifact must have exact RAW size, extension and big-endian byte order"
+            )
+        if source["format"] not in FORMATS or "inspection" in item:
+            raise ValueError(
+                "invalid cartridge source profile or native-pak inspection"
+            )
+        if (
+            conversion["repair_dex_checksums"]
+            or conversion["pad_free_pages"]
+            or "bank" in conversion
+        ):
+            raise ValueError(
+                "native pak conversion options cannot be used for cartridge memory"
+            )
+        if (source["format"] == "dexdrive-gameshark") != ("note_slot" in conversion):
+            raise ValueError("GameShark extraction requires an explicit note slot")
+        if (source["format"] == "wii-vc-export") != ("wii_member" in conversion):
+            raise ValueError("Wii export requires an explicit save member")
+        if (
+            "wii_member" in conversion
+            and conversion["wii_member"][4:] != cart["game_code"]
+        ):
+            raise ValueError("Wii member serial differs from cartridge identity")
     else:
         if source["format"] != "analogue-memory" or target.suffix.lower() != ".png":
             raise ValueError("Memories require an original Analogue PNG")
@@ -159,7 +233,11 @@ def validate_item(item, manifest, root, cartridges, artifact_root=None):
             raise ValueError(
                 "Memories require source 3DOS version and exact cartridge revision"
             )
-        if any(conversion.values()) or "bank" in conversion or "inspection" in item:
+        if (
+            any(conversion.values())
+            or set(conversion) != {"repair_dex_checksums", "pad_free_pages"}
+            or "inspection" in item
+        ):
             raise ValueError("Memories cannot use conversion flags")
     distribution = item["distribution"]
     if distribution["mode"] == "bundled":
@@ -212,9 +290,29 @@ def build(root=ROOT, artifact_root=None):
                 and path.relative_to(root).as_posix() not in bundled
             ):
                 raise ValueError(f"unmanifested payload {path}")
+    experiments = [
+        load(path) for path in sorted((root / "data/experiments").glob("*.json"))
+    ]
+    experiment_schema = load(root / "schema/catalog.schema.json")["properties"][
+        "experiments"
+    ]["items"]
+    experiment_validator = Draft202012Validator(experiment_schema)
+    by_id = {item["id"]: item for item in saves}
+    for record in experiments:
+        experiment_validator.validate(record)
+        historical = by_id.get(record["historical_save_id"])
+        if (
+            historical is None
+            or historical["type"] != "cartridge-save"
+            or (historical["region"], historical["cartridge_id"])
+            != (record["region"], record["cartridge_id"])
+            or historical["artifact"]["sha256"] != record["historical_eeprom_sha256"]
+        ):
+            raise ValueError("experiment historical save identity or hash mismatch")
     return {
-        "schema_version": 1,
-        "catalog_version": "0.1.0",
+        "experiments": experiments,
+        "schema_version": 2,
+        "catalog_version": "0.2.0",
         "regions": sorted(REGIONS),
         "saves": sorted(
             saves, key=lambda s: (s["region"], s["cartridge_id"], s["type"], s["id"])

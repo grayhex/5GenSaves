@@ -171,6 +171,60 @@
       "revision": null,
       "revision_status": "unknown",
       "source": "https://github.com/TheLeggett/A3D-Manager/blob/e95fb8a2a9444553b53f34730c90c904240f655c/data/cart-names.json"
+    },
+    {
+      "cartridge_id": "c7fc35d3",
+      "game": "Tony Hawk's Pro Skater (USA)",
+      "game_code": "NTFE",
+      "region": "NTSC-U",
+      "revision": null,
+      "revision_status": "unknown",
+      "source": "https://github.com/TheLeggett/A3D-Manager/blob/e95fb8a2a9444553b53f34730c90c904240f655c/data/cart-names.json"
+    },
+    {
+      "cartridge_id": "9fc50ddd",
+      "game": "Tony Hawk's Pro Skater 2 (USA)",
+      "game_code": "NTQE",
+      "region": "NTSC-U",
+      "revision": null,
+      "revision_status": "unknown",
+      "source": "https://github.com/TheLeggett/A3D-Manager/blob/e95fb8a2a9444553b53f34730c90c904240f655c/data/cart-names.json"
+    },
+    {
+      "cartridge_id": "9b9bb83b",
+      "game": "Tony Hawk's Pro Skater 3 (USA)",
+      "game_code": "N3TE",
+      "region": "NTSC-U",
+      "revision": null,
+      "revision_status": "unknown",
+      "source": "https://github.com/TheLeggett/A3D-Manager/blob/e95fb8a2a9444553b53f34730c90c904240f655c/data/cart-names.json"
+    },
+    {
+      "cartridge_id": "025b1beb",
+      "game": "Mario Party (USA)",
+      "game_code": "CLBE",
+      "region": "NTSC-U",
+      "revision": null,
+      "revision_status": "unknown",
+      "source": "https://github.com/TheLeggett/A3D-Manager/blob/e95fb8a2a9444553b53f34730c90c904240f655c/data/cart-names.json"
+    },
+    {
+      "cartridge_id": "6a8078f5",
+      "game": "Mario Tennis (USA)",
+      "game_code": "NM8E",
+      "region": "NTSC-U",
+      "revision": null,
+      "revision_status": "unknown",
+      "source": "https://github.com/TheLeggett/A3D-Manager/blob/e95fb8a2a9444553b53f34730c90c904240f655c/data/cart-names.json"
+    },
+    {
+      "cartridge_id": "9613a218",
+      "game": "Mario Party 3 (USA)",
+      "game_code": "NMVE",
+      "region": "NTSC-U",
+      "revision": null,
+      "revision_status": "unknown",
+      "source": "https://github.com/TheLeggett/A3D-Manager/blob/e95fb8a2a9444553b53f34730c90c904240f655c/data/cart-names.json"
     }
   ]
 }

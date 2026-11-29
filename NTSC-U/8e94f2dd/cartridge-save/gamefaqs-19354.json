@@ -1,0 +1,51 @@
+{
+  "id": "gamefaqs-19354",
+  "game": "Legend of Zelda, The - Majora's Mask (USA)",
+  "cartridge_id": "8e94f2dd",
+  "region": "NTSC-U",
+  "revision": null,
+  "type": "cartridge-save",
+  "description": "NARE - 100% Complete! 24 Masks, 6 Bottles, 20 hearts, All Items, All Songs, All Great Fairy Items! Fierce Deity Mask! Bomber's Notebook Complete!",
+  "author": "donutmanstorm",
+  "source": {
+    "page_url": "https://gamefaqs.gamespot.com/n64/197770-the-legend-of-zelda-majoras-mask/saves",
+    "download_url": "https://gamefaqs.gamespot.com/n64/197770-the-legend-of-zelda-majoras-mask/saves/19354",
+    "format": "wii-vc-export",
+    "sha256": "1d153cb37c263c3d1a498723db38b8875672bc8790f83a8890a4c10f34bf7147",
+    "size_bytes": 324864
+  },
+  "distribution": {
+    "mode": "external",
+    "permission": "not-established",
+    "evidence_url": null
+  },
+  "conversion": {
+    "repair_dex_checksums": false,
+    "pad_free_pages": false,
+    "wii_member": "EEP_NZSE",
+    "padding_byte": 170
+  },
+  "memory_type": "flashram",
+  "artifact": {
+    "path": "NTSC-U/8e94f2dd/cartridge-save/gamefaqs-19354/save.fla",
+    "sha256": "c06c15fe85c0465f379295bcf7fdc36634b96a62fc6878d6416a00a4ba767d24",
+    "size_bytes": 131072,
+    "byte_order": "big-endian"
+  },
+  "compatibility": {
+    "status": "format-validated",
+    "hardware_tested": false,
+    "three_dos_version": null,
+    "evidence_url": null,
+    "notes": "Source attribution and format conversion checked. Progress, game-specific checksums, exact cartridge revision and Analogue hardware behavior remain unverified."
+  },
+  "installation": {
+    "category": "hardware-required",
+    "method": "programmer-or-flashcart",
+    "requirements": [
+      "Compatible cartridge programmer or flashcart",
+      "Legally owned matching game and verified save-memory type",
+      "Back up and verify original save before writing"
+    ]
+  }
+}

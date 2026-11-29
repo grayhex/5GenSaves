@@ -47,5 +47,10 @@
     ],
     "used_pages": 16,
     "valid_id_copies": 4
+  },
+  "installation": {
+    "category": "direct",
+    "method": "sd-card-controller-pak",
+    "requirements": []
   }
 }

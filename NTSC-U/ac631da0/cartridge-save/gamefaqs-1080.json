@@ -1,0 +1,50 @@
+{
+  "id": "gamefaqs-1080",
+  "game": "GoldenEye 007 (USA)",
+  "cartridge_id": "ac631da0",
+  "region": "NTSC-U",
+  "revision": null,
+  "type": "cartridge-save",
+  "description": "All cheats and All levels completed",
+  "author": "TenebrusoM",
+  "source": {
+    "page_url": "https://gamefaqs.gamespot.com/n64/197462-goldeneye-007/saves",
+    "download_url": "https://gamefaqs.gamespot.com/n64/197462-goldeneye-007/saves/1080",
+    "format": "dexdrive-gameshark",
+    "sha256": "6331391ea57cf8cef69d084d694034c844c76b55e05e8b2b2900a1b0a204b097",
+    "size_bytes": 36928
+  },
+  "distribution": {
+    "mode": "external",
+    "permission": "not-established",
+    "evidence_url": null
+  },
+  "conversion": {
+    "repair_dex_checksums": false,
+    "pad_free_pages": false,
+    "note_slot": 0
+  },
+  "memory_type": "eeprom-4k",
+  "artifact": {
+    "path": "NTSC-U/ac631da0/cartridge-save/gamefaqs-1080/save.eep",
+    "sha256": "574b95a520f140a15b3dcf86edcc7293f03df206a7a0799686de49e4e17a5547",
+    "size_bytes": 512,
+    "byte_order": "big-endian"
+  },
+  "compatibility": {
+    "status": "format-validated",
+    "hardware_tested": false,
+    "three_dos_version": null,
+    "evidence_url": null,
+    "notes": "Source attribution and format conversion checked. Progress, game-specific checksums, exact cartridge revision and Analogue hardware behavior remain unverified."
+  },
+  "installation": {
+    "category": "hardware-required",
+    "method": "programmer-or-flashcart",
+    "requirements": [
+      "Compatible cartridge programmer or flashcart",
+      "Legally owned matching game and verified save-memory type",
+      "Back up and verify original save before writing"
+    ]
+  }
+}

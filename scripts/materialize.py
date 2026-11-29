@@ -5,7 +5,8 @@ import argparse
 from pathlib import Path
 
 from catalog import ROOT, build, safe_path, validate_artifact, load
-from pak import convert, sha256
+from pak import sha256
+from transform import transform
 
 
 def main():
@@ -35,15 +36,7 @@ def main():
         source = item["source"]
         if len(data) != source["size_bytes"] or sha256(data) != source["sha256"]:
             raise ValueError("original file size or SHA-256 differs from catalog")
-        if item["type"] == "controller-pak":
-            conversion = item["conversion"]
-            data = convert(
-                data,
-                source["format"],
-                conversion.get("bank"),
-                conversion["repair_dex_checksums"],
-                conversion["pad_free_pages"],
-            )
+        data = transform(item, data)
         cart = next(
             c
             for c in load(ROOT / "data/cartridges.json")["cartridges"]
