@@ -1,0 +1,519 @@
+{
+  "schema_version": 1,
+  "catalog_version": "0.1.0",
+  "regions": [
+    "NTSC-U"
+  ],
+  "saves": [
+    {
+      "id": "gamefaqs-1143",
+      "game": "Beetle Adventure Racing! (USA) (En,Fr,De)",
+      "cartridge_id": "229dd6a9",
+      "region": "NTSC-U",
+      "revision": null,
+      "type": "controller-pak",
+      "description": "The fully unlocked T64 save file.",
+      "author": "ACA",
+      "source": {
+        "page_url": "https://gamefaqs.gamespot.com/n64/196751-beetle-adventure-racing/saves",
+        "download_url": "https://gamefaqs.gamespot.com/n64/196751-beetle-adventure-racing/saves/1143",
+        "format": "dexdrive",
+        "sha256": "031bc70a0f9a3a8eed28e3872d7ce7470ac71c6b0e367f8be50548dc5758e73b",
+        "size_bytes": 36928
+      },
+      "distribution": {
+        "mode": "external",
+        "permission": "not-established",
+        "evidence_url": null
+      },
+      "artifact": {
+        "path": "NTSC-U/229dd6a9/controller-pak/gamefaqs-1143/controller_pak.img",
+        "sha256": "804747435b61adf3d40cbb08f50099f395ab4d045d5372b3b4bc07bd688ca98f",
+        "size_bytes": 32768
+      },
+      "conversion": {
+        "repair_dex_checksums": true,
+        "pad_free_pages": false
+      },
+      "compatibility": {
+        "status": "structurally-validated",
+        "hardware_tested": false,
+        "three_dos_version": null,
+        "evidence_url": null,
+        "notes": "PFS structure and USA note serial verified. Game progress is the source author claim. Cartridge revision and Analogue 3D behavior require owner testing."
+      },
+      "inspection": {
+        "notes": [
+          {
+            "slot": 0,
+            "game_code": "NNSE",
+            "company_code": "69",
+            "pages": 4,
+            "payload_sha256": "6f89e3708bf9d04c2a297a2e44fad7165913bc6e29fc00cb211c98672c4587f8"
+          }
+        ],
+        "used_pages": 4,
+        "valid_id_copies": 1
+      }
+    },
+    {
+      "id": "gamefaqs-1103",
+      "game": "San Francisco Rush - Extreme Racing (USA) (En,Fr,De)",
+      "cartridge_id": "44fc8855",
+      "region": "NTSC-U",
+      "revision": null,
+      "type": "controller-pak",
+      "description": "100 % all done, everything unlocked",
+      "author": "TenebrusoM",
+      "source": {
+        "page_url": "https://gamefaqs.gamespot.com/n64/198546-san-francisco-rush-extreme-racing/saves",
+        "download_url": "https://gamefaqs.gamespot.com/n64/198546-san-francisco-rush-extreme-racing/saves/1103",
+        "format": "dexdrive",
+        "sha256": "15530942a7dcd672624103157697f945b415e3a2b55f20e8cd02b22316afe67c",
+        "size_bytes": 36928
+      },
+      "distribution": {
+        "mode": "external",
+        "permission": "not-established",
+        "evidence_url": null
+      },
+      "artifact": {
+        "path": "NTSC-U/44fc8855/controller-pak/gamefaqs-1103/controller_pak.img",
+        "sha256": "1ced78e009f8325d1d9816be46c73ecffdec5d643f3b369092f64851cf697247",
+        "size_bytes": 32768
+      },
+      "conversion": {
+        "repair_dex_checksums": true,
+        "pad_free_pages": false
+      },
+      "compatibility": {
+        "status": "structurally-validated",
+        "hardware_tested": false,
+        "three_dos_version": null,
+        "evidence_url": null,
+        "notes": "PFS structure and USA note serial verified. Game progress is the source author claim. Cartridge revision and Analogue 3D behavior require owner testing."
+      },
+      "inspection": {
+        "notes": [
+          {
+            "slot": 0,
+            "game_code": "NSFE",
+            "company_code": "5D",
+            "pages": 16,
+            "payload_sha256": "a097621e63cd282978d19648e89a07e60b0ba2306232c141fada52bf9ae36733"
+          }
+        ],
+        "used_pages": 16,
+        "valid_id_copies": 4
+      }
+    },
+    {
+      "id": "gamefaqs-1085",
+      "game": "Turok - Dinosaur Hunter (USA)",
+      "cartridge_id": "49326676",
+      "region": "NTSC-U",
+      "revision": null,
+      "type": "controller-pak",
+      "description": "ALL Keys, all chronoscepter pieces, all cheats, and starts you at the final save point in the game",
+      "author": "TenebrusoM",
+      "source": {
+        "page_url": "https://gamefaqs.gamespot.com/n64/199130-turok-dinosaur-hunter/saves",
+        "download_url": "https://gamefaqs.gamespot.com/n64/199130-turok-dinosaur-hunter/saves/1085",
+        "format": "dexdrive",
+        "sha256": "60355d0f31322b64b7d79e54c4ca4b908aa117a78b30e3d7c2300b3e470d9402",
+        "size_bytes": 36928
+      },
+      "distribution": {
+        "mode": "external",
+        "permission": "not-established",
+        "evidence_url": null
+      },
+      "artifact": {
+        "path": "NTSC-U/49326676/controller-pak/gamefaqs-1085/controller_pak.img",
+        "sha256": "acfa23e48140e51e6ef114ef5021d00b555eea7a795bf5e83b88a227f6d65f5e",
+        "size_bytes": 32768
+      },
+      "conversion": {
+        "repair_dex_checksums": true,
+        "pad_free_pages": false
+      },
+      "compatibility": {
+        "status": "structurally-validated",
+        "hardware_tested": false,
+        "three_dos_version": null,
+        "evidence_url": null,
+        "notes": "PFS structure and USA note serial verified. Game progress is the source author claim. Cartridge revision and Analogue 3D behavior require owner testing."
+      },
+      "inspection": {
+        "notes": [
+          {
+            "slot": 0,
+            "game_code": "NTUE",
+            "company_code": "51",
+            "pages": 16,
+            "payload_sha256": "33d599d62ffa3a688b2b1802586cd76fe9fef366f1aa0f58bc57daeee7ab9a1f"
+          }
+        ],
+        "used_pages": 16,
+        "valid_id_copies": 1
+      }
+    },
+    {
+      "id": "gamefaqs-1084",
+      "game": "Turok 2 - Seeds of Evil (USA)",
+      "cartridge_id": "54baf797",
+      "region": "NTSC-U",
+      "revision": null,
+      "type": "controller-pak",
+      "description": "All keys, Talismans, and nuke pieces and starts you at final save point in the game",
+      "author": "TenebrusoM",
+      "source": {
+        "page_url": "https://gamefaqs.gamespot.com/n64/199127-turok-2-seeds-of-evil/saves",
+        "download_url": "https://gamefaqs.gamespot.com/n64/199127-turok-2-seeds-of-evil/saves/1084",
+        "format": "dexdrive",
+        "sha256": "54346bfff0e273ec33fab235f53c9289b11d96da4b1c687a10913dc5669f19d9",
+        "size_bytes": 36928
+      },
+      "distribution": {
+        "mode": "external",
+        "permission": "not-established",
+        "evidence_url": null
+      },
+      "artifact": {
+        "path": "NTSC-U/54baf797/controller-pak/gamefaqs-1084/controller_pak.img",
+        "sha256": "05c9f9f18895a3605ed4ba2eaeba876907e28b2804532b44b5ce8b6f4e7e2af3",
+        "size_bytes": 32768
+      },
+      "conversion": {
+        "repair_dex_checksums": true,
+        "pad_free_pages": false
+      },
+      "compatibility": {
+        "status": "structurally-validated",
+        "hardware_tested": false,
+        "three_dos_version": null,
+        "evidence_url": null,
+        "notes": "PFS structure and USA note serial verified. Game progress is the source author claim. Cartridge revision and Analogue 3D behavior require owner testing."
+      },
+      "inspection": {
+        "notes": [
+          {
+            "slot": 0,
+            "game_code": "NT2E",
+            "company_code": "51",
+            "pages": 90,
+            "payload_sha256": "67e70657a44f56aa53ee756fb9b4e7d50ecf7701bae62cd544f60627c2b5f19d"
+          }
+        ],
+        "used_pages": 90,
+        "valid_id_copies": 1
+      }
+    },
+    {
+      "id": "gamefaqs-1088",
+      "game": "South Park (USA)",
+      "cartridge_id": "72ebd4e4",
+      "region": "NTSC-U",
+      "revision": null,
+      "type": "controller-pak",
+      "description": "Starts you at final save point in the game",
+      "author": "TenebrusoM",
+      "source": {
+        "page_url": "https://gamefaqs.gamespot.com/n64/198710-south-park/saves",
+        "download_url": "https://gamefaqs.gamespot.com/n64/198710-south-park/saves/1088",
+        "format": "dexdrive",
+        "sha256": "a08c192701e4d84ea129eeaf1a8e58cf32ba591fa4bd1ddf3e51f1ced851541a",
+        "size_bytes": 36928
+      },
+      "distribution": {
+        "mode": "external",
+        "permission": "not-established",
+        "evidence_url": null
+      },
+      "artifact": {
+        "path": "NTSC-U/72ebd4e4/controller-pak/gamefaqs-1088/controller_pak.img",
+        "sha256": "adf6972cea69ae4f077df8bd7e8165e8ff0ddbf12ac5b6403b9cd35d80d7e25f",
+        "size_bytes": 32768
+      },
+      "conversion": {
+        "repair_dex_checksums": true,
+        "pad_free_pages": false
+      },
+      "compatibility": {
+        "status": "structurally-validated",
+        "hardware_tested": false,
+        "three_dos_version": null,
+        "evidence_url": null,
+        "notes": "PFS structure and USA note serial verified. Game progress is the source author claim. Cartridge revision and Analogue 3D behavior require owner testing."
+      },
+      "inspection": {
+        "notes": [
+          {
+            "slot": 0,
+            "game_code": "NDTE",
+            "company_code": "51",
+            "pages": 2,
+            "payload_sha256": "17d022850000b0aa7211c5093832167661e9aa62fcae253ccc4bfbfd802f2361"
+          }
+        ],
+        "used_pages": 2,
+        "valid_id_copies": 4
+      }
+    },
+    {
+      "id": "gamefaqs-11705",
+      "game": "Turok 3 - Shadow of Oblivion (USA)",
+      "cartridge_id": "96be960f",
+      "region": "NTSC-U",
+      "revision": null,
+      "type": "controller-pak",
+      "description": "Start at Final Boss with Danielle.",
+      "author": "AWing_Pilot",
+      "source": {
+        "page_url": "https://gamefaqs.gamespot.com/n64/199128-turok-3-shadow-of-oblivion/saves",
+        "download_url": "https://gamefaqs.gamespot.com/n64/199128-turok-3-shadow-of-oblivion/saves/11705",
+        "format": "dexdrive",
+        "sha256": "c90852521874226754b7ba84372bb61fd314a0121ad9c71f66b112e82c16d321",
+        "size_bytes": 9536
+      },
+      "distribution": {
+        "mode": "external",
+        "permission": "not-established",
+        "evidence_url": null
+      },
+      "artifact": {
+        "path": "NTSC-U/96be960f/controller-pak/gamefaqs-11705/controller_pak.img",
+        "sha256": "9e4c922e2a400fe1533930819dde4c98a628836f9301c9285fda4c5f1f653de6",
+        "size_bytes": 32768
+      },
+      "conversion": {
+        "repair_dex_checksums": true,
+        "pad_free_pages": true
+      },
+      "compatibility": {
+        "status": "structurally-validated",
+        "hardware_tested": false,
+        "three_dos_version": null,
+        "evidence_url": null,
+        "notes": "PFS structure and USA note serial verified. Game progress is the source author claim. Cartridge revision and Analogue 3D behavior require owner testing."
+      },
+      "inspection": {
+        "notes": [
+          {
+            "slot": 0,
+            "game_code": "NTKE",
+            "company_code": "51",
+            "pages": 16,
+            "payload_sha256": "1389d737f9296512afc08c21bcfb11ede2c34bdef46cd3d9097490f9ce2807bb"
+          }
+        ],
+        "used_pages": 16,
+        "valid_id_copies": 4
+      }
+    },
+    {
+      "id": "gamefaqs-864",
+      "game": "Doom 64 (USA)",
+      "cartridge_id": "a2a5229d",
+      "region": "NTSC-U",
+      "revision": null,
+      "type": "controller-pak",
+      "description": "Saves for most levels",
+      "author": "slodeth",
+      "source": {
+        "page_url": "https://gamefaqs.gamespot.com/n64/197141-doom-64/saves",
+        "download_url": "https://gamefaqs.gamespot.com/n64/197141-doom-64/saves/864",
+        "format": "dexdrive",
+        "sha256": "e073927968220aee0e104822b94aa542f74d75801bac26786967558b9c698a3d",
+        "size_bytes": 36928
+      },
+      "distribution": {
+        "mode": "external",
+        "permission": "not-established",
+        "evidence_url": null
+      },
+      "artifact": {
+        "path": "NTSC-U/a2a5229d/controller-pak/gamefaqs-864/controller_pak.img",
+        "sha256": "17a71a4fbc8848dfc3b68c560e6de82d9159d98a3cbe77afe19018d6969a4d0d",
+        "size_bytes": 32768
+      },
+      "conversion": {
+        "repair_dex_checksums": true,
+        "pad_free_pages": false
+      },
+      "compatibility": {
+        "status": "structurally-validated",
+        "hardware_tested": false,
+        "three_dos_version": null,
+        "evidence_url": null,
+        "notes": "PFS structure and USA note serial verified. Game progress is the source author claim. Cartridge revision and Analogue 3D behavior require owner testing."
+      },
+      "inspection": {
+        "notes": [
+          {
+            "slot": 0,
+            "game_code": "NDME",
+            "company_code": "5D",
+            "pages": 2,
+            "payload_sha256": "b8368e6c659f52caad5953f97144ccab0a1f87a850f69acfd61ac6901e05e2ef"
+          }
+        ],
+        "used_pages": 2,
+        "valid_id_copies": 1
+      }
+    },
+    {
+      "id": "gamefaqs-1043",
+      "game": "Perfect Dark (USA)",
+      "cartridge_id": "bc576a02",
+      "region": "NTSC-U",
+      "revision": null,
+      "type": "controller-pak",
+      "description": "All levels completed on all difficulty, all challenges completed with 4 players.",
+      "author": "Asmodeus733",
+      "source": {
+        "page_url": "https://gamefaqs.gamespot.com/n64/198275-perfect-dark/saves",
+        "download_url": "https://gamefaqs.gamespot.com/n64/198275-perfect-dark/saves/1043",
+        "format": "dexdrive",
+        "sha256": "c435f6a7ee4563d31de776819f6d4a5ea42bd04a2208a8fbd1742af792f6f9b5",
+        "size_bytes": 36928
+      },
+      "distribution": {
+        "mode": "external",
+        "permission": "not-established",
+        "evidence_url": null
+      },
+      "artifact": {
+        "path": "NTSC-U/bc576a02/controller-pak/gamefaqs-1043/controller_pak.img",
+        "sha256": "97b917816ee7b58fb04e872dd4205dafa49a05d846b655ba447a6dd0416c063a",
+        "size_bytes": 32768
+      },
+      "conversion": {
+        "repair_dex_checksums": true,
+        "pad_free_pages": false
+      },
+      "compatibility": {
+        "status": "structurally-validated",
+        "hardware_tested": false,
+        "three_dos_version": null,
+        "evidence_url": null,
+        "notes": "PFS structure and USA note serial verified. Game progress is the source author claim. Cartridge revision and Analogue 3D behavior require owner testing."
+      },
+      "inspection": {
+        "notes": [
+          {
+            "slot": 0,
+            "game_code": "NPDE",
+            "company_code": "4Y",
+            "pages": 28,
+            "payload_sha256": "3f151451a0bca00f1735eda3ac39abf26d6782e84c9bf2991a488b5d0b70e69a"
+          }
+        ],
+        "used_pages": 28,
+        "valid_id_copies": 1
+      }
+    },
+    {
+      "id": "gamefaqs-849",
+      "game": "Turok - Rage Wars (USA)",
+      "cartridge_id": "d976e47c",
+      "region": "NTSC-U",
+      "revision": null,
+      "type": "controller-pak",
+      "description": "48 medals, all mini-game icons, all cheats, all weapon upgrades and all extra game modes.",
+      "author": "DSieli",
+      "source": {
+        "page_url": "https://gamefaqs.gamespot.com/n64/199132-turok-rage-wars/saves",
+        "download_url": "https://gamefaqs.gamespot.com/n64/199132-turok-rage-wars/saves/849",
+        "format": "dexdrive",
+        "sha256": "2b459aa2de6560ae827b3b80b036fae1ddfe776bda7055a1f44c9f69437d01a6",
+        "size_bytes": 36928
+      },
+      "distribution": {
+        "mode": "external",
+        "permission": "not-established",
+        "evidence_url": null
+      },
+      "artifact": {
+        "path": "NTSC-U/d976e47c/controller-pak/gamefaqs-849/controller_pak.img",
+        "sha256": "39efc5c7ad3a1ee49b536aa98547eb3192cdf7578cd67e1774fe62c1dc7b5eb5",
+        "size_bytes": 32768
+      },
+      "conversion": {
+        "repair_dex_checksums": true,
+        "pad_free_pages": false
+      },
+      "compatibility": {
+        "status": "structurally-validated",
+        "hardware_tested": false,
+        "three_dos_version": null,
+        "evidence_url": null,
+        "notes": "PFS structure and USA note serial verified. Game progress is the source author claim. Cartridge revision and Analogue 3D behavior require owner testing."
+      },
+      "inspection": {
+        "notes": [
+          {
+            "slot": 0,
+            "game_code": "NRWE",
+            "company_code": "51",
+            "pages": 7,
+            "payload_sha256": "75b467f936bb775eba63ac1770fcb1c93941b3e21735f93c5ebad9e8bd20bd65"
+          }
+        ],
+        "used_pages": 7,
+        "valid_id_copies": 1
+      }
+    },
+    {
+      "id": "gamefaqs-1079",
+      "game": "Forsaken 64 (USA)",
+      "cartridge_id": "e2207801",
+      "region": "NTSC-U",
+      "revision": null,
+      "type": "controller-pak",
+      "description": "Everything unlocked",
+      "author": "TenebrusoM",
+      "source": {
+        "page_url": "https://gamefaqs.gamespot.com/n64/197377-forsaken-64/saves",
+        "download_url": "https://gamefaqs.gamespot.com/n64/197377-forsaken-64/saves/1079",
+        "format": "dexdrive",
+        "sha256": "82916352dfe3e88948e3236232ec21460439b06d6ef54dc5e29c2f6738b1069c",
+        "size_bytes": 36928
+      },
+      "distribution": {
+        "mode": "external",
+        "permission": "not-established",
+        "evidence_url": null
+      },
+      "artifact": {
+        "path": "NTSC-U/e2207801/controller-pak/gamefaqs-1079/controller_pak.img",
+        "sha256": "3559977e26f43370129049c3e20ced22d883dec35f42d15af1ef3bec2d77cf8c",
+        "size_bytes": 32768
+      },
+      "conversion": {
+        "repair_dex_checksums": true,
+        "pad_free_pages": false
+      },
+      "compatibility": {
+        "status": "structurally-validated",
+        "hardware_tested": false,
+        "three_dos_version": null,
+        "evidence_url": null,
+        "notes": "PFS structure and USA note serial verified. Game progress is the source author claim. Cartridge revision and Analogue 3D behavior require owner testing."
+      },
+      "inspection": {
+        "notes": [
+          {
+            "slot": 0,
+            "game_code": "NFOE",
+            "company_code": "51",
+            "pages": 1,
+            "payload_sha256": "c74512a8efbca389f6721f7acd3af7e5bde720c65b4369054292039133923cc7"
+          }
+        ],
+        "used_pages": 1,
+        "valid_id_copies": 4
+      }
+    }
+  ]
+}

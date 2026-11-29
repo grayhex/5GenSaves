@@ -1,0 +1,51 @@
+{
+  "id": "gamefaqs-1079",
+  "game": "Forsaken 64 (USA)",
+  "cartridge_id": "e2207801",
+  "region": "NTSC-U",
+  "revision": null,
+  "type": "controller-pak",
+  "description": "Everything unlocked",
+  "author": "TenebrusoM",
+  "source": {
+    "page_url": "https://gamefaqs.gamespot.com/n64/197377-forsaken-64/saves",
+    "download_url": "https://gamefaqs.gamespot.com/n64/197377-forsaken-64/saves/1079",
+    "format": "dexdrive",
+    "sha256": "82916352dfe3e88948e3236232ec21460439b06d6ef54dc5e29c2f6738b1069c",
+    "size_bytes": 36928
+  },
+  "distribution": {
+    "mode": "external",
+    "permission": "not-established",
+    "evidence_url": null
+  },
+  "artifact": {
+    "path": "NTSC-U/e2207801/controller-pak/gamefaqs-1079/controller_pak.img",
+    "sha256": "3559977e26f43370129049c3e20ced22d883dec35f42d15af1ef3bec2d77cf8c",
+    "size_bytes": 32768
+  },
+  "conversion": {
+    "repair_dex_checksums": true,
+    "pad_free_pages": false
+  },
+  "compatibility": {
+    "status": "structurally-validated",
+    "hardware_tested": false,
+    "three_dos_version": null,
+    "evidence_url": null,
+    "notes": "PFS structure and USA note serial verified. Game progress is the source author claim. Cartridge revision and Analogue 3D behavior require owner testing."
+  },
+  "inspection": {
+    "notes": [
+      {
+        "slot": 0,
+        "game_code": "NFOE",
+        "company_code": "51",
+        "pages": 1,
+        "payload_sha256": "c74512a8efbca389f6721f7acd3af7e5bde720c65b4369054292039133923cc7"
+      }
+    ],
+    "used_pages": 1,
+    "valid_id_copies": 4
+  }
+}

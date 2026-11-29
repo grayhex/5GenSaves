@@ -1,0 +1,51 @@
+{
+  "id": "gamefaqs-864",
+  "game": "Doom 64 (USA)",
+  "cartridge_id": "a2a5229d",
+  "region": "NTSC-U",
+  "revision": null,
+  "type": "controller-pak",
+  "description": "Saves for most levels",
+  "author": "slodeth",
+  "source": {
+    "page_url": "https://gamefaqs.gamespot.com/n64/197141-doom-64/saves",
+    "download_url": "https://gamefaqs.gamespot.com/n64/197141-doom-64/saves/864",
+    "format": "dexdrive",
+    "sha256": "e073927968220aee0e104822b94aa542f74d75801bac26786967558b9c698a3d",
+    "size_bytes": 36928
+  },
+  "distribution": {
+    "mode": "external",
+    "permission": "not-established",
+    "evidence_url": null
+  },
+  "artifact": {
+    "path": "NTSC-U/a2a5229d/controller-pak/gamefaqs-864/controller_pak.img",
+    "sha256": "17a71a4fbc8848dfc3b68c560e6de82d9159d98a3cbe77afe19018d6969a4d0d",
+    "size_bytes": 32768
+  },
+  "conversion": {
+    "repair_dex_checksums": true,
+    "pad_free_pages": false
+  },
+  "compatibility": {
+    "status": "structurally-validated",
+    "hardware_tested": false,
+    "three_dos_version": null,
+    "evidence_url": null,
+    "notes": "PFS structure and USA note serial verified. Game progress is the source author claim. Cartridge revision and Analogue 3D behavior require owner testing."
+  },
+  "inspection": {
+    "notes": [
+      {
+        "slot": 0,
+        "game_code": "NDME",
+        "company_code": "5D",
+        "pages": 2,
+        "payload_sha256": "b8368e6c659f52caad5953f97144ccab0a1f87a850f69acfd61ac6901e05e2ef"
+      }
+    ],
+    "used_pages": 2,
+    "valid_id_copies": 1
+  }
+}
