@@ -1,0 +1,50 @@
+{
+  "id": "gamefaqs-1100",
+  "game": "Mario Party (USA)",
+  "cartridge_id": "025b1beb",
+  "region": "NTSC-U",
+  "revision": null,
+  "type": "cartridge-save",
+  "description": "100% clear",
+  "author": "TenebrusoM",
+  "source": {
+    "page_url": "https://gamefaqs.gamespot.com/n64/197861-mario-party/saves",
+    "download_url": "https://gamefaqs.gamespot.com/n64/197861-mario-party/saves/1100",
+    "format": "dexdrive-gameshark",
+    "sha256": "d5936eb0979a6d1c9ab9bf62d09521258b1b9cf8d055a889190b6f815e8c3d1b",
+    "size_bytes": 36928
+  },
+  "distribution": {
+    "mode": "external",
+    "permission": "not-established",
+    "evidence_url": null
+  },
+  "conversion": {
+    "repair_dex_checksums": false,
+    "pad_free_pages": false,
+    "note_slot": 0
+  },
+  "memory_type": "eeprom-4k",
+  "artifact": {
+    "path": "NTSC-U/025b1beb/cartridge-save/gamefaqs-1100/save.eep",
+    "sha256": "9c4a870ac89d26d1f248deeeddb98a7afd9de12b84571ad5f75025014d7dbb11",
+    "size_bytes": 512,
+    "byte_order": "big-endian"
+  },
+  "compatibility": {
+    "status": "format-validated",
+    "hardware_tested": false,
+    "three_dos_version": null,
+    "evidence_url": null,
+    "notes": "Source attribution and format conversion checked. Progress, game-specific checksums, exact cartridge revision and Analogue hardware behavior remain unverified."
+  },
+  "installation": {
+    "category": "hardware-required",
+    "method": "programmer-or-flashcart",
+    "requirements": [
+      "Compatible cartridge programmer or flashcart",
+      "Legally owned matching game and verified save-memory type",
+      "Back up and verify original save before writing"
+    ]
+  }
+}

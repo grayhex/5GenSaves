@@ -1,0 +1,50 @@
+{
+  "id": "zophar-36137",
+  "game": "Legend of Zelda, The - Ocarina of Time (USA)",
+  "cartridge_id": "fcf7ff34",
+  "region": "NTSC-U",
+  "revision": null,
+  "type": "cartridge-save",
+  "description": "Inside Ganon's Castle as Link. All 20 Heart Containers, 100 Gold Skulltulas, upgrades and all dungeons explored. See source for records.",
+  "author": "Montie2k",
+  "source": {
+    "page_url": "https://www.zophar.net/savestates/n64/legend-of-zelda-the-ocarina-of-time.html",
+    "download_url": "https://www.zophar.net/download_file/36137",
+    "format": "project64",
+    "sha256": "eb68222b8b50110c0beb972d715a926784b58151490a7b1b6baa2e99cfd74fc9",
+    "size_bytes": 1466
+  },
+  "distribution": {
+    "mode": "external",
+    "permission": "not-established",
+    "evidence_url": null
+  },
+  "conversion": {
+    "repair_dex_checksums": false,
+    "pad_free_pages": false,
+    "archive_member": "Legend of Zelda, The - Ocarina of Time (USA).sra"
+  },
+  "memory_type": "sram",
+  "artifact": {
+    "path": "NTSC-U/fcf7ff34/cartridge-save/zophar-36137/save.sra",
+    "sha256": "bbbccc6d9213fdfa7692f4e17326d5a9e3349b33dee861549e34ba6502587722",
+    "size_bytes": 32768,
+    "byte_order": "big-endian"
+  },
+  "compatibility": {
+    "status": "format-validated",
+    "hardware_tested": false,
+    "three_dos_version": null,
+    "evidence_url": null,
+    "notes": "Source attribution and format conversion checked. Progress, game-specific checksums, exact cartridge revision and Analogue hardware behavior remain unverified."
+  },
+  "installation": {
+    "category": "hardware-required",
+    "method": "programmer-or-flashcart",
+    "requirements": [
+      "Compatible cartridge programmer or flashcart",
+      "Legally owned matching game and verified save-memory type",
+      "Back up and verify original save before writing"
+    ]
+  }
+}

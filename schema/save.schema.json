@@ -23,12 +23,14 @@
       "type": [
         "string",
         "null"
-      ]
+      ],
+      "minLength": 1
     },
     "type": {
       "enum": [
         "controller-pak",
-        "memories"
+        "memories",
+        "cartridge-save"
       ]
     },
     "description": {
@@ -62,7 +64,14 @@
             "dexdrive",
             "raw",
             "multipak",
-            "analogue-memory"
+            "analogue-memory",
+            "project64",
+            "everdrive",
+            "wii-vc",
+            "wii-vc-export",
+            "retroarch",
+            "retroarch-be",
+            "dexdrive-gameshark"
           ]
         },
         "sha256": {
@@ -132,6 +141,9 @@
         "size_bytes": {
           "type": "integer",
           "minimum": 1
+        },
+        "byte_order": {
+          "const": "big-endian"
         }
       },
       "required": [
@@ -153,7 +165,27 @@
         "bank": {
           "type": "integer",
           "minimum": 0,
-          "maximum": 3
+          "maximum": 7
+        },
+        "padding_byte": {
+          "enum": [
+            0,
+            170,
+            255
+          ]
+        },
+        "note_slot": {
+          "type": "integer",
+          "minimum": 0,
+          "maximum": 15
+        },
+        "wii_member": {
+          "type": "string",
+          "pattern": "^(EEP|RAM)_[A-Z0-9]{4}$"
+        },
+        "archive_member": {
+          "type": "string",
+          "minLength": 1
         }
       },
       "required": [
@@ -170,7 +202,8 @@
             "unverified",
             "structurally-validated",
             "hardware-verified",
-            "incompatible"
+            "incompatible",
+            "format-validated"
           ]
         },
         "hardware_tested": {
@@ -180,7 +213,8 @@
           "type": [
             "string",
             "null"
-          ]
+          ],
+          "minLength": 1
         },
         "evidence_url": {
           "anyOf": [
@@ -266,6 +300,46 @@
         "valid_id_copies"
       ],
       "additionalProperties": false
+    },
+    "memory_type": {
+      "enum": [
+        "eeprom-4k",
+        "eeprom-16k",
+        "sram",
+        "flashram"
+      ]
+    },
+    "installation": {
+      "type": "object",
+      "properties": {
+        "category": {
+          "enum": [
+            "direct",
+            "hardware-required",
+            "experimental"
+          ]
+        },
+        "method": {
+          "enum": [
+            "sd-card-controller-pak",
+            "sd-card-memory",
+            "programmer-or-flashcart"
+          ]
+        },
+        "requirements": {
+          "type": "array",
+          "items": {
+            "type": "string",
+            "minLength": 1
+          }
+        }
+      },
+      "required": [
+        "category",
+        "method",
+        "requirements"
+      ],
+      "additionalProperties": false
     }
   },
   "required": [
@@ -281,7 +355,8 @@
     "distribution",
     "artifact",
     "conversion",
-    "compatibility"
+    "compatibility",
+    "installation"
   ],
   "additionalProperties": false
 }

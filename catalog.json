@@ -1,10 +1,205 @@
 {
-  "schema_version": 1,
-  "catalog_version": "0.1.0",
+  "experiments": [
+    {
+      "id": "mario-party-1-read-only",
+      "game": "Mario Party",
+      "region": "NTSC-U",
+      "cartridge_id": "025b1beb",
+      "owner_reported_firmware": "1.7.0",
+      "category": "experimental",
+      "mode": "read-only",
+      "historical_save_id": "gamefaqs-1100",
+      "historical_eeprom_sha256": "9c4a870ac89d26d1f248deeeddb98a7afd9de12b84571ad5f75025014d7dbb11",
+      "native_capture_status": "inspected-read-only",
+      "inspector": "scripts/inspect_memory.py",
+      "injection_validated": false,
+      "hardware_tested": false,
+      "notes": "Read-only inspection of the owner original passed all PNG chunk CRCs and confirmed encoded Mario Party identity and firmware. The full historical EEPROM and its 32-byte header do not match. A unique raw HUDSON signature produces one research candidate. Its live-buffer semantics, game checksums, A3DSignature verification and restoration remain unvalidated. No Memory was modified or redistributed.",
+      "native_capture": {
+        "sha256": "630ad88179b03e6245a9b34dacda3d4166990bfcbd700a57f505df898345e1dd",
+        "size_bytes": 9009664,
+        "archive_sha256": "db5d0129daee5413f3339fec57c1b7690ea63d130f176fbbf3e27451c22944f7",
+        "encoded_software": "A3D FW 01_07_00__202611272359590000",
+        "encoded_source_id": "0x025b1beb",
+        "state_magic": "Ultra-FP64_R02",
+        "state_size_bytes": 8454144,
+        "rdram_size_bytes": 8388608,
+        "all_png_chunk_crcs_valid": true,
+        "a3d_signature_present": true,
+        "a3d_signature_verified": false
+      },
+      "results": {
+        "full_eeprom_matches": 0,
+        "header_anchor_32_matches": 0,
+        "signature_anchor_6_matches": 1,
+        "candidate": {
+          "state_offset": 864432,
+          "comparison_bytes": 512,
+          "differing_bytes": 345,
+          "candidate_window_sha256": "aba35423bbb2d5bf21d71a346804c4b24fba6804da394671c79defbf694802c2",
+          "png_offset": 1112072,
+          "rdram_address": "0x800c30b0"
+        },
+        "candidate_identity_status": "unvalidated"
+      }
+    }
+  ],
+  "schema_version": 2,
+  "catalog_version": "0.2.0",
   "regions": [
     "NTSC-U"
   ],
   "saves": [
+    {
+      "id": "gamefaqs-1100",
+      "game": "Mario Party (USA)",
+      "cartridge_id": "025b1beb",
+      "region": "NTSC-U",
+      "revision": null,
+      "type": "cartridge-save",
+      "description": "100% clear",
+      "author": "TenebrusoM",
+      "source": {
+        "page_url": "https://gamefaqs.gamespot.com/n64/197861-mario-party/saves",
+        "download_url": "https://gamefaqs.gamespot.com/n64/197861-mario-party/saves/1100",
+        "format": "dexdrive-gameshark",
+        "sha256": "d5936eb0979a6d1c9ab9bf62d09521258b1b9cf8d055a889190b6f815e8c3d1b",
+        "size_bytes": 36928
+      },
+      "distribution": {
+        "mode": "external",
+        "permission": "not-established",
+        "evidence_url": null
+      },
+      "conversion": {
+        "repair_dex_checksums": false,
+        "pad_free_pages": false,
+        "note_slot": 0
+      },
+      "memory_type": "eeprom-4k",
+      "artifact": {
+        "path": "NTSC-U/025b1beb/cartridge-save/gamefaqs-1100/save.eep",
+        "sha256": "9c4a870ac89d26d1f248deeeddb98a7afd9de12b84571ad5f75025014d7dbb11",
+        "size_bytes": 512,
+        "byte_order": "big-endian"
+      },
+      "compatibility": {
+        "status": "format-validated",
+        "hardware_tested": false,
+        "three_dos_version": null,
+        "evidence_url": null,
+        "notes": "Source attribution and format conversion checked. Progress, game-specific checksums, exact cartridge revision and Analogue hardware behavior remain unverified."
+      },
+      "installation": {
+        "category": "hardware-required",
+        "method": "programmer-or-flashcart",
+        "requirements": [
+          "Compatible cartridge programmer or flashcart",
+          "Legally owned matching game and verified save-memory type",
+          "Back up and verify original save before writing"
+        ]
+      }
+    },
+    {
+      "id": "gamefaqs-1102",
+      "game": "Mario Kart 64 (USA)",
+      "cartridge_id": "03cc04ee",
+      "region": "NTSC-U",
+      "revision": null,
+      "type": "cartridge-save",
+      "description": "100% completed",
+      "author": "TenebrusoM",
+      "source": {
+        "page_url": "https://gamefaqs.gamespot.com/n64/197860-mario-kart-64/saves",
+        "download_url": "https://gamefaqs.gamespot.com/n64/197860-mario-kart-64/saves/1102",
+        "format": "dexdrive-gameshark",
+        "sha256": "3e8f6c26e0e894d0c6ddda698874f6986491299da1f7d5011b76a0f90cff6e1e",
+        "size_bytes": 36928
+      },
+      "distribution": {
+        "mode": "external",
+        "permission": "not-established",
+        "evidence_url": null
+      },
+      "conversion": {
+        "repair_dex_checksums": false,
+        "pad_free_pages": false,
+        "note_slot": 0
+      },
+      "memory_type": "eeprom-4k",
+      "artifact": {
+        "path": "NTSC-U/03cc04ee/cartridge-save/gamefaqs-1102/save.eep",
+        "sha256": "98721687058bd938f18f66fe5301e313193c2078e760a8a75e2d8c84ecd814ff",
+        "size_bytes": 512,
+        "byte_order": "big-endian"
+      },
+      "compatibility": {
+        "status": "format-validated",
+        "hardware_tested": false,
+        "three_dos_version": null,
+        "evidence_url": null,
+        "notes": "Source attribution and format conversion checked. Progress, game-specific checksums, exact cartridge revision and Analogue hardware behavior remain unverified."
+      },
+      "installation": {
+        "category": "hardware-required",
+        "method": "programmer-or-flashcart",
+        "requirements": [
+          "Compatible cartridge programmer or flashcart",
+          "Legally owned matching game and verified save-memory type",
+          "Back up and verify original save before writing"
+        ]
+      }
+    },
+    {
+      "id": "gamefaqs-20121",
+      "game": "Super Smash Bros. (USA)",
+      "cartridge_id": "04079b93",
+      "region": "NTSC-U",
+      "revision": null,
+      "type": "cartridge-save",
+      "description": "NALE--all characters and multiplayer stages unlocked as well as the Sound Test and Item Switch options",
+      "author": "ConsummateGamer",
+      "source": {
+        "page_url": "https://gamefaqs.gamespot.com/n64/198854-super-smash-bros/saves",
+        "download_url": "https://gamefaqs.gamespot.com/n64/198854-super-smash-bros/saves/20121",
+        "format": "wii-vc-export",
+        "sha256": "ff39f67ba7759f0967d8c20c0a8b17dbe9175a91b6066ffc35ff690a3be68738",
+        "size_bytes": 95488
+      },
+      "distribution": {
+        "mode": "external",
+        "permission": "not-established",
+        "evidence_url": null
+      },
+      "conversion": {
+        "repair_dex_checksums": false,
+        "pad_free_pages": false,
+        "wii_member": "RAM_NALE"
+      },
+      "memory_type": "sram",
+      "artifact": {
+        "path": "NTSC-U/04079b93/cartridge-save/gamefaqs-20121/save.sra",
+        "sha256": "047d35e6174eb1193c142dc26e5e83b94e9cc5056d3f77c12d9b5c65dc8da56b",
+        "size_bytes": 32768,
+        "byte_order": "big-endian"
+      },
+      "compatibility": {
+        "status": "format-validated",
+        "hardware_tested": false,
+        "three_dos_version": null,
+        "evidence_url": null,
+        "notes": "Source attribution and format conversion checked. Progress, game-specific checksums, exact cartridge revision and Analogue hardware behavior remain unverified."
+      },
+      "installation": {
+        "category": "hardware-required",
+        "method": "programmer-or-flashcart",
+        "requirements": [
+          "Compatible cartridge programmer or flashcart",
+          "Legally owned matching game and verified save-memory type",
+          "Back up and verify original save before writing"
+        ]
+      }
+    },
     {
       "id": "gamefaqs-1143",
       "game": "Beetle Adventure Racing! (USA) (En,Fr,De)",
@@ -54,6 +249,11 @@
         ],
         "used_pages": 4,
         "valid_id_copies": 1
+      },
+      "installation": {
+        "category": "direct",
+        "method": "sd-card-controller-pak",
+        "requirements": []
       }
     },
     {
@@ -105,6 +305,11 @@
         ],
         "used_pages": 16,
         "valid_id_copies": 4
+      },
+      "installation": {
+        "category": "direct",
+        "method": "sd-card-controller-pak",
+        "requirements": []
       }
     },
     {
@@ -156,6 +361,11 @@
         ],
         "used_pages": 16,
         "valid_id_copies": 1
+      },
+      "installation": {
+        "category": "direct",
+        "method": "sd-card-controller-pak",
+        "requirements": []
       }
     },
     {
@@ -207,6 +417,113 @@
         ],
         "used_pages": 90,
         "valid_id_copies": 1
+      },
+      "installation": {
+        "category": "direct",
+        "method": "sd-card-controller-pak",
+        "requirements": []
+      }
+    },
+    {
+      "id": "gamefaqs-22769",
+      "game": "Mario Tennis (USA)",
+      "cartridge_id": "6a8078f5",
+      "region": "NTSC-U",
+      "revision": null,
+      "type": "cartridge-save",
+      "description": "NATE - Played from Pikachu025 file - Every Tournaments/Star Tournaments completed for all characters in Singles and Doubles. All Ring Challenges done. Exhibition board completed with a Star minimum.",
+      "author": "StoneKotr",
+      "source": {
+        "page_url": "https://gamefaqs.gamespot.com/n64/258820-mario-tennis/saves",
+        "download_url": "https://gamefaqs.gamespot.com/n64/258820-mario-tennis/saves/22769",
+        "format": "wii-vc-export",
+        "sha256": "9b4c9dd75a44dafe6992875ab14435d64a40d588929c63dfbd0366be1335130e",
+        "size_bytes": 79104
+      },
+      "distribution": {
+        "mode": "external",
+        "permission": "not-established",
+        "evidence_url": null
+      },
+      "conversion": {
+        "repair_dex_checksums": false,
+        "pad_free_pages": false,
+        "wii_member": "EEP_NM8E",
+        "padding_byte": 170
+      },
+      "memory_type": "eeprom-16k",
+      "artifact": {
+        "path": "NTSC-U/6a8078f5/cartridge-save/gamefaqs-22769/save.eep",
+        "sha256": "d2ac46102036d0e2c1cb765f43619dd37bec69b11ea22d3af5fdf92e19878079",
+        "size_bytes": 2048,
+        "byte_order": "big-endian"
+      },
+      "compatibility": {
+        "status": "format-validated",
+        "hardware_tested": false,
+        "three_dos_version": null,
+        "evidence_url": null,
+        "notes": "Source attribution and format conversion checked. Progress, game-specific checksums, exact cartridge revision and Analogue hardware behavior remain unverified."
+      },
+      "installation": {
+        "category": "hardware-required",
+        "method": "programmer-or-flashcart",
+        "requirements": [
+          "Compatible cartridge programmer or flashcart",
+          "Legally owned matching game and verified save-memory type",
+          "Back up and verify original save before writing"
+        ]
+      }
+    },
+    {
+      "id": "gamefaqs-29607",
+      "game": "Mario Party 2 (USA)",
+      "cartridge_id": "6bb03f80",
+      "region": "NTSC-U",
+      "revision": null,
+      "type": "cartridge-save",
+      "description": "NAZE - 100% Complete, Bowser Land Unlocked & Cleared, Credits Machine Unlocked, 99,999 Coins, All Mini-Games Unlocked, All Mini-Game Coaster Courses Cleared, Item & Battle Mini-Game Trees Unlocked, Driver's Ed Unlocked",
+      "author": "JohnThePikachu",
+      "source": {
+        "page_url": "https://gamefaqs.gamespot.com/n64/197862-mario-party-2/saves",
+        "download_url": "https://gamefaqs.gamespot.com/n64/197862-mario-party-2/saves/29607",
+        "format": "wii-vc-export",
+        "sha256": "c779a9f4a9d4044cceedd420e5e259170673d02c566b52e034c71ac6029039d9",
+        "size_bytes": 79104
+      },
+      "distribution": {
+        "mode": "external",
+        "permission": "not-established",
+        "evidence_url": null
+      },
+      "conversion": {
+        "repair_dex_checksums": false,
+        "pad_free_pages": false,
+        "wii_member": "EEP_NMWE",
+        "padding_byte": 170
+      },
+      "memory_type": "eeprom-4k",
+      "artifact": {
+        "path": "NTSC-U/6bb03f80/cartridge-save/gamefaqs-29607/save.eep",
+        "sha256": "89f208711b62c1fbf32e30686f31be396e110907adc2f4317fd121bc2e548d31",
+        "size_bytes": 512,
+        "byte_order": "big-endian"
+      },
+      "compatibility": {
+        "status": "format-validated",
+        "hardware_tested": false,
+        "three_dos_version": null,
+        "evidence_url": null,
+        "notes": "Source attribution and format conversion checked. Progress, game-specific checksums, exact cartridge revision and Analogue hardware behavior remain unverified."
+      },
+      "installation": {
+        "category": "hardware-required",
+        "method": "programmer-or-flashcart",
+        "requirements": [
+          "Compatible cartridge programmer or flashcart",
+          "Legally owned matching game and verified save-memory type",
+          "Back up and verify original save before writing"
+        ]
       }
     },
     {
@@ -258,6 +575,111 @@
         ],
         "used_pages": 2,
         "valid_id_copies": 4
+      },
+      "installation": {
+        "category": "direct",
+        "method": "sd-card-controller-pak",
+        "requirements": []
+      }
+    },
+    {
+      "id": "gamefaqs-19354",
+      "game": "Legend of Zelda, The - Majora's Mask (USA)",
+      "cartridge_id": "8e94f2dd",
+      "region": "NTSC-U",
+      "revision": null,
+      "type": "cartridge-save",
+      "description": "NARE - 100% Complete! 24 Masks, 6 Bottles, 20 hearts, All Items, All Songs, All Great Fairy Items! Fierce Deity Mask! Bomber's Notebook Complete!",
+      "author": "donutmanstorm",
+      "source": {
+        "page_url": "https://gamefaqs.gamespot.com/n64/197770-the-legend-of-zelda-majoras-mask/saves",
+        "download_url": "https://gamefaqs.gamespot.com/n64/197770-the-legend-of-zelda-majoras-mask/saves/19354",
+        "format": "wii-vc-export",
+        "sha256": "1d153cb37c263c3d1a498723db38b8875672bc8790f83a8890a4c10f34bf7147",
+        "size_bytes": 324864
+      },
+      "distribution": {
+        "mode": "external",
+        "permission": "not-established",
+        "evidence_url": null
+      },
+      "conversion": {
+        "repair_dex_checksums": false,
+        "pad_free_pages": false,
+        "wii_member": "EEP_NZSE",
+        "padding_byte": 170
+      },
+      "memory_type": "flashram",
+      "artifact": {
+        "path": "NTSC-U/8e94f2dd/cartridge-save/gamefaqs-19354/save.fla",
+        "sha256": "c06c15fe85c0465f379295bcf7fdc36634b96a62fc6878d6416a00a4ba767d24",
+        "size_bytes": 131072,
+        "byte_order": "big-endian"
+      },
+      "compatibility": {
+        "status": "format-validated",
+        "hardware_tested": false,
+        "three_dos_version": null,
+        "evidence_url": null,
+        "notes": "Source attribution and format conversion checked. Progress, game-specific checksums, exact cartridge revision and Analogue hardware behavior remain unverified."
+      },
+      "installation": {
+        "category": "hardware-required",
+        "method": "programmer-or-flashcart",
+        "requirements": [
+          "Compatible cartridge programmer or flashcart",
+          "Legally owned matching game and verified save-memory type",
+          "Back up and verify original save before writing"
+        ]
+      }
+    },
+    {
+      "id": "retropie-mario-party-3",
+      "game": "Mario Party 3 (USA)",
+      "cartridge_id": "9613a218",
+      "region": "NTSC-U",
+      "revision": null,
+      "type": "cartridge-save",
+      "description": "USA save from a collection focused on multiplayer content and unlockables. Per-file completion is undocumented.",
+      "author": "Original author uncredited (uploaded by madmodder123)",
+      "source": {
+        "page_url": "https://github.com/madmodder123/retropie_saves/tree/2848dd20b5c3b4958db6750f098ae1f62f1a2e6e/n64",
+        "download_url": "https://raw.githubusercontent.com/madmodder123/retropie_saves/2848dd20b5c3b4958db6750f098ae1f62f1a2e6e/n64/Mario%20Party%203%20%28U%29%20%5B%21%5D.srm",
+        "format": "retroarch",
+        "sha256": "03545f9b926dedcac1ea88a46aebb5a20cb2393542c5828962156f6ab61443f9",
+        "size_bytes": 296960
+      },
+      "distribution": {
+        "mode": "external",
+        "permission": "not-established",
+        "evidence_url": null
+      },
+      "conversion": {
+        "repair_dex_checksums": false,
+        "pad_free_pages": false
+      },
+      "memory_type": "eeprom-16k",
+      "artifact": {
+        "path": "NTSC-U/9613a218/cartridge-save/retropie-mario-party-3/save.eep",
+        "sha256": "50b712d98c864ea8f55e610574bdabe80d4e44fc3d4fa95d3976f58a5a3259d0",
+        "size_bytes": 2048,
+        "byte_order": "big-endian"
+      },
+      "compatibility": {
+        "status": "format-validated",
+        "hardware_tested": false,
+        "three_dos_version": null,
+        "evidence_url": null,
+        "notes": "Source attribution and format conversion checked. Progress, game-specific checksums, exact cartridge revision and Analogue hardware behavior remain unverified."
+      },
+      "installation": {
+        "category": "hardware-required",
+        "method": "programmer-or-flashcart",
+        "requirements": [
+          "Compatible cartridge programmer or flashcart",
+          "Legally owned matching game and verified save-memory type",
+          "Back up and verify original save before writing"
+        ]
       }
     },
     {
@@ -309,6 +731,125 @@
         ],
         "used_pages": 16,
         "valid_id_copies": 4
+      },
+      "installation": {
+        "category": "direct",
+        "method": "sd-card-controller-pak",
+        "requirements": []
+      }
+    },
+    {
+      "id": "retropie-thps3",
+      "game": "Tony Hawk's Pro Skater 3 (USA)",
+      "cartridge_id": "9b9bb83b",
+      "region": "NTSC-U",
+      "revision": null,
+      "type": "controller-pak",
+      "description": "Unlock-oriented community save. The source collection targets multiplayer unlockables. Exact per-file unlock coverage is undocumented.",
+      "author": "Original author uncredited (uploaded by madmodder123)",
+      "source": {
+        "page_url": "https://github.com/madmodder123/retropie_saves/tree/2848dd20b5c3b4958db6750f098ae1f62f1a2e6e/n64",
+        "download_url": "https://raw.githubusercontent.com/madmodder123/retropie_saves/2848dd20b5c3b4958db6750f098ae1f62f1a2e6e/n64/Tony%20Hawk%27s%20Pro%20Skater%203%20%28U%29.mpk",
+        "format": "multipak",
+        "sha256": "6858633d85740e9520f3c0dedf1122dc80e4cf4bdb53a70be681b9536bc14e9a",
+        "size_bytes": 262144
+      },
+      "distribution": {
+        "mode": "external",
+        "permission": "not-established",
+        "evidence_url": null
+      },
+      "conversion": {
+        "repair_dex_checksums": false,
+        "pad_free_pages": false,
+        "bank": 0
+      },
+      "artifact": {
+        "path": "NTSC-U/9b9bb83b/controller-pak/retropie-thps3/controller_pak.img",
+        "sha256": "c23e560d8e9be8493fe22c11922adb3b0b6586a25fa5cd40c8b16fa6afea617f",
+        "size_bytes": 32768
+      },
+      "inspection": {
+        "notes": [
+          {
+            "slot": 0,
+            "game_code": "N3TE",
+            "company_code": "52",
+            "pages": 24,
+            "payload_sha256": "756069017a67481f06fb80012345721e86afd735965fae71c6a67dee0a522085"
+          }
+        ],
+        "used_pages": 24,
+        "valid_id_copies": 4
+      },
+      "compatibility": {
+        "status": "structurally-validated",
+        "hardware_tested": false,
+        "three_dos_version": null,
+        "evidence_url": null,
+        "notes": "Source attribution and format conversion checked. Progress, game-specific checksums, exact cartridge revision and Analogue hardware behavior remain unverified."
+      },
+      "installation": {
+        "category": "direct",
+        "method": "sd-card-controller-pak",
+        "requirements": []
+      }
+    },
+    {
+      "id": "retropie-thps2",
+      "game": "Tony Hawk's Pro Skater 2 (USA)",
+      "cartridge_id": "9fc50ddd",
+      "region": "NTSC-U",
+      "revision": null,
+      "type": "controller-pak",
+      "description": "Unlock-oriented community save. The source collection targets multiplayer unlockables. Exact per-file unlock coverage is undocumented.",
+      "author": "Original author uncredited (uploaded by madmodder123)",
+      "source": {
+        "page_url": "https://github.com/madmodder123/retropie_saves/tree/2848dd20b5c3b4958db6750f098ae1f62f1a2e6e/n64",
+        "download_url": "https://raw.githubusercontent.com/madmodder123/retropie_saves/2848dd20b5c3b4958db6750f098ae1f62f1a2e6e/n64/Tony%20Hawk%27s%20Pro%20Skater%202%20%28U%29%20%5B%21%5D.mpk",
+        "format": "multipak",
+        "sha256": "a51aa1810900bd3bdc76282f93be80588f021e3c46e488ee1577299669045596",
+        "size_bytes": 262144
+      },
+      "distribution": {
+        "mode": "external",
+        "permission": "not-established",
+        "evidence_url": null
+      },
+      "conversion": {
+        "repair_dex_checksums": false,
+        "pad_free_pages": false,
+        "bank": 0
+      },
+      "artifact": {
+        "path": "NTSC-U/9fc50ddd/controller-pak/retropie-thps2/controller_pak.img",
+        "sha256": "ce6e203a8f53fc685f34bbfc0680203560a82025e519fcb29718d5d657822b9e",
+        "size_bytes": 32768
+      },
+      "inspection": {
+        "notes": [
+          {
+            "slot": 0,
+            "game_code": "NTQE",
+            "company_code": "52",
+            "pages": 27,
+            "payload_sha256": "b5dade78d7c7d1262c1cacbe4b8f866471719a3e550c61250160ce7557e39b43"
+          }
+        ],
+        "used_pages": 27,
+        "valid_id_copies": 4
+      },
+      "compatibility": {
+        "status": "structurally-validated",
+        "hardware_tested": false,
+        "three_dos_version": null,
+        "evidence_url": null,
+        "notes": "Source attribution and format conversion checked. Progress, game-specific checksums, exact cartridge revision and Analogue hardware behavior remain unverified."
+      },
+      "installation": {
+        "category": "direct",
+        "method": "sd-card-controller-pak",
+        "requirements": []
       }
     },
     {
@@ -360,6 +901,111 @@
         ],
         "used_pages": 2,
         "valid_id_copies": 1
+      },
+      "installation": {
+        "category": "direct",
+        "method": "sd-card-controller-pak",
+        "requirements": []
+      }
+    },
+    {
+      "id": "gamefaqs-1080",
+      "game": "GoldenEye 007 (USA)",
+      "cartridge_id": "ac631da0",
+      "region": "NTSC-U",
+      "revision": null,
+      "type": "cartridge-save",
+      "description": "All cheats and All levels completed",
+      "author": "TenebrusoM",
+      "source": {
+        "page_url": "https://gamefaqs.gamespot.com/n64/197462-goldeneye-007/saves",
+        "download_url": "https://gamefaqs.gamespot.com/n64/197462-goldeneye-007/saves/1080",
+        "format": "dexdrive-gameshark",
+        "sha256": "6331391ea57cf8cef69d084d694034c844c76b55e05e8b2b2900a1b0a204b097",
+        "size_bytes": 36928
+      },
+      "distribution": {
+        "mode": "external",
+        "permission": "not-established",
+        "evidence_url": null
+      },
+      "conversion": {
+        "repair_dex_checksums": false,
+        "pad_free_pages": false,
+        "note_slot": 0
+      },
+      "memory_type": "eeprom-4k",
+      "artifact": {
+        "path": "NTSC-U/ac631da0/cartridge-save/gamefaqs-1080/save.eep",
+        "sha256": "574b95a520f140a15b3dcf86edcc7293f03df206a7a0799686de49e4e17a5547",
+        "size_bytes": 512,
+        "byte_order": "big-endian"
+      },
+      "compatibility": {
+        "status": "format-validated",
+        "hardware_tested": false,
+        "three_dos_version": null,
+        "evidence_url": null,
+        "notes": "Source attribution and format conversion checked. Progress, game-specific checksums, exact cartridge revision and Analogue hardware behavior remain unverified."
+      },
+      "installation": {
+        "category": "hardware-required",
+        "method": "programmer-or-flashcart",
+        "requirements": [
+          "Compatible cartridge programmer or flashcart",
+          "Legally owned matching game and verified save-memory type",
+          "Back up and verify original save before writing"
+        ]
+      }
+    },
+    {
+      "id": "gamefaqs-1091",
+      "game": "Super Mario 64 (USA)",
+      "cartridge_id": "b393776d",
+      "region": "NTSC-U",
+      "revision": null,
+      "type": "cartridge-save",
+      "description": "100% done",
+      "author": "TenebrusoM",
+      "source": {
+        "page_url": "https://gamefaqs.gamespot.com/n64/198848-super-mario-64/saves",
+        "download_url": "https://gamefaqs.gamespot.com/n64/198848-super-mario-64/saves/1091",
+        "format": "dexdrive-gameshark",
+        "sha256": "a856ecb19f061ef6882beb0d899c295c2cbbb4c92930fbb701dd8af5b69f137a",
+        "size_bytes": 36928
+      },
+      "distribution": {
+        "mode": "external",
+        "permission": "not-established",
+        "evidence_url": null
+      },
+      "conversion": {
+        "repair_dex_checksums": false,
+        "pad_free_pages": false,
+        "note_slot": 0
+      },
+      "memory_type": "eeprom-4k",
+      "artifact": {
+        "path": "NTSC-U/b393776d/cartridge-save/gamefaqs-1091/save.eep",
+        "sha256": "18ca184bbfe31a06073ed4008e8bb3d7be8cf9b4416945882998db34f8382112",
+        "size_bytes": 512,
+        "byte_order": "big-endian"
+      },
+      "compatibility": {
+        "status": "format-validated",
+        "hardware_tested": false,
+        "three_dos_version": null,
+        "evidence_url": null,
+        "notes": "Source attribution and format conversion checked. Progress, game-specific checksums, exact cartridge revision and Analogue hardware behavior remain unverified."
+      },
+      "installation": {
+        "category": "hardware-required",
+        "method": "programmer-or-flashcart",
+        "requirements": [
+          "Compatible cartridge programmer or flashcart",
+          "Legally owned matching game and verified save-memory type",
+          "Back up and verify original save before writing"
+        ]
       }
     },
     {
@@ -411,6 +1057,67 @@
         ],
         "used_pages": 28,
         "valid_id_copies": 1
+      },
+      "installation": {
+        "category": "direct",
+        "method": "sd-card-controller-pak",
+        "requirements": []
+      }
+    },
+    {
+      "id": "gamefaqs-903",
+      "game": "Tony Hawk's Pro Skater (USA)",
+      "cartridge_id": "c7fc35d3",
+      "region": "NTSC-U",
+      "revision": null,
+      "type": "controller-pak",
+      "description": "All the skaters have full stats, 30 tapes, and 3 gold medals. Just load it up and have fun.",
+      "author": "TheWholeFnShow",
+      "source": {
+        "page_url": "https://gamefaqs.gamespot.com/n64/199059-tony-hawks-pro-skater/saves",
+        "download_url": "https://gamefaqs.gamespot.com/n64/199059-tony-hawks-pro-skater/saves/903",
+        "format": "dexdrive",
+        "sha256": "bb3ad68776b13320db1f55f0f81b429c1d482d5a69f479c221b045e7bebca697",
+        "size_bytes": 36928
+      },
+      "distribution": {
+        "mode": "external",
+        "permission": "not-established",
+        "evidence_url": null
+      },
+      "conversion": {
+        "repair_dex_checksums": true,
+        "pad_free_pages": false
+      },
+      "artifact": {
+        "path": "NTSC-U/c7fc35d3/controller-pak/gamefaqs-903/controller_pak.img",
+        "sha256": "055fa6b39e8d103b476b760145a9079e0268877b1bf284811f1cd70890851653",
+        "size_bytes": 32768
+      },
+      "inspection": {
+        "notes": [
+          {
+            "slot": 0,
+            "game_code": "NTFE",
+            "company_code": "52",
+            "pages": 11,
+            "payload_sha256": "4ac7028c90ca02e1c452462b0ce6391478792100a4723874d7a4670604201eda"
+          }
+        ],
+        "used_pages": 11,
+        "valid_id_copies": 1
+      },
+      "compatibility": {
+        "status": "structurally-validated",
+        "hardware_tested": false,
+        "three_dos_version": null,
+        "evidence_url": null,
+        "notes": "Source attribution and format conversion checked. Progress, game-specific checksums, exact cartridge revision and Analogue hardware behavior remain unverified."
+      },
+      "installation": {
+        "category": "direct",
+        "method": "sd-card-controller-pak",
+        "requirements": []
       }
     },
     {
@@ -462,6 +1169,11 @@
         ],
         "used_pages": 7,
         "valid_id_copies": 1
+      },
+      "installation": {
+        "category": "direct",
+        "method": "sd-card-controller-pak",
+        "requirements": []
       }
     },
     {
@@ -513,6 +1225,61 @@
         ],
         "used_pages": 1,
         "valid_id_copies": 4
+      },
+      "installation": {
+        "category": "direct",
+        "method": "sd-card-controller-pak",
+        "requirements": []
+      }
+    },
+    {
+      "id": "zophar-36137",
+      "game": "Legend of Zelda, The - Ocarina of Time (USA)",
+      "cartridge_id": "fcf7ff34",
+      "region": "NTSC-U",
+      "revision": null,
+      "type": "cartridge-save",
+      "description": "Inside Ganon's Castle as Link. All 20 Heart Containers, 100 Gold Skulltulas, upgrades and all dungeons explored. See source for records.",
+      "author": "Montie2k",
+      "source": {
+        "page_url": "https://www.zophar.net/savestates/n64/legend-of-zelda-the-ocarina-of-time.html",
+        "download_url": "https://www.zophar.net/download_file/36137",
+        "format": "project64",
+        "sha256": "eb68222b8b50110c0beb972d715a926784b58151490a7b1b6baa2e99cfd74fc9",
+        "size_bytes": 1466
+      },
+      "distribution": {
+        "mode": "external",
+        "permission": "not-established",
+        "evidence_url": null
+      },
+      "conversion": {
+        "repair_dex_checksums": false,
+        "pad_free_pages": false,
+        "archive_member": "Legend of Zelda, The - Ocarina of Time (USA).sra"
+      },
+      "memory_type": "sram",
+      "artifact": {
+        "path": "NTSC-U/fcf7ff34/cartridge-save/zophar-36137/save.sra",
+        "sha256": "bbbccc6d9213fdfa7692f4e17326d5a9e3349b33dee861549e34ba6502587722",
+        "size_bytes": 32768,
+        "byte_order": "big-endian"
+      },
+      "compatibility": {
+        "status": "format-validated",
+        "hardware_tested": false,
+        "three_dos_version": null,
+        "evidence_url": null,
+        "notes": "Source attribution and format conversion checked. Progress, game-specific checksums, exact cartridge revision and Analogue hardware behavior remain unverified."
+      },
+      "installation": {
+        "category": "hardware-required",
+        "method": "programmer-or-flashcart",
+        "requirements": [
+          "Compatible cartridge programmer or flashcart",
+          "Legally owned matching game and verified save-memory type",
+          "Back up and verify original save before writing"
+        ]
       }
     }
   ]

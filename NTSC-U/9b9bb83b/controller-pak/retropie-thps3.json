@@ -1,0 +1,57 @@
+{
+  "id": "retropie-thps3",
+  "game": "Tony Hawk's Pro Skater 3 (USA)",
+  "cartridge_id": "9b9bb83b",
+  "region": "NTSC-U",
+  "revision": null,
+  "type": "controller-pak",
+  "description": "Unlock-oriented community save. The source collection targets multiplayer unlockables. Exact per-file unlock coverage is undocumented.",
+  "author": "Original author uncredited (uploaded by madmodder123)",
+  "source": {
+    "page_url": "https://github.com/madmodder123/retropie_saves/tree/2848dd20b5c3b4958db6750f098ae1f62f1a2e6e/n64",
+    "download_url": "https://raw.githubusercontent.com/madmodder123/retropie_saves/2848dd20b5c3b4958db6750f098ae1f62f1a2e6e/n64/Tony%20Hawk%27s%20Pro%20Skater%203%20%28U%29.mpk",
+    "format": "multipak",
+    "sha256": "6858633d85740e9520f3c0dedf1122dc80e4cf4bdb53a70be681b9536bc14e9a",
+    "size_bytes": 262144
+  },
+  "distribution": {
+    "mode": "external",
+    "permission": "not-established",
+    "evidence_url": null
+  },
+  "conversion": {
+    "repair_dex_checksums": false,
+    "pad_free_pages": false,
+    "bank": 0
+  },
+  "artifact": {
+    "path": "NTSC-U/9b9bb83b/controller-pak/retropie-thps3/controller_pak.img",
+    "sha256": "c23e560d8e9be8493fe22c11922adb3b0b6586a25fa5cd40c8b16fa6afea617f",
+    "size_bytes": 32768
+  },
+  "inspection": {
+    "notes": [
+      {
+        "slot": 0,
+        "game_code": "N3TE",
+        "company_code": "52",
+        "pages": 24,
+        "payload_sha256": "756069017a67481f06fb80012345721e86afd735965fae71c6a67dee0a522085"
+      }
+    ],
+    "used_pages": 24,
+    "valid_id_copies": 4
+  },
+  "compatibility": {
+    "status": "structurally-validated",
+    "hardware_tested": false,
+    "three_dos_version": null,
+    "evidence_url": null,
+    "notes": "Source attribution and format conversion checked. Progress, game-specific checksums, exact cartridge revision and Analogue hardware behavior remain unverified."
+  },
+  "installation": {
+    "category": "direct",
+    "method": "sd-card-controller-pak",
+    "requirements": []
+  }
+}

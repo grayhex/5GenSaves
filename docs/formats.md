@@ -12,7 +12,7 @@ The format rules were independently implemented from public format descriptions 
 | --- | --- |
 | RAW MPK or IMG, exactly 32,768 bytes | Validate and preserve bytes |
 | DexDrive with `123-456-STD` signature | Remove the 4,160-byte header, retain pak data |
-| Four-bank MPK, exactly 131,072 bytes | Extract the explicitly selected bank, numbered 0–3 |
+| Four- or eight-bank MPK, exactly 131,072 or 262,144 bytes | Extract the explicitly selected bank, numbered 0–3 or 0–7 |
 | Original Analogue Memory PNG | Preserve the complete file byte for byte |
 
 The converter rejects trailing comments, unknown sizes, unsigned containers and ambiguous multi-bank input. File extension alone cannot identify a format. An `.n64` file can also be a ROM, and only a recognized DexDrive signature is accepted here.
@@ -32,4 +32,4 @@ EEPROM, SRAM and FlashRAM contain cartridge saves. Placing such data inside a Co
 
 Memories are original console-generated PNG containers with opaque save-state data. PNG framing, chunk CRCs and exact hashes can be checked automatically. These checks cannot establish that the console will restore the state. A contributor must supply its source console, cartridge revision and 3DOS version. A normal screenshot has no established Memory provenance and cannot qualify through its extension alone.
 
-No emulator state conversion into an Analogue Memory is implemented. A cartridge EEPROM or SRAM save needs an owner-assisted import and capture workflow before it can become an original Memory. The current catalog includes genuine native Controller Pak notes only.
+No emulator state conversion into an Analogue Memory is implemented. A cartridge EEPROM or SRAM save needs an owner-assisted import and capture workflow before it can become an original Memory. The cartridge-save type now supports these internal memory formats through explicit source profiles. Original Memories still require an actual hardware capture. [Cartridge profiles and capture workflow](cartridge-saves.md).

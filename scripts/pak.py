@@ -120,8 +120,14 @@ def convert(
             raise ValueError("raw input must contain exactly one 32 KiB pak")
         result = data
     elif format_name == "multipak":
-        if len(data) != SIZE * 4 or bank not in range(4):
-            raise ValueError("multi-pak requires 131,072 bytes and explicit bank 0..3")
+        if (
+            len(data) not in (SIZE * 4, SIZE * 8)
+            or bank is None
+            or bank not in range(len(data) // SIZE)
+        ):
+            raise ValueError(
+                "multi-pak requires four or eight banks and an explicit valid bank index"
+            )
         result = data[bank * SIZE : (bank + 1) * SIZE]
     else:
         raise ValueError("unsupported container")

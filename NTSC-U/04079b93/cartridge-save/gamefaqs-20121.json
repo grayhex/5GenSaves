@@ -1,0 +1,50 @@
+{
+  "id": "gamefaqs-20121",
+  "game": "Super Smash Bros. (USA)",
+  "cartridge_id": "04079b93",
+  "region": "NTSC-U",
+  "revision": null,
+  "type": "cartridge-save",
+  "description": "NALE--all characters and multiplayer stages unlocked as well as the Sound Test and Item Switch options",
+  "author": "ConsummateGamer",
+  "source": {
+    "page_url": "https://gamefaqs.gamespot.com/n64/198854-super-smash-bros/saves",
+    "download_url": "https://gamefaqs.gamespot.com/n64/198854-super-smash-bros/saves/20121",
+    "format": "wii-vc-export",
+    "sha256": "ff39f67ba7759f0967d8c20c0a8b17dbe9175a91b6066ffc35ff690a3be68738",
+    "size_bytes": 95488
+  },
+  "distribution": {
+    "mode": "external",
+    "permission": "not-established",
+    "evidence_url": null
+  },
+  "conversion": {
+    "repair_dex_checksums": false,
+    "pad_free_pages": false,
+    "wii_member": "RAM_NALE"
+  },
+  "memory_type": "sram",
+  "artifact": {
+    "path": "NTSC-U/04079b93/cartridge-save/gamefaqs-20121/save.sra",
+    "sha256": "047d35e6174eb1193c142dc26e5e83b94e9cc5056d3f77c12d9b5c65dc8da56b",
+    "size_bytes": 32768,
+    "byte_order": "big-endian"
+  },
+  "compatibility": {
+    "status": "format-validated",
+    "hardware_tested": false,
+    "three_dos_version": null,
+    "evidence_url": null,
+    "notes": "Source attribution and format conversion checked. Progress, game-specific checksums, exact cartridge revision and Analogue hardware behavior remain unverified."
+  },
+  "installation": {
+    "category": "hardware-required",
+    "method": "programmer-or-flashcart",
+    "requirements": [
+      "Compatible cartridge programmer or flashcart",
+      "Legally owned matching game and verified save-memory type",
+      "Back up and verify original save before writing"
+    ]
+  }
+}

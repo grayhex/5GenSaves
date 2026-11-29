@@ -61,3 +61,15 @@ Set `three_dos_version` to `null` when unknown for a historical Controller Pak. 
 Include the generated `catalog.json` in the PR when possible. CI also produces the generated catalog artifact, and the main-branch workflow updates the committed catalog. Maintainers review provenance, permission, exact identity and validation independently of the author's progress description.
 
 If submitting an external entry, also materialize and validate it locally. Attach command output and hashes to the PR without attaching a save whose redistribution permission is unresolved. Reports of incorrect metadata, broken source links and successful or failed hardware tests are welcome.
+
+## Cartridge saves and research
+
+Submit internal memory saves under `NTSC-U/<cartridge-id>/cartridge-save/<save-id>.json`. Set `memory_type` to `eeprom-4k`, `eeprom-16k`, `sram` or `flashram`, and use the exact-size canonical RAW artifact filename documented in the cartridge guide. Set `artifact.byte_order = big-endian`.
+
+Record the explicit source profile and any padding byte, GameShark note slot, Wii save member or ZIP member. `source.sha256` identifies the complete downloaded source, including its ZIP wrapper when used. Input and normalized output hashes are both required. A generic size check does not verify game checksums or completion. Use `format-validated` for that bounded claim.
+
+Cartridge saves use `installation.category = hardware-required` and method `programmer-or-flashcart`, with equipment requirements listed. `experimental` is available where assumptions remain unresolved. Native Controller Pak and original Memory entries use their corresponding SD installation methods. All entries carry this metadata in schema v2.
+
+Keep source author claims distinct from observed in-game results. A source repository's general focus on unlockables cannot establish every flag in each save. Give uploader credit and identify the original author as uncredited when necessary. The initial THPS 2–3 and Mario Party 3 entries preserve that limitation.
+
+Read-only experiment records belong in `data/experiments/`. Record source identity and hash, actual capture availability, exact owner-reported firmware and limits. Artificial parser fixtures belong only in tests. An experimental Memory writer needs a separate review of game-specific context selection and checksums before any generated artifact can be offered for installation. [Cartridge guide](docs/cartridge-saves.md) · [Memory research](docs/memory-research.md).

@@ -1,0 +1,51 @@
+{
+  "id": "gamefaqs-29607",
+  "game": "Mario Party 2 (USA)",
+  "cartridge_id": "6bb03f80",
+  "region": "NTSC-U",
+  "revision": null,
+  "type": "cartridge-save",
+  "description": "NAZE - 100% Complete, Bowser Land Unlocked & Cleared, Credits Machine Unlocked, 99,999 Coins, All Mini-Games Unlocked, All Mini-Game Coaster Courses Cleared, Item & Battle Mini-Game Trees Unlocked, Driver's Ed Unlocked",
+  "author": "JohnThePikachu",
+  "source": {
+    "page_url": "https://gamefaqs.gamespot.com/n64/197862-mario-party-2/saves",
+    "download_url": "https://gamefaqs.gamespot.com/n64/197862-mario-party-2/saves/29607",
+    "format": "wii-vc-export",
+    "sha256": "c779a9f4a9d4044cceedd420e5e259170673d02c566b52e034c71ac6029039d9",
+    "size_bytes": 79104
+  },
+  "distribution": {
+    "mode": "external",
+    "permission": "not-established",
+    "evidence_url": null
+  },
+  "conversion": {
+    "repair_dex_checksums": false,
+    "pad_free_pages": false,
+    "wii_member": "EEP_NMWE",
+    "padding_byte": 170
+  },
+  "memory_type": "eeprom-4k",
+  "artifact": {
+    "path": "NTSC-U/6bb03f80/cartridge-save/gamefaqs-29607/save.eep",
+    "sha256": "89f208711b62c1fbf32e30686f31be396e110907adc2f4317fd121bc2e548d31",
+    "size_bytes": 512,
+    "byte_order": "big-endian"
+  },
+  "compatibility": {
+    "status": "format-validated",
+    "hardware_tested": false,
+    "three_dos_version": null,
+    "evidence_url": null,
+    "notes": "Source attribution and format conversion checked. Progress, game-specific checksums, exact cartridge revision and Analogue hardware behavior remain unverified."
+  },
+  "installation": {
+    "category": "hardware-required",
+    "method": "programmer-or-flashcart",
+    "requirements": [
+      "Compatible cartridge programmer or flashcart",
+      "Legally owned matching game and verified save-memory type",
+      "Back up and verify original save before writing"
+    ]
+  }
+}

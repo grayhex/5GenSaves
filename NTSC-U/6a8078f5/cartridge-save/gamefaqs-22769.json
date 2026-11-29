@@ -1,0 +1,51 @@
+{
+  "id": "gamefaqs-22769",
+  "game": "Mario Tennis (USA)",
+  "cartridge_id": "6a8078f5",
+  "region": "NTSC-U",
+  "revision": null,
+  "type": "cartridge-save",
+  "description": "NATE - Played from Pikachu025 file - Every Tournaments/Star Tournaments completed for all characters in Singles and Doubles. All Ring Challenges done. Exhibition board completed with a Star minimum.",
+  "author": "StoneKotr",
+  "source": {
+    "page_url": "https://gamefaqs.gamespot.com/n64/258820-mario-tennis/saves",
+    "download_url": "https://gamefaqs.gamespot.com/n64/258820-mario-tennis/saves/22769",
+    "format": "wii-vc-export",
+    "sha256": "9b4c9dd75a44dafe6992875ab14435d64a40d588929c63dfbd0366be1335130e",
+    "size_bytes": 79104
+  },
+  "distribution": {
+    "mode": "external",
+    "permission": "not-established",
+    "evidence_url": null
+  },
+  "conversion": {
+    "repair_dex_checksums": false,
+    "pad_free_pages": false,
+    "wii_member": "EEP_NM8E",
+    "padding_byte": 170
+  },
+  "memory_type": "eeprom-16k",
+  "artifact": {
+    "path": "NTSC-U/6a8078f5/cartridge-save/gamefaqs-22769/save.eep",
+    "sha256": "d2ac46102036d0e2c1cb765f43619dd37bec69b11ea22d3af5fdf92e19878079",
+    "size_bytes": 2048,
+    "byte_order": "big-endian"
+  },
+  "compatibility": {
+    "status": "format-validated",
+    "hardware_tested": false,
+    "three_dos_version": null,
+    "evidence_url": null,
+    "notes": "Source attribution and format conversion checked. Progress, game-specific checksums, exact cartridge revision and Analogue hardware behavior remain unverified."
+  },
+  "installation": {
+    "category": "hardware-required",
+    "method": "programmer-or-flashcart",
+    "requirements": [
+      "Compatible cartridge programmer or flashcart",
+      "Legally owned matching game and verified save-memory type",
+      "Back up and verify original save before writing"
+    ]
+  }
+}

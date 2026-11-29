@@ -1,0 +1,43 @@
+{
+  "id": "mario-party-1-read-only",
+  "game": "Mario Party",
+  "region": "NTSC-U",
+  "cartridge_id": "025b1beb",
+  "owner_reported_firmware": "1.7.0",
+  "category": "experimental",
+  "mode": "read-only",
+  "historical_save_id": "gamefaqs-1100",
+  "historical_eeprom_sha256": "9c4a870ac89d26d1f248deeeddb98a7afd9de12b84571ad5f75025014d7dbb11",
+  "native_capture_status": "inspected-read-only",
+  "inspector": "scripts/inspect_memory.py",
+  "injection_validated": false,
+  "hardware_tested": false,
+  "notes": "Read-only inspection of the owner original passed all PNG chunk CRCs and confirmed encoded Mario Party identity and firmware. The full historical EEPROM and its 32-byte header do not match. A unique raw HUDSON signature produces one research candidate. Its live-buffer semantics, game checksums, A3DSignature verification and restoration remain unvalidated. No Memory was modified or redistributed.",
+  "native_capture": {
+    "sha256": "630ad88179b03e6245a9b34dacda3d4166990bfcbd700a57f505df898345e1dd",
+    "size_bytes": 9009664,
+    "archive_sha256": "db5d0129daee5413f3339fec57c1b7690ea63d130f176fbbf3e27451c22944f7",
+    "encoded_software": "A3D FW 01_07_00__202611272359590000",
+    "encoded_source_id": "0x025b1beb",
+    "state_magic": "Ultra-FP64_R02",
+    "state_size_bytes": 8454144,
+    "rdram_size_bytes": 8388608,
+    "all_png_chunk_crcs_valid": true,
+    "a3d_signature_present": true,
+    "a3d_signature_verified": false
+  },
+  "results": {
+    "full_eeprom_matches": 0,
+    "header_anchor_32_matches": 0,
+    "signature_anchor_6_matches": 1,
+    "candidate": {
+      "state_offset": 864432,
+      "comparison_bytes": 512,
+      "differing_bytes": 345,
+      "candidate_window_sha256": "aba35423bbb2d5bf21d71a346804c4b24fba6804da394671c79defbf694802c2",
+      "png_offset": 1112072,
+      "rdram_address": "0x800c30b0"
+    },
+    "candidate_identity_status": "unvalidated"
+  }
+}
