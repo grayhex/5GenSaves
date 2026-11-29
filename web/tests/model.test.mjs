@@ -2,10 +2,12 @@ import test from "node:test";
 import assert from "node:assert/strict";
 import { readFileSync } from "node:fs";
 import {
-  delivery,
   gameTitle,
-  matchesFilters,
+  matchesGame,
   isHardwareTested,
+  readyDownloads,
+  savesForGame,
+  shareUrl,
 } from "../model.mjs";
 import { prepareSave, sha256 } from "../conversion.mjs";
 
@@ -13,49 +15,57 @@ const catalog = JSON.parse(
   readFileSync(new URL("../../catalog.json", import.meta.url)),
 );
 
-test("delivery distinguishes an SD-card target from a source needing preparation", () => {
-  const save = catalog.saves.find((item) => item.type === "controller-pak");
-  assert.equal(delivery(save), "browser");
-  const ready = structuredClone(save);
-  ready.source.format = "raw";
-  ready.source.sha256 = ready.artifact.sha256;
-  ready.source.size_bytes = ready.artifact.size_bytes;
-  assert.equal(delivery(ready), "ready");
-  const hardware = catalog.saves.find((item) => item.type === "cartridge-save");
-  assert.equal(delivery(hardware), "hardware");
-  const experimental = structuredClone(save);
-  experimental.installation.category = "experimental";
-  assert.equal(delivery(experimental), "experimental");
+test("availability requires approved bundled assets and compatible devices", () => {
+  const save = structuredClone(
+    catalog.saves.find((s) => s.type === "controller-pak"),
+  );
+  save.downloads = [
+    { device: "analogue3d-controller-pak", media: "controller-pak" },
+    { device: "summercart64", media: "controller-pak" },
+    { device: "analogue3d-memory", media: "controller-pak" },
+  ];
+  assert.deepEqual(readyDownloads(save), []);
+  save.distribution = {
+    mode: "bundled",
+    permission: "author-grant",
+    evidence_url: "https://example.org/permission",
+  };
+  assert.deepEqual(
+    readyDownloads(save).map((d) => d.device),
+    ["analogue3d-controller-pak", "summercart64"],
+  );
+  save.installation.category = "experimental";
+  assert.deepEqual(readyDownloads(save), []);
 });
 
-test("filters combine game, region, save type, delivery and actual evidence", () => {
-  const party = catalog.saves.find((item) => item.id === "gamefaqs-1100");
+test("game search and ready filters never count historical references as downloads", () => {
+  const party = catalog.games.find((g) => g.game_code === "CLBE");
   assert.equal(gameTitle(party), "Mario Party");
   assert.equal(
-    matchesFilters(party, {
-      q: "party 100%",
-      region: "NTSC-U",
-      type: "cartridge-save",
-      delivery: "hardware",
-      compatibility: "format",
-    }),
+    matchesGame(catalog, party, { q: "Mario Party", region: "NTSC-U" }),
     true,
   );
-  assert.equal(matchesFilters(party, { compatibility: "hardware" }), false);
-  assert.equal(matchesFilters(party, { region: "PAL" }), false);
-  assert.equal(matchesFilters(party, { q: "perfect dark" }), false);
-  assert.equal(isHardwareTested(party), false);
+  assert.equal(matchesGame(catalog, party, { region: "PAL" }), false);
+  assert.equal(
+    matchesGame(catalog, party, { device: "summercart64" }),
+    savesForGame(catalog, party, "summercart64").length > 0,
+  );
+  assert.equal(
+    new URL(shareUrl(party)).searchParams.get("game"),
+    "Mario Party",
+  );
   assert.equal(catalog.saves.some(isHardwareTested), false);
+  assert.ok(catalog.games.length >= 100);
 });
 
-test("browser preparation rejects a wrong original before conversion", async () => {
+test("maintainer conversion reference rejects a wrong original before conversion", async () => {
   await assert.rejects(
     prepareSave(catalog.saves[0], new Uint8Array(1)),
     /does not match/,
   );
 });
 
-test("browser conversion validates output and leaves the input untouched", async () => {
+test("conversion reference validates output and leaves the input untouched", async () => {
   const input = Uint8Array.from({ length: 32768 }, (_, i) => i % 256);
   const hash = await sha256(input);
   const save = {

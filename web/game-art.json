@@ -3,6 +3,10 @@
     "image_url": "https://raw.githubusercontent.com/libretro-thumbnails/Nintendo_-_Nintendo_64/ff0badea277f2d2d15e9008b04f1a0fd6abc40a3/Named_Boxarts/Mario%20Party%20%28USA%29.png",
     "source_url": "https://github.com/libretro-thumbnails/Nintendo_-_Nintendo_64/blob/ff0badea277f2d2d15e9008b04f1a0fd6abc40a3/Named_Boxarts/Mario%20Party%20%28USA%29.png"
   },
+  "02e906a1": {
+    "image_url": "https://raw.githubusercontent.com/libretro-thumbnails/Nintendo_-_Nintendo_64/ff0badea277f2d2d15e9008b04f1a0fd6abc40a3/Named_Boxarts/Mega%20Man%2064%20%28USA%29.png",
+    "source_url": "https://github.com/libretro-thumbnails/Nintendo_-_Nintendo_64/blob/ff0badea277f2d2d15e9008b04f1a0fd6abc40a3/Named_Boxarts/Mega%20Man%2064%20%28USA%29.png"
+  },
   "03cc04ee": {
     "image_url": "https://raw.githubusercontent.com/libretro-thumbnails/Nintendo_-_Nintendo_64/ff0badea277f2d2d15e9008b04f1a0fd6abc40a3/Named_Boxarts/Mario%20Kart%2064%20%28USA%29.png",
     "source_url": "https://github.com/libretro-thumbnails/Nintendo_-_Nintendo_64/blob/ff0badea277f2d2d15e9008b04f1a0fd6abc40a3/Named_Boxarts/Mario%20Kart%2064%20%28USA%29.png"
@@ -11,21 +15,185 @@
     "image_url": "https://raw.githubusercontent.com/libretro-thumbnails/Nintendo_-_Nintendo_64/ff0badea277f2d2d15e9008b04f1a0fd6abc40a3/Named_Boxarts/Super%20Smash%20Bros.%20%28USA%29.png",
     "source_url": "https://github.com/libretro-thumbnails/Nintendo_-_Nintendo_64/blob/ff0badea277f2d2d15e9008b04f1a0fd6abc40a3/Named_Boxarts/Super%20Smash%20Bros.%20%28USA%29.png"
   },
+  "06f96131": {
+    "image_url": "https://raw.githubusercontent.com/libretro-thumbnails/Nintendo_-_Nintendo_64/ff0badea277f2d2d15e9008b04f1a0fd6abc40a3/Named_Boxarts/Space%20Invaders%20%28USA%29.png",
+    "source_url": "https://github.com/libretro-thumbnails/Nintendo_-_Nintendo_64/blob/ff0badea277f2d2d15e9008b04f1a0fd6abc40a3/Named_Boxarts/Space%20Invaders%20%28USA%29.png"
+  },
+  "09708fb9": {
+    "image_url": "https://raw.githubusercontent.com/libretro-thumbnails/Nintendo_-_Nintendo_64/ff0badea277f2d2d15e9008b04f1a0fd6abc40a3/Named_Boxarts/BattleTanx%20-%20Global%20Assault%20%28USA%29.png",
+    "source_url": "https://github.com/libretro-thumbnails/Nintendo_-_Nintendo_64/blob/ff0badea277f2d2d15e9008b04f1a0fd6abc40a3/Named_Boxarts/BattleTanx%20-%20Global%20Assault%20%28USA%29.png"
+  },
+  "1558821a": {
+    "image_url": "https://raw.githubusercontent.com/libretro-thumbnails/Nintendo_-_Nintendo_64/ff0badea277f2d2d15e9008b04f1a0fd6abc40a3/Named_Boxarts/Star%20Wars%20Episode%20I%20-%20Battle%20for%20Naboo%20%28USA%29.png",
+    "source_url": "https://github.com/libretro-thumbnails/Nintendo_-_Nintendo_64/blob/ff0badea277f2d2d15e9008b04f1a0fd6abc40a3/Named_Boxarts/Star%20Wars%20Episode%20I%20-%20Battle%20for%20Naboo%20%28USA%29.png"
+  },
+  "17c5222c": {
+    "image_url": "https://raw.githubusercontent.com/libretro-thumbnails/Nintendo_-_Nintendo_64/ff0badea277f2d2d15e9008b04f1a0fd6abc40a3/Named_Boxarts/1080%20Snowboarding%20%28Japan%2C%20USA%29%20%28En%2CJa%29.png",
+    "source_url": "https://github.com/libretro-thumbnails/Nintendo_-_Nintendo_64/blob/ff0badea277f2d2d15e9008b04f1a0fd6abc40a3/Named_Boxarts/1080%20Snowboarding%20%28Japan%2C%20USA%29%20%28En%2CJa%29.png"
+  },
+  "17e4aeb2": {
+    "image_url": "https://raw.githubusercontent.com/libretro-thumbnails/Nintendo_-_Nintendo_64/ff0badea277f2d2d15e9008b04f1a0fd6abc40a3/Named_Boxarts/International%20Superstar%20Soccer%2064%20%28USA%29.png",
+    "source_url": "https://github.com/libretro-thumbnails/Nintendo_-_Nintendo_64/blob/ff0badea277f2d2d15e9008b04f1a0fd6abc40a3/Named_Boxarts/International%20Superstar%20Soccer%2064%20%28USA%29.png"
+  },
+  "17e9b6a1": {
+    "image_url": "https://raw.githubusercontent.com/libretro-thumbnails/Nintendo_-_Nintendo_64/ff0badea277f2d2d15e9008b04f1a0fd6abc40a3/Named_Boxarts/Goemon%27s%20Great%20Adventure%20%28USA%29.png",
+    "source_url": "https://github.com/libretro-thumbnails/Nintendo_-_Nintendo_64/blob/ff0badea277f2d2d15e9008b04f1a0fd6abc40a3/Named_Boxarts/Goemon%27s%20Great%20Adventure%20%28USA%29.png"
+  },
+  "1935aa23": {
+    "image_url": "https://raw.githubusercontent.com/libretro-thumbnails/Nintendo_-_Nintendo_64/ff0badea277f2d2d15e9008b04f1a0fd6abc40a3/Named_Boxarts/Dual%20Heroes%20%28USA%29.png",
+    "source_url": "https://github.com/libretro-thumbnails/Nintendo_-_Nintendo_64/blob/ff0badea277f2d2d15e9008b04f1a0fd6abc40a3/Named_Boxarts/Dual%20Heroes%20%28USA%29.png"
+  },
+  "1d7fccfe": {
+    "image_url": "https://raw.githubusercontent.com/libretro-thumbnails/Nintendo_-_Nintendo_64/ff0badea277f2d2d15e9008b04f1a0fd6abc40a3/Named_Boxarts/International%20Superstar%20Soccer%202000%20%28USA%29%20%28En%2CEs%29.png",
+    "source_url": "https://github.com/libretro-thumbnails/Nintendo_-_Nintendo_64/blob/ff0badea277f2d2d15e9008b04f1a0fd6abc40a3/Named_Boxarts/International%20Superstar%20Soccer%202000%20%28USA%29%20%28En%2CEs%29.png"
+  },
+  "1dc8597e": {
+    "image_url": "https://raw.githubusercontent.com/libretro-thumbnails/Nintendo_-_Nintendo_64/ff0badea277f2d2d15e9008b04f1a0fd6abc40a3/Named_Boxarts/WWF%20Attitude%20%28USA%29.png",
+    "source_url": "https://github.com/libretro-thumbnails/Nintendo_-_Nintendo_64/blob/ff0badea277f2d2d15e9008b04f1a0fd6abc40a3/Named_Boxarts/WWF%20Attitude%20%28USA%29.png"
+  },
+  "20b8e93f": {
+    "image_url": "https://raw.githubusercontent.com/libretro-thumbnails/Nintendo_-_Nintendo_64/ff0badea277f2d2d15e9008b04f1a0fd6abc40a3/Named_Boxarts/Conker%27s%20Bad%20Fur%20Day%20%28USA%29.png",
+    "source_url": "https://github.com/libretro-thumbnails/Nintendo_-_Nintendo_64/blob/ff0badea277f2d2d15e9008b04f1a0fd6abc40a3/Named_Boxarts/Conker%27s%20Bad%20Fur%20Day%20%28USA%29.png"
+  },
   "229dd6a9": {
     "image_url": "https://raw.githubusercontent.com/libretro-thumbnails/Nintendo_-_Nintendo_64/ff0badea277f2d2d15e9008b04f1a0fd6abc40a3/Named_Boxarts/Beetle%20Adventure%20Racing%21%20%28USA%29%20%28En%2CFr%2CDe%29.png",
     "source_url": "https://github.com/libretro-thumbnails/Nintendo_-_Nintendo_64/blob/ff0badea277f2d2d15e9008b04f1a0fd6abc40a3/Named_Boxarts/Beetle%20Adventure%20Racing%21%20%28USA%29%20%28En%2CFr%2CDe%29.png"
+  },
+  "28853bf6": {
+    "image_url": "https://raw.githubusercontent.com/libretro-thumbnails/Nintendo_-_Nintendo_64/ff0badea277f2d2d15e9008b04f1a0fd6abc40a3/Named_Boxarts/Turok%20-%20Rage%20Wars%20%28USA%29.png",
+    "source_url": "https://github.com/libretro-thumbnails/Nintendo_-_Nintendo_64/blob/ff0badea277f2d2d15e9008b04f1a0fd6abc40a3/Named_Boxarts/Turok%20-%20Rage%20Wars%20%28USA%29.png"
+  },
+  "29f97010": {
+    "image_url": "https://raw.githubusercontent.com/libretro-thumbnails/Nintendo_-_Nintendo_64/ff0badea277f2d2d15e9008b04f1a0fd6abc40a3/Named_Boxarts/Resident%20Evil%202%20%28USA%29.png",
+    "source_url": "https://github.com/libretro-thumbnails/Nintendo_-_Nintendo_64/blob/ff0badea277f2d2d15e9008b04f1a0fd6abc40a3/Named_Boxarts/Resident%20Evil%202%20%28USA%29.png"
+  },
+  "31eb0049": {
+    "image_url": "https://raw.githubusercontent.com/libretro-thumbnails/Nintendo_-_Nintendo_64/ff0badea277f2d2d15e9008b04f1a0fd6abc40a3/Named_Boxarts/Automobili%20Lamborghini%20%28USA%29.png",
+    "source_url": "https://github.com/libretro-thumbnails/Nintendo_-_Nintendo_64/blob/ff0badea277f2d2d15e9008b04f1a0fd6abc40a3/Named_Boxarts/Automobili%20Lamborghini%20%28USA%29.png"
+  },
+  "324dfa08": {
+    "image_url": "https://raw.githubusercontent.com/libretro-thumbnails/Nintendo_-_Nintendo_64/ff0badea277f2d2d15e9008b04f1a0fd6abc40a3/Named_Boxarts/Yoshi%27s%20Story%20%28USA%29%20%28En%2CJa%29.png",
+    "source_url": "https://github.com/libretro-thumbnails/Nintendo_-_Nintendo_64/blob/ff0badea277f2d2d15e9008b04f1a0fd6abc40a3/Named_Boxarts/Yoshi%27s%20Story%20%28USA%29%20%28En%2CJa%29.png"
+  },
+  "34a31993": {
+    "image_url": "https://raw.githubusercontent.com/libretro-thumbnails/Nintendo_-_Nintendo_64/ff0badea277f2d2d15e9008b04f1a0fd6abc40a3/Named_Boxarts/WCW-nWo%20Revenge%20%28USA%29.png",
+    "source_url": "https://github.com/libretro-thumbnails/Nintendo_-_Nintendo_64/blob/ff0badea277f2d2d15e9008b04f1a0fd6abc40a3/Named_Boxarts/WCW-nWo%20Revenge%20%28USA%29.png"
+  },
+  "37579204": {
+    "image_url": "https://raw.githubusercontent.com/libretro-thumbnails/Nintendo_-_Nintendo_64/ff0badea277f2d2d15e9008b04f1a0fd6abc40a3/Named_Boxarts/Quake%20II%20%28USA%29.png",
+    "source_url": "https://github.com/libretro-thumbnails/Nintendo_-_Nintendo_64/blob/ff0badea277f2d2d15e9008b04f1a0fd6abc40a3/Named_Boxarts/Quake%20II%20%28USA%29.png"
+  },
+  "3897882c": {
+    "image_url": "https://raw.githubusercontent.com/libretro-thumbnails/Nintendo_-_Nintendo_64/ff0badea277f2d2d15e9008b04f1a0fd6abc40a3/Named_Boxarts/Bomberman%2064%20-%20The%20Second%20Attack%21%20%28USA%29.png",
+    "source_url": "https://github.com/libretro-thumbnails/Nintendo_-_Nintendo_64/blob/ff0badea277f2d2d15e9008b04f1a0fd6abc40a3/Named_Boxarts/Bomberman%2064%20-%20The%20Second%20Attack%21%20%28USA%29.png"
+  },
+  "39a56f04": {
+    "image_url": "https://raw.githubusercontent.com/libretro-thumbnails/Nintendo_-_Nintendo_64/ff0badea277f2d2d15e9008b04f1a0fd6abc40a3/Named_Boxarts/CyberTiger%20%28USA%29.png",
+    "source_url": "https://github.com/libretro-thumbnails/Nintendo_-_Nintendo_64/blob/ff0badea277f2d2d15e9008b04f1a0fd6abc40a3/Named_Boxarts/CyberTiger%20%28USA%29.png"
+  },
+  "3b356814": {
+    "image_url": "https://raw.githubusercontent.com/libretro-thumbnails/Nintendo_-_Nintendo_64/ff0badea277f2d2d15e9008b04f1a0fd6abc40a3/Named_Boxarts/Dr.%20Mario%2064%20%28USA%29.png",
+    "source_url": "https://github.com/libretro-thumbnails/Nintendo_-_Nintendo_64/blob/ff0badea277f2d2d15e9008b04f1a0fd6abc40a3/Named_Boxarts/Dr.%20Mario%2064%20%28USA%29.png"
+  },
+  "3d9cd3dd": {
+    "image_url": "https://raw.githubusercontent.com/libretro-thumbnails/Nintendo_-_Nintendo_64/ff0badea277f2d2d15e9008b04f1a0fd6abc40a3/Named_Boxarts/Snowboard%20Kids%202%20%28USA%29.png",
+    "source_url": "https://github.com/libretro-thumbnails/Nintendo_-_Nintendo_64/blob/ff0badea277f2d2d15e9008b04f1a0fd6abc40a3/Named_Boxarts/Snowboard%20Kids%202%20%28USA%29.png"
+  },
+  "3fbc42af": {
+    "image_url": "https://raw.githubusercontent.com/libretro-thumbnails/Nintendo_-_Nintendo_64/ff0badea277f2d2d15e9008b04f1a0fd6abc40a3/Named_Boxarts/Extreme-G%20XG2%20%28USA%29.png",
+    "source_url": "https://github.com/libretro-thumbnails/Nintendo_-_Nintendo_64/blob/ff0badea277f2d2d15e9008b04f1a0fd6abc40a3/Named_Boxarts/Extreme-G%20XG2%20%28USA%29.png"
+  },
+  "40bb5e42": {
+    "image_url": "https://raw.githubusercontent.com/libretro-thumbnails/Nintendo_-_Nintendo_64/ff0badea277f2d2d15e9008b04f1a0fd6abc40a3/Named_Boxarts/Robotron%2064%20%28USA%29.png",
+    "source_url": "https://github.com/libretro-thumbnails/Nintendo_-_Nintendo_64/blob/ff0badea277f2d2d15e9008b04f1a0fd6abc40a3/Named_Boxarts/Robotron%2064%20%28USA%29.png"
+  },
+  "40de0109": {
+    "image_url": "https://raw.githubusercontent.com/libretro-thumbnails/Nintendo_-_Nintendo_64/ff0badea277f2d2d15e9008b04f1a0fd6abc40a3/Named_Boxarts/Diddy%20Kong%20Racing%20%28USA%29%20%28En%2CFr%29.png",
+    "source_url": "https://github.com/libretro-thumbnails/Nintendo_-_Nintendo_64/blob/ff0badea277f2d2d15e9008b04f1a0fd6abc40a3/Named_Boxarts/Diddy%20Kong%20Racing%20%28USA%29%20%28En%2CFr%29.png"
+  },
+  "431a0df7": {
+    "image_url": "https://raw.githubusercontent.com/libretro-thumbnails/Nintendo_-_Nintendo_64/ff0badea277f2d2d15e9008b04f1a0fd6abc40a3/Named_Boxarts/Rush%202%20-%20Extreme%20Racing%20USA%20%28USA%29.png",
+    "source_url": "https://github.com/libretro-thumbnails/Nintendo_-_Nintendo_64/blob/ff0badea277f2d2d15e9008b04f1a0fd6abc40a3/Named_Boxarts/Rush%202%20-%20Extreme%20Racing%20USA%20%28USA%29.png"
   },
   "44fc8855": {
     "image_url": "https://raw.githubusercontent.com/libretro-thumbnails/Nintendo_-_Nintendo_64/ff0badea277f2d2d15e9008b04f1a0fd6abc40a3/Named_Boxarts/San%20Francisco%20Rush%20-%20Extreme%20Racing%20%28USA%29%20%28En%2CFr%2CDe%29.png",
     "source_url": "https://github.com/libretro-thumbnails/Nintendo_-_Nintendo_64/blob/ff0badea277f2d2d15e9008b04f1a0fd6abc40a3/Named_Boxarts/San%20Francisco%20Rush%20-%20Extreme%20Racing%20%28USA%29%20%28En%2CFr%2CDe%29.png"
   },
+  "4923d13b": {
+    "image_url": "https://raw.githubusercontent.com/libretro-thumbnails/Nintendo_-_Nintendo_64/ff0badea277f2d2d15e9008b04f1a0fd6abc40a3/Named_Boxarts/International%20Track%20_%20Field%202000%20%28USA%29.png",
+    "source_url": "https://github.com/libretro-thumbnails/Nintendo_-_Nintendo_64/blob/ff0badea277f2d2d15e9008b04f1a0fd6abc40a3/Named_Boxarts/International%20Track%20_%20Field%202000%20%28USA%29.png"
+  },
   "49326676": {
     "image_url": "https://raw.githubusercontent.com/libretro-thumbnails/Nintendo_-_Nintendo_64/ff0badea277f2d2d15e9008b04f1a0fd6abc40a3/Named_Boxarts/Turok%20-%20Dinosaur%20Hunter%20%28USA%29.png",
     "source_url": "https://github.com/libretro-thumbnails/Nintendo_-_Nintendo_64/blob/ff0badea277f2d2d15e9008b04f1a0fd6abc40a3/Named_Boxarts/Turok%20-%20Dinosaur%20Hunter%20%28USA%29.png"
   },
+  "4a45416e": {
+    "image_url": "https://raw.githubusercontent.com/libretro-thumbnails/Nintendo_-_Nintendo_64/ff0badea277f2d2d15e9008b04f1a0fd6abc40a3/Named_Boxarts/Duke%20Nukem%20-%20Zero%20Hour%20%28USA%29.png",
+    "source_url": "https://github.com/libretro-thumbnails/Nintendo_-_Nintendo_64/blob/ff0badea277f2d2d15e9008b04f1a0fd6abc40a3/Named_Boxarts/Duke%20Nukem%20-%20Zero%20Hour%20%28USA%29.png"
+  },
+  "4d845967": {
+    "image_url": "https://raw.githubusercontent.com/libretro-thumbnails/Nintendo_-_Nintendo_64/ff0badea277f2d2d15e9008b04f1a0fd6abc40a3/Named_Boxarts/WCW%20Nitro%20%28USA%29.png",
+    "source_url": "https://github.com/libretro-thumbnails/Nintendo_-_Nintendo_64/blob/ff0badea277f2d2d15e9008b04f1a0fd6abc40a3/Named_Boxarts/WCW%20Nitro%20%28USA%29.png"
+  },
+  "4f9832d9": {
+    "image_url": "https://raw.githubusercontent.com/libretro-thumbnails/Nintendo_-_Nintendo_64/ff0badea277f2d2d15e9008b04f1a0fd6abc40a3/Named_Boxarts/Banjo-Tooie%20%28USA%29.png",
+    "source_url": "https://github.com/libretro-thumbnails/Nintendo_-_Nintendo_64/blob/ff0badea277f2d2d15e9008b04f1a0fd6abc40a3/Named_Boxarts/Banjo-Tooie%20%28USA%29.png"
+  },
+  "4fb4dd5f": {
+    "image_url": "https://raw.githubusercontent.com/libretro-thumbnails/Nintendo_-_Nintendo_64/ff0badea277f2d2d15e9008b04f1a0fd6abc40a3/Named_Boxarts/WCW%20Backstage%20Assault%20%28USA%29.png",
+    "source_url": "https://github.com/libretro-thumbnails/Nintendo_-_Nintendo_64/blob/ff0badea277f2d2d15e9008b04f1a0fd6abc40a3/Named_Boxarts/WCW%20Backstage%20Assault%20%28USA%29.png"
+  },
+  "5172939b": {
+    "image_url": "https://raw.githubusercontent.com/libretro-thumbnails/Nintendo_-_Nintendo_64/ff0badea277f2d2d15e9008b04f1a0fd6abc40a3/Named_Boxarts/LEGO%20Racers%20%28USA%29%20%28En%2CFr%2CDe%2CEs%2CIt%2CNl%2CSv%2CNo%2CDa%2CFi%29.png",
+    "source_url": "https://github.com/libretro-thumbnails/Nintendo_-_Nintendo_64/blob/ff0badea277f2d2d15e9008b04f1a0fd6abc40a3/Named_Boxarts/LEGO%20Racers%20%28USA%29%20%28En%2CFr%2CDe%2CEs%2CIt%2CNl%2CSv%2CNo%2CDa%2CFi%29.png"
+  },
+  "5218eb6c": {
+    "image_url": "https://raw.githubusercontent.com/libretro-thumbnails/Nintendo_-_Nintendo_64/ff0badea277f2d2d15e9008b04f1a0fd6abc40a3/Named_Boxarts/Fighter%20Destiny%202%20%28USA%29.png",
+    "source_url": "https://github.com/libretro-thumbnails/Nintendo_-_Nintendo_64/blob/ff0badea277f2d2d15e9008b04f1a0fd6abc40a3/Named_Boxarts/Fighter%20Destiny%202%20%28USA%29.png"
+  },
+  "53d8a515": {
+    "image_url": "https://raw.githubusercontent.com/libretro-thumbnails/Nintendo_-_Nintendo_64/ff0badea277f2d2d15e9008b04f1a0fd6abc40a3/Named_Boxarts/Legend%20of%20Zelda%2C%20The%20-%20Ocarina%20of%20Time%20%28USA%29.png",
+    "source_url": "https://github.com/libretro-thumbnails/Nintendo_-_Nintendo_64/blob/ff0badea277f2d2d15e9008b04f1a0fd6abc40a3/Named_Boxarts/Legend%20of%20Zelda%2C%20The%20-%20Ocarina%20of%20Time%20%28USA%29.png"
+  },
   "54baf797": {
     "image_url": "https://raw.githubusercontent.com/libretro-thumbnails/Nintendo_-_Nintendo_64/ff0badea277f2d2d15e9008b04f1a0fd6abc40a3/Named_Boxarts/Turok%202%20-%20Seeds%20of%20Evil%20%28USA%29.png",
     "source_url": "https://github.com/libretro-thumbnails/Nintendo_-_Nintendo_64/blob/ff0badea277f2d2d15e9008b04f1a0fd6abc40a3/Named_Boxarts/Turok%202%20-%20Seeds%20of%20Evil%20%28USA%29.png"
+  },
+  "571f4aa3": {
+    "image_url": "https://raw.githubusercontent.com/libretro-thumbnails/Nintendo_-_Nintendo_64/ff0badea277f2d2d15e9008b04f1a0fd6abc40a3/Named_Boxarts/Castlevania%20-%20Legacy%20of%20Darkness%20%28USA%29.png",
+    "source_url": "https://github.com/libretro-thumbnails/Nintendo_-_Nintendo_64/blob/ff0badea277f2d2d15e9008b04f1a0fd6abc40a3/Named_Boxarts/Castlevania%20-%20Legacy%20of%20Darkness%20%28USA%29.png"
+  },
+  "5a98de60": {
+    "image_url": "https://raw.githubusercontent.com/libretro-thumbnails/Nintendo_-_Nintendo_64/ff0badea277f2d2d15e9008b04f1a0fd6abc40a3/Named_Boxarts/Penny%20Racers%20%28USA%29.png",
+    "source_url": "https://github.com/libretro-thumbnails/Nintendo_-_Nintendo_64/blob/ff0badea277f2d2d15e9008b04f1a0fd6abc40a3/Named_Boxarts/Penny%20Racers%20%28USA%29.png"
+  },
+  "5d505ffa": {
+    "image_url": "https://raw.githubusercontent.com/libretro-thumbnails/Nintendo_-_Nintendo_64/ff0badea277f2d2d15e9008b04f1a0fd6abc40a3/Named_Boxarts/San%20Francisco%20Rush%20-%20Extreme%20Racing%20%28USA%29%20%28En%2CFr%2CDe%29.png",
+    "source_url": "https://github.com/libretro-thumbnails/Nintendo_-_Nintendo_64/blob/ff0badea277f2d2d15e9008b04f1a0fd6abc40a3/Named_Boxarts/San%20Francisco%20Rush%20-%20Extreme%20Racing%20%28USA%29%20%28En%2CFr%2CDe%29.png"
+  },
+  "6101e995": {
+    "image_url": "https://raw.githubusercontent.com/libretro-thumbnails/Nintendo_-_Nintendo_64/ff0badea277f2d2d15e9008b04f1a0fd6abc40a3/Named_Boxarts/Fighting%20Force%2064%20%28USA%29.png",
+    "source_url": "https://github.com/libretro-thumbnails/Nintendo_-_Nintendo_64/blob/ff0badea277f2d2d15e9008b04f1a0fd6abc40a3/Named_Boxarts/Fighting%20Force%2064%20%28USA%29.png"
+  },
+  "6153de1c": {
+    "image_url": "https://raw.githubusercontent.com/libretro-thumbnails/Nintendo_-_Nintendo_64/ff0badea277f2d2d15e9008b04f1a0fd6abc40a3/Named_Boxarts/WinBack%20-%20Covert%20Operations%20%28USA%29.png",
+    "source_url": "https://github.com/libretro-thumbnails/Nintendo_-_Nintendo_64/blob/ff0badea277f2d2d15e9008b04f1a0fd6abc40a3/Named_Boxarts/WinBack%20-%20Covert%20Operations%20%28USA%29.png"
+  },
+  "637fc831": {
+    "image_url": "https://raw.githubusercontent.com/libretro-thumbnails/Nintendo_-_Nintendo_64/ff0badea277f2d2d15e9008b04f1a0fd6abc40a3/Named_Boxarts/Tarzan%20%28USA%29.png",
+    "source_url": "https://github.com/libretro-thumbnails/Nintendo_-_Nintendo_64/blob/ff0badea277f2d2d15e9008b04f1a0fd6abc40a3/Named_Boxarts/Tarzan%20%28USA%29.png"
+  },
+  "646054a7": {
+    "image_url": "https://raw.githubusercontent.com/libretro-thumbnails/Nintendo_-_Nintendo_64/ff0badea277f2d2d15e9008b04f1a0fd6abc40a3/Named_Boxarts/Mario%20Golf%20%28USA%29.png",
+    "source_url": "https://github.com/libretro-thumbnails/Nintendo_-_Nintendo_64/blob/ff0badea277f2d2d15e9008b04f1a0fd6abc40a3/Named_Boxarts/Mario%20Golf%20%28USA%29.png"
+  },
+  "647e59ff": {
+    "image_url": "https://raw.githubusercontent.com/libretro-thumbnails/Nintendo_-_Nintendo_64/ff0badea277f2d2d15e9008b04f1a0fd6abc40a3/Named_Boxarts/Tonic%20Trouble%20%28USA%29%20%28Rev%201%29.png",
+    "source_url": "https://github.com/libretro-thumbnails/Nintendo_-_Nintendo_64/blob/ff0badea277f2d2d15e9008b04f1a0fd6abc40a3/Named_Boxarts/Tonic%20Trouble%20%28USA%29%20%28Rev%201%29.png"
+  },
+  "6839c119": {
+    "image_url": "https://raw.githubusercontent.com/libretro-thumbnails/Nintendo_-_Nintendo_64/ff0badea277f2d2d15e9008b04f1a0fd6abc40a3/Named_Boxarts/Scooby-Doo%21%20-%20Classic%20Creep%20Capers%20%28USA%29.png",
+    "source_url": "https://github.com/libretro-thumbnails/Nintendo_-_Nintendo_64/blob/ff0badea277f2d2d15e9008b04f1a0fd6abc40a3/Named_Boxarts/Scooby-Doo%21%20-%20Classic%20Creep%20Capers%20%28USA%29.png"
   },
   "6a8078f5": {
     "image_url": "https://raw.githubusercontent.com/libretro-thumbnails/Nintendo_-_Nintendo_64/ff0badea277f2d2d15e9008b04f1a0fd6abc40a3/Named_Boxarts/Mario%20Tennis%20%28USA%29.png",
@@ -35,57 +203,389 @@
     "image_url": "https://raw.githubusercontent.com/libretro-thumbnails/Nintendo_-_Nintendo_64/ff0badea277f2d2d15e9008b04f1a0fd6abc40a3/Named_Boxarts/Mario%20Party%202%20%28USA%29.png",
     "source_url": "https://github.com/libretro-thumbnails/Nintendo_-_Nintendo_64/blob/ff0badea277f2d2d15e9008b04f1a0fd6abc40a3/Named_Boxarts/Mario%20Party%202%20%28USA%29.png"
   },
+  "6d6e21df": {
+    "image_url": "https://raw.githubusercontent.com/libretro-thumbnails/Nintendo_-_Nintendo_64/ff0badea277f2d2d15e9008b04f1a0fd6abc40a3/Named_Boxarts/WWF%20WrestleMania%202000%20%28USA%29.png",
+    "source_url": "https://github.com/libretro-thumbnails/Nintendo_-_Nintendo_64/blob/ff0badea277f2d2d15e9008b04f1a0fd6abc40a3/Named_Boxarts/WWF%20WrestleMania%202000%20%28USA%29.png"
+  },
+  "6e74e8e6": {
+    "image_url": "https://raw.githubusercontent.com/libretro-thumbnails/Nintendo_-_Nintendo_64/ff0badea277f2d2d15e9008b04f1a0fd6abc40a3/Named_Boxarts/Chameleon%20Twist%202%20%28USA%29.png",
+    "source_url": "https://github.com/libretro-thumbnails/Nintendo_-_Nintendo_64/blob/ff0badea277f2d2d15e9008b04f1a0fd6abc40a3/Named_Boxarts/Chameleon%20Twist%202%20%28USA%29.png"
+  },
+  "6ec0e493": {
+    "image_url": "https://raw.githubusercontent.com/libretro-thumbnails/Nintendo_-_Nintendo_64/ff0badea277f2d2d15e9008b04f1a0fd6abc40a3/Named_Boxarts/Turok%202%20-%20Seeds%20of%20Evil%20%28USA%29.png",
+    "source_url": "https://github.com/libretro-thumbnails/Nintendo_-_Nintendo_64/blob/ff0badea277f2d2d15e9008b04f1a0fd6abc40a3/Named_Boxarts/Turok%202%20-%20Seeds%20of%20Evil%20%28USA%29.png"
+  },
+  "7093d06a": {
+    "image_url": "https://raw.githubusercontent.com/libretro-thumbnails/Nintendo_-_Nintendo_64/ff0badea277f2d2d15e9008b04f1a0fd6abc40a3/Named_Boxarts/ECW%20Hardcore%20Revolution%20%28USA%29.png",
+    "source_url": "https://github.com/libretro-thumbnails/Nintendo_-_Nintendo_64/blob/ff0badea277f2d2d15e9008b04f1a0fd6abc40a3/Named_Boxarts/ECW%20Hardcore%20Revolution%20%28USA%29.png"
+  },
+  "71d82dc2": {
+    "image_url": "https://raw.githubusercontent.com/libretro-thumbnails/Nintendo_-_Nintendo_64/ff0badea277f2d2d15e9008b04f1a0fd6abc40a3/Named_Boxarts/Pilotwings%2064%20%28USA%29.png",
+    "source_url": "https://github.com/libretro-thumbnails/Nintendo_-_Nintendo_64/blob/ff0badea277f2d2d15e9008b04f1a0fd6abc40a3/Named_Boxarts/Pilotwings%2064%20%28USA%29.png"
+  },
+  "71dd7d13": {
+    "image_url": "https://raw.githubusercontent.com/libretro-thumbnails/Nintendo_-_Nintendo_64/ff0badea277f2d2d15e9008b04f1a0fd6abc40a3/Named_Boxarts/WWF%20No%20Mercy%20%28USA%29.png",
+    "source_url": "https://github.com/libretro-thumbnails/Nintendo_-_Nintendo_64/blob/ff0badea277f2d2d15e9008b04f1a0fd6abc40a3/Named_Boxarts/WWF%20No%20Mercy%20%28USA%29.png"
+  },
   "72ebd4e4": {
     "image_url": "https://raw.githubusercontent.com/libretro-thumbnails/Nintendo_-_Nintendo_64/ff0badea277f2d2d15e9008b04f1a0fd6abc40a3/Named_Boxarts/South%20Park%20%28USA%29.png",
     "source_url": "https://github.com/libretro-thumbnails/Nintendo_-_Nintendo_64/blob/ff0badea277f2d2d15e9008b04f1a0fd6abc40a3/Named_Boxarts/South%20Park%20%28USA%29.png"
+  },
+  "75fafe2c": {
+    "image_url": "https://raw.githubusercontent.com/libretro-thumbnails/Nintendo_-_Nintendo_64/ff0badea277f2d2d15e9008b04f1a0fd6abc40a3/Named_Boxarts/Toy%20Story%202%20-%20Buzz%20Lightyear%20to%20the%20Rescue%21%20%28USA%29.png",
+    "source_url": "https://github.com/libretro-thumbnails/Nintendo_-_Nintendo_64/blob/ff0badea277f2d2d15e9008b04f1a0fd6abc40a3/Named_Boxarts/Toy%20Story%202%20-%20Buzz%20Lightyear%20to%20the%20Rescue%21%20%28USA%29.png"
+  },
+  "7721bb23": {
+    "image_url": "https://raw.githubusercontent.com/libretro-thumbnails/Nintendo_-_Nintendo_64/ff0badea277f2d2d15e9008b04f1a0fd6abc40a3/Named_Boxarts/Deadly%20Arts%20%28USA%29.png",
+    "source_url": "https://github.com/libretro-thumbnails/Nintendo_-_Nintendo_64/blob/ff0badea277f2d2d15e9008b04f1a0fd6abc40a3/Named_Boxarts/Deadly%20Arts%20%28USA%29.png"
+  },
+  "7a9cfa1e": {
+    "image_url": "https://raw.githubusercontent.com/libretro-thumbnails/Nintendo_-_Nintendo_64/ff0badea277f2d2d15e9008b04f1a0fd6abc40a3/Named_Boxarts/F-Zero%20X%20%28USA%29.png",
+    "source_url": "https://github.com/libretro-thumbnails/Nintendo_-_Nintendo_64/blob/ff0badea277f2d2d15e9008b04f1a0fd6abc40a3/Named_Boxarts/F-Zero%20X%20%28USA%29.png"
+  },
+  "7bf2d3eb": {
+    "image_url": "https://raw.githubusercontent.com/libretro-thumbnails/Nintendo_-_Nintendo_64/ff0badea277f2d2d15e9008b04f1a0fd6abc40a3/Named_Boxarts/NASCAR%202000%20%28USA%29.png",
+    "source_url": "https://github.com/libretro-thumbnails/Nintendo_-_Nintendo_64/blob/ff0badea277f2d2d15e9008b04f1a0fd6abc40a3/Named_Boxarts/NASCAR%202000%20%28USA%29.png"
+  },
+  "7c59b2a4": {
+    "image_url": "https://raw.githubusercontent.com/libretro-thumbnails/Nintendo_-_Nintendo_64/ff0badea277f2d2d15e9008b04f1a0fd6abc40a3/Named_Boxarts/Extreme-G%20%28USA%29.png",
+    "source_url": "https://github.com/libretro-thumbnails/Nintendo_-_Nintendo_64/blob/ff0badea277f2d2d15e9008b04f1a0fd6abc40a3/Named_Boxarts/Extreme-G%20%28USA%29.png"
+  },
+  "7f3a3558": {
+    "image_url": "https://raw.githubusercontent.com/libretro-thumbnails/Nintendo_-_Nintendo_64/ff0badea277f2d2d15e9008b04f1a0fd6abc40a3/Named_Boxarts/007%20-%20The%20World%20Is%20Not%20Enough%20%28USA%29.png",
+    "source_url": "https://github.com/libretro-thumbnails/Nintendo_-_Nintendo_64/blob/ff0badea277f2d2d15e9008b04f1a0fd6abc40a3/Named_Boxarts/007%20-%20The%20World%20Is%20Not%20Enough%20%28USA%29.png"
+  },
+  "7fd2d858": {
+    "image_url": "https://raw.githubusercontent.com/libretro-thumbnails/Nintendo_-_Nintendo_64/ff0badea277f2d2d15e9008b04f1a0fd6abc40a3/Named_Boxarts/Shadow%20Man%20%28USA%29.png",
+    "source_url": "https://github.com/libretro-thumbnails/Nintendo_-_Nintendo_64/blob/ff0badea277f2d2d15e9008b04f1a0fd6abc40a3/Named_Boxarts/Shadow%20Man%20%28USA%29.png"
+  },
+  "829d3617": {
+    "image_url": "https://raw.githubusercontent.com/libretro-thumbnails/Nintendo_-_Nintendo_64/ff0badea277f2d2d15e9008b04f1a0fd6abc40a3/Named_Boxarts/Castlevania%20%28USA%29.png",
+    "source_url": "https://github.com/libretro-thumbnails/Nintendo_-_Nintendo_64/blob/ff0badea277f2d2d15e9008b04f1a0fd6abc40a3/Named_Boxarts/Castlevania%20%28USA%29.png"
+  },
+  "86766168": {
+    "image_url": "https://raw.githubusercontent.com/libretro-thumbnails/Nintendo_-_Nintendo_64/ff0badea277f2d2d15e9008b04f1a0fd6abc40a3/Named_Boxarts/Rampage%20-%20World%20Tour%20%28USA%29.png",
+    "source_url": "https://github.com/libretro-thumbnails/Nintendo_-_Nintendo_64/blob/ff0badea277f2d2d15e9008b04f1a0fd6abc40a3/Named_Boxarts/Rampage%20-%20World%20Tour%20%28USA%29.png"
+  },
+  "89239b0e": {
+    "image_url": "https://raw.githubusercontent.com/libretro-thumbnails/Nintendo_-_Nintendo_64/ff0badea277f2d2d15e9008b04f1a0fd6abc40a3/Named_Boxarts/Donkey%20Kong%2064%20%28USA%29.png",
+    "source_url": "https://github.com/libretro-thumbnails/Nintendo_-_Nintendo_64/blob/ff0badea277f2d2d15e9008b04f1a0fd6abc40a3/Named_Boxarts/Donkey%20Kong%2064%20%28USA%29.png"
+  },
+  "89eefc64": {
+    "image_url": "https://raw.githubusercontent.com/libretro-thumbnails/Nintendo_-_Nintendo_64/ff0badea277f2d2d15e9008b04f1a0fd6abc40a3/Named_Boxarts/Bomberman%2064%20%28USA%29.png",
+    "source_url": "https://github.com/libretro-thumbnails/Nintendo_-_Nintendo_64/blob/ff0badea277f2d2d15e9008b04f1a0fd6abc40a3/Named_Boxarts/Bomberman%2064%20%28USA%29.png"
+  },
+  "8a11842c": {
+    "image_url": "https://raw.githubusercontent.com/libretro-thumbnails/Nintendo_-_Nintendo_64/ff0badea277f2d2d15e9008b04f1a0fd6abc40a3/Named_Boxarts/Bomberman%20Hero%20%28USA%29.png",
+    "source_url": "https://github.com/libretro-thumbnails/Nintendo_-_Nintendo_64/blob/ff0badea277f2d2d15e9008b04f1a0fd6abc40a3/Named_Boxarts/Bomberman%20Hero%20%28USA%29.png"
+  },
+  "8b0f5e93": {
+    "image_url": "https://raw.githubusercontent.com/libretro-thumbnails/Nintendo_-_Nintendo_64/ff0badea277f2d2d15e9008b04f1a0fd6abc40a3/Named_Boxarts/San%20Francisco%20Rush%202049%20%28USA%29.png",
+    "source_url": "https://github.com/libretro-thumbnails/Nintendo_-_Nintendo_64/blob/ff0badea277f2d2d15e9008b04f1a0fd6abc40a3/Named_Boxarts/San%20Francisco%20Rush%202049%20%28USA%29.png"
+  },
+  "8c6894b8": {
+    "image_url": "https://raw.githubusercontent.com/libretro-thumbnails/Nintendo_-_Nintendo_64/ff0badea277f2d2d15e9008b04f1a0fd6abc40a3/Named_Boxarts/Hercules%20-%20The%20Legendary%20Journeys%20%28USA%29.png",
+    "source_url": "https://github.com/libretro-thumbnails/Nintendo_-_Nintendo_64/blob/ff0badea277f2d2d15e9008b04f1a0fd6abc40a3/Named_Boxarts/Hercules%20-%20The%20Legendary%20Journeys%20%28USA%29.png"
+  },
+  "8cad7830": {
+    "image_url": "https://raw.githubusercontent.com/libretro-thumbnails/Nintendo_-_Nintendo_64/ff0badea277f2d2d15e9008b04f1a0fd6abc40a3/Named_Boxarts/Jet%20Force%20Gemini%20%28USA%29.png",
+    "source_url": "https://github.com/libretro-thumbnails/Nintendo_-_Nintendo_64/blob/ff0badea277f2d2d15e9008b04f1a0fd6abc40a3/Named_Boxarts/Jet%20Force%20Gemini%20%28USA%29.png"
+  },
+  "8decd965": {
+    "image_url": "https://raw.githubusercontent.com/libretro-thumbnails/Nintendo_-_Nintendo_64/ff0badea277f2d2d15e9008b04f1a0fd6abc40a3/Named_Boxarts/Shadowgate%2064%20-%20Trials%20of%20the%20Four%20Towers%20%28USA%29%20%28En%2CEs%29.png",
+    "source_url": "https://github.com/libretro-thumbnails/Nintendo_-_Nintendo_64/blob/ff0badea277f2d2d15e9008b04f1a0fd6abc40a3/Named_Boxarts/Shadowgate%2064%20-%20Trials%20of%20the%20Four%20Towers%20%28USA%29%20%28En%2CEs%29.png"
   },
   "8e94f2dd": {
     "image_url": "https://raw.githubusercontent.com/libretro-thumbnails/Nintendo_-_Nintendo_64/ff0badea277f2d2d15e9008b04f1a0fd6abc40a3/Named_Boxarts/Legend%20of%20Zelda%2C%20The%20-%20Majora%27s%20Mask%20%28USA%29.png",
     "source_url": "https://github.com/libretro-thumbnails/Nintendo_-_Nintendo_64/blob/ff0badea277f2d2d15e9008b04f1a0fd6abc40a3/Named_Boxarts/Legend%20of%20Zelda%2C%20The%20-%20Majora%27s%20Mask%20%28USA%29.png"
   },
+  "8ea56d16": {
+    "image_url": "https://raw.githubusercontent.com/libretro-thumbnails/Nintendo_-_Nintendo_64/ff0badea277f2d2d15e9008b04f1a0fd6abc40a3/Named_Boxarts/Star%20Wars%20-%20Shadows%20of%20the%20Empire%20%28USA%29.png",
+    "source_url": "https://github.com/libretro-thumbnails/Nintendo_-_Nintendo_64/blob/ff0badea277f2d2d15e9008b04f1a0fd6abc40a3/Named_Boxarts/Star%20Wars%20-%20Shadows%20of%20the%20Empire%20%28USA%29.png"
+  },
+  "91d646c4": {
+    "image_url": "https://raw.githubusercontent.com/libretro-thumbnails/Nintendo_-_Nintendo_64/ff0badea277f2d2d15e9008b04f1a0fd6abc40a3/Named_Boxarts/Hybrid%20Heaven%20%28USA%29.png",
+    "source_url": "https://github.com/libretro-thumbnails/Nintendo_-_Nintendo_64/blob/ff0badea277f2d2d15e9008b04f1a0fd6abc40a3/Named_Boxarts/Hybrid%20Heaven%20%28USA%29.png"
+  },
+  "94329154": {
+    "image_url": "https://raw.githubusercontent.com/libretro-thumbnails/Nintendo_-_Nintendo_64/ff0badea277f2d2d15e9008b04f1a0fd6abc40a3/Named_Boxarts/Road%20Rash%2064%20%28USA%29.png",
+    "source_url": "https://github.com/libretro-thumbnails/Nintendo_-_Nintendo_64/blob/ff0badea277f2d2d15e9008b04f1a0fd6abc40a3/Named_Boxarts/Road%20Rash%2064%20%28USA%29.png"
+  },
+  "95c1fec7": {
+    "image_url": "https://raw.githubusercontent.com/libretro-thumbnails/Nintendo_-_Nintendo_64/ff0badea277f2d2d15e9008b04f1a0fd6abc40a3/Named_Boxarts/NBA%20Hangtime%20%28USA%29.png",
+    "source_url": "https://github.com/libretro-thumbnails/Nintendo_-_Nintendo_64/blob/ff0badea277f2d2d15e9008b04f1a0fd6abc40a3/Named_Boxarts/NBA%20Hangtime%20%28USA%29.png"
+  },
   "9613a218": {
     "image_url": "https://raw.githubusercontent.com/libretro-thumbnails/Nintendo_-_Nintendo_64/ff0badea277f2d2d15e9008b04f1a0fd6abc40a3/Named_Boxarts/Mario%20Party%203%20%28USA%29.png",
     "source_url": "https://github.com/libretro-thumbnails/Nintendo_-_Nintendo_64/blob/ff0badea277f2d2d15e9008b04f1a0fd6abc40a3/Named_Boxarts/Mario%20Party%203%20%28USA%29.png"
+  },
+  "9677be48": {
+    "image_url": "https://raw.githubusercontent.com/libretro-thumbnails/Nintendo_-_Nintendo_64/ff0badea277f2d2d15e9008b04f1a0fd6abc40a3/Named_Boxarts/Bust-A-Move%20%2799%20%28USA%29.png",
+    "source_url": "https://github.com/libretro-thumbnails/Nintendo_-_Nintendo_64/blob/ff0badea277f2d2d15e9008b04f1a0fd6abc40a3/Named_Boxarts/Bust-A-Move%20%2799%20%28USA%29.png"
+  },
+  "9684939c": {
+    "image_url": "https://raw.githubusercontent.com/libretro-thumbnails/Nintendo_-_Nintendo_64/ff0badea277f2d2d15e9008b04f1a0fd6abc40a3/Named_Boxarts/Xena%20-%20Warrior%20Princess%20-%20The%20Talisman%20of%20Fate%20%28USA%29.png",
+    "source_url": "https://github.com/libretro-thumbnails/Nintendo_-_Nintendo_64/blob/ff0badea277f2d2d15e9008b04f1a0fd6abc40a3/Named_Boxarts/Xena%20-%20Warrior%20Princess%20-%20The%20Talisman%20of%20Fate%20%28USA%29.png"
   },
   "96be960f": {
     "image_url": "https://raw.githubusercontent.com/libretro-thumbnails/Nintendo_-_Nintendo_64/ff0badea277f2d2d15e9008b04f1a0fd6abc40a3/Named_Boxarts/Turok%203%20-%20Shadow%20of%20Oblivion%20%28USA%29.png",
     "source_url": "https://github.com/libretro-thumbnails/Nintendo_-_Nintendo_64/blob/ff0badea277f2d2d15e9008b04f1a0fd6abc40a3/Named_Boxarts/Turok%203%20-%20Shadow%20of%20Oblivion%20%28USA%29.png"
   },
+  "98e8864c": {
+    "image_url": "https://raw.githubusercontent.com/libretro-thumbnails/Nintendo_-_Nintendo_64/ff0badea277f2d2d15e9008b04f1a0fd6abc40a3/Named_Boxarts/Worms%20Armageddon%20%28USA%29%20%28En%2CFr%2CEs%29.png",
+    "source_url": "https://github.com/libretro-thumbnails/Nintendo_-_Nintendo_64/blob/ff0badea277f2d2d15e9008b04f1a0fd6abc40a3/Named_Boxarts/Worms%20Armageddon%20%28USA%29%20%28En%2CFr%2CEs%29.png"
+  },
+  "9908c4c6": {
+    "image_url": "https://raw.githubusercontent.com/libretro-thumbnails/Nintendo_-_Nintendo_64/ff0badea277f2d2d15e9008b04f1a0fd6abc40a3/Named_Boxarts/Nightmare%20Creatures%20%28USA%29.png",
+    "source_url": "https://github.com/libretro-thumbnails/Nintendo_-_Nintendo_64/blob/ff0badea277f2d2d15e9008b04f1a0fd6abc40a3/Named_Boxarts/Nightmare%20Creatures%20%28USA%29.png"
+  },
+  "9a5ccba2": {
+    "image_url": "https://raw.githubusercontent.com/libretro-thumbnails/Nintendo_-_Nintendo_64/ff0badea277f2d2d15e9008b04f1a0fd6abc40a3/Named_Boxarts/Doom%2064%20%28USA%29.png",
+    "source_url": "https://github.com/libretro-thumbnails/Nintendo_-_Nintendo_64/blob/ff0badea277f2d2d15e9008b04f1a0fd6abc40a3/Named_Boxarts/Doom%2064%20%28USA%29.png"
+  },
+  "9a776b7c": {
+    "image_url": "https://raw.githubusercontent.com/libretro-thumbnails/Nintendo_-_Nintendo_64/ff0badea277f2d2d15e9008b04f1a0fd6abc40a3/Named_Boxarts/California%20Speed%20%28USA%29.png",
+    "source_url": "https://github.com/libretro-thumbnails/Nintendo_-_Nintendo_64/blob/ff0badea277f2d2d15e9008b04f1a0fd6abc40a3/Named_Boxarts/California%20Speed%20%28USA%29.png"
+  },
   "9b9bb83b": {
     "image_url": "https://raw.githubusercontent.com/libretro-thumbnails/Nintendo_-_Nintendo_64/ff0badea277f2d2d15e9008b04f1a0fd6abc40a3/Named_Boxarts/Tony%20Hawk%27s%20Pro%20Skater%203%20%28USA%29.png",
     "source_url": "https://github.com/libretro-thumbnails/Nintendo_-_Nintendo_64/blob/ff0badea277f2d2d15e9008b04f1a0fd6abc40a3/Named_Boxarts/Tony%20Hawk%27s%20Pro%20Skater%203%20%28USA%29.png"
+  },
+  "9df2a0fb": {
+    "image_url": "https://raw.githubusercontent.com/libretro-thumbnails/Nintendo_-_Nintendo_64/ff0badea277f2d2d15e9008b04f1a0fd6abc40a3/Named_Boxarts/Killer%20Instinct%20Gold%20%28USA%29.png",
+    "source_url": "https://github.com/libretro-thumbnails/Nintendo_-_Nintendo_64/blob/ff0badea277f2d2d15e9008b04f1a0fd6abc40a3/Named_Boxarts/Killer%20Instinct%20Gold%20%28USA%29.png"
   },
   "9fc50ddd": {
     "image_url": "https://raw.githubusercontent.com/libretro-thumbnails/Nintendo_-_Nintendo_64/ff0badea277f2d2d15e9008b04f1a0fd6abc40a3/Named_Boxarts/Tony%20Hawk%27s%20Pro%20Skater%202%20%28USA%29.png",
     "source_url": "https://github.com/libretro-thumbnails/Nintendo_-_Nintendo_64/blob/ff0badea277f2d2d15e9008b04f1a0fd6abc40a3/Named_Boxarts/Tony%20Hawk%27s%20Pro%20Skater%202%20%28USA%29.png"
   },
+  "a0c63bac": {
+    "image_url": "https://raw.githubusercontent.com/libretro-thumbnails/Nintendo_-_Nintendo_64/ff0badea277f2d2d15e9008b04f1a0fd6abc40a3/Named_Boxarts/WCW%20vs.%20nWo%20-%20World%20Tour%20%28USA%29.png",
+    "source_url": "https://github.com/libretro-thumbnails/Nintendo_-_Nintendo_64/blob/ff0badea277f2d2d15e9008b04f1a0fd6abc40a3/Named_Boxarts/WCW%20vs.%20nWo%20-%20World%20Tour%20%28USA%29.png"
+  },
   "a2a5229d": {
     "image_url": "https://raw.githubusercontent.com/libretro-thumbnails/Nintendo_-_Nintendo_64/ff0badea277f2d2d15e9008b04f1a0fd6abc40a3/Named_Boxarts/Doom%2064%20%28USA%29.png",
     "source_url": "https://github.com/libretro-thumbnails/Nintendo_-_Nintendo_64/blob/ff0badea277f2d2d15e9008b04f1a0fd6abc40a3/Named_Boxarts/Doom%2064%20%28USA%29.png"
+  },
+  "a73f869f": {
+    "image_url": "https://raw.githubusercontent.com/libretro-thumbnails/Nintendo_-_Nintendo_64/ff0badea277f2d2d15e9008b04f1a0fd6abc40a3/Named_Boxarts/Bio%20F.R.E.A.K.S.%20%28USA%29.png",
+    "source_url": "https://github.com/libretro-thumbnails/Nintendo_-_Nintendo_64/blob/ff0badea277f2d2d15e9008b04f1a0fd6abc40a3/Named_Boxarts/Bio%20F.R.E.A.K.S.%20%28USA%29.png"
+  },
+  "ac2673fe": {
+    "image_url": "https://raw.githubusercontent.com/libretro-thumbnails/Nintendo_-_Nintendo_64/ff0badea277f2d2d15e9008b04f1a0fd6abc40a3/Named_Boxarts/Star%20Fox%2064%20%28USA%29.png",
+    "source_url": "https://github.com/libretro-thumbnails/Nintendo_-_Nintendo_64/blob/ff0badea277f2d2d15e9008b04f1a0fd6abc40a3/Named_Boxarts/Star%20Fox%2064%20%28USA%29.png"
+  },
+  "ac5f19fa": {
+    "image_url": "https://raw.githubusercontent.com/libretro-thumbnails/Nintendo_-_Nintendo_64/ff0badea277f2d2d15e9008b04f1a0fd6abc40a3/Named_Boxarts/Hydro%20Thunder%20%28USA%29.png",
+    "source_url": "https://github.com/libretro-thumbnails/Nintendo_-_Nintendo_64/blob/ff0badea277f2d2d15e9008b04f1a0fd6abc40a3/Named_Boxarts/Hydro%20Thunder%20%28USA%29.png"
   },
   "ac631da0": {
     "image_url": "https://raw.githubusercontent.com/libretro-thumbnails/Nintendo_-_Nintendo_64/ff0badea277f2d2d15e9008b04f1a0fd6abc40a3/Named_Boxarts/GoldenEye%20007%20%28USA%29.png",
     "source_url": "https://github.com/libretro-thumbnails/Nintendo_-_Nintendo_64/blob/ff0badea277f2d2d15e9008b04f1a0fd6abc40a3/Named_Boxarts/GoldenEye%20007%20%28USA%29.png"
   },
+  "ad688513": {
+    "image_url": "https://raw.githubusercontent.com/libretro-thumbnails/Nintendo_-_Nintendo_64/ff0badea277f2d2d15e9008b04f1a0fd6abc40a3/Named_Boxarts/Donald%20Duck%20-%20Goin%27%20Quackers%20%28USA%29%20%28En%2CFr%2CDe%2CEs%2CIt%29.png",
+    "source_url": "https://github.com/libretro-thumbnails/Nintendo_-_Nintendo_64/blob/ff0badea277f2d2d15e9008b04f1a0fd6abc40a3/Named_Boxarts/Donald%20Duck%20-%20Goin%27%20Quackers%20%28USA%29%20%28En%2CFr%2CDe%2CEs%2CIt%29.png"
+  },
+  "add7a87d": {
+    "image_url": "https://raw.githubusercontent.com/libretro-thumbnails/Nintendo_-_Nintendo_64/ff0badea277f2d2d15e9008b04f1a0fd6abc40a3/Named_Boxarts/Mystical%20Ninja%20Starring%20Goemon%20%28USA%29.png",
+    "source_url": "https://github.com/libretro-thumbnails/Nintendo_-_Nintendo_64/blob/ff0badea277f2d2d15e9008b04f1a0fd6abc40a3/Named_Boxarts/Mystical%20Ninja%20Starring%20Goemon%20%28USA%29.png"
+  },
+  "ae4b8b9f": {
+    "image_url": "https://raw.githubusercontent.com/libretro-thumbnails/Nintendo_-_Nintendo_64/ff0badea277f2d2d15e9008b04f1a0fd6abc40a3/Named_Boxarts/BattleTanx%20%28USA%29.png",
+    "source_url": "https://github.com/libretro-thumbnails/Nintendo_-_Nintendo_64/blob/ff0badea277f2d2d15e9008b04f1a0fd6abc40a3/Named_Boxarts/BattleTanx%20%28USA%29.png"
+  },
   "b393776d": {
     "image_url": "https://raw.githubusercontent.com/libretro-thumbnails/Nintendo_-_Nintendo_64/ff0badea277f2d2d15e9008b04f1a0fd6abc40a3/Named_Boxarts/Super%20Mario%2064%20%28USA%29.png",
     "source_url": "https://github.com/libretro-thumbnails/Nintendo_-_Nintendo_64/blob/ff0badea277f2d2d15e9008b04f1a0fd6abc40a3/Named_Boxarts/Super%20Mario%2064%20%28USA%29.png"
+  },
+  "b5ce1a05": {
+    "image_url": "https://raw.githubusercontent.com/libretro-thumbnails/Nintendo_-_Nintendo_64/ff0badea277f2d2d15e9008b04f1a0fd6abc40a3/Named_Boxarts/Fighters%20Destiny%20%28USA%29.png",
+    "source_url": "https://github.com/libretro-thumbnails/Nintendo_-_Nintendo_64/blob/ff0badea277f2d2d15e9008b04f1a0fd6abc40a3/Named_Boxarts/Fighters%20Destiny%20%28USA%29.png"
+  },
+  "b7108e95": {
+    "image_url": "https://raw.githubusercontent.com/libretro-thumbnails/Nintendo_-_Nintendo_64/ff0badea277f2d2d15e9008b04f1a0fd6abc40a3/Named_Boxarts/Mischief%20Makers%20%28USA%29.png",
+    "source_url": "https://github.com/libretro-thumbnails/Nintendo_-_Nintendo_64/blob/ff0badea277f2d2d15e9008b04f1a0fd6abc40a3/Named_Boxarts/Mischief%20Makers%20%28USA%29.png"
+  },
+  "b86ab3ba": {
+    "image_url": "https://raw.githubusercontent.com/libretro-thumbnails/Nintendo_-_Nintendo_64/ff0badea277f2d2d15e9008b04f1a0fd6abc40a3/Named_Boxarts/Blast%20Corps%20%28USA%29%20%28Rev%201%29.png",
+    "source_url": "https://github.com/libretro-thumbnails/Nintendo_-_Nintendo_64/blob/ff0badea277f2d2d15e9008b04f1a0fd6abc40a3/Named_Boxarts/Blast%20Corps%20%28USA%29%20%28Rev%201%29.png"
+  },
+  "b908e90c": {
+    "image_url": "https://raw.githubusercontent.com/libretro-thumbnails/Nintendo_-_Nintendo_64/ff0badea277f2d2d15e9008b04f1a0fd6abc40a3/Named_Boxarts/South%20Park%20Rally%20%28USA%29.png",
+    "source_url": "https://github.com/libretro-thumbnails/Nintendo_-_Nintendo_64/blob/ff0badea277f2d2d15e9008b04f1a0fd6abc40a3/Named_Boxarts/South%20Park%20Rally%20%28USA%29.png"
+  },
+  "ba0a217e": {
+    "image_url": "https://raw.githubusercontent.com/libretro-thumbnails/Nintendo_-_Nintendo_64/ff0badea277f2d2d15e9008b04f1a0fd6abc40a3/Named_Boxarts/Cruis%27n%20USA%20%28USA%29.png",
+    "source_url": "https://github.com/libretro-thumbnails/Nintendo_-_Nintendo_64/blob/ff0badea277f2d2d15e9008b04f1a0fd6abc40a3/Named_Boxarts/Cruis%27n%20USA%20%28USA%29.png"
+  },
+  "ba557b6b": {
+    "image_url": "https://raw.githubusercontent.com/libretro-thumbnails/Nintendo_-_Nintendo_64/ff0badea277f2d2d15e9008b04f1a0fd6abc40a3/Named_Boxarts/Hot%20Wheels%20-%20Turbo%20Racing%20%28USA%29.png",
+    "source_url": "https://github.com/libretro-thumbnails/Nintendo_-_Nintendo_64/blob/ff0badea277f2d2d15e9008b04f1a0fd6abc40a3/Named_Boxarts/Hot%20Wheels%20-%20Turbo%20Racing%20%28USA%29.png"
+  },
+  "ba7f5a1a": {
+    "image_url": "https://raw.githubusercontent.com/libretro-thumbnails/Nintendo_-_Nintendo_64/ff0badea277f2d2d15e9008b04f1a0fd6abc40a3/Named_Boxarts/Star%20Soldier%20-%20Vanishing%20Earth%20%28USA%29.png",
+    "source_url": "https://github.com/libretro-thumbnails/Nintendo_-_Nintendo_64/blob/ff0badea277f2d2d15e9008b04f1a0fd6abc40a3/Named_Boxarts/Star%20Soldier%20-%20Vanishing%20Earth%20%28USA%29.png"
+  },
+  "bb2a1db7": {
+    "image_url": "https://raw.githubusercontent.com/libretro-thumbnails/Nintendo_-_Nintendo_64/ff0badea277f2d2d15e9008b04f1a0fd6abc40a3/Named_Boxarts/Gex%2064%20-%20Enter%20the%20Gecko%20%28USA%29.png",
+    "source_url": "https://github.com/libretro-thumbnails/Nintendo_-_Nintendo_64/blob/ff0badea277f2d2d15e9008b04f1a0fd6abc40a3/Named_Boxarts/Gex%2064%20-%20Enter%20the%20Gecko%20%28USA%29.png"
   },
   "bc576a02": {
     "image_url": "https://raw.githubusercontent.com/libretro-thumbnails/Nintendo_-_Nintendo_64/ff0badea277f2d2d15e9008b04f1a0fd6abc40a3/Named_Boxarts/Perfect%20Dark%20%28USA%29.png",
     "source_url": "https://github.com/libretro-thumbnails/Nintendo_-_Nintendo_64/blob/ff0badea277f2d2d15e9008b04f1a0fd6abc40a3/Named_Boxarts/Perfect%20Dark%20%28USA%29.png"
   },
+  "bd59dd9a": {
+    "image_url": "https://raw.githubusercontent.com/libretro-thumbnails/Nintendo_-_Nintendo_64/ff0badea277f2d2d15e9008b04f1a0fd6abc40a3/Named_Boxarts/SpaceStation%20Silicon%20Valley%20%28USA%29.png",
+    "source_url": "https://github.com/libretro-thumbnails/Nintendo_-_Nintendo_64/blob/ff0badea277f2d2d15e9008b04f1a0fd6abc40a3/Named_Boxarts/SpaceStation%20Silicon%20Valley%20%28USA%29.png"
+  },
+  "be1523cd": {
+    "image_url": "https://raw.githubusercontent.com/libretro-thumbnails/Nintendo_-_Nintendo_64/ff0badea277f2d2d15e9008b04f1a0fd6abc40a3/Named_Boxarts/Army%20Men%20-%20Sarge%27s%20Heroes%202%20%28USA%29.png",
+    "source_url": "https://github.com/libretro-thumbnails/Nintendo_-_Nintendo_64/blob/ff0badea277f2d2d15e9008b04f1a0fd6abc40a3/Named_Boxarts/Army%20Men%20-%20Sarge%27s%20Heroes%202%20%28USA%29.png"
+  },
+  "be5799f3": {
+    "image_url": "https://raw.githubusercontent.com/libretro-thumbnails/Nintendo_-_Nintendo_64/ff0badea277f2d2d15e9008b04f1a0fd6abc40a3/Named_Boxarts/Paper%20Mario%20%28USA%29.png",
+    "source_url": "https://github.com/libretro-thumbnails/Nintendo_-_Nintendo_64/blob/ff0badea277f2d2d15e9008b04f1a0fd6abc40a3/Named_Boxarts/Paper%20Mario%20%28USA%29.png"
+  },
+  "bf3c8a26": {
+    "image_url": "https://raw.githubusercontent.com/libretro-thumbnails/Nintendo_-_Nintendo_64/ff0badea277f2d2d15e9008b04f1a0fd6abc40a3/Named_Boxarts/Power%20Rangers%20-%20Lightspeed%20Rescue%20%28USA%29.png",
+    "source_url": "https://github.com/libretro-thumbnails/Nintendo_-_Nintendo_64/blob/ff0badea277f2d2d15e9008b04f1a0fd6abc40a3/Named_Boxarts/Power%20Rangers%20-%20Lightspeed%20Rescue%20%28USA%29.png"
+  },
+  "c257e8f3": {
+    "image_url": "https://raw.githubusercontent.com/libretro-thumbnails/Nintendo_-_Nintendo_64/ff0badea277f2d2d15e9008b04f1a0fd6abc40a3/Named_Boxarts/Banjo-Kazooie%20%28USA%29.png",
+    "source_url": "https://github.com/libretro-thumbnails/Nintendo_-_Nintendo_64/blob/ff0badea277f2d2d15e9008b04f1a0fd6abc40a3/Named_Boxarts/Banjo-Kazooie%20%28USA%29.png"
+  },
+  "c2a949f2": {
+    "image_url": "https://raw.githubusercontent.com/libretro-thumbnails/Nintendo_-_Nintendo_64/ff0badea277f2d2d15e9008b04f1a0fd6abc40a3/Named_Boxarts/Kirby%2064%20-%20The%20Crystal%20Shards%20%28USA%29.png",
+    "source_url": "https://github.com/libretro-thumbnails/Nintendo_-_Nintendo_64/blob/ff0badea277f2d2d15e9008b04f1a0fd6abc40a3/Named_Boxarts/Kirby%2064%20-%20The%20Crystal%20Shards%20%28USA%29.png"
+  },
+  "c3f94820": {
+    "image_url": "https://raw.githubusercontent.com/libretro-thumbnails/Nintendo_-_Nintendo_64/ff0badea277f2d2d15e9008b04f1a0fd6abc40a3/Named_Boxarts/Star%20Wars%20Episode%20I%20-%20Racer%20%28USA%29.png",
+    "source_url": "https://github.com/libretro-thumbnails/Nintendo_-_Nintendo_64/blob/ff0badea277f2d2d15e9008b04f1a0fd6abc40a3/Named_Boxarts/Star%20Wars%20Episode%20I%20-%20Racer%20%28USA%29.png"
+  },
+  "c5c6ed65": {
+    "image_url": "https://raw.githubusercontent.com/libretro-thumbnails/Nintendo_-_Nintendo_64/ff0badea277f2d2d15e9008b04f1a0fd6abc40a3/Named_Boxarts/WWF%20War%20Zone%20%28USA%29.png",
+    "source_url": "https://github.com/libretro-thumbnails/Nintendo_-_Nintendo_64/blob/ff0badea277f2d2d15e9008b04f1a0fd6abc40a3/Named_Boxarts/WWF%20War%20Zone%20%28USA%29.png"
+  },
   "c7fc35d3": {
     "image_url": "https://raw.githubusercontent.com/libretro-thumbnails/Nintendo_-_Nintendo_64/ff0badea277f2d2d15e9008b04f1a0fd6abc40a3/Named_Boxarts/Tony%20Hawk%27s%20Pro%20Skater%20%28USA%29.png",
     "source_url": "https://github.com/libretro-thumbnails/Nintendo_-_Nintendo_64/blob/ff0badea277f2d2d15e9008b04f1a0fd6abc40a3/Named_Boxarts/Tony%20Hawk%27s%20Pro%20Skater%20%28USA%29.png"
+  },
+  "c88d19da": {
+    "image_url": "https://raw.githubusercontent.com/libretro-thumbnails/Nintendo_-_Nintendo_64/ff0badea277f2d2d15e9008b04f1a0fd6abc40a3/Named_Boxarts/Re-Volt%20%28USA%29.png",
+    "source_url": "https://github.com/libretro-thumbnails/Nintendo_-_Nintendo_64/blob/ff0badea277f2d2d15e9008b04f1a0fd6abc40a3/Named_Boxarts/Re-Volt%20%28USA%29.png"
+  },
+  "c9ae94fb": {
+    "image_url": "https://raw.githubusercontent.com/libretro-thumbnails/Nintendo_-_Nintendo_64/ff0badea277f2d2d15e9008b04f1a0fd6abc40a3/Named_Boxarts/Vigilante%208%20%28USA%29.png",
+    "source_url": "https://github.com/libretro-thumbnails/Nintendo_-_Nintendo_64/blob/ff0badea277f2d2d15e9008b04f1a0fd6abc40a3/Named_Boxarts/Vigilante%208%20%28USA%29.png"
+  },
+  "c9c86275": {
+    "image_url": "https://raw.githubusercontent.com/libretro-thumbnails/Nintendo_-_Nintendo_64/ff0badea277f2d2d15e9008b04f1a0fd6abc40a3/Named_Boxarts/Tony%20Hawk%27s%20Pro%20Skater%20%28USA%29.png",
+    "source_url": "https://github.com/libretro-thumbnails/Nintendo_-_Nintendo_64/blob/ff0badea277f2d2d15e9008b04f1a0fd6abc40a3/Named_Boxarts/Tony%20Hawk%27s%20Pro%20Skater%20%28USA%29.png"
+  },
+  "cbf9dd35": {
+    "image_url": "https://raw.githubusercontent.com/libretro-thumbnails/Nintendo_-_Nintendo_64/ff0badea277f2d2d15e9008b04f1a0fd6abc40a3/Named_Boxarts/All-Star%20Baseball%2099%20%28USA%29.png",
+    "source_url": "https://github.com/libretro-thumbnails/Nintendo_-_Nintendo_64/blob/ff0badea277f2d2d15e9008b04f1a0fd6abc40a3/Named_Boxarts/All-Star%20Baseball%2099%20%28USA%29.png"
+  },
+  "d30ca662": {
+    "image_url": "https://raw.githubusercontent.com/libretro-thumbnails/Nintendo_-_Nintendo_64/ff0badea277f2d2d15e9008b04f1a0fd6abc40a3/Named_Boxarts/Snowboard%20Kids%20%28USA%29.png",
+    "source_url": "https://github.com/libretro-thumbnails/Nintendo_-_Nintendo_64/blob/ff0badea277f2d2d15e9008b04f1a0fd6abc40a3/Named_Boxarts/Snowboard%20Kids%20%28USA%29.png"
+  },
+  "d46bd615": {
+    "image_url": "https://raw.githubusercontent.com/libretro-thumbnails/Nintendo_-_Nintendo_64/ff0badea277f2d2d15e9008b04f1a0fd6abc40a3/Named_Boxarts/Tom%20and%20Jerry%20in%20Fists%20of%20Furry%20%28USA%29.png",
+    "source_url": "https://github.com/libretro-thumbnails/Nintendo_-_Nintendo_64/blob/ff0badea277f2d2d15e9008b04f1a0fd6abc40a3/Named_Boxarts/Tom%20and%20Jerry%20in%20Fists%20of%20Furry%20%28USA%29.png"
+  },
+  "d7361105": {
+    "image_url": "https://raw.githubusercontent.com/libretro-thumbnails/Nintendo_-_Nintendo_64/ff0badea277f2d2d15e9008b04f1a0fd6abc40a3/Named_Boxarts/Wave%20Race%2064%20-%20Kawasaki%20Jet%20Ski%20%28USA%29.png",
+    "source_url": "https://github.com/libretro-thumbnails/Nintendo_-_Nintendo_64/blob/ff0badea277f2d2d15e9008b04f1a0fd6abc40a3/Named_Boxarts/Wave%20Race%2064%20-%20Kawasaki%20Jet%20Ski%20%28USA%29.png"
+  },
+  "d827b5d2": {
+    "image_url": "https://raw.githubusercontent.com/libretro-thumbnails/Nintendo_-_Nintendo_64/ff0badea277f2d2d15e9008b04f1a0fd6abc40a3/Named_Boxarts/Buck%20Bumble%20%28USA%29.png",
+    "source_url": "https://github.com/libretro-thumbnails/Nintendo_-_Nintendo_64/blob/ff0badea277f2d2d15e9008b04f1a0fd6abc40a3/Named_Boxarts/Buck%20Bumble%20%28USA%29.png"
+  },
+  "d90e6a67": {
+    "image_url": "https://raw.githubusercontent.com/libretro-thumbnails/Nintendo_-_Nintendo_64/ff0badea277f2d2d15e9008b04f1a0fd6abc40a3/Named_Boxarts/WCW%20Mayhem%20%28USA%29.png",
+    "source_url": "https://github.com/libretro-thumbnails/Nintendo_-_Nintendo_64/blob/ff0badea277f2d2d15e9008b04f1a0fd6abc40a3/Named_Boxarts/WCW%20Mayhem%20%28USA%29.png"
   },
   "d976e47c": {
     "image_url": "https://raw.githubusercontent.com/libretro-thumbnails/Nintendo_-_Nintendo_64/ff0badea277f2d2d15e9008b04f1a0fd6abc40a3/Named_Boxarts/Turok%20-%20Rage%20Wars%20%28USA%29.png",
     "source_url": "https://github.com/libretro-thumbnails/Nintendo_-_Nintendo_64/blob/ff0badea277f2d2d15e9008b04f1a0fd6abc40a3/Named_Boxarts/Turok%20-%20Rage%20Wars%20%28USA%29.png"
   },
+  "dd37743a": {
+    "image_url": "https://raw.githubusercontent.com/libretro-thumbnails/Nintendo_-_Nintendo_64/ff0badea277f2d2d15e9008b04f1a0fd6abc40a3/Named_Boxarts/Pokemon%20Stadium%202%20%28USA%29.png",
+    "source_url": "https://github.com/libretro-thumbnails/Nintendo_-_Nintendo_64/blob/ff0badea277f2d2d15e9008b04f1a0fd6abc40a3/Named_Boxarts/Pokemon%20Stadium%202%20%28USA%29.png"
+  },
+  "dda4b861": {
+    "image_url": "https://raw.githubusercontent.com/libretro-thumbnails/Nintendo_-_Nintendo_64/ff0badea277f2d2d15e9008b04f1a0fd6abc40a3/Named_Boxarts/Pokemon%20Snap%20%28USA%29.png",
+    "source_url": "https://github.com/libretro-thumbnails/Nintendo_-_Nintendo_64/blob/ff0badea277f2d2d15e9008b04f1a0fd6abc40a3/Named_Boxarts/Pokemon%20Snap%20%28USA%29.png"
+  },
+  "de05bebd": {
+    "image_url": "https://raw.githubusercontent.com/libretro-thumbnails/Nintendo_-_Nintendo_64/ff0badea277f2d2d15e9008b04f1a0fd6abc40a3/Named_Boxarts/Mission%20-%20Impossible%20%28USA%29.png",
+    "source_url": "https://github.com/libretro-thumbnails/Nintendo_-_Nintendo_64/blob/ff0badea277f2d2d15e9008b04f1a0fd6abc40a3/Named_Boxarts/Mission%20-%20Impossible%20%28USA%29.png"
+  },
+  "e0a11622": {
+    "image_url": "https://raw.githubusercontent.com/libretro-thumbnails/Nintendo_-_Nintendo_64/ff0badea277f2d2d15e9008b04f1a0fd6abc40a3/Named_Boxarts/Mortal%20Kombat%204%20%28USA%29.png",
+    "source_url": "https://github.com/libretro-thumbnails/Nintendo_-_Nintendo_64/blob/ff0badea277f2d2d15e9008b04f1a0fd6abc40a3/Named_Boxarts/Mortal%20Kombat%204%20%28USA%29.png"
+  },
+  "e0ea96b2": {
+    "image_url": "https://raw.githubusercontent.com/libretro-thumbnails/Nintendo_-_Nintendo_64/ff0badea277f2d2d15e9008b04f1a0fd6abc40a3/Named_Boxarts/F1%20Pole%20Position%2064%20%28USA%29%20%28En%2CFr%2CDe%29.png",
+    "source_url": "https://github.com/libretro-thumbnails/Nintendo_-_Nintendo_64/blob/ff0badea277f2d2d15e9008b04f1a0fd6abc40a3/Named_Boxarts/F1%20Pole%20Position%2064%20%28USA%29%20%28En%2CFr%2CDe%29.png"
+  },
   "e2207801": {
     "image_url": "https://raw.githubusercontent.com/libretro-thumbnails/Nintendo_-_Nintendo_64/ff0badea277f2d2d15e9008b04f1a0fd6abc40a3/Named_Boxarts/Forsaken%2064%20%28USA%29.png",
     "source_url": "https://github.com/libretro-thumbnails/Nintendo_-_Nintendo_64/blob/ff0badea277f2d2d15e9008b04f1a0fd6abc40a3/Named_Boxarts/Forsaken%2064%20%28USA%29.png"
+  },
+  "e23b1afc": {
+    "image_url": "https://raw.githubusercontent.com/libretro-thumbnails/Nintendo_-_Nintendo_64/ff0badea277f2d2d15e9008b04f1a0fd6abc40a3/Named_Boxarts/Pokemon%20Stadium%20%28USA%29.png",
+    "source_url": "https://github.com/libretro-thumbnails/Nintendo_-_Nintendo_64/blob/ff0badea277f2d2d15e9008b04f1a0fd6abc40a3/Named_Boxarts/Pokemon%20Stadium%20%28USA%29.png"
+  },
+  "e2bbf74f": {
+    "image_url": "https://raw.githubusercontent.com/libretro-thumbnails/Nintendo_-_Nintendo_64/ff0badea277f2d2d15e9008b04f1a0fd6abc40a3/Named_Boxarts/Duke%20Nukem%2064%20%28USA%29.png",
+    "source_url": "https://github.com/libretro-thumbnails/Nintendo_-_Nintendo_64/blob/ff0badea277f2d2d15e9008b04f1a0fd6abc40a3/Named_Boxarts/Duke%20Nukem%2064%20%28USA%29.png"
+  },
+  "e34100cb": {
+    "image_url": "https://raw.githubusercontent.com/libretro-thumbnails/Nintendo_-_Nintendo_64/ff0badea277f2d2d15e9008b04f1a0fd6abc40a3/Named_Boxarts/Ready%202%20Rumble%20Boxing%20-%20Round%202%20%28USA%29.png",
+    "source_url": "https://github.com/libretro-thumbnails/Nintendo_-_Nintendo_64/blob/ff0badea277f2d2d15e9008b04f1a0fd6abc40a3/Named_Boxarts/Ready%202%20Rumble%20Boxing%20-%20Round%202%20%28USA%29.png"
+  },
+  "e487fef7": {
+    "image_url": "https://raw.githubusercontent.com/libretro-thumbnails/Nintendo_-_Nintendo_64/ff0badea277f2d2d15e9008b04f1a0fd6abc40a3/Named_Boxarts/Rayman%202%20-%20The%20Great%20Escape%20%28USA%29%20%28En%2CFr%2CDe%2CEs%2CIt%29.png",
+    "source_url": "https://github.com/libretro-thumbnails/Nintendo_-_Nintendo_64/blob/ff0badea277f2d2d15e9008b04f1a0fd6abc40a3/Named_Boxarts/Rayman%202%20-%20The%20Great%20Escape%20%28USA%29%20%28En%2CFr%2CDe%2CEs%2CIt%29.png"
+  },
+  "e5cded18": {
+    "image_url": "https://raw.githubusercontent.com/libretro-thumbnails/Nintendo_-_Nintendo_64/ff0badea277f2d2d15e9008b04f1a0fd6abc40a3/Named_Boxarts/Spider-Man%20%28USA%29.png",
+    "source_url": "https://github.com/libretro-thumbnails/Nintendo_-_Nintendo_64/blob/ff0badea277f2d2d15e9008b04f1a0fd6abc40a3/Named_Boxarts/Spider-Man%20%28USA%29.png"
+  },
+  "f0280886": {
+    "image_url": "https://raw.githubusercontent.com/libretro-thumbnails/Nintendo_-_Nintendo_64/ff0badea277f2d2d15e9008b04f1a0fd6abc40a3/Named_Boxarts/Mickey%27s%20Speedway%20USA%20%28USA%29.png",
+    "source_url": "https://github.com/libretro-thumbnails/Nintendo_-_Nintendo_64/blob/ff0badea277f2d2d15e9008b04f1a0fd6abc40a3/Named_Boxarts/Mickey%27s%20Speedway%20USA%20%28USA%29.png"
+  },
+  "f035b4c4": {
+    "image_url": "https://raw.githubusercontent.com/libretro-thumbnails/Nintendo_-_Nintendo_64/ff0badea277f2d2d15e9008b04f1a0fd6abc40a3/Named_Boxarts/Aidyn%20Chronicles%20-%20The%20First%20Mage%20%28USA%29.png",
+    "source_url": "https://github.com/libretro-thumbnails/Nintendo_-_Nintendo_64/blob/ff0badea277f2d2d15e9008b04f1a0fd6abc40a3/Named_Boxarts/Aidyn%20Chronicles%20-%20The%20First%20Mage%20%28USA%29.png"
+  },
+  "f3ff6662": {
+    "image_url": "https://raw.githubusercontent.com/libretro-thumbnails/Nintendo_-_Nintendo_64/ff0badea277f2d2d15e9008b04f1a0fd6abc40a3/Named_Boxarts/Destruction%20Derby%2064%20%28USA%29.png",
+    "source_url": "https://github.com/libretro-thumbnails/Nintendo_-_Nintendo_64/blob/ff0badea277f2d2d15e9008b04f1a0fd6abc40a3/Named_Boxarts/Destruction%20Derby%2064%20%28USA%29.png"
+  },
+  "f43db086": {
+    "image_url": "https://raw.githubusercontent.com/libretro-thumbnails/Nintendo_-_Nintendo_64/ff0badea277f2d2d15e9008b04f1a0fd6abc40a3/Named_Boxarts/Gauntlet%20Legends%20%28USA%29.png",
+    "source_url": "https://github.com/libretro-thumbnails/Nintendo_-_Nintendo_64/blob/ff0badea277f2d2d15e9008b04f1a0fd6abc40a3/Named_Boxarts/Gauntlet%20Legends%20%28USA%29.png"
+  },
+  "f785edb4": {
+    "image_url": "https://raw.githubusercontent.com/libretro-thumbnails/Nintendo_-_Nintendo_64/ff0badea277f2d2d15e9008b04f1a0fd6abc40a3/Named_Boxarts/International%20Superstar%20Soccer%20%2798%20%28USA%29.png",
+    "source_url": "https://github.com/libretro-thumbnails/Nintendo_-_Nintendo_64/blob/ff0badea277f2d2d15e9008b04f1a0fd6abc40a3/Named_Boxarts/International%20Superstar%20Soccer%20%2798%20%28USA%29.png"
+  },
+  "f7a5d91b": {
+    "image_url": "https://raw.githubusercontent.com/libretro-thumbnails/Nintendo_-_Nintendo_64/ff0badea277f2d2d15e9008b04f1a0fd6abc40a3/Named_Boxarts/Polaris%20SnoCross%20%28USA%29.png",
+    "source_url": "https://github.com/libretro-thumbnails/Nintendo_-_Nintendo_64/blob/ff0badea277f2d2d15e9008b04f1a0fd6abc40a3/Named_Boxarts/Polaris%20SnoCross%20%28USA%29.png"
+  },
+  "fb04c6ac": {
+    "image_url": "https://raw.githubusercontent.com/libretro-thumbnails/Nintendo_-_Nintendo_64/ff0badea277f2d2d15e9008b04f1a0fd6abc40a3/Named_Boxarts/Ogre%20Battle%2064%20-%20Person%20of%20Lordly%20Caliber%20%28USA%29.png",
+    "source_url": "https://github.com/libretro-thumbnails/Nintendo_-_Nintendo_64/blob/ff0badea277f2d2d15e9008b04f1a0fd6abc40a3/Named_Boxarts/Ogre%20Battle%2064%20-%20Person%20of%20Lordly%20Caliber%20%28USA%29.png"
+  },
+  "fb847357": {
+    "image_url": "https://raw.githubusercontent.com/libretro-thumbnails/Nintendo_-_Nintendo_64/ff0badea277f2d2d15e9008b04f1a0fd6abc40a3/Named_Boxarts/New%20Tetris%2C%20The%20%28USA%29.png",
+    "source_url": "https://github.com/libretro-thumbnails/Nintendo_-_Nintendo_64/blob/ff0badea277f2d2d15e9008b04f1a0fd6abc40a3/Named_Boxarts/New%20Tetris%2C%20The%20%28USA%29.png"
   },
   "fcf7ff34": {
     "image_url": "https://raw.githubusercontent.com/libretro-thumbnails/Nintendo_-_Nintendo_64/ff0badea277f2d2d15e9008b04f1a0fd6abc40a3/Named_Boxarts/Legend%20of%20Zelda%2C%20The%20-%20Ocarina%20of%20Time%20%28USA%29.png",

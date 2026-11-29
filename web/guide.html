@@ -24,181 +24,69 @@
         >
       </nav>
     </header>
-    <main id="guide" class="guide-page wrap">
-      <a class="back-link" href="./#archive">Back to the archive</a>
-      <p class="eyebrow" style="margin-top: 35px">
-        A few steps to your next session
-      </p>
-      <h1>Make yourself<br />at home in a save.</h1>
+    <main class="guide-page wrap">
+      <a class="text-link" href="./#archive">← Back to the games</a>
+      <p class="eyebrow">A few steps, then play</p>
+      <h1>Make yourself<br />at home.</h1>
+      <h2>Download a save</h2>
       <p>
-        Find a game you own, choose a save, and check what your setup needs. You
-        can prepare every current archive entry right here in your browser.
-      </p>
-      <div class="callout">
-        <p>
-          <strong>Back up your current saves first.</strong> Replacing a save
-          can overwrite your progress. Shut down Analogue 3D before removing its
-          SD card.
-        </p>
-      </div>
-      <h2>Get a save</h2>
-      <ol>
-        <li>
-          Choose a game in the archive. Match its region and check the
-          installation label and compatibility notes.
-        </li>
-        <li>
-          Select <strong>Download Save</strong>. Some sources download and
-          prepare automatically. Others ask you to get the original from the
-          linked source, then select that file on this site.
-        </li>
-        <li>
-          Your browser checks the original, prepares the right format and
-          downloads the finished file. Your file stays on your device.
-        </li>
-      </ol>
-      <p>
-        <strong>Ready to copy</strong> means the file already has its
-        installation format. <strong>Prepare in browser</strong> means we handle
-        its archive or conversion for you.
-        <strong>Hardware required</strong> means a SummerCart64 or cartridge
-        programmer is needed. <strong>Experimental</strong> means compatibility
-        assumptions still need investigation.
+        Choose a game, then the progress you want. Use the colored download
+        button for your device. Only available files have buttons.
       </p>
       <p>
-        A format check confirms the archived file and its preparation. A console
-        test means someone has documented restoring it on Analogue 3D. Read the
-        version and cartridge notes on each save.
+        Open <strong>How to install</strong> beside the button. Back up your
+        current save, extract the downloaded ZIP, and follow those steps. Each
+        package already contains the right file and folders.
       </p>
-      <h2 id="controller-pak">Install a Controller Pak save</h2>
-      <ol>
-        <li>
-          Start the matching cartridge once on Analogue 3D to create its game
-          folder. Shut down and back up the SD card.
-        </li>
-        <li>
-          Open <code>Library/N64/Games/</code> on the SD card. Find your game's
-          existing folder and compare the eight-digit ID at its end with the
-          save's details.
-        </li>
-        <li>
-          Replace that folder's <code>controller_pak.img</code> with the
-          prepared file. Keep the filename exactly as downloaded. This replaces
-          every note in the virtual pak.
-        </li>
-        <li>
-          Safely eject the card, return it to the console and enable the virtual
-          Controller Pak. Open the game's own load screen to check the save.
-        </li>
-      </ol>
-      <h2 id="memories">Install an original Memory</h2>
-      <ol>
-        <li>
-          Match the exact cartridge ID, revision and 3DOS version listed with
-          the Memory. Back up your card.
-        </li>
-        <li>
-          Copy the full original PNG into the game's existing folder inside
-          <code>Memories/N64/</code>. Preserve the complete filename and its
-          timestamp.
-        </li>
-        <li>
-          Safely eject the card and restore the Memory from Analogue 3D's
-          Memories menu.
-        </li>
-      </ol>
+      <h2>Choose your device</h2>
       <p>
-        The PNG contains the state as well as a screenshot. Keep the original
-        file intact when copying and sharing it. Image editing or optimization
-        can remove its save data.
-      </p>
-      <h2 id="cartridge-saves">Use a hardware-assisted save</h2>
-      <p>
-        Cartridge saves hold EEPROM, SRAM or FlashRAM progress. You need a
-        compatible flashcart or programmer to load them before capturing a new
-        original Memory on Analogue 3D.
-      </p>
-      <h3>SummerCart64</h3>
-      <ol>
-        <li>
-          Choose <strong>SummerCart64 (.sav)</strong> in the save's download
-          panel. Back up any existing flashcart save.
-        </li>
-        <li>
-          Copy the downloaded file to your menu's configured save folder. Use
-          the same basename as your own legally obtained game file, keeping
-          <code>.sav</code> as the save extension.
-        </li>
-        <li>
-          Confirm the game's save-memory type in your flashcart menu. Start the
-          game and check its progress, then save normally and allow SD writeback
-          to finish.
-        </li>
-        <li>
-          Capture an original Memory through Analogue 3D if your setup supports
-          it. Record the actual game-folder ID and 3DOS version, and test
-          restoration on the same setup.
-        </li>
-      </ol>
-      <p>
-        Restoring a flashcart capture on an original cartridge needs a separate
-        compatibility test. Keep the capture's actual source identity with it.
-      </p>
-      <h3>Original-cartridge programmer</h3>
-      <p>
-        Select <strong>Cartridge programmer (RAW)</strong> when downloading.
-        Follow your programmer's N64 save-memory instructions, back up the
-        original twice, and verify the write by reading it back. Confirm that
-        the programmer expects the supplied memory size and byte order. Boot the
-        cartridge and check the progress before capturing a Memory.
+        <strong>Gold — Analogue 3D Memory.</strong> An original console capture.
+        Use the matching game, region and cartridge revision shown with the
+        save. Open Memories on your console to restore it.
       </p>
       <p>
-        A cartridge-save file cannot be loaded directly from the console's
-        Memories menu.
-        <a href="https://github.com/Polprzewodnikowy/SummerCart64"
-          >SummerCart64 documentation</a
-        >
+        <strong>Blue — Analogue 3D Controller Pak.</strong> A whole Virtual
+        Controller Pak. This replaces all notes in that Pak, so keep your
+        backup.
       </p>
-      <h2 id="share">Share your save</h2>
-      <ol>
-        <li>
-          Copy your original Memory PNG or <code>controller_pak.img</code> from
-          the SD card. Put it in a ZIP so the full file stays intact.
-        </li>
-        <li>
-          Open the submission form and attach the ZIP. Tell us the game,
-          progress, region and the name you want credited. For Memories, include
-          your 3DOS version and game-folder ID if you can.
-        </li>
-        <li>
-          Tell us whether you restored it on your console, and confirm you own
-          the save or have permission to share it. A maintainer handles file
-          checks and publication.
-        </li>
-      </ol>
       <p>
-        The form uses GitHub, so you'll need a free GitHub account. You can
-        submit without installing Git, using Python or editing a catalog file.
-        Submissions are public. Remove personal information through the game
-        before creating the save, and share only files you have permission to
-        distribute.
+        <strong>Green — SummerCart64.</strong> A cartridge save loads with your
+        matching game. A Controller Pak download is a separate dump that the
+        menu restores to a <strong>physical Controller Pak</strong>;
+        SummerCart64 does not emulate one. Check the short instructions for that
+        download.
+      </p>
+      <h2>Why is a button missing?</h2>
+      <p>
+        Some formats cannot be converted into each other. Native Memories must
+        come from an Analogue 3D console. Files awaiting the author's permission
+        or further checks are kept in the maintainer archive. A game with 0
+        saves is an invitation to contribute.
+      </p>
+      <h2>Has it been tested?</h2>
+      <p>
+        Each save says whether restoration has been tested on a console. Format
+        checks alone do not confirm progress or successful play. Original
+        captures also show the firmware on which they were made.
+      </p>
+      <h2>Share your save</h2>
+      <p>
+        Open your game's page and select <strong>Share Your Memory</strong>.
+        Attach a ZIP containing the untouched Memory PNG or controller_pak.img,
+        describe the progress and tell us what you tested. Confirm your
+        permission to share it. Submissions are public and require a GitHub
+        account.
+      </p>
+      <p>
+        Find original captures on your SD card under
+        <strong>Memories → N64 → your game</strong>. Keep the PNG complete: it
+        contains the game state as well as its screenshot. The maintainers
+        handle the technical checks.
       </p>
       <a
         class="button button-dark"
-        href="https://github.com/grayhex/Analogue3DSaves/issues/new?title=Save+submission+%E2%80%94+&amp;body=%23%23+Your+save%0A%0AGame+and+region%3A%0ASave+type+%28Memory+%2F+Controller+Pak+%2F+cartridge+save%29%3A%0AProgress+and+unlocks%3A%0AName+to+credit%3A%0A3DOS+version+and+game-folder+ID%2C+if+known%3A%0AHave+you+restored+it+on+Analogue+3D%3F+What+did+you+check%3F%0A%0A%23%23+Original+file%0A%0AAttach+a+ZIP+with+your+original+save+here.+Keep+the+complete+Memory+PNG+or+controller_pak.img+intact.%0A%0A%23%23+Permission%0A%0A-+%5B+%5D+I+allow+Analogue3DSaves+to+host+and+prepare+this+save+with+credit+to+its+author%2C+and+I+have+the+right+to+grant+this+permission.%0A%0ASource+links+or+other+notes%3A%0A"
-        >Contribute Your Save</a
-      >
-      <h2>Something didn’t work?</h2>
-      <p>
-        If the original file fails its check, download the exact entry linked in
-        the panel. If it still fails, report the game and save ID to the
-        maintainers. If a prepared file fails in-game, include your cartridge
-        ID, 3DOS version and what happened.
-      </p>
-      <a
-        class="text-link"
-        href="https://github.com/grayhex/Analogue3DSaves/issues/new"
-        >Report a problem</a
+        href="https://github.com/grayhex/Analogue3DSaves/issues/new?template=submit-save.yml"
+        >Share Your Memory ↗</a
       >
     </main>
     <footer class="site-footer wrap">

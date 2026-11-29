@@ -1,0 +1,242 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "title": "Analogue3DSaves catalog v2",
+  "type": "object",
+  "required": [
+    "schema_version",
+    "catalog_version",
+    "regions",
+    "saves",
+    "experiments"
+  ],
+  "additionalProperties": false,
+  "properties": {
+    "schema_version": {
+      "const": 2
+    },
+    "catalog_version": {
+      "type": "string",
+      "pattern": "^[0-9]+\\.[0-9]+\\.[0-9]+$"
+    },
+    "regions": {
+      "type": "array",
+      "uniqueItems": true,
+      "items": {
+        "type": "string"
+      }
+    },
+    "saves": {
+      "type": "array",
+      "items": {
+        "$ref": "save.schema.json"
+      }
+    },
+    "experiments": {
+      "type": "array",
+      "items": {
+        "type": "object",
+        "properties": {
+          "id": {
+            "type": "string",
+            "minLength": 1
+          },
+          "game": {
+            "type": "string",
+            "minLength": 1
+          },
+          "region": {
+            "type": "string",
+            "minLength": 1
+          },
+          "cartridge_id": {
+            "type": "string",
+            "minLength": 1
+          },
+          "owner_reported_firmware": {
+            "type": "string",
+            "minLength": 1
+          },
+          "category": {
+            "const": "experimental"
+          },
+          "mode": {
+            "const": "read-only"
+          },
+          "historical_save_id": {
+            "type": "string",
+            "minLength": 1
+          },
+          "historical_eeprom_sha256": {
+            "type": "string",
+            "minLength": 1
+          },
+          "native_capture_status": {
+            "enum": [
+              "inspected-read-only"
+            ]
+          },
+          "inspector": {
+            "type": "string",
+            "minLength": 1
+          },
+          "notes": {
+            "type": "string",
+            "minLength": 1
+          },
+          "injection_validated": {
+            "const": false
+          },
+          "hardware_tested": {
+            "const": false
+          },
+          "native_capture": {
+            "type": "object",
+            "properties": {
+              "sha256": {
+                "type": "string",
+                "minLength": 1
+              },
+              "size_bytes": {
+                "type": "integer",
+                "minimum": 0
+              },
+              "archive_sha256": {
+                "type": "string",
+                "minLength": 1
+              },
+              "encoded_software": {
+                "type": "string",
+                "minLength": 1
+              },
+              "encoded_source_id": {
+                "type": "string",
+                "minLength": 1
+              },
+              "state_magic": {
+                "type": "string",
+                "minLength": 1
+              },
+              "state_size_bytes": {
+                "type": "integer",
+                "minimum": 0
+              },
+              "rdram_size_bytes": {
+                "type": "integer",
+                "minimum": 0
+              },
+              "all_png_chunk_crcs_valid": {
+                "const": true
+              },
+              "a3d_signature_present": {
+                "type": "boolean"
+              },
+              "a3d_signature_verified": {
+                "const": false
+              }
+            },
+            "required": [
+              "sha256",
+              "size_bytes",
+              "archive_sha256",
+              "encoded_software",
+              "encoded_source_id",
+              "state_magic",
+              "state_size_bytes",
+              "rdram_size_bytes",
+              "all_png_chunk_crcs_valid",
+              "a3d_signature_present",
+              "a3d_signature_verified"
+            ],
+            "additionalProperties": false
+          },
+          "results": {
+            "type": "object",
+            "properties": {
+              "full_eeprom_matches": {
+                "type": "integer",
+                "minimum": 0
+              },
+              "header_anchor_32_matches": {
+                "type": "integer",
+                "minimum": 0
+              },
+              "signature_anchor_6_matches": {
+                "type": "integer",
+                "minimum": 0
+              },
+              "candidate": {
+                "type": "object",
+                "properties": {
+                  "state_offset": {
+                    "type": "integer",
+                    "minimum": 0
+                  },
+                  "comparison_bytes": {
+                    "type": "integer",
+                    "minimum": 0
+                  },
+                  "differing_bytes": {
+                    "type": "integer",
+                    "minimum": 0
+                  },
+                  "candidate_window_sha256": {
+                    "type": "string",
+                    "minLength": 1
+                  },
+                  "png_offset": {
+                    "type": "integer",
+                    "minimum": 0
+                  },
+                  "rdram_address": {
+                    "type": "string",
+                    "minLength": 1
+                  }
+                },
+                "required": [
+                  "state_offset",
+                  "comparison_bytes",
+                  "differing_bytes",
+                  "candidate_window_sha256",
+                  "png_offset",
+                  "rdram_address"
+                ],
+                "additionalProperties": false
+              },
+              "candidate_identity_status": {
+                "const": "unvalidated"
+              }
+            },
+            "required": [
+              "full_eeprom_matches",
+              "header_anchor_32_matches",
+              "signature_anchor_6_matches",
+              "candidate",
+              "candidate_identity_status"
+            ],
+            "additionalProperties": false
+          }
+        },
+        "required": [
+          "id",
+          "game",
+          "region",
+          "cartridge_id",
+          "owner_reported_firmware",
+          "category",
+          "mode",
+          "historical_save_id",
+          "historical_eeprom_sha256",
+          "native_capture_status",
+          "inspector",
+          "injection_validated",
+          "hardware_tested",
+          "notes",
+          "native_capture",
+          "results"
+        ],
+        "additionalProperties": false
+      }
+    }
+  },
+  "$id": "https://raw.githubusercontent.com/grayhex/Analogue3DSaves/main/schema/v2/catalog.schema.json"
+}

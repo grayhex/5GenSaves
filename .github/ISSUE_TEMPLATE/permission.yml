@@ -1,0 +1,28 @@
+name: Historical save permission
+description: Track redistribution permission for an existing historical save. Do not attach unapproved binaries.
+title: "[Permission] "
+body:
+  - type: input
+    id: source
+    attributes:
+      label: Historical source ID or original source URL
+    validations:
+      required: true
+  - type: input
+    id: author
+    attributes:
+      label: Original author and your relationship to them
+    validations:
+      required: true
+  - type: textarea
+    id: permission
+    attributes:
+      label: Permission evidence or request draft
+      description: Link a public grant, quote its exact scope, or draft a request. Say whether conversion and redistribution through GitHub, Pages and catalog clients are allowed. Silence is not permission.
+    validations:
+      required: true
+  - type: textarea
+    id: conditions
+    attributes:
+      label: Conditions and next steps
+      description: Attribution, license, restrictions, unresolved authorship or compatibility questions. Do not upload files until permission is established.

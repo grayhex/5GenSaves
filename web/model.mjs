@@ -1,97 +1,81 @@
-export const TYPE_NAMES = {
-  "controller-pak": "Controller Pak",
-  "cartridge-save": "Cartridge save",
-  memories: "Memory",
+export const DEVICE_NAMES = {
+  "analogue3d-memory": "Analogue 3D Memory",
+  "analogue3d-controller-pak": "Analogue 3D Controller Pak",
+  summercart64: "SummerCart64",
 };
-
 export function gameTitle(save) {
-  return save.game
+  return (save.title || save.game)
     .replace(/\s*\([^)]*\)/g, "")
     .replace(/^Legend of Zelda, The - /, "The Legend of Zelda — ")
     .replace(/ - /g, " — ")
     .trim();
 }
-
 export function isHardwareTested(save) {
   return (
     save.compatibility.status === "hardware-verified" &&
     save.compatibility.hardware_tested === true
   );
 }
-
-export function delivery(save) {
+export function readyDownloads(save) {
   if (
+    save.distribution.mode !== "bundled" ||
+    save.distribution.permission === "not-established" ||
+    !save.distribution.evidence_url ||
     save.installation.category === "experimental" ||
-    save.compatibility.status === "incompatible"
+    ["incompatible", "unverified"].includes(save.compatibility.status)
   )
-    return "experimental";
-  if (
-    save.installation.category === "hardware-required" ||
-    save.type === "cartridge-save"
-  )
-    return "hardware";
-  if (
-    save.distribution.mode === "bundled" ||
-    (save.source.format === "raw" &&
-      save.source.sha256 === save.artifact.sha256 &&
-      save.source.size_bytes === save.artifact.size_bytes)
-  )
-    return "ready";
-  return "browser";
+    return [];
+  return (save.downloads || []).filter(
+    (d) =>
+      d.media === save.type &&
+      ((d.device === "analogue3d-memory" && save.type === "memories") ||
+        (d.device === "analogue3d-controller-pak" &&
+          save.type === "controller-pak") ||
+        (d.device === "summercart64" &&
+          ["cartridge-save", "controller-pak"].includes(save.type))),
+  );
 }
-
-export function compatibilityLabel(save) {
-  if (isHardwareTested(save))
-    return `Tested on 3DOS ${save.compatibility.three_dos_version}`;
-  if (save.compatibility.status === "incompatible")
-    return "Known compatibility issue";
-  if (
-    ["format-validated", "structurally-validated"].includes(
-      save.compatibility.status,
-    )
-  )
-    return "Format checked · Console test pending";
-  return "Console test pending";
+export function savesForGame(catalog, game, device = "") {
+  return catalog.saves.filter(
+    (s) =>
+      game.save_ids.includes(s.id) &&
+      readyDownloads(s).some((d) => !device || d.device === device),
+  );
 }
-
-export function matchesFilters(save, filters) {
-  const haystack = [
-    save.game,
-    save.description,
-    save.author,
-    save.cartridge_id,
-    TYPE_NAMES[save.type],
-  ]
-    .join(" ")
-    .toLocaleLowerCase();
-  const words = (filters.q || "")
-    .trim()
-    .toLocaleLowerCase()
-    .split(/\s+/)
-    .filter(Boolean);
-  if (!words.every((word) => haystack.includes(word))) return false;
-  if (filters.type && save.type !== filters.type) return false;
-  if (filters.region && save.region !== filters.region) return false;
-  if (filters.game && save.game !== filters.game) return false;
-  if (filters.delivery && delivery(save) !== filters.delivery) return false;
-  if (filters.compatibility === "hardware" && !isHardwareTested(save))
+export function matchesGame(catalog, game, filters = {}) {
+  const q = (filters.q || "").toLowerCase().trim().split(/\s+/).filter(Boolean);
+  if (!q.every((word) => gameTitle(game).toLowerCase().includes(word)))
     return false;
+  if (filters.region && game.region !== filters.region) return false;
   if (
-    filters.compatibility === "format" &&
-    !["format-validated", "structurally-validated"].includes(
-      save.compatibility.status,
-    )
-  )
-    return false;
-  if (
-    filters.compatibility === "untested" &&
-    (isHardwareTested(save) || save.compatibility.status === "incompatible")
-  )
-    return false;
-  if (
-    filters.compatibility === "issues" &&
-    save.compatibility.status !== "incompatible"
+    (filters.device || filters.ready) &&
+    savesForGame(catalog, game, filters.device).length === 0
   )
     return false;
   return true;
+}
+export function progressTitle(save) {
+  if (save.progress_label) return save.progress_label;
+  if (/100\s*%/.test(save.description)) return "100% Completion";
+  if (
+    /all .*unlock|everything .*unlock|everything unlocked/i.test(
+      save.description,
+    )
+  )
+    return "All Unlockables";
+  if (save.type === "memories") return "Checkpoint";
+  return "Shared Progress";
+}
+export function compatibilityLabel(save) {
+  return isHardwareTested(save)
+    ? `Tested on 3DOS ${save.compatibility.three_dos_version}`
+    : "Console restore not yet tested";
+}
+export function shareUrl(game) {
+  const params = new URLSearchParams({
+    template: "submit-save.yml",
+    title: game ? `[Save] ${gameTitle(game)}` : "[Save] Share Your Memory",
+  });
+  if (game) params.set("game", gameTitle(game));
+  return `https://github.com/grayhex/Analogue3DSaves/issues/new?${params}`;
 }

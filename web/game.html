@@ -1,0 +1,65 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <base href="../../" />
+    <meta name="theme-color" content="#171b19" />
+    <meta
+      name="description"
+      content="Community saves, checkpoints and unlocks for __GAME_TITLE__."
+    />
+    <title>__GAME_TITLE__ saves — Analogue3DSaves</title>
+    <link rel="icon" href="assets/favicon.png" />
+    <link rel="stylesheet" href="styles.css" />
+    <script type="module" src="app.js"></script>
+  </head>
+  <body data-game-id="__GAME_ID__">
+    <a class="skip-link" href="#game-content">Skip to saves</a>
+    <header class="site-header wrap">
+      <a class="brand" href="./" aria-label="Analogue3DSaves home"
+        ><span class="brand-mark" aria-hidden="true">a<span>3</span></span
+        ><span>Analogue3D<span class="brand-light">Saves</span></span></a
+      >
+      <nav aria-label="Main navigation">
+        <a href="./#archive">Browse games</a
+        ><a href="guide.html">How it works</a
+        ><a
+          class="button button-dark small"
+          href="https://github.com/grayhex/Analogue3DSaves/issues/new?template=submit-save.yml"
+          data-share
+          >Share Your Memory <span aria-hidden="true" class="arrow-icon"></span
+        ></a>
+      </nav>
+    </header>
+
+    <main id="game-content" class="wrap game-page" aria-busy="true">
+      <p>Opening this game…</p>
+    </main>
+    <footer class="site-footer wrap">
+      <a class="brand footer-brand" href="./">Analogue3DSaves</a>
+      <p>An independent, community-maintained archive.</p>
+      <div>
+        <a href="guide.html">Help</a
+        ><a href="https://github.com/grayhex/Analogue3DSaves">GitHub</a
+        ><a href="credits.html">Credits</a
+        ><a href="data/catalog.json">Catalog</a>
+      </div>
+    </footer>
+
+    <dialog id="install-dialog" aria-labelledby="install-title">
+      <div class="dialog-header">
+        <span class="eyebrow">Ready for your next session</span
+        ><button
+          type="button"
+          id="close-install"
+          class="close-button"
+          aria-label="Close installation help"
+        >
+          ×
+        </button>
+      </div>
+      <div id="install-content"></div>
+    </dialog>
+  </body>
+</html>

@@ -12,6 +12,7 @@ from jsonschema import Draft202012Validator
 from pak import inspect_pak, sha256
 from cartridge import MEMORY_SIZES, EXTENSIONS, FORMATS, validate_raw
 from inspect_memory import inspect_memory
+from library import enrich
 
 ROOT = Path(__file__).resolve().parents[1]
 REGIONS = {"NTSC-U"}
@@ -283,9 +284,11 @@ def build(root=ROOT, artifact_root=None):
         ids.add(item["id"])
         validate_item(item, manifest, root, cartridges, artifact_root)
         saves.append(item)
+    library = enrich(root, saves, cartridges, load, safe_path)
     bundled = {
         s["artifact"]["path"] for s in saves if s["distribution"]["mode"] == "bundled"
     }
+    bundled.update(d["path"] for s in saves for d in s["downloads"])
     # Unmanifested binaries must never enter the public region trees.
     for region in REGIONS:
         for path in (root / region).rglob("*"):
@@ -316,8 +319,9 @@ def build(root=ROOT, artifact_root=None):
             raise ValueError("experiment historical save identity or hash mismatch")
     return {
         "experiments": experiments,
-        "schema_version": 2,
-        "catalog_version": "0.2.0",
+        **library,
+        "schema_version": 3,
+        "catalog_version": "0.3.0",
         "regions": sorted(REGIONS),
         "saves": sorted(
             saves, key=lambda s: (s["region"], s["cartridge_id"], s["type"], s["id"])
