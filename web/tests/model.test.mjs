@@ -54,7 +54,11 @@ test("game search and ready filters never count historical references as downloa
     new URL(shareUrl(party)).searchParams.get("game"),
     "Mario Party",
   );
-  assert.equal(catalog.saves.some(isHardwareTested), false);
+  const pending = structuredClone(catalog.saves[0]);
+  pending.compatibility = { status: "format-validated", hardware_tested: false };
+  assert.equal(isHardwareTested(pending), false);
+  pending.compatibility = { status: "hardware-verified", hardware_tested: true };
+  assert.equal(isHardwareTested(pending), true);
   assert.ok(catalog.games.length >= 100);
 });
 

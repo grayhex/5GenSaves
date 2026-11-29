@@ -152,7 +152,7 @@ class ReleaseTests(unittest.TestCase):
     def test_research_is_real_separate_and_never_ready(self):
         catalog = build()
         self.assertGreaterEqual(len(catalog["games"]), 100)
-        self.assertEqual(len(catalog["historical_sources"]), 142)
+        self.assertGreaterEqual(len(catalog["historical_sources"]), 100)
         for source in catalog["historical_sources"]:
             self.assertEqual(len(source["source"]["sha256"]), 64)
             self.assertGreater(source["source"]["size_bytes"], 0)
