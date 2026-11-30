@@ -1,0 +1,62 @@
+{
+  "id": "community-nske-037e2a7ac497",
+  "game": "Snowboard Kids (USA)",
+  "cartridge_id": "d30ca662",
+  "region": "NTSC-U",
+  "revision": "0",
+  "type": "controller-pak",
+  "progress_label": "Untested",
+  "description": "Untested. Progress not documented.",
+  "author": "madmodder123 (repo)",
+  "source": {
+    "page_url": "https://github.com/grayhex/Analogue3DSaves/blob/main/docs/maintainers/community-saves-2026-11.md",
+    "download_url": null,
+    "format": "raw",
+    "sha256": "ff910a7a2c5ca7d67409cfba25a7bd4b8b1b39a2a3bb2f0e548bdc6cc001c02f",
+    "size_bytes": 3537541
+  },
+  "distribution": {
+    "mode": "bundled",
+    "permission": "contributor-grant",
+    "evidence_url": "https://github.com/grayhex/Analogue3DSaves/blob/main/docs/maintainers/community-saves-2026-11.md"
+  },
+  "artifact": {
+    "path": "NTSC-U/d30ca662/controller-pak/community-nske-037e2a7ac497/controller_pak.img",
+    "sha256": "037e2a7ac497a5c6574d74ec37262177701bd3961f901a10fc853fb2104cf186",
+    "size_bytes": 32768
+  },
+  "conversion": {
+    "repair_dex_checksums": false,
+    "pad_free_pages": false,
+    "archive_member": "Saves/s/Snowboard Kids (U) [!].mpk"
+  },
+  "compatibility": {
+    "status": "format-validated",
+    "hardware_tested": false,
+    "three_dos_version": null,
+    "evidence_url": null,
+    "notes": "Format checked only. Progress, game-specific integrity and console restore are untested. Cartridge revision is a metadata target, not a hardware compatibility claim."
+  },
+  "installation": {
+    "category": "direct",
+    "method": "sd-card-controller-pak",
+    "requirements": [
+      "Back up your existing save",
+      "Matching NTSC-U game",
+      "Physical Controller Pak for flashcart exports"
+    ]
+  },
+  "inspection": {
+    "notes": [
+      {
+        "slot": 0,
+        "game_code": "NSKE",
+        "company_code": "EB",
+        "pages": 121,
+        "payload_sha256": "4bfd597bda0f95b6d28a41d8f542c6ce2611e355afad6be1dddd1a47035d3ccb"
+      }
+    ],
+    "used_pages": 121,
+    "valid_id_copies": 4
+  }
+}

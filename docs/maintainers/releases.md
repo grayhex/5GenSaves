@@ -10,6 +10,7 @@ python scripts/prepare_release.py --id SAVE_ID --device analogue3d-memory --game
 python scripts/prepare_release.py --id SAVE_ID --device analogue3d-controller-pak --game-folder 'Verified Title 01234567'
 python scripts/prepare_release.py --id SAVE_ID --device summercart64 --rom-basename 'Matching Game (USA)'
 python scripts/prepare_release.py --id SAVE_ID --device everdrive64 --rom-basename 'Matching Game (USA)'
+python scripts/prepare_bundles.py
 python scripts/catalog.py
 npm run build -- --update-readme
 ```
@@ -26,6 +27,14 @@ Use only applicable commands: Memories have a gold target; native Controller Pak
 The latter distinction matters: some utility documentation describes paths relative to System. Packaging a bare Library at SD root is not equivalent to the System/Library path. The exact destination title must be confirmed, not guessed solely from a game database.
 
 References: [A3D Manager cartridge paths](https://github.com/TheLeggett/A3D-Manager/blob/e95fb8a2a9444553b53f34730c90c904240f655c/docs/CARTRIDGE_MANAGEMENT.md), [Analogue3DUtility Memory path](https://github.com/auntiepickle/Analogue3DUtility/blob/main/analogue3d/savestates.py).
+
+## Shared flashcart player downloads
+
+`prepare_bundles.py` prepares `flashcarts.zip` for approved bundled saves with both flashcart exports. `data/bundles.json` declares each shared package; the generator attaches it as optional `saves[].flashcart_bundle` without changing the existing device exports. The two ZIP members contain exactly the canonical bytes, under `SummerCart64/<SC64 member>` and `EverDrive64/<ED64 member>`. Both paths, every payload byte, ZIP hash/size and the device-specific copy instructions are validated. The player opens only the folder for their device. Individual exports remain available to integration clients.
+
+The storefront combines verified identical external MPKs into one direct-download button as well. External cartridge exports often contain identical bytes but different extensions (`.sav` versus `.eep`, `.srm` or `.fla`): one player button opens a device choice and serves the existing correct filename. External files are not silently repackaged or mirrored. Payloads that differ retain separate buttons.
+
+Prepared ZIPs are committed by the maintainer in the save's existing directory and included in Pages automatically. Contributors do not upload these generated packages manually; **Share Your Memory** accepts their untouched source ZIP and the maintainer handles preparation and the PR.
 
 ## SummerCart64 / N64FlashcartMenu V0.3.10
 

@@ -1,0 +1,62 @@
+{
+  "id": "community-npre-6c749b82783d",
+  "game": "South Park Rally (USA)",
+  "cartridge_id": "b908e90c",
+  "region": "NTSC-U",
+  "revision": "0",
+  "type": "controller-pak",
+  "progress_label": "Untested",
+  "description": "Untested. Progress not documented.",
+  "author": "Unknown (collection shared by grayhex)",
+  "source": {
+    "page_url": "https://github.com/grayhex/Analogue3DSaves/blob/main/docs/maintainers/community-saves-2026-11.md",
+    "download_url": null,
+    "format": "raw",
+    "sha256": "ff910a7a2c5ca7d67409cfba25a7bd4b8b1b39a2a3bb2f0e548bdc6cc001c02f",
+    "size_bytes": 3537541
+  },
+  "distribution": {
+    "mode": "bundled",
+    "permission": "contributor-grant",
+    "evidence_url": "https://github.com/grayhex/Analogue3DSaves/blob/main/docs/maintainers/community-saves-2026-11.md"
+  },
+  "artifact": {
+    "path": "NTSC-U/b908e90c/controller-pak/community-npre-6c749b82783d/controller_pak.img",
+    "sha256": "6c749b82783deae04df23ceaa3753fee7f7dfd5433e7993be99b25e97792ff54",
+    "size_bytes": 32768
+  },
+  "conversion": {
+    "repair_dex_checksums": false,
+    "pad_free_pages": false,
+    "archive_member": "Saves/s/South Park Rally (U) [!].mpk"
+  },
+  "compatibility": {
+    "status": "format-validated",
+    "hardware_tested": false,
+    "three_dos_version": null,
+    "evidence_url": null,
+    "notes": "Format checked only. Progress, game-specific integrity and console restore are untested. Cartridge revision is a metadata target, not a hardware compatibility claim."
+  },
+  "installation": {
+    "category": "direct",
+    "method": "sd-card-controller-pak",
+    "requirements": [
+      "Back up your existing save",
+      "Matching NTSC-U game",
+      "Physical Controller Pak for flashcart exports"
+    ]
+  },
+  "inspection": {
+    "notes": [
+      {
+        "slot": 0,
+        "game_code": "NPRE",
+        "company_code": "51",
+        "pages": 1,
+        "payload_sha256": "710c23c53c57da284b875d3a2113bd4facdb6d7aff0d411086f1b516d66d5b6f"
+      }
+    ],
+    "used_pages": 1,
+    "valid_id_copies": 4
+  }
+}

@@ -1,0 +1,69 @@
+{
+  "id": "community-nbce-b3fd500a56ba",
+  "game": "Blast Corps (USA) (Rev 1)",
+  "cartridge_id": "b86ab3ba",
+  "region": "NTSC-U",
+  "revision": "1",
+  "type": "controller-pak",
+  "progress_label": "Untested",
+  "description": "Untested. Progress not documented.",
+  "author": "Unknown (collection shared by grayhex)",
+  "source": {
+    "page_url": "https://github.com/grayhex/Analogue3DSaves/blob/main/docs/maintainers/community-saves-2026-11.md",
+    "download_url": null,
+    "format": "dexdrive",
+    "sha256": "ff910a7a2c5ca7d67409cfba25a7bd4b8b1b39a2a3bb2f0e548bdc6cc001c02f",
+    "size_bytes": 3537541
+  },
+  "distribution": {
+    "mode": "bundled",
+    "permission": "contributor-grant",
+    "evidence_url": "https://github.com/grayhex/Analogue3DSaves/blob/main/docs/maintainers/community-saves-2026-11.md"
+  },
+  "artifact": {
+    "path": "NTSC-U/b86ab3ba/controller-pak/community-nbce-b3fd500a56ba/controller_pak.img",
+    "sha256": "b3fd500a56baed80d05a81bb51541f6b95d8fe0c7262609fedfa03e2d2e3f37d",
+    "size_bytes": 32768
+  },
+  "conversion": {
+    "repair_dex_checksums": true,
+    "pad_free_pages": true,
+    "archive_member": "Saves/b/Blast Corps.n64"
+  },
+  "compatibility": {
+    "status": "format-validated",
+    "hardware_tested": false,
+    "three_dos_version": null,
+    "evidence_url": null,
+    "notes": "Format checked only. Progress, game-specific integrity and console restore are untested. Cartridge revision is a metadata target, not a hardware compatibility claim."
+  },
+  "installation": {
+    "category": "direct",
+    "method": "sd-card-controller-pak",
+    "requirements": [
+      "Back up your existing save",
+      "Matching NTSC-U game",
+      "Physical Controller Pak for flashcart exports"
+    ]
+  },
+  "inspection": {
+    "notes": [
+      {
+        "slot": 0,
+        "game_code": "NBCE",
+        "company_code": "01",
+        "pages": 14,
+        "payload_sha256": "5249b3d0317f5150ef1dcd695bd3f5b0db4cc4d20e223d0c051292b50b45a3ab"
+      },
+      {
+        "slot": 1,
+        "game_code": "NBCE",
+        "company_code": "01",
+        "pages": 14,
+        "payload_sha256": "114eead69ed582e89942c08ecb6f23a8aa5dd62a840b6ee6aba10d5f459028a4"
+      }
+    ],
+    "used_pages": 28,
+    "valid_id_copies": 1
+  }
+}

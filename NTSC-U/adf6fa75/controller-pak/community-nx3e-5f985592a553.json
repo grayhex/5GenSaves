@@ -1,0 +1,63 @@
+{
+  "id": "community-nx3e-5f985592a553",
+  "game": "Gex 3 - Deep Cover Gecko (USA)",
+  "cartridge_id": "adf6fa75",
+  "region": "NTSC-U",
+  "revision": "0",
+  "type": "controller-pak",
+  "progress_label": "Untested",
+  "description": "Untested. Progress not documented.",
+  "author": "Unknown (collection shared by grayhex)",
+  "source": {
+    "page_url": "https://github.com/grayhex/Analogue3DSaves/blob/main/docs/maintainers/community-saves-2026-11.md",
+    "download_url": null,
+    "format": "multipak",
+    "sha256": "ff910a7a2c5ca7d67409cfba25a7bd4b8b1b39a2a3bb2f0e548bdc6cc001c02f",
+    "size_bytes": 3537541
+  },
+  "distribution": {
+    "mode": "bundled",
+    "permission": "contributor-grant",
+    "evidence_url": "https://github.com/grayhex/Analogue3DSaves/blob/main/docs/maintainers/community-saves-2026-11.md"
+  },
+  "artifact": {
+    "path": "NTSC-U/adf6fa75/controller-pak/community-nx3e-5f985592a553/controller_pak.img",
+    "sha256": "5f985592a553c7829eb7c829f4ae6bb331c8a1b2b2b84c892b455309dfd8fa0d",
+    "size_bytes": 32768
+  },
+  "conversion": {
+    "repair_dex_checksums": false,
+    "pad_free_pages": false,
+    "archive_member": "Saves/g/Gex 3 Deep Cover Gec.mpk",
+    "bank": 4
+  },
+  "compatibility": {
+    "status": "format-validated",
+    "hardware_tested": false,
+    "three_dos_version": null,
+    "evidence_url": null,
+    "notes": "Format checked only. Progress, game-specific integrity and console restore are untested. Cartridge revision is a metadata target, not a hardware compatibility claim."
+  },
+  "installation": {
+    "category": "direct",
+    "method": "sd-card-controller-pak",
+    "requirements": [
+      "Back up your existing save",
+      "Matching NTSC-U game",
+      "Physical Controller Pak for flashcart exports"
+    ]
+  },
+  "inspection": {
+    "notes": [
+      {
+        "slot": 0,
+        "game_code": "NX3E",
+        "company_code": "4Z",
+        "pages": 1,
+        "payload_sha256": "b05ff6d4b2e0f872fe209ca1b8663e8ea522e2da60655df68c6d20e86ac2de87"
+      }
+    ],
+    "used_pages": 1,
+    "valid_id_copies": 4
+  }
+}

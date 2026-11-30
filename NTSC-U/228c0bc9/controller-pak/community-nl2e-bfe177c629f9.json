@@ -1,0 +1,62 @@
+{
+  "id": "community-nl2e-bfe177c629f9",
+  "game": "Top Gear Rally 2 (USA)",
+  "cartridge_id": "228c0bc9",
+  "region": "NTSC-U",
+  "revision": "0",
+  "type": "controller-pak",
+  "progress_label": "Untested",
+  "description": "Untested. Progress not documented.",
+  "author": "Unknown (collection shared by grayhex)",
+  "source": {
+    "page_url": "https://github.com/grayhex/Analogue3DSaves/blob/main/docs/maintainers/community-saves-2026-11.md",
+    "download_url": null,
+    "format": "dexdrive",
+    "sha256": "ff910a7a2c5ca7d67409cfba25a7bd4b8b1b39a2a3bb2f0e548bdc6cc001c02f",
+    "size_bytes": 3537541
+  },
+  "distribution": {
+    "mode": "bundled",
+    "permission": "contributor-grant",
+    "evidence_url": "https://github.com/grayhex/Analogue3DSaves/blob/main/docs/maintainers/community-saves-2026-11.md"
+  },
+  "artifact": {
+    "path": "NTSC-U/228c0bc9/controller-pak/community-nl2e-bfe177c629f9/controller_pak.img",
+    "sha256": "bfe177c629f95826498e78c3bf8bcd84ad1ff849ba4a25cb0afb247cd395e813",
+    "size_bytes": 32768
+  },
+  "conversion": {
+    "repair_dex_checksums": true,
+    "pad_free_pages": true,
+    "archive_member": "Saves/t/topgearr2acey.n64"
+  },
+  "compatibility": {
+    "status": "format-validated",
+    "hardware_tested": false,
+    "three_dos_version": null,
+    "evidence_url": null,
+    "notes": "Format checked only. Progress, game-specific integrity and console restore are untested. Cartridge revision is a metadata target, not a hardware compatibility claim."
+  },
+  "installation": {
+    "category": "direct",
+    "method": "sd-card-controller-pak",
+    "requirements": [
+      "Back up your existing save",
+      "Matching NTSC-U game",
+      "Physical Controller Pak for flashcart exports"
+    ]
+  },
+  "inspection": {
+    "notes": [
+      {
+        "slot": 0,
+        "game_code": "NL2E",
+        "company_code": "7F",
+        "pages": 6,
+        "payload_sha256": "f2e2a9ae0b6d98e8a35be01b4b2de09578a55ec32312954ddc9b1ac29247cf2b"
+      }
+    ],
+    "used_pages": 6,
+    "valid_id_copies": 1
+  }
+}

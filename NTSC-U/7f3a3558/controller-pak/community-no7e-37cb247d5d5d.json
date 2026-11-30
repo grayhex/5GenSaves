@@ -1,0 +1,62 @@
+{
+  "id": "community-no7e-37cb247d5d5d",
+  "game": "007 - The World Is Not Enough (USA)",
+  "cartridge_id": "7f3a3558",
+  "region": "NTSC-U",
+  "revision": "0",
+  "type": "controller-pak",
+  "progress_label": "Untested",
+  "description": "Untested. Progress not documented.",
+  "author": "TenebrusoM",
+  "source": {
+    "page_url": "https://github.com/grayhex/Analogue3DSaves/blob/main/docs/maintainers/community-saves-2026-11.md",
+    "download_url": null,
+    "format": "dexdrive",
+    "sha256": "ff910a7a2c5ca7d67409cfba25a7bd4b8b1b39a2a3bb2f0e548bdc6cc001c02f",
+    "size_bytes": 3537541
+  },
+  "distribution": {
+    "mode": "bundled",
+    "permission": "contributor-grant",
+    "evidence_url": "https://github.com/grayhex/Analogue3DSaves/blob/main/docs/maintainers/community-saves-2026-11.md"
+  },
+  "artifact": {
+    "path": "NTSC-U/7f3a3558/controller-pak/community-no7e-37cb247d5d5d/controller_pak.img",
+    "sha256": "37cb247d5d5dd561097f5b358be7a06c585746cc97ee937901c96366dfc4047f",
+    "size_bytes": 32768
+  },
+  "conversion": {
+    "repair_dex_checksums": false,
+    "pad_free_pages": false,
+    "archive_member": "Saves/t/TWiNE (NTSC).n64"
+  },
+  "compatibility": {
+    "status": "format-validated",
+    "hardware_tested": false,
+    "three_dos_version": null,
+    "evidence_url": null,
+    "notes": "Format checked only. Progress, game-specific integrity and console restore are untested. Cartridge revision is a metadata target, not a hardware compatibility claim."
+  },
+  "installation": {
+    "category": "direct",
+    "method": "sd-card-controller-pak",
+    "requirements": [
+      "Back up your existing save",
+      "Matching NTSC-U game",
+      "Physical Controller Pak for flashcart exports"
+    ]
+  },
+  "inspection": {
+    "notes": [
+      {
+        "slot": 0,
+        "game_code": "NO7E",
+        "company_code": "69",
+        "pages": 2,
+        "payload_sha256": "dcd8a32d5d2b55f1d64267874870f078dd4184926adf27c6e4ec15a285262f82"
+      }
+    ],
+    "used_pages": 2,
+    "valid_id_copies": 4
+  }
+}

@@ -288,7 +288,15 @@ def build(root=ROOT, artifact_root=None):
     bundled = {
         s["artifact"]["path"] for s in saves if s["distribution"]["mode"] == "bundled"
     }
-    bundled.update(d["path"] for s in saves for d in s["downloads"] if d.get("delivery") != "external")
+    bundled.update(
+        d["path"]
+        for s in saves
+        for d in s["downloads"]
+        if d.get("delivery") != "external"
+    )
+    bundled.update(
+        s["flashcart_bundle"]["path"] for s in saves if s.get("flashcart_bundle")
+    )
     # Unmanifested binaries must never enter the public region trees.
     for region in REGIONS:
         for path in (root / region).rglob("*"):
@@ -302,7 +310,7 @@ def build(root=ROOT, artifact_root=None):
         "experiments": [],  # Reserved v4 field; retired research is in Git history.
         **library,
         "schema_version": 4,
-        "catalog_version": "0.4.1",
+        "catalog_version": "0.5.0",
         "regions": sorted(REGIONS),
         "saves": sorted(
             saves, key=lambda s: (s["region"], s["cartridge_id"], s["type"], s["id"])

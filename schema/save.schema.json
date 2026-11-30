@@ -106,7 +106,8 @@
           "enum": [
             "not-established",
             "author-grant",
-            "licensed"
+            "licensed",
+            "contributor-grant"
           ]
         },
         "evidence_url": {
@@ -611,6 +612,75 @@
       "type": "string",
       "minLength": 1,
       "maxLength": 80
+    },
+    "flashcart_bundle": {
+      "type": "object",
+      "properties": {
+        "path": {
+          "type": "string",
+          "minLength": 1
+        },
+        "sha256": {
+          "type": "string",
+          "pattern": "^[0-9a-f]{64}$"
+        },
+        "size_bytes": {
+          "type": "integer",
+          "minimum": 1
+        },
+        "members": {
+          "type": "object",
+          "properties": {
+            "summercart64": {
+              "type": "string",
+              "minLength": 1
+            },
+            "everdrive64": {
+              "type": "string",
+              "minLength": 1
+            }
+          },
+          "required": [
+            "summercart64",
+            "everdrive64"
+          ],
+          "additionalProperties": false
+        },
+        "steps": {
+          "type": "object",
+          "properties": {
+            "summercart64": {
+              "type": "array",
+              "items": {
+                "type": "string",
+                "minLength": 1
+              },
+              "minItems": 1
+            },
+            "everdrive64": {
+              "type": "array",
+              "items": {
+                "type": "string",
+                "minLength": 1
+              },
+              "minItems": 1
+            }
+          },
+          "required": [
+            "summercart64",
+            "everdrive64"
+          ],
+          "additionalProperties": false
+        }
+      },
+      "required": [
+        "path",
+        "sha256",
+        "size_bytes",
+        "members",
+        "steps"
+      ],
+      "additionalProperties": false
     }
   },
   "required": [

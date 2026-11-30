@@ -45,7 +45,7 @@ Python converters and the JavaScript reference under `scripts/` remain available
 
 ## Submissions
 
-Players submit their original ZIP and plain-language details through GitHub. The issue template is in `.github/ISSUE_TEMPLATE/submit-save.yml`. Game-specific links prefill the game title in the submission form. Maintainers verify attribution, redistribution permission, cartridge identity, firmware and claimed testing, then create the manifest and PR.
+Players submit Memories, Paks and flashcart/emulator cartridge saves as original ZIPs with plain-language details through GitHub. The read-only submission workflow can inspect attachments and run explicit reviewed normalization plans before publication. The issue template is in `.github/ISSUE_TEMPLATE/submit-save.yml`. Game-specific links prefill the game title in the submission form. Maintainers verify attribution, redistribution permission, cartridge identity, firmware and claimed testing, then create the manifest and PR.
 
 [Prepared releases](releases.md) · [Historical permission queue](historical-archive.md) · [Detailed contribution workflow](contributions.md) · [Save formats](formats.md) · [Cartridge normalization and hardware capture](cartridge-saves.md) · [Integration contract](integration.md).
 

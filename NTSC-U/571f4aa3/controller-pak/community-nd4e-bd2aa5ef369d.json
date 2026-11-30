@@ -1,0 +1,63 @@
+{
+  "id": "community-nd4e-bd2aa5ef369d",
+  "game": "Castlevania - Legacy of Darkness (USA)",
+  "cartridge_id": "571f4aa3",
+  "region": "NTSC-U",
+  "revision": "0",
+  "type": "controller-pak",
+  "progress_label": "Untested",
+  "description": "Untested. Progress not documented.",
+  "author": "Unknown (collection shared by grayhex)",
+  "source": {
+    "page_url": "https://github.com/grayhex/Analogue3DSaves/blob/main/docs/maintainers/community-saves-2026-11.md",
+    "download_url": null,
+    "format": "multipak",
+    "sha256": "ff910a7a2c5ca7d67409cfba25a7bd4b8b1b39a2a3bb2f0e548bdc6cc001c02f",
+    "size_bytes": 3537541
+  },
+  "distribution": {
+    "mode": "bundled",
+    "permission": "contributor-grant",
+    "evidence_url": "https://github.com/grayhex/Analogue3DSaves/blob/main/docs/maintainers/community-saves-2026-11.md"
+  },
+  "artifact": {
+    "path": "NTSC-U/571f4aa3/controller-pak/community-nd4e-bd2aa5ef369d/controller_pak.img",
+    "sha256": "bd2aa5ef369d942c427dbae1ade6836139382e870c1d069617d13298cea21d77",
+    "size_bytes": 32768
+  },
+  "conversion": {
+    "repair_dex_checksums": false,
+    "pad_free_pages": false,
+    "archive_member": "Saves/c/Castlevania - Legacy of Darkness.mpk",
+    "bank": 4
+  },
+  "compatibility": {
+    "status": "format-validated",
+    "hardware_tested": false,
+    "three_dos_version": null,
+    "evidence_url": null,
+    "notes": "Format checked only. Progress, game-specific integrity and console restore are untested. Cartridge revision is a metadata target, not a hardware compatibility claim."
+  },
+  "installation": {
+    "category": "direct",
+    "method": "sd-card-controller-pak",
+    "requirements": [
+      "Back up your existing save",
+      "Matching NTSC-U game",
+      "Physical Controller Pak for flashcart exports"
+    ]
+  },
+  "inspection": {
+    "notes": [
+      {
+        "slot": 0,
+        "game_code": "ND4E",
+        "company_code": "A4",
+        "pages": 17,
+        "payload_sha256": "144c7aac298b16a5ac3bd6ed5183c87d9d0ad2e8420bddc365141790ea957b7b"
+      }
+    ],
+    "used_pages": 17,
+    "valid_id_copies": 4
+  }
+}

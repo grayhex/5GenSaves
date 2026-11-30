@@ -1,0 +1,63 @@
+{
+  "id": "community-no7e-9a4b34c3fe7b",
+  "game": "007 - The World Is Not Enough (USA)",
+  "cartridge_id": "7f3a3558",
+  "region": "NTSC-U",
+  "revision": "0",
+  "type": "controller-pak",
+  "progress_label": "Untested",
+  "description": "Untested. Progress not documented.",
+  "author": "Unknown (collection shared by grayhex)",
+  "source": {
+    "page_url": "https://github.com/grayhex/Analogue3DSaves/blob/main/docs/maintainers/community-saves-2026-11.md",
+    "download_url": null,
+    "format": "multipak",
+    "sha256": "ff910a7a2c5ca7d67409cfba25a7bd4b8b1b39a2a3bb2f0e548bdc6cc001c02f",
+    "size_bytes": 3537541
+  },
+  "distribution": {
+    "mode": "bundled",
+    "permission": "contributor-grant",
+    "evidence_url": "https://github.com/grayhex/Analogue3DSaves/blob/main/docs/maintainers/community-saves-2026-11.md"
+  },
+  "artifact": {
+    "path": "NTSC-U/7f3a3558/controller-pak/community-no7e-9a4b34c3fe7b/controller_pak.img",
+    "sha256": "9a4b34c3fe7b05638701e3ca726a0fd56d38c80444430293e9cbae1fcb7f1ff6",
+    "size_bytes": 32768
+  },
+  "conversion": {
+    "repair_dex_checksums": false,
+    "pad_free_pages": false,
+    "archive_member": "Saves/#/007 - The World Is Not Enough.mpk",
+    "bank": 0
+  },
+  "compatibility": {
+    "status": "format-validated",
+    "hardware_tested": false,
+    "three_dos_version": null,
+    "evidence_url": null,
+    "notes": "Format checked only. Progress, game-specific integrity and console restore are untested. Cartridge revision is a metadata target, not a hardware compatibility claim."
+  },
+  "installation": {
+    "category": "direct",
+    "method": "sd-card-controller-pak",
+    "requirements": [
+      "Back up your existing save",
+      "Matching NTSC-U game",
+      "Physical Controller Pak for flashcart exports"
+    ]
+  },
+  "inspection": {
+    "notes": [
+      {
+        "slot": 0,
+        "game_code": "NO7E",
+        "company_code": "69",
+        "pages": 2,
+        "payload_sha256": "a9635f95d3df1ee48aa9286e583fbd8028641dd5e2c30aaa72c5460dd953d420"
+      }
+    ],
+    "used_pages": 2,
+    "valid_id_copies": 4
+  }
+}

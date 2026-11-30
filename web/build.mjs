@@ -66,7 +66,10 @@ for (const game of catalog.games) {
   );
 }
 for (const save of catalog.saves) {
-  for (const download of save.downloads || []) {
+  for (const download of [
+    ...(save.downloads || []),
+    ...(save.flashcart_bundle ? [save.flashcart_bundle] : []),
+  ]) {
     if (download.delivery === "external") continue;
     if (
       save.distribution.mode !== "bundled" ||

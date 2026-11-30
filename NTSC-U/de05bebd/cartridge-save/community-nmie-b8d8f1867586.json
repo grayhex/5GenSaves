@@ -1,0 +1,51 @@
+{
+  "id": "community-nmie-b8d8f1867586",
+  "game": "Mission - Impossible (USA)",
+  "cartridge_id": "de05bebd",
+  "region": "NTSC-U",
+  "revision": "0",
+  "type": "cartridge-save",
+  "progress_label": "Untested",
+  "description": "Untested. Progress not documented.",
+  "author": "ACA",
+  "source": {
+    "page_url": "https://github.com/grayhex/Analogue3DSaves/blob/main/docs/maintainers/community-saves-2026-11.md",
+    "download_url": null,
+    "format": "project64",
+    "sha256": "ff910a7a2c5ca7d67409cfba25a7bd4b8b1b39a2a3bb2f0e548bdc6cc001c02f",
+    "size_bytes": 3537541
+  },
+  "distribution": {
+    "mode": "bundled",
+    "permission": "contributor-grant",
+    "evidence_url": "https://github.com/grayhex/Analogue3DSaves/blob/main/docs/maintainers/community-saves-2026-11.md"
+  },
+  "artifact": {
+    "path": "NTSC-U/de05bebd/cartridge-save/community-nmie-b8d8f1867586/save.eep",
+    "sha256": "b8d8f18675863681f166e6cc0737f3cac8532adc8c5d126af3ec75dd72fe3fc7",
+    "size_bytes": 512,
+    "byte_order": "big-endian"
+  },
+  "conversion": {
+    "repair_dex_checksums": false,
+    "pad_free_pages": false,
+    "archive_member": "Saves/m/Mission Impossible (U) [!].eep"
+  },
+  "compatibility": {
+    "status": "format-validated",
+    "hardware_tested": false,
+    "three_dos_version": null,
+    "evidence_url": null,
+    "notes": "Format checked only. Progress, game-specific integrity and console restore are untested. Cartridge revision is a metadata target, not a hardware compatibility claim."
+  },
+  "installation": {
+    "category": "hardware-required",
+    "method": "programmer-or-flashcart",
+    "requirements": [
+      "Back up your existing save",
+      "Matching NTSC-U game",
+      "Compatible flashcart or cartridge programmer"
+    ]
+  },
+  "memory_type": "eeprom-4k"
+}

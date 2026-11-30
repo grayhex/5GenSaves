@@ -1,0 +1,63 @@
+{
+  "id": "community-nsfe-e37018936c7c",
+  "game": "San Francisco Rush - Extreme Racing (USA) (En,Fr,De) (Rev 1)",
+  "cartridge_id": "5d505ffa",
+  "region": "NTSC-U",
+  "revision": "1",
+  "type": "controller-pak",
+  "progress_label": "Untested",
+  "description": "Untested. Progress not documented.",
+  "author": "Unknown (collection shared by grayhex)",
+  "source": {
+    "page_url": "https://github.com/grayhex/Analogue3DSaves/blob/main/docs/maintainers/community-saves-2026-11.md",
+    "download_url": null,
+    "format": "multipak",
+    "sha256": "ff910a7a2c5ca7d67409cfba25a7bd4b8b1b39a2a3bb2f0e548bdc6cc001c02f",
+    "size_bytes": 3537541
+  },
+  "distribution": {
+    "mode": "bundled",
+    "permission": "contributor-grant",
+    "evidence_url": "https://github.com/grayhex/Analogue3DSaves/blob/main/docs/maintainers/community-saves-2026-11.md"
+  },
+  "artifact": {
+    "path": "NTSC-U/5d505ffa/controller-pak/community-nsfe-e37018936c7c/controller_pak.img",
+    "sha256": "e37018936c7c63f20a0ad2777ba976a4379bf0e141b3ab805311b039d66d1a08",
+    "size_bytes": 32768
+  },
+  "conversion": {
+    "repair_dex_checksums": false,
+    "pad_free_pages": false,
+    "archive_member": "Saves/s/S.F. RUSH.mpk",
+    "bank": 0
+  },
+  "compatibility": {
+    "status": "format-validated",
+    "hardware_tested": false,
+    "three_dos_version": null,
+    "evidence_url": null,
+    "notes": "Format checked only. Progress, game-specific integrity and console restore are untested. Cartridge revision is a metadata target, not a hardware compatibility claim."
+  },
+  "installation": {
+    "category": "direct",
+    "method": "sd-card-controller-pak",
+    "requirements": [
+      "Back up your existing save",
+      "Matching NTSC-U game",
+      "Physical Controller Pak for flashcart exports"
+    ]
+  },
+  "inspection": {
+    "notes": [
+      {
+        "slot": 0,
+        "game_code": "NSFE",
+        "company_code": "5D",
+        "pages": 16,
+        "payload_sha256": "853c1bade92494eadf1a3fe5c33316eae81ec7415536504daaeae84857bba5a7"
+      }
+    ],
+    "used_pages": 16,
+    "valid_id_copies": 4
+  }
+}

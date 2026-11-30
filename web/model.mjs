@@ -87,12 +87,36 @@ export function downloadUrl(download, base) {
     ? download.url
     : new URL("data/" + download.path, base).href;
 }
-export function savesForGame(catalog, game, device = "") {
-  return catalog.saves.filter(
-    (s) =>
-      game.save_ids.includes(s.id) &&
-      readyDownloads(s).some((d) => !device || d.device === device),
+export function flashcartOffer(save) {
+  const targets = readyDownloads(save).filter((d) =>
+    ["summercart64", "everdrive64"].includes(d.device),
   );
+  if (targets.length !== 2) return null;
+  if (save.flashcart_bundle && targets.every((d) => d.delivery !== "external"))
+    return { kind: "bundle", targets, download: save.flashcart_bundle };
+  if (
+    targets.every((d) => d.delivery === "external") &&
+    targets[0].sha256 === targets[1].sha256
+  )
+    return {
+      kind: targets[0].filename === targets[1].filename ? "file" : "choose",
+      targets,
+      download: targets[0],
+    };
+  return null;
+}
+export function savesForGame(catalog, game, device = "") {
+  return catalog.saves
+    .filter(
+      (s) =>
+        game.save_ids.includes(s.id) &&
+        readyDownloads(s).some((d) => !device || d.device === device),
+    )
+    .sort(
+      (a, b) =>
+        Number(a.progress_label === "Untested") -
+        Number(b.progress_label === "Untested"),
+    );
 }
 export function matchesGame(catalog, game, filters = {}) {
   const q = (filters.q || "").toLowerCase().trim().split(/\s+/).filter(Boolean);

@@ -8,7 +8,7 @@ Experienced contributors can use the pull request workflow below. The initial su
 
 Back up your console SD card. Remove personal information from in-game profiles through the game itself, then capture a fresh save. Check every note in a Controller Pak dump, since a pak can hold several games or unrelated private data. Submit one game's native notes per image.
 
-Include an explicit license or redistribution grant from the save author. An archive download link establishes provenance and access to a file. Permission to mirror it needs its own evidence. External entries may carry `permission = not-established` and retain links and hashes. Bundled files require `author-grant` or `licensed` plus an evidence URL, such as a public permission statement in the PR. Include the actual grant wording and author identity in that statement.
+Include an explicit license or redistribution grant from the save author. An archive download link establishes provenance and access to a file. Permission to mirror it needs its own evidence. External entries may carry `permission = not-established` and retain links and hashes. Bundled files require `author-grant`, a documented `contributor-grant` within the contributor’s rights, or `licensed` plus an evidence URL, such as a public permission statement in the PR. Include the actual grant wording and author identity in that statement.
 
 The repository's MIT license covers project code. Select a suitable license for your save or state that you allow this repository to redistribute and convert your contributed save with attribution. Identify any restrictions. Credit historical authors and preserve original source links. Submit ROM-free payloads only.
 

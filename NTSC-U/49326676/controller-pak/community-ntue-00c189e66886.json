@@ -1,0 +1,62 @@
+{
+  "id": "community-ntue-00c189e66886",
+  "game": "Turok - Dinosaur Hunter (USA)",
+  "cartridge_id": "49326676",
+  "region": "NTSC-U",
+  "revision": null,
+  "type": "controller-pak",
+  "progress_label": "Untested",
+  "description": "Untested. Progress not documented.",
+  "author": "Unknown (collection shared by grayhex)",
+  "source": {
+    "page_url": "https://github.com/grayhex/Analogue3DSaves/blob/main/docs/maintainers/community-saves-2026-11.md",
+    "download_url": null,
+    "format": "dexdrive",
+    "sha256": "ff910a7a2c5ca7d67409cfba25a7bd4b8b1b39a2a3bb2f0e548bdc6cc001c02f",
+    "size_bytes": 3537541
+  },
+  "distribution": {
+    "mode": "bundled",
+    "permission": "contributor-grant",
+    "evidence_url": "https://github.com/grayhex/Analogue3DSaves/blob/main/docs/maintainers/community-saves-2026-11.md"
+  },
+  "artifact": {
+    "path": "NTSC-U/49326676/controller-pak/community-ntue-00c189e66886/controller_pak.img",
+    "sha256": "00c189e66886dcaf7077277911ea5e21f1ae5cb1082cfa776f68b6a3ca4c493a",
+    "size_bytes": 32768
+  },
+  "conversion": {
+    "repair_dex_checksums": false,
+    "pad_free_pages": false,
+    "archive_member": "Saves/t/turok.N64"
+  },
+  "compatibility": {
+    "status": "format-validated",
+    "hardware_tested": false,
+    "three_dos_version": null,
+    "evidence_url": null,
+    "notes": "Format checked only. Progress, game-specific integrity and console restore are untested. Cartridge revision is a metadata target, not a hardware compatibility claim."
+  },
+  "installation": {
+    "category": "direct",
+    "method": "sd-card-controller-pak",
+    "requirements": [
+      "Back up your existing save",
+      "Matching NTSC-U game",
+      "Physical Controller Pak for flashcart exports"
+    ]
+  },
+  "inspection": {
+    "notes": [
+      {
+        "slot": 0,
+        "game_code": "NTUE",
+        "company_code": "51",
+        "pages": 16,
+        "payload_sha256": "20cbbd9781590ad9d104ba2d734d568967c61a9e569d8af0cdc7fe379e57d115"
+      }
+    ],
+    "used_pages": 16,
+    "valid_id_copies": 4
+  }
+}

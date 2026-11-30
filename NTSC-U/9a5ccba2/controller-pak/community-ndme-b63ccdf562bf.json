@@ -1,0 +1,62 @@
+{
+  "id": "community-ndme-b63ccdf562bf",
+  "game": "Doom 64 (USA) (Rev 1)",
+  "cartridge_id": "9a5ccba2",
+  "region": "NTSC-U",
+  "revision": "1",
+  "type": "controller-pak",
+  "progress_label": "Untested",
+  "description": "Untested. Progress not documented.",
+  "author": "slodeth",
+  "source": {
+    "page_url": "https://github.com/grayhex/Analogue3DSaves/blob/main/docs/maintainers/community-saves-2026-11.md",
+    "download_url": null,
+    "format": "raw",
+    "sha256": "ff910a7a2c5ca7d67409cfba25a7bd4b8b1b39a2a3bb2f0e548bdc6cc001c02f",
+    "size_bytes": 3537541
+  },
+  "distribution": {
+    "mode": "bundled",
+    "permission": "contributor-grant",
+    "evidence_url": "https://github.com/grayhex/Analogue3DSaves/blob/main/docs/maintainers/community-saves-2026-11.md"
+  },
+  "artifact": {
+    "path": "NTSC-U/9a5ccba2/controller-pak/community-ndme-b63ccdf562bf/controller_pak.img",
+    "sha256": "b63ccdf562bf143d5dc976978451c0198a2a19b0e429bfec3292eab779c6e5db",
+    "size_bytes": 32768
+  },
+  "conversion": {
+    "repair_dex_checksums": false,
+    "pad_free_pages": false,
+    "archive_member": "Saves/d/Doom 64 (U) (V1.1) [!].mpk"
+  },
+  "compatibility": {
+    "status": "format-validated",
+    "hardware_tested": false,
+    "three_dos_version": null,
+    "evidence_url": null,
+    "notes": "Format checked only. Progress, game-specific integrity and console restore are untested. Cartridge revision is a metadata target, not a hardware compatibility claim."
+  },
+  "installation": {
+    "category": "direct",
+    "method": "sd-card-controller-pak",
+    "requirements": [
+      "Back up your existing save",
+      "Matching NTSC-U game",
+      "Physical Controller Pak for flashcart exports"
+    ]
+  },
+  "inspection": {
+    "notes": [
+      {
+        "slot": 0,
+        "game_code": "NDME",
+        "company_code": "5D",
+        "pages": 2,
+        "payload_sha256": "b8368e6c659f52caad5953f97144ccab0a1f87a850f69acfd61ac6901e05e2ef"
+      }
+    ],
+    "used_pages": 2,
+    "valid_id_copies": 4
+  }
+}

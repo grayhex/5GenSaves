@@ -21,11 +21,15 @@ You don't need to install software, write JSON, fork the repository or know Git.
 
 Copy `controller_pak.img` from `System/Library/N64/Games/<game title> <8-digit cartridge ID>/`. This is a whole 32 KiB virtual memory card, not a single save slot. Check that it contains only the intended game's data.
 
+**SummerCart64, EverDrive 64 or emulator saves**
+
+Copy the game's existing save file from your SD card or emulator's save folder. We accept cartridge saves (`.eep`, `.sra`, `.srm`, `.fla`, `.sav` or `.bin`) and Controller Pak dumps (`.mpk`) for review, including historical DexDrive saves. Keep the original filename. Tell us which device or emulator created it and its version if you know it. You do not need to identify the memory type or convert anything. A maintainer checks the bytes and prepares the supported downloads. Never upload the game ROM or an emulator save state.
+
 ## 2. Submit it
 
-1. Put the original PNG or IMG into a ZIP archive. Do not include ROMs, firmware, unrelated saves or your entire SD card.
+1. Put the original save into a ZIP archive, under 32 MiB. Do not include ROMs, firmware, emulator states, unrelated saves or your entire SD card.
 2. Open the [submission form](https://github.com/grayhex/Analogue3DSaves/issues/new?template=submit-save.yml).
-3. Fill in the game name, region, exact SD folder name (including the cartridge ID), 3DOS version, revision if known, and a short description of the progress. Tell us whether you successfully restored this exact file on your console.
+3. Fill in the game name, region, source device and a short description of the progress (or say **Untested** if unknown). For a Memory, include the SD folder/cartridge ID and 3DOS version. Tell us what you actually tested.
 4. Drag the ZIP into the attachment field. A ZIP protects the original bytes and filename. If GitHub rejects the size, supply a public download link to the original ZIP that you control instead. Do not publish private files.
 5. Confirm that you have the right to share the file and give the project permission to redistribute your contribution with attribution. Submit the issue.
 

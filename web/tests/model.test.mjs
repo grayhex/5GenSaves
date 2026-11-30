@@ -9,11 +9,34 @@ import {
   savesForGame,
   shareUrl,
   deviceCounts,
+  flashcartOffer,
 } from "../model.mjs";
 
 const catalog = JSON.parse(
   readFileSync(new URL("../../catalog.json", import.meta.url)),
 );
+
+test("identical flashcart data shares a button while filenames retain the correct device profile", () => {
+  const bundled = catalog.saves.find((s) => s.flashcart_bundle);
+  assert.equal(flashcartOffer(bundled).kind, "bundle");
+  const pak = catalog.saves.find(
+    (s) =>
+      s.type === "controller-pak" &&
+      s.distribution.mode === "external" &&
+      s.downloads.length === 3,
+  );
+  assert.equal(flashcartOffer(pak).kind, "file");
+  const cartridge = catalog.saves.find(
+    (s) =>
+      s.type === "cartridge-save" &&
+      s.distribution.mode === "external" &&
+      s.downloads.length === 2,
+  );
+  assert.equal(flashcartOffer(cartridge).kind, "choose");
+  const different = structuredClone(cartridge);
+  different.downloads[0].sha256 = "0".repeat(64);
+  assert.equal(flashcartOffer(different), null);
+});
 
 test("availability requires approved bundled assets and compatible devices", () => {
   const save = structuredClone(
@@ -24,6 +47,11 @@ test("availability requires approved bundled assets and compatible devices", () 
     { device: "summercart64", media: "controller-pak" },
     { device: "analogue3d-memory", media: "controller-pak" },
   ];
+  save.distribution = {
+    mode: "external",
+    permission: "not-established",
+    evidence_url: null,
+  };
   assert.deepEqual(readyDownloads(save), []);
   save.distribution = {
     mode: "bundled",

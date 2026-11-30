@@ -1,0 +1,62 @@
+{
+  "id": "community-nnse-b963d39b2b75",
+  "game": "Beetle Adventure Racing! (USA) (En,Fr,De)",
+  "cartridge_id": "229dd6a9",
+  "region": "NTSC-U",
+  "revision": null,
+  "type": "controller-pak",
+  "progress_label": "Untested",
+  "description": "Untested. Progress not documented.",
+  "author": "Unknown (collection shared by grayhex)",
+  "source": {
+    "page_url": "https://github.com/grayhex/Analogue3DSaves/blob/main/docs/maintainers/community-saves-2026-11.md",
+    "download_url": null,
+    "format": "raw",
+    "sha256": "ff910a7a2c5ca7d67409cfba25a7bd4b8b1b39a2a3bb2f0e548bdc6cc001c02f",
+    "size_bytes": 3537541
+  },
+  "distribution": {
+    "mode": "bundled",
+    "permission": "contributor-grant",
+    "evidence_url": "https://github.com/grayhex/Analogue3DSaves/blob/main/docs/maintainers/community-saves-2026-11.md"
+  },
+  "artifact": {
+    "path": "NTSC-U/229dd6a9/controller-pak/community-nnse-b963d39b2b75/controller_pak.img",
+    "sha256": "b963d39b2b75ef6ba4e1a71a807cec93c4dda92811f63bb23c0405a7f34a9901",
+    "size_bytes": 32768
+  },
+  "conversion": {
+    "repair_dex_checksums": false,
+    "pad_free_pages": false,
+    "archive_member": "Saves/b/Beetle Adventure Racing.mpk"
+  },
+  "compatibility": {
+    "status": "format-validated",
+    "hardware_tested": false,
+    "three_dos_version": null,
+    "evidence_url": null,
+    "notes": "Format checked only. Progress, game-specific integrity and console restore are untested. Cartridge revision is a metadata target, not a hardware compatibility claim."
+  },
+  "installation": {
+    "category": "direct",
+    "method": "sd-card-controller-pak",
+    "requirements": [
+      "Back up your existing save",
+      "Matching NTSC-U game",
+      "Physical Controller Pak for flashcart exports"
+    ]
+  },
+  "inspection": {
+    "notes": [
+      {
+        "slot": 0,
+        "game_code": "NNSE",
+        "company_code": "69",
+        "pages": 4,
+        "payload_sha256": "fd4610c66751f1e72c3a0db6a5097769fee4aa9cafd177e930d0b1fe95471dce"
+      }
+    ],
+    "used_pages": 4,
+    "valid_id_copies": 4
+  }
+}
