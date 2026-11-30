@@ -1,0 +1,62 @@
+{
+  "id": "community-ndze-5f2ccdecf941",
+  "game": "Duke Nukem - Zero Hour (USA)",
+  "cartridge_id": "4a45416e",
+  "region": "NTSC-U",
+  "revision": "0",
+  "type": "controller-pak",
+  "progress_label": "Untested",
+  "description": "Untested. Progress not documented.",
+  "author": "Unknown (collection shared by grayhex)",
+  "source": {
+    "page_url": "https://github.com/grayhex/Analogue3DSaves/blob/main/docs/maintainers/community-saves-2026-11.md",
+    "download_url": null,
+    "format": "raw",
+    "sha256": "ff910a7a2c5ca7d67409cfba25a7bd4b8b1b39a2a3bb2f0e548bdc6cc001c02f",
+    "size_bytes": 3537541
+  },
+  "distribution": {
+    "mode": "bundled",
+    "permission": "contributor-grant",
+    "evidence_url": "https://github.com/grayhex/Analogue3DSaves/blob/main/docs/maintainers/community-saves-2026-11.md"
+  },
+  "artifact": {
+    "path": "NTSC-U/4a45416e/controller-pak/community-ndze-5f2ccdecf941/controller_pak.img",
+    "sha256": "5f2ccdecf941f0ff02ca754db97feba866f8734fd2ae0e85129748c703f22ecf",
+    "size_bytes": 32768
+  },
+  "conversion": {
+    "repair_dex_checksums": false,
+    "pad_free_pages": false,
+    "archive_member": "Saves/d/Duke Nukem - ZER0 H0UR (U) [!].mpk"
+  },
+  "compatibility": {
+    "status": "format-validated",
+    "hardware_tested": false,
+    "three_dos_version": null,
+    "evidence_url": null,
+    "notes": "Format checked only. Progress, game-specific integrity and console restore are untested. Cartridge revision is a metadata target, not a hardware compatibility claim."
+  },
+  "installation": {
+    "category": "direct",
+    "method": "sd-card-controller-pak",
+    "requirements": [
+      "Back up your existing save",
+      "Matching NTSC-U game",
+      "Physical Controller Pak for flashcart exports"
+    ]
+  },
+  "inspection": {
+    "notes": [
+      {
+        "slot": 0,
+        "game_code": "NDZE",
+        "company_code": "4X",
+        "pages": 17,
+        "payload_sha256": "c7fc5e5d4a3fd73531c0f779ec960cfbcaa6c62b5141b6547ad1a22830d18cd1"
+      }
+    ],
+    "used_pages": 17,
+    "valid_id_copies": 4
+  }
+}

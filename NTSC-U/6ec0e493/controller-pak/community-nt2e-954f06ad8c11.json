@@ -1,0 +1,62 @@
+{
+  "id": "community-nt2e-954f06ad8c11",
+  "game": "Turok 2 - Seeds of Evil (USA) (Rev 1)",
+  "cartridge_id": "6ec0e493",
+  "region": "NTSC-U",
+  "revision": "1",
+  "type": "controller-pak",
+  "progress_label": "Untested",
+  "description": "Untested. Progress not documented.",
+  "author": "Unknown (collection shared by grayhex)",
+  "source": {
+    "page_url": "https://github.com/grayhex/Analogue3DSaves/blob/main/docs/maintainers/community-saves-2026-11.md",
+    "download_url": null,
+    "format": "raw",
+    "sha256": "ff910a7a2c5ca7d67409cfba25a7bd4b8b1b39a2a3bb2f0e548bdc6cc001c02f",
+    "size_bytes": 3537541
+  },
+  "distribution": {
+    "mode": "bundled",
+    "permission": "contributor-grant",
+    "evidence_url": "https://github.com/grayhex/Analogue3DSaves/blob/main/docs/maintainers/community-saves-2026-11.md"
+  },
+  "artifact": {
+    "path": "NTSC-U/6ec0e493/controller-pak/community-nt2e-954f06ad8c11/controller_pak.img",
+    "sha256": "954f06ad8c117ba8fa5d74d4ae422cca418b8a885b9f84752f5feab474bcedf5",
+    "size_bytes": 32768
+  },
+  "conversion": {
+    "repair_dex_checksums": false,
+    "pad_free_pages": false,
+    "archive_member": "Saves/t/Turok 2 - Seeds of Evil (U) (V1.1).mpk"
+  },
+  "compatibility": {
+    "status": "format-validated",
+    "hardware_tested": false,
+    "three_dos_version": null,
+    "evidence_url": null,
+    "notes": "Format checked only. Progress, game-specific integrity and console restore are untested. Cartridge revision is a metadata target, not a hardware compatibility claim."
+  },
+  "installation": {
+    "category": "direct",
+    "method": "sd-card-controller-pak",
+    "requirements": [
+      "Back up your existing save",
+      "Matching NTSC-U game",
+      "Physical Controller Pak for flashcart exports"
+    ]
+  },
+  "inspection": {
+    "notes": [
+      {
+        "slot": 0,
+        "game_code": "NT2E",
+        "company_code": "51",
+        "pages": 90,
+        "payload_sha256": "e8df7cfd488317d2096e61cf6d5a1a6b74f72b1b7ce923be1fd9018a93030ac0"
+      }
+    ],
+    "used_pages": 90,
+    "valid_id_copies": 4
+  }
+}

@@ -1,0 +1,62 @@
+{
+  "id": "community-nfoe-3559977e26f4",
+  "game": "Forsaken 64 (USA)",
+  "cartridge_id": "e2207801",
+  "region": "NTSC-U",
+  "revision": null,
+  "type": "controller-pak",
+  "progress_label": "Untested",
+  "description": "Untested. Progress not documented.",
+  "author": "TenebrusoM",
+  "source": {
+    "page_url": "https://github.com/grayhex/Analogue3DSaves/blob/main/docs/maintainers/community-saves-2026-11.md",
+    "download_url": null,
+    "format": "raw",
+    "sha256": "ff910a7a2c5ca7d67409cfba25a7bd4b8b1b39a2a3bb2f0e548bdc6cc001c02f",
+    "size_bytes": 3537541
+  },
+  "distribution": {
+    "mode": "bundled",
+    "permission": "contributor-grant",
+    "evidence_url": "https://github.com/grayhex/Analogue3DSaves/blob/main/docs/maintainers/community-saves-2026-11.md"
+  },
+  "artifact": {
+    "path": "NTSC-U/e2207801/controller-pak/community-nfoe-3559977e26f4/controller_pak.img",
+    "sha256": "3559977e26f43370129049c3e20ced22d883dec35f42d15af1ef3bec2d77cf8c",
+    "size_bytes": 32768
+  },
+  "conversion": {
+    "repair_dex_checksums": false,
+    "pad_free_pages": false,
+    "archive_member": "Saves/f/Forsaken 64 (U) [!].mpk"
+  },
+  "compatibility": {
+    "status": "format-validated",
+    "hardware_tested": false,
+    "three_dos_version": null,
+    "evidence_url": null,
+    "notes": "Format checked only. Progress, game-specific integrity and console restore are untested. Cartridge revision is a metadata target, not a hardware compatibility claim."
+  },
+  "installation": {
+    "category": "direct",
+    "method": "sd-card-controller-pak",
+    "requirements": [
+      "Back up your existing save",
+      "Matching NTSC-U game",
+      "Physical Controller Pak for flashcart exports"
+    ]
+  },
+  "inspection": {
+    "notes": [
+      {
+        "slot": 0,
+        "game_code": "NFOE",
+        "company_code": "51",
+        "pages": 1,
+        "payload_sha256": "c74512a8efbca389f6721f7acd3af7e5bde720c65b4369054292039133923cc7"
+      }
+    ],
+    "used_pages": 1,
+    "valid_id_copies": 4
+  }
+}

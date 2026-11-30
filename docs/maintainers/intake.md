@@ -2,6 +2,8 @@
 
 ## Review
 
+Players can now submit cartridge saves from flashcarts and emulators as well as Memories and Paks. Firmware and the Analogue folder are required for Memories only; never ask flashcart contributors to invent them. Source device, version and original filename help select a conversion profile. GitHub issue forms cannot restrict attachment MIME types: the form explains accepted inputs, while the intake tool checks actual bytes and sizes. No browser conversion is involved.
+
 - Keep incoming files outside the checkout until reviewed. Inspect ZIP contents before extracting; reject unsafe paths, unrelated files and oversized or unexpected payloads. Do not execute uploaded files.
 - Record the issue permalink as provenance and permission evidence; check that the submitter is the author or has redistribution rights. Do not treat permission for personal progress as a license to distribute third-party game assets.
 - Check the exact cartridge ID, region, revision and canonical game name against [data/cartridges.json](../../data/cartridges.json). Review new mappings before adding them. If identity or source firmware is missing for a Memory, ask for clarification instead of guessing.
@@ -26,3 +28,19 @@ python -m unittest discover -s tests -v
 See the [technical contribution guide](contributions.md) for schema and validation details.
 
 Prepare approved device packages before publishing the save: [release preparation](releases.md).
+
+## Bounded inspection and project-side conversion
+
+```sh
+python scripts/intake_submission.py /private/submission.zip --output /private/review
+python scripts/intake_submission.py /private/submission.zip \
+  --plan /private/reviewed-plan.json --output /private/normalized
+```
+
+The output must stay outside the checkout. ZIPs are limited to 32 MiB compressed, 64 MiB expanded, 1,000 members and 16 MiB per member. Unsafe/duplicate paths, symlinks and encryption reject the archive. The filter excludes ROM signatures, states, unsupported extensions and truncated or blank cartridge files. `.n64` is accepted only with a signed DexDrive header. The filter does not establish game identity or byte order; candidates still need explicit review.
+
+A reviewed plan is a JSON list of selections with `member`, `type`, `profile`, `conversion`, and the known `game_code` for Paks or `memory_type` for cartridge saves. Memories also require `revision` and `three_dos_version`. Optional identity fields document the maintainer's mapping. A committed intake report containing `candidates[].selection` can also be replayed. All normalization delegates to the existing strict converters: RAW/DexDrive/multi-bank Pak; RAW, Project64, EverDrive legacy/native, Wii VC, RetroArch or GameShark EEPROM cartridge profiles. Never infer endianness solely from a suffix. Every accepted result remains `hardware_tested=false`.
+
+In GitHub Actions, run **Review a community save ZIP** with the public GitHub ZIP attachment URL from the issue. With no plan, it returns an inspection report. A reviewed plan on the selected branch also produces normalized candidates. This maintainer-only workflow has read-only repository permissions, bounds the download, allows redirects only to GitHub storage and uploads a 14-day review artifact. It never posts comments, commits binaries, publishes a download or modifies Pages. Review artifacts are accessible to signed-in repository readers; attachments in submission issues are already public.
+
+The [November community intake](community-saves-2026-11.md) provides a real reproducible example. A `contributor-grant` records a contributor's explicit authorization and the extent of their rights without pretending they are the original author or relicensing historical sources. Preserve attribution and evidence; unresolved third-party permissions still belong in the external research catalog.

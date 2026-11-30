@@ -1,0 +1,62 @@
+{
+  "id": "community-nobe-8925ae9c9b02",
+  "game": "Ogre Battle 64 - Person of Lordly Caliber (USA) (Rev 1)",
+  "cartridge_id": "fb04c6ac",
+  "region": "NTSC-U",
+  "revision": "1",
+  "type": "controller-pak",
+  "progress_label": "Untested",
+  "description": "Untested. Progress not documented.",
+  "author": "Unknown (collection shared by grayhex)",
+  "source": {
+    "page_url": "https://github.com/grayhex/Analogue3DSaves/blob/main/docs/maintainers/community-saves-2026-11.md",
+    "download_url": null,
+    "format": "dexdrive",
+    "sha256": "ff910a7a2c5ca7d67409cfba25a7bd4b8b1b39a2a3bb2f0e548bdc6cc001c02f",
+    "size_bytes": 3537541
+  },
+  "distribution": {
+    "mode": "bundled",
+    "permission": "contributor-grant",
+    "evidence_url": "https://github.com/grayhex/Analogue3DSaves/blob/main/docs/maintainers/community-saves-2026-11.md"
+  },
+  "artifact": {
+    "path": "NTSC-U/fb04c6ac/controller-pak/community-nobe-8925ae9c9b02/controller_pak.img",
+    "sha256": "8925ae9c9b027d98dd7aa71c9aa8aa1eaf1bc1a9fb527b42a11a78e1d498dac3",
+    "size_bytes": 32768
+  },
+  "conversion": {
+    "repair_dex_checksums": true,
+    "pad_free_pages": true,
+    "archive_member": "Saves/o/Ogre Battle 64.n64"
+  },
+  "compatibility": {
+    "status": "format-validated",
+    "hardware_tested": false,
+    "three_dos_version": null,
+    "evidence_url": null,
+    "notes": "Format checked only. Progress, game-specific integrity and console restore are untested. Cartridge revision is a metadata target, not a hardware compatibility claim."
+  },
+  "installation": {
+    "category": "direct",
+    "method": "sd-card-controller-pak",
+    "requirements": [
+      "Back up your existing save",
+      "Matching NTSC-U game",
+      "Physical Controller Pak for flashcart exports"
+    ]
+  },
+  "inspection": {
+    "notes": [
+      {
+        "slot": 0,
+        "game_code": "NOBE",
+        "company_code": "EB",
+        "pages": 25,
+        "payload_sha256": "f0748bec8769381603158c0d904688ab63385c253d0a26ce7d826aaf76d6ef0c"
+      }
+    ],
+    "used_pages": 25,
+    "valid_id_copies": 1
+  }
+}

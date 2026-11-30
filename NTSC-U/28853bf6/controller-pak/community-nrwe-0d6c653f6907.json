@@ -1,0 +1,62 @@
+{
+  "id": "community-nrwe-0d6c653f6907",
+  "game": "Turok - Rage Wars (USA) (Rev 1)",
+  "cartridge_id": "28853bf6",
+  "region": "NTSC-U",
+  "revision": "1",
+  "type": "controller-pak",
+  "progress_label": "Untested",
+  "description": "Untested. Progress not documented.",
+  "author": "Unknown (collection shared by grayhex)",
+  "source": {
+    "page_url": "https://github.com/grayhex/Analogue3DSaves/blob/main/docs/maintainers/community-saves-2026-11.md",
+    "download_url": null,
+    "format": "dexdrive",
+    "sha256": "ff910a7a2c5ca7d67409cfba25a7bd4b8b1b39a2a3bb2f0e548bdc6cc001c02f",
+    "size_bytes": 3537541
+  },
+  "distribution": {
+    "mode": "bundled",
+    "permission": "contributor-grant",
+    "evidence_url": "https://github.com/grayhex/Analogue3DSaves/blob/main/docs/maintainers/community-saves-2026-11.md"
+  },
+  "artifact": {
+    "path": "NTSC-U/28853bf6/controller-pak/community-nrwe-0d6c653f6907/controller_pak.img",
+    "sha256": "0d6c653f6907383ebcb92231a242bfbcd6e807a8b49c484f7b786a5a506a147c",
+    "size_bytes": 32768
+  },
+  "conversion": {
+    "repair_dex_checksums": true,
+    "pad_free_pages": true,
+    "archive_member": "Saves/t/turokrw.n64"
+  },
+  "compatibility": {
+    "status": "format-validated",
+    "hardware_tested": false,
+    "three_dos_version": null,
+    "evidence_url": null,
+    "notes": "Format checked only. Progress, game-specific integrity and console restore are untested. Cartridge revision is a metadata target, not a hardware compatibility claim."
+  },
+  "installation": {
+    "category": "direct",
+    "method": "sd-card-controller-pak",
+    "requirements": [
+      "Back up your existing save",
+      "Matching NTSC-U game",
+      "Physical Controller Pak for flashcart exports"
+    ]
+  },
+  "inspection": {
+    "notes": [
+      {
+        "slot": 0,
+        "game_code": "NRWE",
+        "company_code": "51",
+        "pages": 7,
+        "payload_sha256": "4c107d6d2b591465b070e604be3d170ee6297924f5b5685a624d25b96435cc34"
+      }
+    ],
+    "used_pages": 7,
+    "valid_id_copies": 1
+  }
+}

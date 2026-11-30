@@ -11,6 +11,7 @@ import zipfile
 sys.path.insert(0, str(Path(__file__).resolve().parents[1] / "scripts"))
 from catalog import build, safe_path
 from releases import package_spec, zip_bytes, validate_download, digest
+from bundles import bundle_spec, bundle_bytes, validate_bundle
 
 
 def save_fixture(kind="cartridge-save"):
@@ -40,6 +41,51 @@ def save_fixture(kind="cartridge-save"):
 
 
 class ReleaseTests(unittest.TestCase):
+    def test_shared_flashcart_zip_preserves_data_with_two_correct_layouts(self):
+        save = save_fixture()
+        save["downloads"] = [
+            {"device": device, "rom_basename": "Test (USA)"}
+            for device in ("summercart64", "everdrive64")
+        ]
+        spec = bundle_spec(save)
+        self.assertEqual(
+            spec["members"],
+            {
+                "summercart64": "SummerCart64/saves/Test (USA).sav",
+                "everdrive64": "EverDrive64/ED64/gamedata/Test (USA).eep",
+            },
+        )
+        raw = bytes(range(256)) * 2
+        packed = bundle_bytes(spec["members"], raw)
+        self.assertEqual(packed, bundle_bytes(spec["members"], raw))
+        path = str(Path(save["artifact"]["path"]).parent / "flashcarts.zip")
+        record = {
+            **spec,
+            "path": path,
+            "sha256": digest(packed),
+            "size_bytes": len(packed),
+        }
+        with tempfile.TemporaryDirectory() as directory:
+            root = Path(directory)
+            original = root / save["artifact"]["path"]
+            original.parent.mkdir(parents=True)
+            original.write_bytes(raw)
+            target = root / path
+            target.write_bytes(packed)
+            validate_bundle(save, record, root, safe_path)
+            bad = bundle_bytes(spec["members"], raw[::-1])
+            target.write_bytes(bad)
+            with self.assertRaisesRegex(ValueError, "canonical"):
+                validate_bundle(
+                    save,
+                    {**record, "sha256": digest(bad), "size_bytes": len(bad)},
+                    root,
+                    safe_path,
+                )
+        save["downloads"][0]["delivery"] = "external"
+        with self.assertRaisesRegex(ValueError, "approved"):
+            bundle_spec(save)
+
     def test_device_media_and_permission_gates(self):
         for kind, allowed in [
             ("memories", {"analogue3d-memory"}),

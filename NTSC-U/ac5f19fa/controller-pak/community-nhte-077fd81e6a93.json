@@ -1,0 +1,62 @@
+{
+  "id": "community-nhte-077fd81e6a93",
+  "game": "Hydro Thunder (USA)",
+  "cartridge_id": "ac5f19fa",
+  "region": "NTSC-U",
+  "revision": "0",
+  "type": "controller-pak",
+  "progress_label": "Untested",
+  "description": "Untested. Progress not documented.",
+  "author": "Unknown (collection shared by grayhex)",
+  "source": {
+    "page_url": "https://github.com/grayhex/Analogue3DSaves/blob/main/docs/maintainers/community-saves-2026-11.md",
+    "download_url": null,
+    "format": "raw",
+    "sha256": "ff910a7a2c5ca7d67409cfba25a7bd4b8b1b39a2a3bb2f0e548bdc6cc001c02f",
+    "size_bytes": 3537541
+  },
+  "distribution": {
+    "mode": "bundled",
+    "permission": "contributor-grant",
+    "evidence_url": "https://github.com/grayhex/Analogue3DSaves/blob/main/docs/maintainers/community-saves-2026-11.md"
+  },
+  "artifact": {
+    "path": "NTSC-U/ac5f19fa/controller-pak/community-nhte-077fd81e6a93/controller_pak.img",
+    "sha256": "077fd81e6a93c565b724b7121bd7e318047aea4a41acf0f65fd36a7074d0d090",
+    "size_bytes": 32768
+  },
+  "conversion": {
+    "repair_dex_checksums": false,
+    "pad_free_pages": false,
+    "archive_member": "Saves/h/Hydro Thunder.MPK"
+  },
+  "compatibility": {
+    "status": "format-validated",
+    "hardware_tested": false,
+    "three_dos_version": null,
+    "evidence_url": null,
+    "notes": "Format checked only. Progress, game-specific integrity and console restore are untested. Cartridge revision is a metadata target, not a hardware compatibility claim."
+  },
+  "installation": {
+    "category": "direct",
+    "method": "sd-card-controller-pak",
+    "requirements": [
+      "Back up your existing save",
+      "Matching NTSC-U game",
+      "Physical Controller Pak for flashcart exports"
+    ]
+  },
+  "inspection": {
+    "notes": [
+      {
+        "slot": 1,
+        "game_code": "NHTE",
+        "company_code": "5D",
+        "pages": 6,
+        "payload_sha256": "24951d9fee7194488884611357e8c3d3587ced5d869047a8c7d01ec754d7ab68"
+      }
+    ],
+    "used_pages": 6,
+    "valid_id_copies": 4
+  }
+}

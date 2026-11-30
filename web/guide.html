@@ -22,7 +22,14 @@
         ><a
           class="button button-dark small"
           href="https://github.com/grayhex/Analogue3DSaves/issues/new?template=submit-save.yml"
-          >Share Your Memory</a
+          ><img
+            class="button-icon share-icon"
+            src="assets/icons/share.png"
+            alt=""
+            aria-hidden="true"
+            width="40"
+            height="40"
+          />Share Your Memory</a
         >
         <button
           class="theme-toggle"
@@ -103,6 +110,13 @@
         ready files, not originals that need converting. Their source and author
         remain credited.
       </p>
+      <p>
+        <strong>SC64 / ED64 — one save for both.</strong> When the save data is
+        identical, one button serves both flashcarts. In a shared ZIP, open only
+        the <strong>SummerCart64</strong> or <strong>EverDrive64</strong> folder
+        and follow its instructions. Some archive-hosted cartridge saves ask you
+        to choose your device first so the downloaded filename is correct.
+      </p>
       <h2>Why is a button missing?</h2>
       <p>
         Some formats cannot be converted into each other. Native Memories must
@@ -119,21 +133,29 @@
       <h2>Share your save</h2>
       <p>
         Open your game's page and select <strong>Share Your Memory</strong>.
-        Attach a ZIP containing the untouched Memory PNG or controller_pak.img,
-        describe the progress and tell us what you tested. Confirm your
-        permission to share it. Submissions are public and require a GitHub
-        account.
+        Attach a ZIP containing your original Memory, Controller Pak, flashcart
+        or emulator save, describe the progress and tell us what you tested.
+        Confirm your permission to share it. Submissions are public and require
+        a GitHub account.
       </p>
       <p>
         Find original captures on your SD card under
         <strong>Memories → N64 → your game</strong>. Keep the PNG complete: it
         contains the game state as well as its screenshot. The maintainers
-        handle the technical checks.
+        handle format checks and supported conversions. Saves with unknown
+        progress are marked Untested.
       </p>
       <a
         class="button button-dark"
         href="https://github.com/grayhex/Analogue3DSaves/issues/new?template=submit-save.yml"
-        >Share Your Memory ↗</a
+        ><img
+          class="button-icon share-icon"
+          src="assets/icons/share.png"
+          alt=""
+          aria-hidden="true"
+          width="40"
+          height="40"
+        />Share Your Memory</a
       >
     </main>
     <footer class="site-footer wrap">

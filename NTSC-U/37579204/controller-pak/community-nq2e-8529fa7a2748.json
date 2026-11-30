@@ -1,0 +1,62 @@
+{
+  "id": "community-nq2e-8529fa7a2748",
+  "game": "Quake II (USA)",
+  "cartridge_id": "37579204",
+  "region": "NTSC-U",
+  "revision": "0",
+  "type": "controller-pak",
+  "progress_label": "Untested",
+  "description": "Untested. Progress not documented.",
+  "author": "_HanuMachine",
+  "source": {
+    "page_url": "https://github.com/grayhex/Analogue3DSaves/blob/main/docs/maintainers/community-saves-2026-11.md",
+    "download_url": null,
+    "format": "raw",
+    "sha256": "ff910a7a2c5ca7d67409cfba25a7bd4b8b1b39a2a3bb2f0e548bdc6cc001c02f",
+    "size_bytes": 3537541
+  },
+  "distribution": {
+    "mode": "bundled",
+    "permission": "contributor-grant",
+    "evidence_url": "https://github.com/grayhex/Analogue3DSaves/blob/main/docs/maintainers/community-saves-2026-11.md"
+  },
+  "artifact": {
+    "path": "NTSC-U/37579204/controller-pak/community-nq2e-8529fa7a2748/controller_pak.img",
+    "sha256": "8529fa7a27488ed88c3c99225bcf39c3c41c813f9f29926d5657b45581a95634",
+    "size_bytes": 32768
+  },
+  "conversion": {
+    "repair_dex_checksums": false,
+    "pad_free_pages": false,
+    "archive_member": "Saves/q/Quake II (U) [!].mpk"
+  },
+  "compatibility": {
+    "status": "format-validated",
+    "hardware_tested": false,
+    "three_dos_version": null,
+    "evidence_url": null,
+    "notes": "Format checked only. Progress, game-specific integrity and console restore are untested. Cartridge revision is a metadata target, not a hardware compatibility claim."
+  },
+  "installation": {
+    "category": "direct",
+    "method": "sd-card-controller-pak",
+    "requirements": [
+      "Back up your existing save",
+      "Matching NTSC-U game",
+      "Physical Controller Pak for flashcart exports"
+    ]
+  },
+  "inspection": {
+    "notes": [
+      {
+        "slot": 0,
+        "game_code": "NQ2E",
+        "company_code": "52",
+        "pages": 3,
+        "payload_sha256": "ff4c28a55116cd25e8dc83d7ca699e353f9195f23dc0e6bcd0de45f3dc170e30"
+      }
+    ],
+    "used_pages": 3,
+    "valid_id_copies": 4
+  }
+}

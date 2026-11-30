@@ -1,5 +1,5 @@
 name: Share a save
-description: Submit an original Analogue 3D Memory or Virtual Controller Pak for the community catalog.
+description: Share a Memory, Controller Pak, flashcart or emulator save. Maintainers prepare the downloads.
 title: "[Save] "
 body:
   - type: markdown
@@ -14,6 +14,9 @@ body:
       options:
         - Original Analogue 3D Memory (PNG)
         - Virtual Controller Pak (controller_pak.img)
+        - SummerCart64 or EverDrive 64 cartridge save
+        - Emulator cartridge save
+        - Historical Controller Pak (MPK or DexDrive)
     validations:
       required: true
   - type: input
@@ -35,11 +38,9 @@ body:
   - type: input
     id: folder
     attributes:
-      label: Exact SD card game folder name
-      description: Include the eight-digit cartridge ID shown in the folder name. If unknown, say so.
+      label: SD card game folder or game filename (if available)
+      description: For Analogue 3D, include the eight-digit folder ID. For a flashcart or emulator, give the matching game filename. Do not attach the game itself.
       placeholder: Game title followed by the eight-digit ID
-    validations:
-      required: true
   - type: input
     id: revision
     attributes:
@@ -50,10 +51,28 @@ body:
     id: firmware
     attributes:
       label: 3DOS version
-      description: Enter the version on which this file was captured. If unknown, say so.
+      description: Memories only. Enter the capture version; leave blank for other saves.
       placeholder: "1.7.0"
-    validations:
-      required: true
+  - type: dropdown
+    id: source_device
+    attributes:
+      label: Where did the save come from?
+      description: This helps us choose the right conversion. Unknown is fine; please do not convert it yourself.
+      options:
+        - Analogue 3D
+        - SummerCart64
+        - EverDrive 64 X5 / X7
+        - Older EverDrive 64 (include menu version below)
+        - Project64
+        - RetroArch / Mupen64Plus-Next
+        - Wii Virtual Console
+        - DexDrive
+        - Another device or unknown (explain below)
+  - type: textarea
+    id: format_details
+    attributes:
+      label: Device or emulator details (if known)
+      description: Menu/emulator version, original filename and any previous conversion. Save-memory type only if you already know it; do not guess.
   - type: textarea
     id: progress
     attributes:
@@ -67,8 +86,8 @@ body:
     attributes:
       label: Did you restore this exact file on real Analogue 3D hardware?
       options:
+        - "No, not tested on Analogue 3D"
         - "Yes, successfully"
-        - "No, not tested"
         - "Yes, but restoration failed or had issues"
     validations:
       required: true
@@ -80,8 +99,8 @@ body:
   - type: textarea
     id: attachment
     attributes:
-      label: Attach your original save
-      description: ZIP the untouched PNG or IMG and drag the ZIP here. Preserve the filename. If it is too large, add a public download link to a ZIP you control. No ROMs, firmware or private data.
+      label: Attach your original save ZIP
+      description: ZIP the untouched save and drag it here. Accepted inputs for review are PNG Memories, IMG/MPK Controller Paks, signed DexDrive containers, and EEP/SRA/SRM/FLA/SAV/BIN cartridge saves. A .n64 file is accepted ONLY if it is a DexDrive save, never a ROM. Preserve filenames. No emulator states, ROMs, firmware or private data. Maintainers check the actual bytes and convert supported files; an extension alone does not guarantee acceptance. Keep the ZIP below 32 MiB.
     validations:
       required: true
   - type: input

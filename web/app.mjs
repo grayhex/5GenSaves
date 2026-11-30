@@ -10,6 +10,7 @@ import {
   compatibilityLabel,
   shareUrl,
   downloadUrl,
+  flashcartOffer,
 } from "./model.mjs";
 const $ = (s) => document.querySelector(s);
 const escape = (value) =>
@@ -45,6 +46,40 @@ function menuLabel(download) {
     download.menu_version.startsWith("N64FlashcartMenu")
     ? download.menu_version
     : `N64FlashcartMenu ${download.menu_version}`;
+}
+function buttonIcon(device) {
+  return `<img class="button-icon" src="${asset(`assets/icons/${device}.png`)}" alt="" aria-hidden="true" width="64" height="64">`;
+}
+function unavailableMemory() {
+  return `<div class="device-option"><button class="button device-button device-analogue3d-memory" type="button" disabled>${buttonIcon("analogue3d-memory")}<span>Analogue 3D Memory</span></button><small>Not available yet</small></div>`;
+}
+function deviceOption(save, d) {
+  return `<div class="device-option"><a class="button device-button device-${escape(d.device)}" href="${escape(downloadUrl(d, base))}" download="${escape(d.filename || "")}">${buttonIcon(d.device)}<span>${DEVICE_NAMES[d.device]}</span></a>${["summercart64", "everdrive64"].includes(d.device) ? `<small>${save.type === "controller-pak" ? "Requires a physical Controller Pak" : d.device === "everdrive64" ? "X5 / X7 · OS 3.07–3.11" : "Cartridge save · SummerCart64"}</small>` : ""}<button type="button" class="text-button install-button" data-save="${escape(save.id)}" data-device="${escape(d.device)}">How to install</button></div>`;
+}
+function flashcartButton(save, offer) {
+  const content = `<span class="flashcart-icons">${buttonIcon("summercart64")}${buttonIcon("everdrive64")}</span><span>SC64 / ED64</span>`;
+  const classes = 'class="button device-button device-flashcarts"';
+  return offer.kind === "choose"
+    ? `<button ${classes} type="button" data-choose-flashcart="${escape(save.id)}" aria-label="SummerCart64 / EverDrive 64">${content}</button>`
+    : `<a ${classes} href="${escape(downloadUrl(offer.download, base))}" download="${escape(offer.kind === "bundle" ? save.id + "-SC64-ED64.zip" : offer.download.filename)}" aria-label="SummerCart64 / EverDrive 64">${content}</a>`;
+}
+function downloadOptions(save) {
+  const downloads = readyDownloads(save),
+    offer = flashcartOffer(save);
+  return (
+    (downloads.some((d) => d.device === "analogue3d-memory")
+      ? ""
+      : unavailableMemory()) +
+    downloads
+      .filter(
+        (d) => !offer || !["summercart64", "everdrive64"].includes(d.device),
+      )
+      .map((d) => deviceOption(save, d))
+      .join("") +
+    (offer
+      ? `<div class="device-option">${flashcartButton(save, offer)}<small>${save.type === "controller-pak" ? "Requires a physical Controller Pak" : offer.kind === "choose" ? "Choose your device for the correct filename" : "One save · both flashcarts"}</small><button class="text-button install-button" type="button" data-save="${escape(save.id)}" data-device="flashcarts">How to install</button></div>`
+      : "")
+  );
 }
 let catalog, art;
 function cover(game, loading = "lazy") {
@@ -129,25 +164,15 @@ function gamePage(id) {
   const game = catalog.games.find((g) => g.id === id);
   if (!game) throw new Error("Unknown game");
   const saves = savesForGame(catalog, game);
-  const hasMemory = saves.some((s) => s.type === "memories");
   $("#game-content").innerHTML =
-    `<a class="text-link back-link" href="./#archive">← All games</a><section class="game-intro"><div class="game-page-art">${cover(game, "eager")}</div><div><p class="eyebrow">${escape(game.region)}</p><h1>${escape(gameTitle(game))}</h1><p>${saves.length ? "Choose your progress. Download for your device." : "Be the first to share your progress."}</p><a class="button button-dark" data-share href="${escape(shareUrl(game))}">Share Your Memory <span aria-hidden="true" class="arrow-icon"></span></a></div></section><section aria-labelledby="progress-title"><div class="section-heading progress-heading"><h2 id="progress-title">${saves.length ? "Choose your save." : "A new shelf, waiting for a save."}</h2>${saves.length ? `<span>${saves.length} ${saves.length === 1 ? "save" : "saves"} available</span>` : ""}</div><div class="progress-list">${saves
+    `<a class="text-link back-link" href="./#archive">← All games</a><section class="game-intro"><div class="game-page-art">${cover(game, "eager")}</div><div><p class="eyebrow">${escape(game.region)}</p><h1>${escape(gameTitle(game))}</h1><p>${saves.length ? "Choose your progress. Download for your device." : "Be the first to share your progress."}</p><a class="button button-dark" data-share href="${escape(shareUrl(game))}">${buttonIcon("share")} Share Your Memory</a></div></section><section aria-labelledby="progress-title"><div class="section-heading progress-heading"><h2 id="progress-title">${saves.length ? "Choose your save." : "A new shelf, waiting for a save."}</h2>${saves.length ? `<span>${saves.length} ${saves.length === 1 ? "save" : "saves"} available</span>` : ""}</div><div class="progress-list">${saves
       .map(
         (save) =>
-          `<article class="progress-card" data-save-id="${escape(save.id)}"><div class="progress-copy"><h3>${escape(progressTitle(save))}</h3><p>${escape(save.description)}</p><p class="save-credit">Shared by ${escape(save.author)} · ${escape(compatibilityLabel(save))}${save.type === "memories" && save.compatibility.three_dos_version ? ` · Captured on 3DOS ${escape(save.compatibility.three_dos_version)}` : ""}</p></div>${readyDownloads(save).some((d) => d.delivery === "external") ? `<p class="archive-host-note">Prepared files hosted by N64GameSaves. Downloaded directly from the archive.</p>` : ""}<div class="device-downloads">${readyDownloads(
-            save,
-          )
-            .map(
-              (d) =>
-                `<div class="device-option"><a class="button device-button device-${escape(d.device)}" href="${escape(downloadUrl(d, base))}" download="${escape(d.filename || "")}">${DEVICE_NAMES[d.device]} <span aria-hidden="true">↓</span></a>${["summercart64", "everdrive64"].includes(d.device) ? `<small>${save.type === "controller-pak" ? "Requires a physical Controller Pak" : d.device === "everdrive64" ? "X5 / X7 · OS 3.07–3.11" : "Cartridge save · SummerCart64"}</small>` : ""}<button type="button" class="text-button install-button" data-save="${escape(save.id)}" data-device="${escape(d.device)}">How to install</button></div>`,
-            )
-            .join(
-              "",
-            )}</div><details class="save-advanced"><summary>About this save</summary><p>Cartridge ID ${escape(save.cartridge_id)}${save.revision !== null ? ` · revision ${escape(save.revision)}` : ""}. ${escape(save.compatibility.notes)}</p><a href="${escape(save.source.page_url)}" target="_blank" rel="noopener noreferrer">Source &amp; author</a> · <a href="https://github.com/grayhex/Analogue3DSaves/blob/main/${escape(save.region + "/" + save.cartridge_id + "/" + save.type + "/" + save.id + ".json")}">Technical record</a></details></article>`,
+          `<article class="progress-card" data-save-id="${escape(save.id)}"><div class="progress-copy"><h3>${escape(progressTitle(save))}</h3><p>${escape(save.description)}</p><p class="save-credit">Shared by ${escape(save.author)} · ${escape(compatibilityLabel(save))}${save.type === "memories" && save.compatibility.three_dos_version ? ` · Captured on 3DOS ${escape(save.compatibility.three_dos_version)}` : ""}</p></div>${readyDownloads(save).some((d) => d.delivery === "external") ? `<p class="archive-host-note">Prepared files hosted by N64GameSaves. Downloaded directly from the archive.</p>` : ""}<div class="device-downloads">${downloadOptions(save)}</div><details class="save-advanced"><summary>About this save</summary><p>Cartridge ID ${escape(save.cartridge_id)}${save.revision !== null ? ` · revision ${escape(save.revision)}` : ""}. ${escape(save.compatibility.notes)}</p><a href="${escape(save.source.page_url)}" target="_blank" rel="noopener noreferrer">Source &amp; author</a> · <a href="https://github.com/grayhex/Analogue3DSaves/blob/main/${escape(save.region + "/" + save.cartridge_id + "/" + save.type + "/" + save.id + ".json")}">Technical record</a></details></article>`,
       )
       .join(
         "",
-      )}</div>${!hasMemory ? `<div class="device-downloads unavailable-download"><div class="device-option"><button class="button device-button device-analogue3d-memory" type="button" disabled aria-describedby="memory-unavailable">Analogue 3D Memory <span aria-hidden="true">↓</span></button><small id="memory-unavailable">Not available yet</small></div></div>` : ""}${!saves.length ? '<p class="availability-note">No verified downloads are available for this game yet. Historical sources with unresolved format or compatibility issues stay in the maintainer archive.</p>' : ""}</section>`;
+      )}</div>${!saves.length ? `<div class="device-downloads">${unavailableMemory()}</div>` : ""}${!saves.length ? '<p class="availability-note">No verified downloads are available for this game yet. Historical sources with unresolved format or compatibility issues stay in the maintainer archive.</p>' : ""}</section>`;
   $("#game-content").setAttribute("aria-busy", "false");
   shareLinks(game);
   const dialog = $("#install-dialog");
@@ -155,14 +180,37 @@ function gamePage(id) {
   dialog.addEventListener("click", (e) => {
     if (e.target === dialog) dialog.close();
   });
+  function showFlashcarts(save) {
+    const offer = flashcartOffer(save);
+    const steps =
+      offer.kind === "bundle"
+        ? offer.download.steps
+        : Object.fromEntries(offer.targets.map((d) => [d.device, d.steps]));
+    $("#install-content").innerHTML =
+      `<h2 id="install-title">SummerCart64 / EverDrive 64</h2><p>${escape(gameTitle(game))} · ${escape(progressTitle(save))}</p><p>${offer.kind === "bundle" ? "The ZIP contains the same save in two device folders. Open only the folder for your flashcart." : offer.kind === "choose" ? "The save data is identical. Choose your device to download the correct filename." : "One Controller Pak file works with both flashcarts. Both require a physical Controller Pak."}</p>${offer.kind !== "choose" ? flashcartButton(save, offer) : ""}<div class="flashcart-instructions">${offer.targets.map((d) => `<section><h3>${DEVICE_NAMES[d.device]}</h3>${offer.kind === "choose" ? `<a class="button device-button device-${d.device}" href="${escape(downloadUrl(d, base))}" download="${escape(d.filename)}">${buttonIcon(d.device)}<span>Download for ${DEVICE_NAMES[d.device]}</span></a>` : ""}<ol class="installation-steps">${steps[d.device].map((step) => `<li>${escape(step)}</li>`).join("")}</ol></section>`).join("")}</div><p class="install-test-note">${escape(compatibilityLabel(save))}.</p>`;
+    dialog.showModal();
+  }
+  document
+    .querySelectorAll("[data-choose-flashcart]")
+    .forEach((button) =>
+      button.addEventListener("click", () =>
+        showFlashcarts(
+          saves.find((s) => s.id === button.dataset.chooseFlashcart),
+        ),
+      ),
+    );
   document.querySelectorAll(".install-button").forEach((button) =>
     button.addEventListener("click", () => {
       const save = saves.find((s) => s.id === button.dataset.save);
+      if (button.dataset.device === "flashcarts") {
+        showFlashcarts(save);
+        return;
+      }
       const download = readyDownloads(save).find(
         (d) => d.device === button.dataset.device,
       );
       $("#install-content").innerHTML =
-        `<h2 id="install-title">${DEVICE_NAMES[download.device]}</h2><p>${escape(gameTitle(game))} · ${escape(progressTitle(save))}</p><ol class="installation-steps">${download.steps.map((step) => `<li>${escape(step)}</li>`).join("")}</ol><p class="install-test-note">${escape(compatibilityLabel(save))}.${download.menu_version ? ` Instructions checked against ${escape(menuLabel(download))}.` : ""}</p><a class="button device-button device-${escape(download.device)}" href="${escape(downloadUrl(download, base))}" download="${escape(download.filename || "")}">Download Save ↓</a>`;
+        `<h2 id="install-title">${DEVICE_NAMES[download.device]}</h2><p>${escape(gameTitle(game))} · ${escape(progressTitle(save))}</p><ol class="installation-steps">${download.steps.map((step) => `<li>${escape(step)}</li>`).join("")}</ol><p class="install-test-note">${escape(compatibilityLabel(save))}.${download.menu_version ? ` Instructions checked against ${escape(menuLabel(download))}.` : ""}</p><a class="button device-button device-${escape(download.device)}" href="${escape(downloadUrl(download, base))}" download="${escape(download.filename || "")}">${buttonIcon(download.device)}<span>Download Save</span></a>`;
       dialog.showModal();
     }),
   );

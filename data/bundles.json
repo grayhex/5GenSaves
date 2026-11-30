@@ -1,0 +1,3194 @@
+[
+  {
+    "save_id": "community-nkte-ec1410af13e2",
+    "members": {
+      "summercart64": "SummerCart64/saves/Mario Kart 64 (USA).sav",
+      "everdrive64": "EverDrive64/ED64/gamedata/Mario Kart 64 (USA).eep"
+    },
+    "steps": {
+      "summercart64": [
+        "Back up your existing save and switch the console off.",
+        "Open SummerCart64 inside the downloaded ZIP. Copy its contents into the folder containing your matching game file, keeping Use Saves Folder enabled (the default).",
+        "The game filename must be Mario Kart 64 (USA).z64 (or .n64/.v64). If yours has another name, rename the SAV to match it. With Use Saves Folder off, put the SAV beside the game instead.",
+        "Use only your device's folder; the save data in both folders is identical."
+      ],
+      "everdrive64": [
+        "Back up your existing save and Controller Pak. Return to the EverDrive menu before powering off.",
+        "Open EverDrive64 inside the downloaded ZIP. Copy its contents to your device's SD card root. ED64/gamedata is for X5/X7 OS 3.07–3.11; older menus may use ED64/save.",
+        "Match the save basename to your USA game filename. Start the game; on X5, reset back to the menu after playing before powering off.",
+        "Use only your device's folder; the save data in both folders is identical."
+      ]
+    },
+    "path": "NTSC-U/03cc04ee/cartridge-save/community-nkte-ec1410af13e2/flashcarts.zip",
+    "sha256": "02390863922b5aa03dce09a67cbc357bcf9211cbd572c1d3624251195c4ac6d4",
+    "size_bytes": 430
+  },
+  {
+    "save_id": "community-nive-4d09e6c06ed1",
+    "members": {
+      "summercart64": "SummerCart64/cpak_saves/community-nive-4d09e6c06ed1.mpk",
+      "everdrive64": "EverDrive64/ED64/gamedata/Space Invaders (USA).mpk"
+    },
+    "steps": {
+      "summercart64": [
+        "Back up the physical Controller Pak you want to replace.",
+        "Open SummerCart64 inside the downloaded ZIP. Copy its contents to your device's SD card root.",
+        "Restore the dump to a physical Controller Pak connected to your controller. This replaces the whole Pak; SummerCart64 does not emulate a Controller Pak.",
+        "Use only your device's folder; the save data in both folders is identical."
+      ],
+      "everdrive64": [
+        "Back up your existing save and Controller Pak. Return to the EverDrive menu before powering off.",
+        "Open EverDrive64 inside the downloaded ZIP. Copy its contents to your device's SD card root. ED64/gamedata is for X5/X7 OS 3.07–3.11; older menus may use ED64/save.",
+        "Open the MPK in the file browser and copy it to a physical Controller Pak; this replaces the whole Pak.",
+        "Use only your device's folder; the save data in both folders is identical."
+      ]
+    },
+    "path": "NTSC-U/06f96131/controller-pak/community-nive-4d09e6c06ed1/flashcarts.zip",
+    "sha256": "69d8d92de6cf8fee846df7c7c90d38f4c64db684180fedc8b7bf91cc818fb26e",
+    "size_bytes": 1138
+  },
+  {
+    "save_id": "community-nbqe-75661ea8578b",
+    "members": {
+      "summercart64": "SummerCart64/cpak_saves/community-nbqe-75661ea8578b.mpk",
+      "everdrive64": "EverDrive64/ED64/gamedata/BattleTanx - Global Assault (USA).mpk"
+    },
+    "steps": {
+      "summercart64": [
+        "Back up the physical Controller Pak you want to replace.",
+        "Open SummerCart64 inside the downloaded ZIP. Copy its contents to your device's SD card root.",
+        "Restore the dump to a physical Controller Pak connected to your controller. This replaces the whole Pak; SummerCart64 does not emulate a Controller Pak.",
+        "Use only your device's folder; the save data in both folders is identical."
+      ],
+      "everdrive64": [
+        "Back up your existing save and Controller Pak. Return to the EverDrive menu before powering off.",
+        "Open EverDrive64 inside the downloaded ZIP. Copy its contents to your device's SD card root. ED64/gamedata is for X5/X7 OS 3.07–3.11; older menus may use ED64/save.",
+        "Open the MPK in the file browser and copy it to a physical Controller Pak; this replaces the whole Pak.",
+        "Use only your device's folder; the save data in both folders is identical."
+      ]
+    },
+    "path": "NTSC-U/09708fb9/controller-pak/community-nbqe-75661ea8578b/flashcarts.zip",
+    "sha256": "f70b3f1592dc0c213d37991efe8ff1875efbb021e907d92d07d206d78e68c11a",
+    "size_bytes": 1942
+  },
+  {
+    "save_id": "community-ngme-1b3256c3353a",
+    "members": {
+      "summercart64": "SummerCart64/cpak_saves/community-ngme-1b3256c3353a.mpk",
+      "everdrive64": "EverDrive64/ED64/gamedata/Goemon's Great Adventure (USA).mpk"
+    },
+    "steps": {
+      "summercart64": [
+        "Back up the physical Controller Pak you want to replace.",
+        "Open SummerCart64 inside the downloaded ZIP. Copy its contents to your device's SD card root.",
+        "Restore the dump to a physical Controller Pak connected to your controller. This replaces the whole Pak; SummerCart64 does not emulate a Controller Pak.",
+        "Use only your device's folder; the save data in both folders is identical."
+      ],
+      "everdrive64": [
+        "Back up your existing save and Controller Pak. Return to the EverDrive menu before powering off.",
+        "Open EverDrive64 inside the downloaded ZIP. Copy its contents to your device's SD card root. ED64/gamedata is for X5/X7 OS 3.07–3.11; older menus may use ED64/save.",
+        "Open the MPK in the file browser and copy it to a physical Controller Pak; this replaces the whole Pak.",
+        "Use only your device's folder; the save data in both folders is identical."
+      ]
+    },
+    "path": "NTSC-U/17e9b6a1/controller-pak/community-ngme-1b3256c3353a/flashcarts.zip",
+    "sha256": "6020f19c427de4dfb04b07cc9594b8f3860d97bd11ab5d7e568b40c49b490ff8",
+    "size_bytes": 1586
+  },
+  {
+    "save_id": "community-ngme-2831e3f69741",
+    "members": {
+      "summercart64": "SummerCart64/cpak_saves/community-ngme-2831e3f69741.mpk",
+      "everdrive64": "EverDrive64/ED64/gamedata/Goemon's Great Adventure (USA).mpk"
+    },
+    "steps": {
+      "summercart64": [
+        "Back up the physical Controller Pak you want to replace.",
+        "Open SummerCart64 inside the downloaded ZIP. Copy its contents to your device's SD card root.",
+        "Restore the dump to a physical Controller Pak connected to your controller. This replaces the whole Pak; SummerCart64 does not emulate a Controller Pak.",
+        "Use only your device's folder; the save data in both folders is identical."
+      ],
+      "everdrive64": [
+        "Back up your existing save and Controller Pak. Return to the EverDrive menu before powering off.",
+        "Open EverDrive64 inside the downloaded ZIP. Copy its contents to your device's SD card root. ED64/gamedata is for X5/X7 OS 3.07–3.11; older menus may use ED64/save.",
+        "Open the MPK in the file browser and copy it to a physical Controller Pak; this replaces the whole Pak.",
+        "Use only your device's folder; the save data in both folders is identical."
+      ]
+    },
+    "path": "NTSC-U/17e9b6a1/controller-pak/community-ngme-2831e3f69741/flashcarts.zip",
+    "sha256": "132a2278787476ff0d0661308eb7b71b3325447a27752bde9dcd2b7afa4ec2c5",
+    "size_bytes": 1588
+  },
+  {
+    "save_id": "community-ngme-c73622257e4d",
+    "members": {
+      "summercart64": "SummerCart64/cpak_saves/community-ngme-c73622257e4d.mpk",
+      "everdrive64": "EverDrive64/ED64/gamedata/Goemon's Great Adventure (USA).mpk"
+    },
+    "steps": {
+      "summercart64": [
+        "Back up the physical Controller Pak you want to replace.",
+        "Open SummerCart64 inside the downloaded ZIP. Copy its contents to your device's SD card root.",
+        "Restore the dump to a physical Controller Pak connected to your controller. This replaces the whole Pak; SummerCart64 does not emulate a Controller Pak.",
+        "Use only your device's folder; the save data in both folders is identical."
+      ],
+      "everdrive64": [
+        "Back up your existing save and Controller Pak. Return to the EverDrive menu before powering off.",
+        "Open EverDrive64 inside the downloaded ZIP. Copy its contents to your device's SD card root. ED64/gamedata is for X5/X7 OS 3.07–3.11; older menus may use ED64/save.",
+        "Open the MPK in the file browser and copy it to a physical Controller Pak; this replaces the whole Pak.",
+        "Use only your device's folder; the save data in both folders is identical."
+      ]
+    },
+    "path": "NTSC-U/17e9b6a1/controller-pak/community-ngme-c73622257e4d/flashcarts.zip",
+    "sha256": "fa561389217ff73df7d6c07452f00e9e55aefbf56f226364933319c368ab07aa",
+    "size_bytes": 1590
+  },
+  {
+    "save_id": "community-nwoe-60bdf8413324",
+    "members": {
+      "summercart64": "SummerCart64/cpak_saves/community-nwoe-60bdf8413324.mpk",
+      "everdrive64": "EverDrive64/ED64/gamedata/World Driver Championship (USA).mpk"
+    },
+    "steps": {
+      "summercart64": [
+        "Back up the physical Controller Pak you want to replace.",
+        "Open SummerCart64 inside the downloaded ZIP. Copy its contents to your device's SD card root.",
+        "Restore the dump to a physical Controller Pak connected to your controller. This replaces the whole Pak; SummerCart64 does not emulate a Controller Pak.",
+        "Use only your device's folder; the save data in both folders is identical."
+      ],
+      "everdrive64": [
+        "Back up your existing save and Controller Pak. Return to the EverDrive menu before powering off.",
+        "Open EverDrive64 inside the downloaded ZIP. Copy its contents to your device's SD card root. ED64/gamedata is for X5/X7 OS 3.07–3.11; older menus may use ED64/save.",
+        "Open the MPK in the file browser and copy it to a physical Controller Pak; this replaces the whole Pak.",
+        "Use only your device's folder; the save data in both folders is identical."
+      ]
+    },
+    "path": "NTSC-U/1ef07919/controller-pak/community-nwoe-60bdf8413324/flashcarts.zip",
+    "sha256": "eb1dc202a49f99d3c6ba3e9c70ab68e0bc65a79589aaa3896e7b4b0d9f296ade",
+    "size_bytes": 3334
+  },
+  {
+    "save_id": "community-nl2e-bfe177c629f9",
+    "members": {
+      "summercart64": "SummerCart64/cpak_saves/community-nl2e-bfe177c629f9.mpk",
+      "everdrive64": "EverDrive64/ED64/gamedata/Top Gear Rally 2 (USA).mpk"
+    },
+    "steps": {
+      "summercart64": [
+        "Back up the physical Controller Pak you want to replace.",
+        "Open SummerCart64 inside the downloaded ZIP. Copy its contents to your device's SD card root.",
+        "Restore the dump to a physical Controller Pak connected to your controller. This replaces the whole Pak; SummerCart64 does not emulate a Controller Pak.",
+        "Use only your device's folder; the save data in both folders is identical."
+      ],
+      "everdrive64": [
+        "Back up your existing save and Controller Pak. Return to the EverDrive menu before powering off.",
+        "Open EverDrive64 inside the downloaded ZIP. Copy its contents to your device's SD card root. ED64/gamedata is for X5/X7 OS 3.07–3.11; older menus may use ED64/save.",
+        "Open the MPK in the file browser and copy it to a physical Controller Pak; this replaces the whole Pak.",
+        "Use only your device's folder; the save data in both folders is identical."
+      ]
+    },
+    "path": "NTSC-U/228c0bc9/controller-pak/community-nl2e-bfe177c629f9/flashcarts.zip",
+    "sha256": "6a50387671332da352e7f815f67ac17717b0e166853e95e6dcabbb5232510cb6",
+    "size_bytes": 2316
+  },
+  {
+    "save_id": "community-nnse-1337b6792241",
+    "members": {
+      "summercart64": "SummerCart64/cpak_saves/community-nnse-1337b6792241.mpk",
+      "everdrive64": "EverDrive64/ED64/gamedata/Beetle Adventure Racing! (USA) (En,Fr,De).mpk"
+    },
+    "steps": {
+      "summercart64": [
+        "Back up the physical Controller Pak you want to replace.",
+        "Open SummerCart64 inside the downloaded ZIP. Copy its contents to your device's SD card root.",
+        "Restore the dump to a physical Controller Pak connected to your controller. This replaces the whole Pak; SummerCart64 does not emulate a Controller Pak.",
+        "Use only your device's folder; the save data in both folders is identical."
+      ],
+      "everdrive64": [
+        "Back up your existing save and Controller Pak. Return to the EverDrive menu before powering off.",
+        "Open EverDrive64 inside the downloaded ZIP. Copy its contents to your device's SD card root. ED64/gamedata is for X5/X7 OS 3.07–3.11; older menus may use ED64/save.",
+        "Open the MPK in the file browser and copy it to a physical Controller Pak; this replaces the whole Pak.",
+        "Use only your device's folder; the save data in both folders is identical."
+      ]
+    },
+    "path": "NTSC-U/229dd6a9/controller-pak/community-nnse-1337b6792241/flashcarts.zip",
+    "sha256": "d005d162feda53ecf2df7c041a096313ccc283c975188e7ae932253df528a984",
+    "size_bytes": 1356
+  },
+  {
+    "save_id": "community-nnse-b963d39b2b75",
+    "members": {
+      "summercart64": "SummerCart64/cpak_saves/community-nnse-b963d39b2b75.mpk",
+      "everdrive64": "EverDrive64/ED64/gamedata/Beetle Adventure Racing! (USA) (En,Fr,De).mpk"
+    },
+    "steps": {
+      "summercart64": [
+        "Back up the physical Controller Pak you want to replace.",
+        "Open SummerCart64 inside the downloaded ZIP. Copy its contents to your device's SD card root.",
+        "Restore the dump to a physical Controller Pak connected to your controller. This replaces the whole Pak; SummerCart64 does not emulate a Controller Pak.",
+        "Use only your device's folder; the save data in both folders is identical."
+      ],
+      "everdrive64": [
+        "Back up your existing save and Controller Pak. Return to the EverDrive menu before powering off.",
+        "Open EverDrive64 inside the downloaded ZIP. Copy its contents to your device's SD card root. ED64/gamedata is for X5/X7 OS 3.07–3.11; older menus may use ED64/save.",
+        "Open the MPK in the file browser and copy it to a physical Controller Pak; this replaces the whole Pak.",
+        "Use only your device's folder; the save data in both folders is identical."
+      ]
+    },
+    "path": "NTSC-U/229dd6a9/controller-pak/community-nnse-b963d39b2b75/flashcarts.zip",
+    "sha256": "365117353a4f3458f271f234785e9af5aa1c396dabda6ef3ac9913e5fc5489c8",
+    "size_bytes": 1484
+  },
+  {
+    "save_id": "community-nnse-d3fc6a2c0c80",
+    "members": {
+      "summercart64": "SummerCart64/cpak_saves/community-nnse-d3fc6a2c0c80.mpk",
+      "everdrive64": "EverDrive64/ED64/gamedata/Beetle Adventure Racing! (USA) (En,Fr,De).mpk"
+    },
+    "steps": {
+      "summercart64": [
+        "Back up the physical Controller Pak you want to replace.",
+        "Open SummerCart64 inside the downloaded ZIP. Copy its contents to your device's SD card root.",
+        "Restore the dump to a physical Controller Pak connected to your controller. This replaces the whole Pak; SummerCart64 does not emulate a Controller Pak.",
+        "Use only your device's folder; the save data in both folders is identical."
+      ],
+      "everdrive64": [
+        "Back up your existing save and Controller Pak. Return to the EverDrive menu before powering off.",
+        "Open EverDrive64 inside the downloaded ZIP. Copy its contents to your device's SD card root. ED64/gamedata is for X5/X7 OS 3.07–3.11; older menus may use ED64/save.",
+        "Open the MPK in the file browser and copy it to a physical Controller Pak; this replaces the whole Pak.",
+        "Use only your device's folder; the save data in both folders is identical."
+      ]
+    },
+    "path": "NTSC-U/229dd6a9/controller-pak/community-nnse-d3fc6a2c0c80/flashcarts.zip",
+    "sha256": "e78de6cbdb94f678a79e8ca267df7304b4b977eaaf05e31857280234c403a92a",
+    "size_bytes": 1546
+  },
+  {
+    "save_id": "community-nnse-ef876dfac6a0",
+    "members": {
+      "summercart64": "SummerCart64/cpak_saves/community-nnse-ef876dfac6a0.mpk",
+      "everdrive64": "EverDrive64/ED64/gamedata/Beetle Adventure Racing! (USA) (En,Fr,De).mpk"
+    },
+    "steps": {
+      "summercart64": [
+        "Back up the physical Controller Pak you want to replace.",
+        "Open SummerCart64 inside the downloaded ZIP. Copy its contents to your device's SD card root.",
+        "Restore the dump to a physical Controller Pak connected to your controller. This replaces the whole Pak; SummerCart64 does not emulate a Controller Pak.",
+        "Use only your device's folder; the save data in both folders is identical."
+      ],
+      "everdrive64": [
+        "Back up your existing save and Controller Pak. Return to the EverDrive menu before powering off.",
+        "Open EverDrive64 inside the downloaded ZIP. Copy its contents to your device's SD card root. ED64/gamedata is for X5/X7 OS 3.07–3.11; older menus may use ED64/save.",
+        "Open the MPK in the file browser and copy it to a physical Controller Pak; this replaces the whole Pak.",
+        "Use only your device's folder; the save data in both folders is identical."
+      ]
+    },
+    "path": "NTSC-U/229dd6a9/controller-pak/community-nnse-ef876dfac6a0/flashcarts.zip",
+    "sha256": "18a386e1c6f877b3b501d7fb5bee8ec2c99f2a6eab34b0c23e036de20ec1d6ff",
+    "size_bytes": 1550
+  },
+  {
+    "save_id": "community-nrwe-0160ec36970c",
+    "members": {
+      "summercart64": "SummerCart64/cpak_saves/community-nrwe-0160ec36970c.mpk",
+      "everdrive64": "EverDrive64/ED64/gamedata/Turok - Rage Wars (USA) (Rev 1).mpk"
+    },
+    "steps": {
+      "summercart64": [
+        "Back up the physical Controller Pak you want to replace.",
+        "Open SummerCart64 inside the downloaded ZIP. Copy its contents to your device's SD card root.",
+        "Restore the dump to a physical Controller Pak connected to your controller. This replaces the whole Pak; SummerCart64 does not emulate a Controller Pak.",
+        "Use only your device's folder; the save data in both folders is identical."
+      ],
+      "everdrive64": [
+        "Back up your existing save and Controller Pak. Return to the EverDrive menu before powering off.",
+        "Open EverDrive64 inside the downloaded ZIP. Copy its contents to your device's SD card root. ED64/gamedata is for X5/X7 OS 3.07–3.11; older menus may use ED64/save.",
+        "Open the MPK in the file browser and copy it to a physical Controller Pak; this replaces the whole Pak.",
+        "Use only your device's folder; the save data in both folders is identical."
+      ]
+    },
+    "path": "NTSC-U/28853bf6/controller-pak/community-nrwe-0160ec36970c/flashcarts.zip",
+    "sha256": "211a0759d13d2a70eb93bc7fdf8afc7a7d1295453251adddbfb1698afce65f46",
+    "size_bytes": 1560
+  },
+  {
+    "save_id": "community-nrwe-0d6c653f6907",
+    "members": {
+      "summercart64": "SummerCart64/cpak_saves/community-nrwe-0d6c653f6907.mpk",
+      "everdrive64": "EverDrive64/ED64/gamedata/Turok - Rage Wars (USA) (Rev 1).mpk"
+    },
+    "steps": {
+      "summercart64": [
+        "Back up the physical Controller Pak you want to replace.",
+        "Open SummerCart64 inside the downloaded ZIP. Copy its contents to your device's SD card root.",
+        "Restore the dump to a physical Controller Pak connected to your controller. This replaces the whole Pak; SummerCart64 does not emulate a Controller Pak.",
+        "Use only your device's folder; the save data in both folders is identical."
+      ],
+      "everdrive64": [
+        "Back up your existing save and Controller Pak. Return to the EverDrive menu before powering off.",
+        "Open EverDrive64 inside the downloaded ZIP. Copy its contents to your device's SD card root. ED64/gamedata is for X5/X7 OS 3.07–3.11; older menus may use ED64/save.",
+        "Open the MPK in the file browser and copy it to a physical Controller Pak; this replaces the whole Pak.",
+        "Use only your device's folder; the save data in both folders is identical."
+      ]
+    },
+    "path": "NTSC-U/28853bf6/controller-pak/community-nrwe-0d6c653f6907/flashcarts.zip",
+    "sha256": "e4de35c4fda1298cac27d26d79d5b4ace00c218836f76a7639a5dcf692c37e1b",
+    "size_bytes": 1848
+  },
+  {
+    "save_id": "community-ncwe-23cd3271dcf5",
+    "members": {
+      "summercart64": "SummerCart64/saves/Cruis'n World (USA).sav",
+      "everdrive64": "EverDrive64/ED64/gamedata/Cruis'n World (USA).eep"
+    },
+    "steps": {
+      "summercart64": [
+        "Back up your existing save and switch the console off.",
+        "Open SummerCart64 inside the downloaded ZIP. Copy its contents into the folder containing your matching game file, keeping Use Saves Folder enabled (the default).",
+        "The game filename must be Cruis'n World (USA).z64 (or .n64/.v64). If yours has another name, rename the SAV to match it. With Use Saves Folder off, put the SAV beside the game instead.",
+        "Use only your device's folder; the save data in both folders is identical."
+      ],
+      "everdrive64": [
+        "Back up your existing save and Controller Pak. Return to the EverDrive menu before powering off.",
+        "Open EverDrive64 inside the downloaded ZIP. Copy its contents to your device's SD card root. ED64/gamedata is for X5/X7 OS 3.07–3.11; older menus may use ED64/save.",
+        "Match the save basename to your USA game filename. Start the game; on X5, reset back to the menu after playing before powering off.",
+        "Use only your device's folder; the save data in both folders is identical."
+      ]
+    },
+    "path": "NTSC-U/290e8150/cartridge-save/community-ncwe-23cd3271dcf5/flashcarts.zip",
+    "sha256": "3ac0ccffd48b8d36031a89d08149931901f9e14dbbffaf9f2118e599615474ac",
+    "size_bytes": 1964
+  },
+  {
+    "save_id": "community-nxoe-4b200ce04c31",
+    "members": {
+      "summercart64": "SummerCart64/saves/Cruis'n Exotica (USA).sav",
+      "everdrive64": "EverDrive64/ED64/gamedata/Cruis'n Exotica (USA).eep"
+    },
+    "steps": {
+      "summercart64": [
+        "Back up your existing save and switch the console off.",
+        "Open SummerCart64 inside the downloaded ZIP. Copy its contents into the folder containing your matching game file, keeping Use Saves Folder enabled (the default).",
+        "The game filename must be Cruis'n Exotica (USA).z64 (or .n64/.v64). If yours has another name, rename the SAV to match it. With Use Saves Folder off, put the SAV beside the game instead.",
+        "Use only your device's folder; the save data in both folders is identical."
+      ],
+      "everdrive64": [
+        "Back up your existing save and Controller Pak. Return to the EverDrive menu before powering off.",
+        "Open EverDrive64 inside the downloaded ZIP. Copy its contents to your device's SD card root. ED64/gamedata is for X5/X7 OS 3.07–3.11; older menus may use ED64/save.",
+        "Match the save basename to your USA game filename. Start the game; on X5, reset back to the menu after playing before powering off.",
+        "Use only your device's folder; the save data in both folders is identical."
+      ]
+    },
+    "path": "NTSC-U/2c00e5f4/cartridge-save/community-nxoe-4b200ce04c31/flashcarts.zip",
+    "sha256": "4825ec65a80d8b076ff4d838f1687797d946956720117cdad2989076a229d0e8",
+    "size_bytes": 1112
+  },
+  {
+    "save_id": "community-nr6e-736f4b5a2646",
+    "members": {
+      "summercart64": "SummerCart64/cpak_saves/community-nr6e-736f4b5a2646.mpk",
+      "everdrive64": "EverDrive64/ED64/gamedata/Tom Clancy's Rainbow Six (USA).mpk"
+    },
+    "steps": {
+      "summercart64": [
+        "Back up the physical Controller Pak you want to replace.",
+        "Open SummerCart64 inside the downloaded ZIP. Copy its contents to your device's SD card root.",
+        "Restore the dump to a physical Controller Pak connected to your controller. This replaces the whole Pak; SummerCart64 does not emulate a Controller Pak.",
+        "Use only your device's folder; the save data in both folders is identical."
+      ],
+      "everdrive64": [
+        "Back up your existing save and Controller Pak. Return to the EverDrive menu before powering off.",
+        "Open EverDrive64 inside the downloaded ZIP. Copy its contents to your device's SD card root. ED64/gamedata is for X5/X7 OS 3.07–3.11; older menus may use ED64/save.",
+        "Open the MPK in the file browser and copy it to a physical Controller Pak; this replaces the whole Pak.",
+        "Use only your device's folder; the save data in both folders is identical."
+      ]
+    },
+    "path": "NTSC-U/2dde91e1/controller-pak/community-nr6e-736f4b5a2646/flashcarts.zip",
+    "sha256": "bcac7a0b6c67c37691f93017c924b5457d5a845c1de516c7782fb1300e78cc80",
+    "size_bytes": 3714
+  },
+  {
+    "save_id": "community-nlce-77395a6b931d",
+    "members": {
+      "summercart64": "SummerCart64/cpak_saves/community-nlce-77395a6b931d.mpk",
+      "everdrive64": "EverDrive64/ED64/gamedata/Automobili Lamborghini (USA).mpk"
+    },
+    "steps": {
+      "summercart64": [
+        "Back up the physical Controller Pak you want to replace.",
+        "Open SummerCart64 inside the downloaded ZIP. Copy its contents to your device's SD card root.",
+        "Restore the dump to a physical Controller Pak connected to your controller. This replaces the whole Pak; SummerCart64 does not emulate a Controller Pak.",
+        "Use only your device's folder; the save data in both folders is identical."
+      ],
+      "everdrive64": [
+        "Back up your existing save and Controller Pak. Return to the EverDrive menu before powering off.",
+        "Open EverDrive64 inside the downloaded ZIP. Copy its contents to your device's SD card root. ED64/gamedata is for X5/X7 OS 3.07–3.11; older menus may use ED64/save.",
+        "Open the MPK in the file browser and copy it to a physical Controller Pak; this replaces the whole Pak.",
+        "Use only your device's folder; the save data in both folders is identical."
+      ]
+    },
+    "path": "NTSC-U/31eb0049/controller-pak/community-nlce-77395a6b931d/flashcarts.zip",
+    "sha256": "5d814c9d3c4254cb7a068ec350729688f92b896ce0cefb264fa9d7f9e1cf3165",
+    "size_bytes": 10452
+  },
+  {
+    "save_id": "community-nlce-c16fb329e160",
+    "members": {
+      "summercart64": "SummerCart64/cpak_saves/community-nlce-c16fb329e160.mpk",
+      "everdrive64": "EverDrive64/ED64/gamedata/Automobili Lamborghini (USA).mpk"
+    },
+    "steps": {
+      "summercart64": [
+        "Back up the physical Controller Pak you want to replace.",
+        "Open SummerCart64 inside the downloaded ZIP. Copy its contents to your device's SD card root.",
+        "Restore the dump to a physical Controller Pak connected to your controller. This replaces the whole Pak; SummerCart64 does not emulate a Controller Pak.",
+        "Use only your device's folder; the save data in both folders is identical."
+      ],
+      "everdrive64": [
+        "Back up your existing save and Controller Pak. Return to the EverDrive menu before powering off.",
+        "Open EverDrive64 inside the downloaded ZIP. Copy its contents to your device's SD card root. ED64/gamedata is for X5/X7 OS 3.07–3.11; older menus may use ED64/save.",
+        "Open the MPK in the file browser and copy it to a physical Controller Pak; this replaces the whole Pak.",
+        "Use only your device's folder; the save data in both folders is identical."
+      ]
+    },
+    "path": "NTSC-U/31eb0049/controller-pak/community-nlce-c16fb329e160/flashcarts.zip",
+    "sha256": "8ea254c9d2990cf531f5207182ee81cdd2bbb162f1cde43c4adbaa3efe76ffee",
+    "size_bytes": 2296
+  },
+  {
+    "save_id": "community-nyse-30787a546494",
+    "members": {
+      "summercart64": "SummerCart64/saves/Yoshi's Story (USA) (En,Ja).sav",
+      "everdrive64": "EverDrive64/ED64/gamedata/Yoshi's Story (USA) (En,Ja).eep"
+    },
+    "steps": {
+      "summercart64": [
+        "Back up your existing save and switch the console off.",
+        "Open SummerCart64 inside the downloaded ZIP. Copy its contents into the folder containing your matching game file, keeping Use Saves Folder enabled (the default).",
+        "The game filename must be Yoshi's Story (USA) (En,Ja).z64 (or .n64/.v64). If yours has another name, rename the SAV to match it. With Use Saves Folder off, put the SAV beside the game instead.",
+        "Use only your device's folder; the save data in both folders is identical."
+      ],
+      "everdrive64": [
+        "Back up your existing save and Controller Pak. Return to the EverDrive menu before powering off.",
+        "Open EverDrive64 inside the downloaded ZIP. Copy its contents to your device's SD card root. ED64/gamedata is for X5/X7 OS 3.07–3.11; older menus may use ED64/save.",
+        "Match the save basename to your USA game filename. Start the game; on X5, reset back to the menu after playing before powering off.",
+        "Use only your device's folder; the save data in both folders is identical."
+      ]
+    },
+    "path": "NTSC-U/324dfa08/cartridge-save/community-nyse-30787a546494/flashcarts.zip",
+    "sha256": "148ec51134288438cac155a160d184dfba15e65ce04402e2635cda9c91a82be5",
+    "size_bytes": 452
+  },
+  {
+    "save_id": "community-nq2e-8529fa7a2748",
+    "members": {
+      "summercart64": "SummerCart64/cpak_saves/community-nq2e-8529fa7a2748.mpk",
+      "everdrive64": "EverDrive64/ED64/gamedata/Quake II (USA).mpk"
+    },
+    "steps": {
+      "summercart64": [
+        "Back up the physical Controller Pak you want to replace.",
+        "Open SummerCart64 inside the downloaded ZIP. Copy its contents to your device's SD card root.",
+        "Restore the dump to a physical Controller Pak connected to your controller. This replaces the whole Pak; SummerCart64 does not emulate a Controller Pak.",
+        "Use only your device's folder; the save data in both folders is identical."
+      ],
+      "everdrive64": [
+        "Back up your existing save and Controller Pak. Return to the EverDrive menu before powering off.",
+        "Open EverDrive64 inside the downloaded ZIP. Copy its contents to your device's SD card root. ED64/gamedata is for X5/X7 OS 3.07–3.11; older menus may use ED64/save.",
+        "Open the MPK in the file browser and copy it to a physical Controller Pak; this replaces the whole Pak.",
+        "Use only your device's folder; the save data in both folders is identical."
+      ]
+    },
+    "path": "NTSC-U/37579204/controller-pak/community-nq2e-8529fa7a2748/flashcarts.zip",
+    "sha256": "c8e249579f1885686aeba9adfb593fb32bdc13f3b70e4c03e8c75ea3cedc7705",
+    "size_bytes": 852
+  },
+  {
+    "save_id": "community-nmre-c3a03e914924",
+    "members": {
+      "summercart64": "SummerCart64/saves/MRC - Multi-Racing Championship (USA).sav",
+      "everdrive64": "EverDrive64/ED64/gamedata/MRC - Multi-Racing Championship (USA).eep"
+    },
+    "steps": {
+      "summercart64": [
+        "Back up your existing save and switch the console off.",
+        "Open SummerCart64 inside the downloaded ZIP. Copy its contents into the folder containing your matching game file, keeping Use Saves Folder enabled (the default).",
+        "The game filename must be MRC - Multi-Racing Championship (USA).z64 (or .n64/.v64). If yours has another name, rename the SAV to match it. With Use Saves Folder off, put the SAV beside the game instead.",
+        "Use only your device's folder; the save data in both folders is identical."
+      ],
+      "everdrive64": [
+        "Back up your existing save and Controller Pak. Return to the EverDrive menu before powering off.",
+        "Open EverDrive64 inside the downloaded ZIP. Copy its contents to your device's SD card root. ED64/gamedata is for X5/X7 OS 3.07–3.11; older menus may use ED64/save.",
+        "Match the save basename to your USA game filename. Start the game; on X5, reset back to the menu after playing before powering off.",
+        "Use only your device's folder; the save data in both folders is identical."
+      ]
+    },
+    "path": "NTSC-U/377e874d/cartridge-save/community-nmre-c3a03e914924/flashcarts.zip",
+    "sha256": "1554d4826866dc0675bc998b8383b99c251adbce4fafd6fc204c30a9b6878b84",
+    "size_bytes": 816
+  },
+  {
+    "save_id": "community-nmre-38e4ffe66323",
+    "members": {
+      "summercart64": "SummerCart64/cpak_saves/community-nmre-38e4ffe66323.mpk",
+      "everdrive64": "EverDrive64/ED64/gamedata/MRC - Multi-Racing Championship (USA).mpk"
+    },
+    "steps": {
+      "summercart64": [
+        "Back up the physical Controller Pak you want to replace.",
+        "Open SummerCart64 inside the downloaded ZIP. Copy its contents to your device's SD card root.",
+        "Restore the dump to a physical Controller Pak connected to your controller. This replaces the whole Pak; SummerCart64 does not emulate a Controller Pak.",
+        "Use only your device's folder; the save data in both folders is identical."
+      ],
+      "everdrive64": [
+        "Back up your existing save and Controller Pak. Return to the EverDrive menu before powering off.",
+        "Open EverDrive64 inside the downloaded ZIP. Copy its contents to your device's SD card root. ED64/gamedata is for X5/X7 OS 3.07–3.11; older menus may use ED64/save.",
+        "Open the MPK in the file browser and copy it to a physical Controller Pak; this replaces the whole Pak.",
+        "Use only your device's folder; the save data in both folders is identical."
+      ]
+    },
+    "path": "NTSC-U/377e874d/controller-pak/community-nmre-38e4ffe66323/flashcarts.zip",
+    "sha256": "8987c68e87a7b02ea3ce145c4fdb324daec0fe17537c745d0f37d7b69f543205",
+    "size_bytes": 17074
+  },
+  {
+    "save_id": "community-nn6e-20db06768911",
+    "members": {
+      "summercart64": "SummerCart64/saves/Dr. Mario 64 (USA).sav",
+      "everdrive64": "EverDrive64/ED64/gamedata/Dr. Mario 64 (USA).eep"
+    },
+    "steps": {
+      "summercart64": [
+        "Back up your existing save and switch the console off.",
+        "Open SummerCart64 inside the downloaded ZIP. Copy its contents into the folder containing your matching game file, keeping Use Saves Folder enabled (the default).",
+        "The game filename must be Dr. Mario 64 (USA).z64 (or .n64/.v64). If yours has another name, rename the SAV to match it. With Use Saves Folder off, put the SAV beside the game instead.",
+        "Use only your device's folder; the save data in both folders is identical."
+      ],
+      "everdrive64": [
+        "Back up your existing save and Controller Pak. Return to the EverDrive menu before powering off.",
+        "Open EverDrive64 inside the downloaded ZIP. Copy its contents to your device's SD card root. ED64/gamedata is for X5/X7 OS 3.07–3.11; older menus may use ED64/save.",
+        "Match the save basename to your USA game filename. Start the game; on X5, reset back to the menu after playing before powering off.",
+        "Use only your device's folder; the save data in both folders is identical."
+      ]
+    },
+    "path": "NTSC-U/3b356814/cartridge-save/community-nn6e-20db06768911/flashcarts.zip",
+    "sha256": "36d6eebfce865bd38abe278115c97e54898f9c47689d2893ca240a31d65fc892",
+    "size_bytes": 516
+  },
+  {
+    "save_id": "community-ndye-fa8b26835159",
+    "members": {
+      "summercart64": "SummerCart64/saves/Diddy Kong Racing (USA) (En,Fr) (Rev 1).sav",
+      "everdrive64": "EverDrive64/ED64/gamedata/Diddy Kong Racing (USA) (En,Fr) (Rev 1).eep"
+    },
+    "steps": {
+      "summercart64": [
+        "Back up your existing save and switch the console off.",
+        "Open SummerCart64 inside the downloaded ZIP. Copy its contents into the folder containing your matching game file, keeping Use Saves Folder enabled (the default).",
+        "The game filename must be Diddy Kong Racing (USA) (En,Fr) (Rev 1).z64 (or .n64/.v64). If yours has another name, rename the SAV to match it. With Use Saves Folder off, put the SAV beside the game instead.",
+        "Use only your device's folder; the save data in both folders is identical."
+      ],
+      "everdrive64": [
+        "Back up your existing save and Controller Pak. Return to the EverDrive menu before powering off.",
+        "Open EverDrive64 inside the downloaded ZIP. Copy its contents to your device's SD card root. ED64/gamedata is for X5/X7 OS 3.07–3.11; older menus may use ED64/save.",
+        "Match the save basename to your USA game filename. Start the game; on X5, reset back to the menu after playing before powering off.",
+        "Use only your device's folder; the save data in both folders is identical."
+      ]
+    },
+    "path": "NTSC-U/40de0109/cartridge-save/community-ndye-fa8b26835159/flashcarts.zip",
+    "sha256": "8e928dea27a958b75c83de5fcf551c8326cf7b25f15edbb09ae4c65904a45ce6",
+    "size_bytes": 1108
+  },
+  {
+    "save_id": "community-nr2e-cd9de26df410",
+    "members": {
+      "summercart64": "SummerCart64/cpak_saves/community-nr2e-cd9de26df410.mpk",
+      "everdrive64": "EverDrive64/ED64/gamedata/Rush 2 - Extreme Racing USA (USA).mpk"
+    },
+    "steps": {
+      "summercart64": [
+        "Back up the physical Controller Pak you want to replace.",
+        "Open SummerCart64 inside the downloaded ZIP. Copy its contents to your device's SD card root.",
+        "Restore the dump to a physical Controller Pak connected to your controller. This replaces the whole Pak; SummerCart64 does not emulate a Controller Pak.",
+        "Use only your device's folder; the save data in both folders is identical."
+      ],
+      "everdrive64": [
+        "Back up your existing save and Controller Pak. Return to the EverDrive menu before powering off.",
+        "Open EverDrive64 inside the downloaded ZIP. Copy its contents to your device's SD card root. ED64/gamedata is for X5/X7 OS 3.07–3.11; older menus may use ED64/save.",
+        "Open the MPK in the file browser and copy it to a physical Controller Pak; this replaces the whole Pak.",
+        "Use only your device's folder; the save data in both folders is identical."
+      ]
+    },
+    "path": "NTSC-U/431a0df7/controller-pak/community-nr2e-cd9de26df410/flashcarts.zip",
+    "sha256": "f447e7b784bd4e0c5972e7b909e7f284f8ba3229bb7869cff188b820c222a6ee",
+    "size_bytes": 2788
+  },
+  {
+    "save_id": "community-ntue-00c189e66886",
+    "members": {
+      "summercart64": "SummerCart64/cpak_saves/community-ntue-00c189e66886.mpk",
+      "everdrive64": "EverDrive64/ED64/gamedata/Turok - Dinosaur Hunter (USA) (Rev 2).mpk"
+    },
+    "steps": {
+      "summercart64": [
+        "Back up the physical Controller Pak you want to replace.",
+        "Open SummerCart64 inside the downloaded ZIP. Copy its contents to your device's SD card root.",
+        "Restore the dump to a physical Controller Pak connected to your controller. This replaces the whole Pak; SummerCart64 does not emulate a Controller Pak.",
+        "Use only your device's folder; the save data in both folders is identical."
+      ],
+      "everdrive64": [
+        "Back up your existing save and Controller Pak. Return to the EverDrive menu before powering off.",
+        "Open EverDrive64 inside the downloaded ZIP. Copy its contents to your device's SD card root. ED64/gamedata is for X5/X7 OS 3.07–3.11; older menus may use ED64/save.",
+        "Open the MPK in the file browser and copy it to a physical Controller Pak; this replaces the whole Pak.",
+        "Use only your device's folder; the save data in both folders is identical."
+      ]
+    },
+    "path": "NTSC-U/49326676/controller-pak/community-ntue-00c189e66886/flashcarts.zip",
+    "sha256": "9a88a6769228d8f91cdd46d639d4795d967d9d4f1dec00d29836e4014884a2d1",
+    "size_bytes": 8946
+  },
+  {
+    "save_id": "community-ntue-7705328a7c6b",
+    "members": {
+      "summercart64": "SummerCart64/cpak_saves/community-ntue-7705328a7c6b.mpk",
+      "everdrive64": "EverDrive64/ED64/gamedata/Turok - Dinosaur Hunter (USA) (Rev 2).mpk"
+    },
+    "steps": {
+      "summercart64": [
+        "Back up the physical Controller Pak you want to replace.",
+        "Open SummerCart64 inside the downloaded ZIP. Copy its contents to your device's SD card root.",
+        "Restore the dump to a physical Controller Pak connected to your controller. This replaces the whole Pak; SummerCart64 does not emulate a Controller Pak.",
+        "Use only your device's folder; the save data in both folders is identical."
+      ],
+      "everdrive64": [
+        "Back up your existing save and Controller Pak. Return to the EverDrive menu before powering off.",
+        "Open EverDrive64 inside the downloaded ZIP. Copy its contents to your device's SD card root. ED64/gamedata is for X5/X7 OS 3.07–3.11; older menus may use ED64/save.",
+        "Open the MPK in the file browser and copy it to a physical Controller Pak; this replaces the whole Pak.",
+        "Use only your device's folder; the save data in both folders is identical."
+      ]
+    },
+    "path": "NTSC-U/49326676/controller-pak/community-ntue-7705328a7c6b/flashcarts.zip",
+    "sha256": "21030202ea50783989d802fe39ac9ee3a364136a9d7d339f429c61ea9bfda6ca",
+    "size_bytes": 1788
+  },
+  {
+    "save_id": "community-ndze-5f2ccdecf941",
+    "members": {
+      "summercart64": "SummerCart64/cpak_saves/community-ndze-5f2ccdecf941.mpk",
+      "everdrive64": "EverDrive64/ED64/gamedata/Duke Nukem - Zero Hour (USA).mpk"
+    },
+    "steps": {
+      "summercart64": [
+        "Back up the physical Controller Pak you want to replace.",
+        "Open SummerCart64 inside the downloaded ZIP. Copy its contents to your device's SD card root.",
+        "Restore the dump to a physical Controller Pak connected to your controller. This replaces the whole Pak; SummerCart64 does not emulate a Controller Pak.",
+        "Use only your device's folder; the save data in both folders is identical."
+      ],
+      "everdrive64": [
+        "Back up your existing save and Controller Pak. Return to the EverDrive menu before powering off.",
+        "Open EverDrive64 inside the downloaded ZIP. Copy its contents to your device's SD card root. ED64/gamedata is for X5/X7 OS 3.07–3.11; older menus may use ED64/save.",
+        "Open the MPK in the file browser and copy it to a physical Controller Pak; this replaces the whole Pak.",
+        "Use only your device's folder; the save data in both folders is identical."
+      ]
+    },
+    "path": "NTSC-U/4a45416e/controller-pak/community-ndze-5f2ccdecf941/flashcarts.zip",
+    "sha256": "9ec0d88993f2fb95b18fce77b03a11d05da07591674ac8990e37b94d493f1fa2",
+    "size_bytes": 1032
+  },
+  {
+    "save_id": "community-nb7e-2770907742f4",
+    "members": {
+      "summercart64": "SummerCart64/saves/Banjo-Tooie (USA).sav",
+      "everdrive64": "EverDrive64/ED64/gamedata/Banjo-Tooie (USA).eep"
+    },
+    "steps": {
+      "summercart64": [
+        "Back up your existing save and switch the console off.",
+        "Open SummerCart64 inside the downloaded ZIP. Copy its contents into the folder containing your matching game file, keeping Use Saves Folder enabled (the default).",
+        "The game filename must be Banjo-Tooie (USA).z64 (or .n64/.v64). If yours has another name, rename the SAV to match it. With Use Saves Folder off, put the SAV beside the game instead.",
+        "Use only your device's folder; the save data in both folders is identical."
+      ],
+      "everdrive64": [
+        "Back up your existing save and Controller Pak. Return to the EverDrive menu before powering off.",
+        "Open EverDrive64 inside the downloaded ZIP. Copy its contents to your device's SD card root. ED64/gamedata is for X5/X7 OS 3.07–3.11; older menus may use ED64/save.",
+        "Match the save basename to your USA game filename. Start the game; on X5, reset back to the menu after playing before powering off.",
+        "Use only your device's folder; the save data in both folders is identical."
+      ]
+    },
+    "path": "NTSC-U/4f9832d9/cartridge-save/community-nb7e-2770907742f4/flashcarts.zip",
+    "sha256": "1b75b67628350f1b1efa4c24d2fc85ddc95f3addeb577990a10baf2e4d2ded9a",
+    "size_bytes": 1164
+  },
+  {
+    "save_id": "community-nb7e-3d7efbd15891",
+    "members": {
+      "summercart64": "SummerCart64/saves/Banjo-Tooie (USA).sav",
+      "everdrive64": "EverDrive64/ED64/gamedata/Banjo-Tooie (USA).eep"
+    },
+    "steps": {
+      "summercart64": [
+        "Back up your existing save and switch the console off.",
+        "Open SummerCart64 inside the downloaded ZIP. Copy its contents into the folder containing your matching game file, keeping Use Saves Folder enabled (the default).",
+        "The game filename must be Banjo-Tooie (USA).z64 (or .n64/.v64). If yours has another name, rename the SAV to match it. With Use Saves Folder off, put the SAV beside the game instead.",
+        "Use only your device's folder; the save data in both folders is identical."
+      ],
+      "everdrive64": [
+        "Back up your existing save and Controller Pak. Return to the EverDrive menu before powering off.",
+        "Open EverDrive64 inside the downloaded ZIP. Copy its contents to your device's SD card root. ED64/gamedata is for X5/X7 OS 3.07–3.11; older menus may use ED64/save.",
+        "Match the save basename to your USA game filename. Start the game; on X5, reset back to the menu after playing before powering off.",
+        "Use only your device's folder; the save data in both folders is identical."
+      ]
+    },
+    "path": "NTSC-U/4f9832d9/cartridge-save/community-nb7e-3d7efbd15891/flashcarts.zip",
+    "sha256": "121ac58f7b4734f368c58dc39a0c52b2f1794f2ff1622abd1111dc9ca0a24d2a",
+    "size_bytes": 1828
+  },
+  {
+    "save_id": "community-nlge-eb61eb55e4e2",
+    "members": {
+      "summercart64": "SummerCart64/cpak_saves/community-nlge-eb61eb55e4e2.mpk",
+      "everdrive64": "EverDrive64/ED64/gamedata/LEGO Racers (USA) (En,Fr,De,Es,It,Nl,Sv,No,Da,Fi).mpk"
+    },
+    "steps": {
+      "summercart64": [
+        "Back up the physical Controller Pak you want to replace.",
+        "Open SummerCart64 inside the downloaded ZIP. Copy its contents to your device's SD card root.",
+        "Restore the dump to a physical Controller Pak connected to your controller. This replaces the whole Pak; SummerCart64 does not emulate a Controller Pak.",
+        "Use only your device's folder; the save data in both folders is identical."
+      ],
+      "everdrive64": [
+        "Back up your existing save and Controller Pak. Return to the EverDrive menu before powering off.",
+        "Open EverDrive64 inside the downloaded ZIP. Copy its contents to your device's SD card root. ED64/gamedata is for X5/X7 OS 3.07–3.11; older menus may use ED64/save.",
+        "Open the MPK in the file browser and copy it to a physical Controller Pak; this replaces the whole Pak.",
+        "Use only your device's folder; the save data in both folders is identical."
+      ]
+    },
+    "path": "NTSC-U/5172939b/controller-pak/community-nlge-eb61eb55e4e2/flashcarts.zip",
+    "sha256": "2fdf716503427b38621568e898ca04f105a856d84d66361dc2d8d6526e629e70",
+    "size_bytes": 1272
+  },
+  {
+    "save_id": "community-nfge-c0bf6c69bfdc",
+    "members": {
+      "summercart64": "SummerCart64/saves/Fighter Destiny 2 (USA).sav",
+      "everdrive64": "EverDrive64/ED64/gamedata/Fighter Destiny 2 (USA).eep"
+    },
+    "steps": {
+      "summercart64": [
+        "Back up your existing save and switch the console off.",
+        "Open SummerCart64 inside the downloaded ZIP. Copy its contents into the folder containing your matching game file, keeping Use Saves Folder enabled (the default).",
+        "The game filename must be Fighter Destiny 2 (USA).z64 (or .n64/.v64). If yours has another name, rename the SAV to match it. With Use Saves Folder off, put the SAV beside the game instead.",
+        "Use only your device's folder; the save data in both folders is identical."
+      ],
+      "everdrive64": [
+        "Back up your existing save and Controller Pak. Return to the EverDrive menu before powering off.",
+        "Open EverDrive64 inside the downloaded ZIP. Copy its contents to your device's SD card root. ED64/gamedata is for X5/X7 OS 3.07–3.11; older menus may use ED64/save.",
+        "Match the save basename to your USA game filename. Start the game; on X5, reset back to the menu after playing before powering off.",
+        "Use only your device's folder; the save data in both folders is identical."
+      ]
+    },
+    "path": "NTSC-U/5218eb6c/cartridge-save/community-nfge-c0bf6c69bfdc/flashcarts.zip",
+    "sha256": "ad6d942c0ff1e7f727e98096711735cd9b93d4ed640956163a1435bc28ec44d3",
+    "size_bytes": 1038
+  },
+  {
+    "save_id": "community-nvge-9197e774be54",
+    "members": {
+      "summercart64": "SummerCart64/cpak_saves/community-nvge-9197e774be54.mpk",
+      "everdrive64": "EverDrive64/ED64/gamedata/Vigilante 8 - 2nd Offense (USA).mpk"
+    },
+    "steps": {
+      "summercart64": [
+        "Back up the physical Controller Pak you want to replace.",
+        "Open SummerCart64 inside the downloaded ZIP. Copy its contents to your device's SD card root.",
+        "Restore the dump to a physical Controller Pak connected to your controller. This replaces the whole Pak; SummerCart64 does not emulate a Controller Pak.",
+        "Use only your device's folder; the save data in both folders is identical."
+      ],
+      "everdrive64": [
+        "Back up your existing save and Controller Pak. Return to the EverDrive menu before powering off.",
+        "Open EverDrive64 inside the downloaded ZIP. Copy its contents to your device's SD card root. ED64/gamedata is for X5/X7 OS 3.07–3.11; older menus may use ED64/save.",
+        "Open the MPK in the file browser and copy it to a physical Controller Pak; this replaces the whole Pak.",
+        "Use only your device's folder; the save data in both folders is identical."
+      ]
+    },
+    "path": "NTSC-U/534e58e0/controller-pak/community-nvge-9197e774be54/flashcarts.zip",
+    "sha256": "b77cdfc25b6f729f00c1eeffe1c1360b7ad67ac99f36777aeca0169ab26d7e4b",
+    "size_bytes": 1086
+  },
+  {
+    "save_id": "community-czle-db4c6be10397",
+    "members": {
+      "summercart64": "SummerCart64/saves/Legend of Zelda, The - Ocarina of Time (USA) (Rev 1).sav",
+      "everdrive64": "EverDrive64/ED64/gamedata/Legend of Zelda, The - Ocarina of Time (USA) (Rev 1).srm"
+    },
+    "steps": {
+      "summercart64": [
+        "Back up your existing save and switch the console off.",
+        "Open SummerCart64 inside the downloaded ZIP. Copy its contents into the folder containing your matching game file, keeping Use Saves Folder enabled (the default).",
+        "The game filename must be Legend of Zelda, The - Ocarina of Time (USA) (Rev 1).z64 (or .n64/.v64). If yours has another name, rename the SAV to match it. With Use Saves Folder off, put the SAV beside the game instead.",
+        "Use only your device's folder; the save data in both folders is identical."
+      ],
+      "everdrive64": [
+        "Back up your existing save and Controller Pak. Return to the EverDrive menu before powering off.",
+        "Open EverDrive64 inside the downloaded ZIP. Copy its contents to your device's SD card root. ED64/gamedata is for X5/X7 OS 3.07–3.11; older menus may use ED64/save.",
+        "Match the save basename to your USA game filename. Start the game; on X5, reset back to the menu after playing before powering off.",
+        "Use only your device's folder; the save data in both folders is identical."
+      ]
+    },
+    "path": "NTSC-U/53d8a515/cartridge-save/community-czle-db4c6be10397/flashcarts.zip",
+    "sha256": "03f3c31fa25ed3e0ad50b516efacb45ca17eadf0451de31cd6389696fdc4d45c",
+    "size_bytes": 2964
+  },
+  {
+    "save_id": "community-nd4e-046f8161592f",
+    "members": {
+      "summercart64": "SummerCart64/cpak_saves/community-nd4e-046f8161592f.mpk",
+      "everdrive64": "EverDrive64/ED64/gamedata/Castlevania - Legacy of Darkness (USA).mpk"
+    },
+    "steps": {
+      "summercart64": [
+        "Back up the physical Controller Pak you want to replace.",
+        "Open SummerCart64 inside the downloaded ZIP. Copy its contents to your device's SD card root.",
+        "Restore the dump to a physical Controller Pak connected to your controller. This replaces the whole Pak; SummerCart64 does not emulate a Controller Pak.",
+        "Use only your device's folder; the save data in both folders is identical."
+      ],
+      "everdrive64": [
+        "Back up your existing save and Controller Pak. Return to the EverDrive menu before powering off.",
+        "Open EverDrive64 inside the downloaded ZIP. Copy its contents to your device's SD card root. ED64/gamedata is for X5/X7 OS 3.07–3.11; older menus may use ED64/save.",
+        "Open the MPK in the file browser and copy it to a physical Controller Pak; this replaces the whole Pak.",
+        "Use only your device's folder; the save data in both folders is identical."
+      ]
+    },
+    "path": "NTSC-U/571f4aa3/controller-pak/community-nd4e-046f8161592f/flashcarts.zip",
+    "sha256": "48e3822e5a82412acb9a91d8119e6c1d470a30d0bf26d741ef2a6fd6c7468f86",
+    "size_bytes": 1504
+  },
+  {
+    "save_id": "community-nd4e-bd2aa5ef369d",
+    "members": {
+      "summercart64": "SummerCart64/cpak_saves/community-nd4e-bd2aa5ef369d.mpk",
+      "everdrive64": "EverDrive64/ED64/gamedata/Castlevania - Legacy of Darkness (USA).mpk"
+    },
+    "steps": {
+      "summercart64": [
+        "Back up the physical Controller Pak you want to replace.",
+        "Open SummerCart64 inside the downloaded ZIP. Copy its contents to your device's SD card root.",
+        "Restore the dump to a physical Controller Pak connected to your controller. This replaces the whole Pak; SummerCart64 does not emulate a Controller Pak.",
+        "Use only your device's folder; the save data in both folders is identical."
+      ],
+      "everdrive64": [
+        "Back up your existing save and Controller Pak. Return to the EverDrive menu before powering off.",
+        "Open EverDrive64 inside the downloaded ZIP. Copy its contents to your device's SD card root. ED64/gamedata is for X5/X7 OS 3.07–3.11; older menus may use ED64/save.",
+        "Open the MPK in the file browser and copy it to a physical Controller Pak; this replaces the whole Pak.",
+        "Use only your device's folder; the save data in both folders is identical."
+      ]
+    },
+    "path": "NTSC-U/571f4aa3/controller-pak/community-nd4e-bd2aa5ef369d/flashcarts.zip",
+    "sha256": "0c6d87aa9755d05bf5a1797416688b15c9b59e068be7c1c06340be258f2a4771",
+    "size_bytes": 1558
+  },
+  {
+    "save_id": "community-nd4e-c612d06622f1",
+    "members": {
+      "summercart64": "SummerCart64/cpak_saves/community-nd4e-c612d06622f1.mpk",
+      "everdrive64": "EverDrive64/ED64/gamedata/Castlevania - Legacy of Darkness (USA).mpk"
+    },
+    "steps": {
+      "summercart64": [
+        "Back up the physical Controller Pak you want to replace.",
+        "Open SummerCart64 inside the downloaded ZIP. Copy its contents to your device's SD card root.",
+        "Restore the dump to a physical Controller Pak connected to your controller. This replaces the whole Pak; SummerCart64 does not emulate a Controller Pak.",
+        "Use only your device's folder; the save data in both folders is identical."
+      ],
+      "everdrive64": [
+        "Back up your existing save and Controller Pak. Return to the EverDrive menu before powering off.",
+        "Open EverDrive64 inside the downloaded ZIP. Copy its contents to your device's SD card root. ED64/gamedata is for X5/X7 OS 3.07–3.11; older menus may use ED64/save.",
+        "Open the MPK in the file browser and copy it to a physical Controller Pak; this replaces the whole Pak.",
+        "Use only your device's folder; the save data in both folders is identical."
+      ]
+    },
+    "path": "NTSC-U/571f4aa3/controller-pak/community-nd4e-c612d06622f1/flashcarts.zip",
+    "sha256": "41280df2dcb95bb1384093745a6beb32f8c60f946397f1cf407de0d24d1d63be",
+    "size_bytes": 1466
+  },
+  {
+    "save_id": "community-nd4e-e53e793b8da8",
+    "members": {
+      "summercart64": "SummerCart64/cpak_saves/community-nd4e-e53e793b8da8.mpk",
+      "everdrive64": "EverDrive64/ED64/gamedata/Castlevania - Legacy of Darkness (USA).mpk"
+    },
+    "steps": {
+      "summercart64": [
+        "Back up the physical Controller Pak you want to replace.",
+        "Open SummerCart64 inside the downloaded ZIP. Copy its contents to your device's SD card root.",
+        "Restore the dump to a physical Controller Pak connected to your controller. This replaces the whole Pak; SummerCart64 does not emulate a Controller Pak.",
+        "Use only your device's folder; the save data in both folders is identical."
+      ],
+      "everdrive64": [
+        "Back up your existing save and Controller Pak. Return to the EverDrive menu before powering off.",
+        "Open EverDrive64 inside the downloaded ZIP. Copy its contents to your device's SD card root. ED64/gamedata is for X5/X7 OS 3.07–3.11; older menus may use ED64/save.",
+        "Open the MPK in the file browser and copy it to a physical Controller Pak; this replaces the whole Pak.",
+        "Use only your device's folder; the save data in both folders is identical."
+      ]
+    },
+    "path": "NTSC-U/571f4aa3/controller-pak/community-nd4e-e53e793b8da8/flashcarts.zip",
+    "sha256": "06bfbd55c8b2e188d56f8c5e4d7c684d659dd154702be37afdfc286722ae123c",
+    "size_bytes": 1412
+  },
+  {
+    "save_id": "community-ncre-8a17a087c969",
+    "members": {
+      "summercart64": "SummerCart64/cpak_saves/community-ncre-8a17a087c969.mpk",
+      "everdrive64": "EverDrive64/ED64/gamedata/Penny Racers (USA).mpk"
+    },
+    "steps": {
+      "summercart64": [
+        "Back up the physical Controller Pak you want to replace.",
+        "Open SummerCart64 inside the downloaded ZIP. Copy its contents to your device's SD card root.",
+        "Restore the dump to a physical Controller Pak connected to your controller. This replaces the whole Pak; SummerCart64 does not emulate a Controller Pak.",
+        "Use only your device's folder; the save data in both folders is identical."
+      ],
+      "everdrive64": [
+        "Back up your existing save and Controller Pak. Return to the EverDrive menu before powering off.",
+        "Open EverDrive64 inside the downloaded ZIP. Copy its contents to your device's SD card root. ED64/gamedata is for X5/X7 OS 3.07–3.11; older menus may use ED64/save.",
+        "Open the MPK in the file browser and copy it to a physical Controller Pak; this replaces the whole Pak.",
+        "Use only your device's folder; the save data in both folders is identical."
+      ]
+    },
+    "path": "NTSC-U/5a98de60/controller-pak/community-ncre-8a17a087c969/flashcarts.zip",
+    "sha256": "5d325f2b499ebfe72dfa27e55824f67919d9a950ae2b7eab79f17289484b1c3b",
+    "size_bytes": 1306
+  },
+  {
+    "save_id": "community-nsfe-e37018936c7c",
+    "members": {
+      "summercart64": "SummerCart64/cpak_saves/community-nsfe-e37018936c7c.mpk",
+      "everdrive64": "EverDrive64/ED64/gamedata/San Francisco Rush - Extreme Racing (USA) (En,Fr,De) (Rev 1).mpk"
+    },
+    "steps": {
+      "summercart64": [
+        "Back up the physical Controller Pak you want to replace.",
+        "Open SummerCart64 inside the downloaded ZIP. Copy its contents to your device's SD card root.",
+        "Restore the dump to a physical Controller Pak connected to your controller. This replaces the whole Pak; SummerCart64 does not emulate a Controller Pak.",
+        "Use only your device's folder; the save data in both folders is identical."
+      ],
+      "everdrive64": [
+        "Back up your existing save and Controller Pak. Return to the EverDrive menu before powering off.",
+        "Open EverDrive64 inside the downloaded ZIP. Copy its contents to your device's SD card root. ED64/gamedata is for X5/X7 OS 3.07–3.11; older menus may use ED64/save.",
+        "Open the MPK in the file browser and copy it to a physical Controller Pak; this replaces the whole Pak.",
+        "Use only your device's folder; the save data in both folders is identical."
+      ]
+    },
+    "path": "NTSC-U/5d505ffa/controller-pak/community-nsfe-e37018936c7c/flashcarts.zip",
+    "sha256": "4317a9a0a4f2d7731e2e5e6378e3169fb938a0dc8093dfe7412e85e1998b0d6d",
+    "size_bytes": 1734
+  },
+  {
+    "save_id": "community-nffe-b0cd59db7c7d",
+    "members": {
+      "summercart64": "SummerCart64/cpak_saves/community-nffe-b0cd59db7c7d.mpk",
+      "everdrive64": "EverDrive64/ED64/gamedata/Fighting Force 64 (USA).mpk"
+    },
+    "steps": {
+      "summercart64": [
+        "Back up the physical Controller Pak you want to replace.",
+        "Open SummerCart64 inside the downloaded ZIP. Copy its contents to your device's SD card root.",
+        "Restore the dump to a physical Controller Pak connected to your controller. This replaces the whole Pak; SummerCart64 does not emulate a Controller Pak.",
+        "Use only your device's folder; the save data in both folders is identical."
+      ],
+      "everdrive64": [
+        "Back up your existing save and Controller Pak. Return to the EverDrive menu before powering off.",
+        "Open EverDrive64 inside the downloaded ZIP. Copy its contents to your device's SD card root. ED64/gamedata is for X5/X7 OS 3.07–3.11; older menus may use ED64/save.",
+        "Open the MPK in the file browser and copy it to a physical Controller Pak; this replaces the whole Pak.",
+        "Use only your device's folder; the save data in both folders is identical."
+      ]
+    },
+    "path": "NTSC-U/6101e995/controller-pak/community-nffe-b0cd59db7c7d/flashcarts.zip",
+    "sha256": "37adc703f45881ea2679e1317eee3cb18ce066a7dbb47d6f2af617c9eba0b9b8",
+    "size_bytes": 5954
+  },
+  {
+    "save_id": "community-nffe-cb40501de69d",
+    "members": {
+      "summercart64": "SummerCart64/cpak_saves/community-nffe-cb40501de69d.mpk",
+      "everdrive64": "EverDrive64/ED64/gamedata/Fighting Force 64 (USA).mpk"
+    },
+    "steps": {
+      "summercart64": [
+        "Back up the physical Controller Pak you want to replace.",
+        "Open SummerCart64 inside the downloaded ZIP. Copy its contents to your device's SD card root.",
+        "Restore the dump to a physical Controller Pak connected to your controller. This replaces the whole Pak; SummerCart64 does not emulate a Controller Pak.",
+        "Use only your device's folder; the save data in both folders is identical."
+      ],
+      "everdrive64": [
+        "Back up your existing save and Controller Pak. Return to the EverDrive menu before powering off.",
+        "Open EverDrive64 inside the downloaded ZIP. Copy its contents to your device's SD card root. ED64/gamedata is for X5/X7 OS 3.07–3.11; older menus may use ED64/save.",
+        "Open the MPK in the file browser and copy it to a physical Controller Pak; this replaces the whole Pak.",
+        "Use only your device's folder; the save data in both folders is identical."
+      ]
+    },
+    "path": "NTSC-U/6101e995/controller-pak/community-nffe-cb40501de69d/flashcarts.zip",
+    "sha256": "11eda3202a44702ffa1ef6db52d1023f2765ca0f129262e9cd04ea3d866f85cc",
+    "size_bytes": 688
+  },
+  {
+    "save_id": "community-nwde-0cbe328e0cc7",
+    "members": {
+      "summercart64": "SummerCart64/cpak_saves/community-nwde-0cbe328e0cc7.mpk",
+      "everdrive64": "EverDrive64/ED64/gamedata/WinBack - Covert Operations (USA).mpk"
+    },
+    "steps": {
+      "summercart64": [
+        "Back up the physical Controller Pak you want to replace.",
+        "Open SummerCart64 inside the downloaded ZIP. Copy its contents to your device's SD card root.",
+        "Restore the dump to a physical Controller Pak connected to your controller. This replaces the whole Pak; SummerCart64 does not emulate a Controller Pak.",
+        "Use only your device's folder; the save data in both folders is identical."
+      ],
+      "everdrive64": [
+        "Back up your existing save and Controller Pak. Return to the EverDrive menu before powering off.",
+        "Open EverDrive64 inside the downloaded ZIP. Copy its contents to your device's SD card root. ED64/gamedata is for X5/X7 OS 3.07–3.11; older menus may use ED64/save.",
+        "Open the MPK in the file browser and copy it to a physical Controller Pak; this replaces the whole Pak.",
+        "Use only your device's folder; the save data in both folders is identical."
+      ]
+    },
+    "path": "NTSC-U/6153de1c/controller-pak/community-nwde-0cbe328e0cc7/flashcarts.zip",
+    "sha256": "c0284a909e0be2d3af9b9dd64463fa7abfe540848b57212462fe8a7a9b240e42",
+    "size_bytes": 5392
+  },
+  {
+    "save_id": "community-ntte-8b59e2756cb8",
+    "members": {
+      "summercart64": "SummerCart64/cpak_saves/community-ntte-8b59e2756cb8.mpk",
+      "everdrive64": "EverDrive64/ED64/gamedata/Tonic Trouble (USA) (Rev 1).mpk"
+    },
+    "steps": {
+      "summercart64": [
+        "Back up the physical Controller Pak you want to replace.",
+        "Open SummerCart64 inside the downloaded ZIP. Copy its contents to your device's SD card root.",
+        "Restore the dump to a physical Controller Pak connected to your controller. This replaces the whole Pak; SummerCart64 does not emulate a Controller Pak.",
+        "Use only your device's folder; the save data in both folders is identical."
+      ],
+      "everdrive64": [
+        "Back up your existing save and Controller Pak. Return to the EverDrive menu before powering off.",
+        "Open EverDrive64 inside the downloaded ZIP. Copy its contents to your device's SD card root. ED64/gamedata is for X5/X7 OS 3.07–3.11; older menus may use ED64/save.",
+        "Open the MPK in the file browser and copy it to a physical Controller Pak; this replaces the whole Pak.",
+        "Use only your device's folder; the save data in both folders is identical."
+      ]
+    },
+    "path": "NTSC-U/647e59ff/controller-pak/community-ntte-8b59e2756cb8/flashcarts.zip",
+    "sha256": "d0fac0a5a4d1a8e45c3664570cc2ac4dcaed0d022ec9366b1fce11563edc8a18",
+    "size_bytes": 9810
+  },
+  {
+    "save_id": "community-nt2e-954f06ad8c11",
+    "members": {
+      "summercart64": "SummerCart64/cpak_saves/community-nt2e-954f06ad8c11.mpk",
+      "everdrive64": "EverDrive64/ED64/gamedata/Turok 2 - Seeds of Evil (USA) (Rev 1).mpk"
+    },
+    "steps": {
+      "summercart64": [
+        "Back up the physical Controller Pak you want to replace.",
+        "Open SummerCart64 inside the downloaded ZIP. Copy its contents to your device's SD card root.",
+        "Restore the dump to a physical Controller Pak connected to your controller. This replaces the whole Pak; SummerCart64 does not emulate a Controller Pak.",
+        "Use only your device's folder; the save data in both folders is identical."
+      ],
+      "everdrive64": [
+        "Back up your existing save and Controller Pak. Return to the EverDrive menu before powering off.",
+        "Open EverDrive64 inside the downloaded ZIP. Copy its contents to your device's SD card root. ED64/gamedata is for X5/X7 OS 3.07–3.11; older menus may use ED64/save.",
+        "Open the MPK in the file browser and copy it to a physical Controller Pak; this replaces the whole Pak.",
+        "Use only your device's folder; the save data in both folders is identical."
+      ]
+    },
+    "path": "NTSC-U/6ec0e493/controller-pak/community-nt2e-954f06ad8c11/flashcarts.zip",
+    "sha256": "8b2ab5aa16fdb98e415b2634ffab8fb94b3aeb6186f02a1106b1de6b73bdf164",
+    "size_bytes": 8324
+  },
+  {
+    "save_id": "community-npwe-b1da15fede27",
+    "members": {
+      "summercart64": "SummerCart64/saves/Pilotwings 64 (USA).sav",
+      "everdrive64": "EverDrive64/ED64/gamedata/Pilotwings 64 (USA).eep"
+    },
+    "steps": {
+      "summercart64": [
+        "Back up your existing save and switch the console off.",
+        "Open SummerCart64 inside the downloaded ZIP. Copy its contents into the folder containing your matching game file, keeping Use Saves Folder enabled (the default).",
+        "The game filename must be Pilotwings 64 (USA).z64 (or .n64/.v64). If yours has another name, rename the SAV to match it. With Use Saves Folder off, put the SAV beside the game instead.",
+        "Use only your device's folder; the save data in both folders is identical."
+      ],
+      "everdrive64": [
+        "Back up your existing save and Controller Pak. Return to the EverDrive menu before powering off.",
+        "Open EverDrive64 inside the downloaded ZIP. Copy its contents to your device's SD card root. ED64/gamedata is for X5/X7 OS 3.07–3.11; older menus may use ED64/save.",
+        "Match the save basename to your USA game filename. Start the game; on X5, reset back to the menu after playing before powering off.",
+        "Use only your device's folder; the save data in both folders is identical."
+      ]
+    },
+    "path": "NTSC-U/71d82dc2/cartridge-save/community-npwe-b1da15fede27/flashcarts.zip",
+    "sha256": "2d5b9fe4ba22daefd4432c4af76e1a7ee8029aea208d4db8d32d994d2cf8dd35",
+    "size_bytes": 506
+  },
+  {
+    "save_id": "community-ndte-9f4981f6392d",
+    "members": {
+      "summercart64": "SummerCart64/cpak_saves/community-ndte-9f4981f6392d.mpk",
+      "everdrive64": "EverDrive64/ED64/gamedata/South Park (USA).mpk"
+    },
+    "steps": {
+      "summercart64": [
+        "Back up the physical Controller Pak you want to replace.",
+        "Open SummerCart64 inside the downloaded ZIP. Copy its contents to your device's SD card root.",
+        "Restore the dump to a physical Controller Pak connected to your controller. This replaces the whole Pak; SummerCart64 does not emulate a Controller Pak.",
+        "Use only your device's folder; the save data in both folders is identical."
+      ],
+      "everdrive64": [
+        "Back up your existing save and Controller Pak. Return to the EverDrive menu before powering off.",
+        "Open EverDrive64 inside the downloaded ZIP. Copy its contents to your device's SD card root. ED64/gamedata is for X5/X7 OS 3.07–3.11; older menus may use ED64/save.",
+        "Open the MPK in the file browser and copy it to a physical Controller Pak; this replaces the whole Pak.",
+        "Use only your device's folder; the save data in both folders is identical."
+      ]
+    },
+    "path": "NTSC-U/72ebd4e4/controller-pak/community-ndte-9f4981f6392d/flashcarts.zip",
+    "sha256": "1fd6476b47b3ccedf7c4053e81bbbe0927be5eb91de474f10b4ea9ea6ea4c282",
+    "size_bytes": 1044
+  },
+  {
+    "save_id": "community-cfze-56222317045c",
+    "members": {
+      "summercart64": "SummerCart64/saves/F-Zero X (USA).sav",
+      "everdrive64": "EverDrive64/ED64/gamedata/F-Zero X (USA).srm"
+    },
+    "steps": {
+      "summercart64": [
+        "Back up your existing save and switch the console off.",
+        "Open SummerCart64 inside the downloaded ZIP. Copy its contents into the folder containing your matching game file, keeping Use Saves Folder enabled (the default).",
+        "The game filename must be F-Zero X (USA).z64 (or .n64/.v64). If yours has another name, rename the SAV to match it. With Use Saves Folder off, put the SAV beside the game instead.",
+        "Use only your device's folder; the save data in both folders is identical."
+      ],
+      "everdrive64": [
+        "Back up your existing save and Controller Pak. Return to the EverDrive menu before powering off.",
+        "Open EverDrive64 inside the downloaded ZIP. Copy its contents to your device's SD card root. ED64/gamedata is for X5/X7 OS 3.07–3.11; older menus may use ED64/save.",
+        "Match the save basename to your USA game filename. Start the game; on X5, reset back to the menu after playing before powering off.",
+        "Use only your device's folder; the save data in both folders is identical."
+      ]
+    },
+    "path": "NTSC-U/7a9cfa1e/cartridge-save/community-cfze-56222317045c/flashcarts.zip",
+    "sha256": "a2d915212f13698fe6e4958886269d5fddf1626fdcee917ced1fb18715eb1a14",
+    "size_bytes": 762
+  },
+  {
+    "save_id": "community-nege-07be677451ce",
+    "members": {
+      "summercart64": "SummerCart64/cpak_saves/community-nege-07be677451ce.mpk",
+      "everdrive64": "EverDrive64/ED64/gamedata/Extreme-G (USA).mpk"
+    },
+    "steps": {
+      "summercart64": [
+        "Back up the physical Controller Pak you want to replace.",
+        "Open SummerCart64 inside the downloaded ZIP. Copy its contents to your device's SD card root.",
+        "Restore the dump to a physical Controller Pak connected to your controller. This replaces the whole Pak; SummerCart64 does not emulate a Controller Pak.",
+        "Use only your device's folder; the save data in both folders is identical."
+      ],
+      "everdrive64": [
+        "Back up your existing save and Controller Pak. Return to the EverDrive menu before powering off.",
+        "Open EverDrive64 inside the downloaded ZIP. Copy its contents to your device's SD card root. ED64/gamedata is for X5/X7 OS 3.07–3.11; older menus may use ED64/save.",
+        "Open the MPK in the file browser and copy it to a physical Controller Pak; this replaces the whole Pak.",
+        "Use only your device's folder; the save data in both folders is identical."
+      ]
+    },
+    "path": "NTSC-U/7c59b2a4/controller-pak/community-nege-07be677451ce/flashcarts.zip",
+    "sha256": "432688691ed6cac5191a5043e6f9d1fa48362c8ce24311851d905ca8bda9b147",
+    "size_bytes": 1870
+  },
+  {
+    "save_id": "community-nege-ed0b0e89c6c6",
+    "members": {
+      "summercart64": "SummerCart64/cpak_saves/community-nege-ed0b0e89c6c6.mpk",
+      "everdrive64": "EverDrive64/ED64/gamedata/Extreme-G (USA).mpk"
+    },
+    "steps": {
+      "summercart64": [
+        "Back up the physical Controller Pak you want to replace.",
+        "Open SummerCart64 inside the downloaded ZIP. Copy its contents to your device's SD card root.",
+        "Restore the dump to a physical Controller Pak connected to your controller. This replaces the whole Pak; SummerCart64 does not emulate a Controller Pak.",
+        "Use only your device's folder; the save data in both folders is identical."
+      ],
+      "everdrive64": [
+        "Back up your existing save and Controller Pak. Return to the EverDrive menu before powering off.",
+        "Open EverDrive64 inside the downloaded ZIP. Copy its contents to your device's SD card root. ED64/gamedata is for X5/X7 OS 3.07–3.11; older menus may use ED64/save.",
+        "Open the MPK in the file browser and copy it to a physical Controller Pak; this replaces the whole Pak.",
+        "Use only your device's folder; the save data in both folders is identical."
+      ]
+    },
+    "path": "NTSC-U/7c59b2a4/controller-pak/community-nege-ed0b0e89c6c6/flashcarts.zip",
+    "sha256": "cddeb89acfd2f9c939566411f3142ea26694acfd66b0b43738ed339b7a39a257",
+    "size_bytes": 11754
+  },
+  {
+    "save_id": "community-no7e-37cb247d5d5d",
+    "members": {
+      "summercart64": "SummerCart64/cpak_saves/community-no7e-37cb247d5d5d.mpk",
+      "everdrive64": "EverDrive64/ED64/gamedata/007 - The World Is Not Enough (USA).mpk"
+    },
+    "steps": {
+      "summercart64": [
+        "Back up the physical Controller Pak you want to replace.",
+        "Open SummerCart64 inside the downloaded ZIP. Copy its contents to your device's SD card root.",
+        "Restore the dump to a physical Controller Pak connected to your controller. This replaces the whole Pak; SummerCart64 does not emulate a Controller Pak.",
+        "Use only your device's folder; the save data in both folders is identical."
+      ],
+      "everdrive64": [
+        "Back up your existing save and Controller Pak. Return to the EverDrive menu before powering off.",
+        "Open EverDrive64 inside the downloaded ZIP. Copy its contents to your device's SD card root. ED64/gamedata is for X5/X7 OS 3.07–3.11; older menus may use ED64/save.",
+        "Open the MPK in the file browser and copy it to a physical Controller Pak; this replaces the whole Pak.",
+        "Use only your device's folder; the save data in both folders is identical."
+      ]
+    },
+    "path": "NTSC-U/7f3a3558/controller-pak/community-no7e-37cb247d5d5d/flashcarts.zip",
+    "sha256": "87d68796a318203f4186b1037a364d14df94959fc76613ffc635a5e567c1084c",
+    "size_bytes": 6366
+  },
+  {
+    "save_id": "community-no7e-9a4b34c3fe7b",
+    "members": {
+      "summercart64": "SummerCart64/cpak_saves/community-no7e-9a4b34c3fe7b.mpk",
+      "everdrive64": "EverDrive64/ED64/gamedata/007 - The World Is Not Enough (USA).mpk"
+    },
+    "steps": {
+      "summercart64": [
+        "Back up the physical Controller Pak you want to replace.",
+        "Open SummerCart64 inside the downloaded ZIP. Copy its contents to your device's SD card root.",
+        "Restore the dump to a physical Controller Pak connected to your controller. This replaces the whole Pak; SummerCart64 does not emulate a Controller Pak.",
+        "Use only your device's folder; the save data in both folders is identical."
+      ],
+      "everdrive64": [
+        "Back up your existing save and Controller Pak. Return to the EverDrive menu before powering off.",
+        "Open EverDrive64 inside the downloaded ZIP. Copy its contents to your device's SD card root. ED64/gamedata is for X5/X7 OS 3.07–3.11; older menus may use ED64/save.",
+        "Open the MPK in the file browser and copy it to a physical Controller Pak; this replaces the whole Pak.",
+        "Use only your device's folder; the save data in both folders is identical."
+      ]
+    },
+    "path": "NTSC-U/7f3a3558/controller-pak/community-no7e-9a4b34c3fe7b/flashcarts.zip",
+    "sha256": "b012448d461c2a0f65c059d14364936ccf449e1cebaa9530c04a1c47bfb06f15",
+    "size_bytes": 1268
+  },
+  {
+    "save_id": "community-no7e-bf0cf0ca6f89",
+    "members": {
+      "summercart64": "SummerCart64/cpak_saves/community-no7e-bf0cf0ca6f89.mpk",
+      "everdrive64": "EverDrive64/ED64/gamedata/007 - The World Is Not Enough (USA).mpk"
+    },
+    "steps": {
+      "summercart64": [
+        "Back up the physical Controller Pak you want to replace.",
+        "Open SummerCart64 inside the downloaded ZIP. Copy its contents to your device's SD card root.",
+        "Restore the dump to a physical Controller Pak connected to your controller. This replaces the whole Pak; SummerCart64 does not emulate a Controller Pak.",
+        "Use only your device's folder; the save data in both folders is identical."
+      ],
+      "everdrive64": [
+        "Back up your existing save and Controller Pak. Return to the EverDrive menu before powering off.",
+        "Open EverDrive64 inside the downloaded ZIP. Copy its contents to your device's SD card root. ED64/gamedata is for X5/X7 OS 3.07–3.11; older menus may use ED64/save.",
+        "Open the MPK in the file browser and copy it to a physical Controller Pak; this replaces the whole Pak.",
+        "Use only your device's folder; the save data in both folders is identical."
+      ]
+    },
+    "path": "NTSC-U/7f3a3558/controller-pak/community-no7e-bf0cf0ca6f89/flashcarts.zip",
+    "sha256": "c4bb32d8286ee0d87337878c19a41754c21554089a4b5d435238148074647e3d",
+    "size_bytes": 1278
+  },
+  {
+    "save_id": "community-nd3e-69f709c9c5d8",
+    "members": {
+      "summercart64": "SummerCart64/cpak_saves/community-nd3e-69f709c9c5d8.mpk",
+      "everdrive64": "EverDrive64/ED64/gamedata/Castlevania (USA) (Rev 2).mpk"
+    },
+    "steps": {
+      "summercart64": [
+        "Back up the physical Controller Pak you want to replace.",
+        "Open SummerCart64 inside the downloaded ZIP. Copy its contents to your device's SD card root.",
+        "Restore the dump to a physical Controller Pak connected to your controller. This replaces the whole Pak; SummerCart64 does not emulate a Controller Pak.",
+        "Use only your device's folder; the save data in both folders is identical."
+      ],
+      "everdrive64": [
+        "Back up your existing save and Controller Pak. Return to the EverDrive menu before powering off.",
+        "Open EverDrive64 inside the downloaded ZIP. Copy its contents to your device's SD card root. ED64/gamedata is for X5/X7 OS 3.07–3.11; older menus may use ED64/save.",
+        "Open the MPK in the file browser and copy it to a physical Controller Pak; this replaces the whole Pak.",
+        "Use only your device's folder; the save data in both folders is identical."
+      ]
+    },
+    "path": "NTSC-U/829d3617/controller-pak/community-nd3e-69f709c9c5d8/flashcarts.zip",
+    "sha256": "279be781d3076eb859104a304e646d93ec22a298c08d7987e5e09b9f9ce7630e",
+    "size_bytes": 1350
+  },
+  {
+    "save_id": "community-nd3e-e596234c621f",
+    "members": {
+      "summercart64": "SummerCart64/cpak_saves/community-nd3e-e596234c621f.mpk",
+      "everdrive64": "EverDrive64/ED64/gamedata/Castlevania (USA) (Rev 2).mpk"
+    },
+    "steps": {
+      "summercart64": [
+        "Back up the physical Controller Pak you want to replace.",
+        "Open SummerCart64 inside the downloaded ZIP. Copy its contents to your device's SD card root.",
+        "Restore the dump to a physical Controller Pak connected to your controller. This replaces the whole Pak; SummerCart64 does not emulate a Controller Pak.",
+        "Use only your device's folder; the save data in both folders is identical."
+      ],
+      "everdrive64": [
+        "Back up your existing save and Controller Pak. Return to the EverDrive menu before powering off.",
+        "Open EverDrive64 inside the downloaded ZIP. Copy its contents to your device's SD card root. ED64/gamedata is for X5/X7 OS 3.07–3.11; older menus may use ED64/save.",
+        "Open the MPK in the file browser and copy it to a physical Controller Pak; this replaces the whole Pak.",
+        "Use only your device's folder; the save data in both folders is identical."
+      ]
+    },
+    "path": "NTSC-U/829d3617/controller-pak/community-nd3e-e596234c621f/flashcarts.zip",
+    "sha256": "84b6b364755af1ee15a21caaf4c85e3e4afebdf2f927f0f93bc1e688fc9065a5",
+    "size_bytes": 1444
+  },
+  {
+    "save_id": "community-nd3e-fb96f11ae91f",
+    "members": {
+      "summercart64": "SummerCart64/cpak_saves/community-nd3e-fb96f11ae91f.mpk",
+      "everdrive64": "EverDrive64/ED64/gamedata/Castlevania (USA) (Rev 2).mpk"
+    },
+    "steps": {
+      "summercart64": [
+        "Back up the physical Controller Pak you want to replace.",
+        "Open SummerCart64 inside the downloaded ZIP. Copy its contents to your device's SD card root.",
+        "Restore the dump to a physical Controller Pak connected to your controller. This replaces the whole Pak; SummerCart64 does not emulate a Controller Pak.",
+        "Use only your device's folder; the save data in both folders is identical."
+      ],
+      "everdrive64": [
+        "Back up your existing save and Controller Pak. Return to the EverDrive menu before powering off.",
+        "Open EverDrive64 inside the downloaded ZIP. Copy its contents to your device's SD card root. ED64/gamedata is for X5/X7 OS 3.07–3.11; older menus may use ED64/save.",
+        "Open the MPK in the file browser and copy it to a physical Controller Pak; this replaces the whole Pak.",
+        "Use only your device's folder; the save data in both folders is identical."
+      ]
+    },
+    "path": "NTSC-U/829d3617/controller-pak/community-nd3e-fb96f11ae91f/flashcarts.zip",
+    "sha256": "f0339d8b4c32817114e96c91585f4732633c6ee086a4572cf9db88b549a290ff",
+    "size_bytes": 1632
+  },
+  {
+    "save_id": "community-nrze-37949823ac61",
+    "members": {
+      "summercart64": "SummerCart64/saves/RR64 - Ridge Racer 64 (USA).sav",
+      "everdrive64": "EverDrive64/ED64/gamedata/RR64 - Ridge Racer 64 (USA).eep"
+    },
+    "steps": {
+      "summercart64": [
+        "Back up your existing save and switch the console off.",
+        "Open SummerCart64 inside the downloaded ZIP. Copy its contents into the folder containing your matching game file, keeping Use Saves Folder enabled (the default).",
+        "The game filename must be RR64 - Ridge Racer 64 (USA).z64 (or .n64/.v64). If yours has another name, rename the SAV to match it. With Use Saves Folder off, put the SAV beside the game instead.",
+        "Use only your device's folder; the save data in both folders is identical."
+      ],
+      "everdrive64": [
+        "Back up your existing save and Controller Pak. Return to the EverDrive menu before powering off.",
+        "Open EverDrive64 inside the downloaded ZIP. Copy its contents to your device's SD card root. ED64/gamedata is for X5/X7 OS 3.07–3.11; older menus may use ED64/save.",
+        "Match the save basename to your USA game filename. Start the game; on X5, reset back to the menu after playing before powering off.",
+        "Use only your device's folder; the save data in both folders is identical."
+      ]
+    },
+    "path": "NTSC-U/838fadd3/cartridge-save/community-nrze-37949823ac61/flashcarts.zip",
+    "sha256": "59d15e5b76b804ec1d429e9b3e25937ca703a39f6a54dde6da6d00a827d46fda",
+    "size_bytes": 1672
+  },
+  {
+    "save_id": "community-nbde-e0daf87e07a7",
+    "members": {
+      "summercart64": "SummerCart64/saves/Bomberman Hero (USA).sav",
+      "everdrive64": "EverDrive64/ED64/gamedata/Bomberman Hero (USA).eep"
+    },
+    "steps": {
+      "summercart64": [
+        "Back up your existing save and switch the console off.",
+        "Open SummerCart64 inside the downloaded ZIP. Copy its contents into the folder containing your matching game file, keeping Use Saves Folder enabled (the default).",
+        "The game filename must be Bomberman Hero (USA).z64 (or .n64/.v64). If yours has another name, rename the SAV to match it. With Use Saves Folder off, put the SAV beside the game instead.",
+        "Use only your device's folder; the save data in both folders is identical."
+      ],
+      "everdrive64": [
+        "Back up your existing save and Controller Pak. Return to the EverDrive menu before powering off.",
+        "Open EverDrive64 inside the downloaded ZIP. Copy its contents to your device's SD card root. ED64/gamedata is for X5/X7 OS 3.07–3.11; older menus may use ED64/save.",
+        "Match the save basename to your USA game filename. Start the game; on X5, reset back to the menu after playing before powering off.",
+        "Use only your device's folder; the save data in both folders is identical."
+      ]
+    },
+    "path": "NTSC-U/8a11842c/cartridge-save/community-nbde-e0daf87e07a7/flashcarts.zip",
+    "sha256": "e39c27fd9fd76189642e146dce37542bba10d0fcc45d898a4dbc552e9a9a1913",
+    "size_bytes": 474
+  },
+  {
+    "save_id": "community-nrue-db43efafc7ed",
+    "members": {
+      "summercart64": "SummerCart64/cpak_saves/community-nrue-db43efafc7ed.mpk",
+      "everdrive64": "EverDrive64/ED64/gamedata/San Francisco Rush 2049 (USA).mpk"
+    },
+    "steps": {
+      "summercart64": [
+        "Back up the physical Controller Pak you want to replace.",
+        "Open SummerCart64 inside the downloaded ZIP. Copy its contents to your device's SD card root.",
+        "Restore the dump to a physical Controller Pak connected to your controller. This replaces the whole Pak; SummerCart64 does not emulate a Controller Pak.",
+        "Use only your device's folder; the save data in both folders is identical."
+      ],
+      "everdrive64": [
+        "Back up your existing save and Controller Pak. Return to the EverDrive menu before powering off.",
+        "Open EverDrive64 inside the downloaded ZIP. Copy its contents to your device's SD card root. ED64/gamedata is for X5/X7 OS 3.07–3.11; older menus may use ED64/save.",
+        "Open the MPK in the file browser and copy it to a physical Controller Pak; this replaces the whole Pak.",
+        "Use only your device's folder; the save data in both folders is identical."
+      ]
+    },
+    "path": "NTSC-U/8b0f5e93/controller-pak/community-nrue-db43efafc7ed/flashcarts.zip",
+    "sha256": "3a5a3245a6fb2adb1bbc6fcd991cd95becec99ce7799b5caccd366b27a5bc474",
+    "size_bytes": 3276
+  },
+  {
+    "save_id": "community-nzse-bc8dc8ef00b8",
+    "members": {
+      "summercart64": "SummerCart64/saves/Legend of Zelda, The - Majora's Mask (USA).sav",
+      "everdrive64": "EverDrive64/ED64/gamedata/Legend of Zelda, The - Majora's Mask (USA).fla"
+    },
+    "steps": {
+      "summercart64": [
+        "Back up your existing save and switch the console off.",
+        "Open SummerCart64 inside the downloaded ZIP. Copy its contents into the folder containing your matching game file, keeping Use Saves Folder enabled (the default).",
+        "The game filename must be Legend of Zelda, The - Majora's Mask (USA).z64 (or .n64/.v64). If yours has another name, rename the SAV to match it. With Use Saves Folder off, put the SAV beside the game instead.",
+        "Use only your device's folder; the save data in both folders is identical."
+      ],
+      "everdrive64": [
+        "Back up your existing save and Controller Pak. Return to the EverDrive menu before powering off.",
+        "Open EverDrive64 inside the downloaded ZIP. Copy its contents to your device's SD card root. ED64/gamedata is for X5/X7 OS 3.07–3.11; older menus may use ED64/save.",
+        "Match the save basename to your USA game filename. Start the game; on X5, reset back to the menu after playing before powering off.",
+        "Use only your device's folder; the save data in both folders is identical."
+      ]
+    },
+    "path": "NTSC-U/8e94f2dd/cartridge-save/community-nzse-bc8dc8ef00b8/flashcarts.zip",
+    "sha256": "4fe3a18483ee98aec82634af188b6f88738251d7cc355eefd4cff499edc1d5fd",
+    "size_bytes": 2770
+  },
+  {
+    "save_id": "community-nswe-3aeeac5a419f",
+    "members": {
+      "summercart64": "SummerCart64/saves/Star Wars - Shadows of the Empire (USA) (Rev 2).sav",
+      "everdrive64": "EverDrive64/ED64/gamedata/Star Wars - Shadows of the Empire (USA) (Rev 2).eep"
+    },
+    "steps": {
+      "summercart64": [
+        "Back up your existing save and switch the console off.",
+        "Open SummerCart64 inside the downloaded ZIP. Copy its contents into the folder containing your matching game file, keeping Use Saves Folder enabled (the default).",
+        "The game filename must be Star Wars - Shadows of the Empire (USA) (Rev 2).z64 (or .n64/.v64). If yours has another name, rename the SAV to match it. With Use Saves Folder off, put the SAV beside the game instead.",
+        "Use only your device's folder; the save data in both folders is identical."
+      ],
+      "everdrive64": [
+        "Back up your existing save and Controller Pak. Return to the EverDrive menu before powering off.",
+        "Open EverDrive64 inside the downloaded ZIP. Copy its contents to your device's SD card root. ED64/gamedata is for X5/X7 OS 3.07–3.11; older menus may use ED64/save.",
+        "Match the save basename to your USA game filename. Start the game; on X5, reset back to the menu after playing before powering off.",
+        "Use only your device's folder; the save data in both folders is identical."
+      ]
+    },
+    "path": "NTSC-U/8ea56d16/cartridge-save/community-nswe-3aeeac5a419f/flashcarts.zip",
+    "sha256": "423c48605b5e392f5b010e61836010c086d87e400d680d8b1ab3754e51bab5e9",
+    "size_bytes": 978
+  },
+  {
+    "save_id": "community-nete-33d43b26b56d",
+    "members": {
+      "summercart64": "SummerCart64/cpak_saves/community-nete-33d43b26b56d.mpk",
+      "everdrive64": "EverDrive64/ED64/gamedata/Quest 64 (USA).mpk"
+    },
+    "steps": {
+      "summercart64": [
+        "Back up the physical Controller Pak you want to replace.",
+        "Open SummerCart64 inside the downloaded ZIP. Copy its contents to your device's SD card root.",
+        "Restore the dump to a physical Controller Pak connected to your controller. This replaces the whole Pak; SummerCart64 does not emulate a Controller Pak.",
+        "Use only your device's folder; the save data in both folders is identical."
+      ],
+      "everdrive64": [
+        "Back up your existing save and Controller Pak. Return to the EverDrive menu before powering off.",
+        "Open EverDrive64 inside the downloaded ZIP. Copy its contents to your device's SD card root. ED64/gamedata is for X5/X7 OS 3.07–3.11; older menus may use ED64/save.",
+        "Open the MPK in the file browser and copy it to a physical Controller Pak; this replaces the whole Pak.",
+        "Use only your device's folder; the save data in both folders is identical."
+      ]
+    },
+    "path": "NTSC-U/9009a21a/controller-pak/community-nete-33d43b26b56d/flashcarts.zip",
+    "sha256": "cb3ed2e59a9a552c9a36608de2051ebed970493195d6abcba7e8a1464814b8ff",
+    "size_bytes": 812
+  },
+  {
+    "save_id": "community-nwpe-684c479fa1f1",
+    "members": {
+      "summercart64": "SummerCart64/cpak_saves/community-nwpe-684c479fa1f1.mpk",
+      "everdrive64": "EverDrive64/ED64/gamedata/Wipeout 64 (USA).mpk"
+    },
+    "steps": {
+      "summercart64": [
+        "Back up the physical Controller Pak you want to replace.",
+        "Open SummerCart64 inside the downloaded ZIP. Copy its contents to your device's SD card root.",
+        "Restore the dump to a physical Controller Pak connected to your controller. This replaces the whole Pak; SummerCart64 does not emulate a Controller Pak.",
+        "Use only your device's folder; the save data in both folders is identical."
+      ],
+      "everdrive64": [
+        "Back up your existing save and Controller Pak. Return to the EverDrive menu before powering off.",
+        "Open EverDrive64 inside the downloaded ZIP. Copy its contents to your device's SD card root. ED64/gamedata is for X5/X7 OS 3.07–3.11; older menus may use ED64/save.",
+        "Open the MPK in the file browser and copy it to a physical Controller Pak; this replaces the whole Pak.",
+        "Use only your device's folder; the save data in both folders is identical."
+      ]
+    },
+    "path": "NTSC-U/924b4b58/controller-pak/community-nwpe-684c479fa1f1/flashcarts.zip",
+    "sha256": "153d2b5cb9d85bea26b5dd84a835b0bea787f43b24afd4cf1899052f3d6079e8",
+    "size_bytes": 1448
+  },
+  {
+    "save_id": "community-nwpe-de1bf17d3f38",
+    "members": {
+      "summercart64": "SummerCart64/cpak_saves/community-nwpe-de1bf17d3f38.mpk",
+      "everdrive64": "EverDrive64/ED64/gamedata/Wipeout 64 (USA).mpk"
+    },
+    "steps": {
+      "summercart64": [
+        "Back up the physical Controller Pak you want to replace.",
+        "Open SummerCart64 inside the downloaded ZIP. Copy its contents to your device's SD card root.",
+        "Restore the dump to a physical Controller Pak connected to your controller. This replaces the whole Pak; SummerCart64 does not emulate a Controller Pak.",
+        "Use only your device's folder; the save data in both folders is identical."
+      ],
+      "everdrive64": [
+        "Back up your existing save and Controller Pak. Return to the EverDrive menu before powering off.",
+        "Open EverDrive64 inside the downloaded ZIP. Copy its contents to your device's SD card root. ED64/gamedata is for X5/X7 OS 3.07–3.11; older menus may use ED64/save.",
+        "Open the MPK in the file browser and copy it to a physical Controller Pak; this replaces the whole Pak.",
+        "Use only your device's folder; the save data in both folders is identical."
+      ]
+    },
+    "path": "NTSC-U/924b4b58/controller-pak/community-nwpe-de1bf17d3f38/flashcarts.zip",
+    "sha256": "eda7bc464f89ef5747e5cbd784dbc8cbe374a2b6d6650a7b8809b8af1905f3d1",
+    "size_bytes": 1828
+  },
+  {
+    "save_id": "community-nbee-939b7ec66f0f",
+    "members": {
+      "summercart64": "SummerCart64/cpak_saves/community-nbee-939b7ec66f0f.mpk",
+      "everdrive64": "EverDrive64/ED64/gamedata/All-Star Baseball 2000 (USA).mpk"
+    },
+    "steps": {
+      "summercart64": [
+        "Back up the physical Controller Pak you want to replace.",
+        "Open SummerCart64 inside the downloaded ZIP. Copy its contents to your device's SD card root.",
+        "Restore the dump to a physical Controller Pak connected to your controller. This replaces the whole Pak; SummerCart64 does not emulate a Controller Pak.",
+        "Use only your device's folder; the save data in both folders is identical."
+      ],
+      "everdrive64": [
+        "Back up your existing save and Controller Pak. Return to the EverDrive menu before powering off.",
+        "Open EverDrive64 inside the downloaded ZIP. Copy its contents to your device's SD card root. ED64/gamedata is for X5/X7 OS 3.07–3.11; older menus may use ED64/save.",
+        "Open the MPK in the file browser and copy it to a physical Controller Pak; this replaces the whole Pak.",
+        "Use only your device's folder; the save data in both folders is identical."
+      ]
+    },
+    "path": "NTSC-U/940f1395/controller-pak/community-nbee-939b7ec66f0f/flashcarts.zip",
+    "sha256": "a983ea5648ed0d783092a7d1044474b0047c302c39bde20c5850ba33d2028977",
+    "size_bytes": 26542
+  },
+  {
+    "save_id": "community-nroe-5ea969e21d2a",
+    "members": {
+      "summercart64": "SummerCart64/cpak_saves/community-nroe-5ea969e21d2a.mpk",
+      "everdrive64": "EverDrive64/ED64/gamedata/Road Rash 64 (USA).mpk"
+    },
+    "steps": {
+      "summercart64": [
+        "Back up the physical Controller Pak you want to replace.",
+        "Open SummerCart64 inside the downloaded ZIP. Copy its contents to your device's SD card root.",
+        "Restore the dump to a physical Controller Pak connected to your controller. This replaces the whole Pak; SummerCart64 does not emulate a Controller Pak.",
+        "Use only your device's folder; the save data in both folders is identical."
+      ],
+      "everdrive64": [
+        "Back up your existing save and Controller Pak. Return to the EverDrive menu before powering off.",
+        "Open EverDrive64 inside the downloaded ZIP. Copy its contents to your device's SD card root. ED64/gamedata is for X5/X7 OS 3.07–3.11; older menus may use ED64/save.",
+        "Open the MPK in the file browser and copy it to a physical Controller Pak; this replaces the whole Pak.",
+        "Use only your device's folder; the save data in both folders is identical."
+      ]
+    },
+    "path": "NTSC-U/94329154/controller-pak/community-nroe-5ea969e21d2a/flashcarts.zip",
+    "sha256": "37978415dc274f6f864155e43627ff83503afec1cc6d1b4a329cd84fc9298b18",
+    "size_bytes": 1050
+  },
+  {
+    "save_id": "community-nb3e-adec710840ae",
+    "members": {
+      "summercart64": "SummerCart64/cpak_saves/community-nb3e-adec710840ae.mpk",
+      "everdrive64": "EverDrive64/ED64/gamedata/Bust-A-Move '99 (USA).mpk"
+    },
+    "steps": {
+      "summercart64": [
+        "Back up the physical Controller Pak you want to replace.",
+        "Open SummerCart64 inside the downloaded ZIP. Copy its contents to your device's SD card root.",
+        "Restore the dump to a physical Controller Pak connected to your controller. This replaces the whole Pak; SummerCart64 does not emulate a Controller Pak.",
+        "Use only your device's folder; the save data in both folders is identical."
+      ],
+      "everdrive64": [
+        "Back up your existing save and Controller Pak. Return to the EverDrive menu before powering off.",
+        "Open EverDrive64 inside the downloaded ZIP. Copy its contents to your device's SD card root. ED64/gamedata is for X5/X7 OS 3.07–3.11; older menus may use ED64/save.",
+        "Open the MPK in the file browser and copy it to a physical Controller Pak; this replaces the whole Pak.",
+        "Use only your device's folder; the save data in both folders is identical."
+      ]
+    },
+    "path": "NTSC-U/9677be48/controller-pak/community-nb3e-adec710840ae/flashcarts.zip",
+    "sha256": "2349fc36200241a77d414e590e640e3e7499684b30f2496c83aa810f32a7b0f2",
+    "size_bytes": 1208
+  },
+  {
+    "save_id": "community-ntke-528d8a530ca8",
+    "members": {
+      "summercart64": "SummerCart64/cpak_saves/community-ntke-528d8a530ca8.mpk",
+      "everdrive64": "EverDrive64/ED64/gamedata/Turok 3 - Shadow of Oblivion (USA).mpk"
+    },
+    "steps": {
+      "summercart64": [
+        "Back up the physical Controller Pak you want to replace.",
+        "Open SummerCart64 inside the downloaded ZIP. Copy its contents to your device's SD card root.",
+        "Restore the dump to a physical Controller Pak connected to your controller. This replaces the whole Pak; SummerCart64 does not emulate a Controller Pak.",
+        "Use only your device's folder; the save data in both folders is identical."
+      ],
+      "everdrive64": [
+        "Back up your existing save and Controller Pak. Return to the EverDrive menu before powering off.",
+        "Open EverDrive64 inside the downloaded ZIP. Copy its contents to your device's SD card root. ED64/gamedata is for X5/X7 OS 3.07–3.11; older menus may use ED64/save.",
+        "Open the MPK in the file browser and copy it to a physical Controller Pak; this replaces the whole Pak.",
+        "Use only your device's folder; the save data in both folders is identical."
+      ]
+    },
+    "path": "NTSC-U/96be960f/controller-pak/community-ntke-528d8a530ca8/flashcarts.zip",
+    "sha256": "6581f093cdc13af46ee37067fcd9429f34d3e812fa61b5da83524f869d5a5f40",
+    "size_bytes": 1784
+  },
+  {
+    "save_id": "community-ndme-b63ccdf562bf",
+    "members": {
+      "summercart64": "SummerCart64/cpak_saves/community-ndme-b63ccdf562bf.mpk",
+      "everdrive64": "EverDrive64/ED64/gamedata/Doom 64 (USA) (Rev 1).mpk"
+    },
+    "steps": {
+      "summercart64": [
+        "Back up the physical Controller Pak you want to replace.",
+        "Open SummerCart64 inside the downloaded ZIP. Copy its contents to your device's SD card root.",
+        "Restore the dump to a physical Controller Pak connected to your controller. This replaces the whole Pak; SummerCart64 does not emulate a Controller Pak.",
+        "Use only your device's folder; the save data in both folders is identical."
+      ],
+      "everdrive64": [
+        "Back up your existing save and Controller Pak. Return to the EverDrive menu before powering off.",
+        "Open EverDrive64 inside the downloaded ZIP. Copy its contents to your device's SD card root. ED64/gamedata is for X5/X7 OS 3.07–3.11; older menus may use ED64/save.",
+        "Open the MPK in the file browser and copy it to a physical Controller Pak; this replaces the whole Pak.",
+        "Use only your device's folder; the save data in both folders is identical."
+      ]
+    },
+    "path": "NTSC-U/9a5ccba2/controller-pak/community-ndme-b63ccdf562bf/flashcarts.zip",
+    "sha256": "ec10f40d6e6515e3f2490cb0d0e76d2a1a2c6d7df3b1936bc4fc7e22d8d2cd36",
+    "size_bytes": 1272
+  },
+  {
+    "save_id": "community-ndme-c84ada8e6f7c",
+    "members": {
+      "summercart64": "SummerCart64/cpak_saves/community-ndme-c84ada8e6f7c.mpk",
+      "everdrive64": "EverDrive64/ED64/gamedata/Doom 64 (USA) (Rev 1).mpk"
+    },
+    "steps": {
+      "summercart64": [
+        "Back up the physical Controller Pak you want to replace.",
+        "Open SummerCart64 inside the downloaded ZIP. Copy its contents to your device's SD card root.",
+        "Restore the dump to a physical Controller Pak connected to your controller. This replaces the whole Pak; SummerCart64 does not emulate a Controller Pak.",
+        "Use only your device's folder; the save data in both folders is identical."
+      ],
+      "everdrive64": [
+        "Back up your existing save and Controller Pak. Return to the EverDrive menu before powering off.",
+        "Open EverDrive64 inside the downloaded ZIP. Copy its contents to your device's SD card root. ED64/gamedata is for X5/X7 OS 3.07–3.11; older menus may use ED64/save.",
+        "Open the MPK in the file browser and copy it to a physical Controller Pak; this replaces the whole Pak.",
+        "Use only your device's folder; the save data in both folders is identical."
+      ]
+    },
+    "path": "NTSC-U/9a5ccba2/controller-pak/community-ndme-c84ada8e6f7c/flashcarts.zip",
+    "sha256": "64cf50b334fe0c480f4463c12a89fd6f8824ca82fd78ca9b596b7627fe16d139",
+    "size_bytes": 10058
+  },
+  {
+    "save_id": "community-n3te-79ace3daa0ea",
+    "members": {
+      "summercart64": "SummerCart64/cpak_saves/community-n3te-79ace3daa0ea.mpk",
+      "everdrive64": "EverDrive64/ED64/gamedata/Tony Hawk's Pro Skater 3 (USA).mpk"
+    },
+    "steps": {
+      "summercart64": [
+        "Back up the physical Controller Pak you want to replace.",
+        "Open SummerCart64 inside the downloaded ZIP. Copy its contents to your device's SD card root.",
+        "Restore the dump to a physical Controller Pak connected to your controller. This replaces the whole Pak; SummerCart64 does not emulate a Controller Pak.",
+        "Use only your device's folder; the save data in both folders is identical."
+      ],
+      "everdrive64": [
+        "Back up your existing save and Controller Pak. Return to the EverDrive menu before powering off.",
+        "Open EverDrive64 inside the downloaded ZIP. Copy its contents to your device's SD card root. ED64/gamedata is for X5/X7 OS 3.07–3.11; older menus may use ED64/save.",
+        "Open the MPK in the file browser and copy it to a physical Controller Pak; this replaces the whole Pak.",
+        "Use only your device's folder; the save data in both folders is identical."
+      ]
+    },
+    "path": "NTSC-U/9b9bb83b/controller-pak/community-n3te-79ace3daa0ea/flashcarts.zip",
+    "sha256": "011c62a71576f90abcdab3044545462ef091a1656d9c3eb227b38719d07a8697",
+    "size_bytes": 3538
+  },
+  {
+    "save_id": "community-n3te-c23e560d8e9b",
+    "members": {
+      "summercart64": "SummerCart64/cpak_saves/community-n3te-c23e560d8e9b.mpk",
+      "everdrive64": "EverDrive64/ED64/gamedata/Tony Hawk's Pro Skater 3 (USA).mpk"
+    },
+    "steps": {
+      "summercart64": [
+        "Back up the physical Controller Pak you want to replace.",
+        "Open SummerCart64 inside the downloaded ZIP. Copy its contents to your device's SD card root.",
+        "Restore the dump to a physical Controller Pak connected to your controller. This replaces the whole Pak; SummerCart64 does not emulate a Controller Pak.",
+        "Use only your device's folder; the save data in both folders is identical."
+      ],
+      "everdrive64": [
+        "Back up your existing save and Controller Pak. Return to the EverDrive menu before powering off.",
+        "Open EverDrive64 inside the downloaded ZIP. Copy its contents to your device's SD card root. ED64/gamedata is for X5/X7 OS 3.07–3.11; older menus may use ED64/save.",
+        "Open the MPK in the file browser and copy it to a physical Controller Pak; this replaces the whole Pak.",
+        "Use only your device's folder; the save data in both folders is identical."
+      ]
+    },
+    "path": "NTSC-U/9b9bb83b/controller-pak/community-n3te-c23e560d8e9b/flashcarts.zip",
+    "sha256": "455b4393c7d4567a855e7282632a59bc9ee53ecd9f6f6956cc2c273daded2e8e",
+    "size_bytes": 3502
+  },
+  {
+    "save_id": "community-nkie-b9d75d2b9701",
+    "members": {
+      "summercart64": "SummerCart64/saves/Killer Instinct Gold (USA) (Rev 2).sav",
+      "everdrive64": "EverDrive64/ED64/gamedata/Killer Instinct Gold (USA) (Rev 2).eep"
+    },
+    "steps": {
+      "summercart64": [
+        "Back up your existing save and switch the console off.",
+        "Open SummerCart64 inside the downloaded ZIP. Copy its contents into the folder containing your matching game file, keeping Use Saves Folder enabled (the default).",
+        "The game filename must be Killer Instinct Gold (USA) (Rev 2).z64 (or .n64/.v64). If yours has another name, rename the SAV to match it. With Use Saves Folder off, put the SAV beside the game instead.",
+        "Use only your device's folder; the save data in both folders is identical."
+      ],
+      "everdrive64": [
+        "Back up your existing save and Controller Pak. Return to the EverDrive menu before powering off.",
+        "Open EverDrive64 inside the downloaded ZIP. Copy its contents to your device's SD card root. ED64/gamedata is for X5/X7 OS 3.07–3.11; older menus may use ED64/save.",
+        "Match the save basename to your USA game filename. Start the game; on X5, reset back to the menu after playing before powering off.",
+        "Use only your device's folder; the save data in both folders is identical."
+      ]
+    },
+    "path": "NTSC-U/9df2a0fb/cartridge-save/community-nkie-b9d75d2b9701/flashcarts.zip",
+    "sha256": "64d7242dc95c9abebb8e292a944e5bbcd30b1d70873825484c51b7f406a534db",
+    "size_bytes": 898
+  },
+  {
+    "save_id": "community-nkie-df801ee83dfd",
+    "members": {
+      "summercart64": "SummerCart64/cpak_saves/community-nkie-df801ee83dfd.mpk",
+      "everdrive64": "EverDrive64/ED64/gamedata/Killer Instinct Gold (USA) (Rev 2).mpk"
+    },
+    "steps": {
+      "summercart64": [
+        "Back up the physical Controller Pak you want to replace.",
+        "Open SummerCart64 inside the downloaded ZIP. Copy its contents to your device's SD card root.",
+        "Restore the dump to a physical Controller Pak connected to your controller. This replaces the whole Pak; SummerCart64 does not emulate a Controller Pak.",
+        "Use only your device's folder; the save data in both folders is identical."
+      ],
+      "everdrive64": [
+        "Back up your existing save and Controller Pak. Return to the EverDrive menu before powering off.",
+        "Open EverDrive64 inside the downloaded ZIP. Copy its contents to your device's SD card root. ED64/gamedata is for X5/X7 OS 3.07–3.11; older menus may use ED64/save.",
+        "Open the MPK in the file browser and copy it to a physical Controller Pak; this replaces the whole Pak.",
+        "Use only your device's folder; the save data in both folders is identical."
+      ]
+    },
+    "path": "NTSC-U/9df2a0fb/controller-pak/community-nkie-df801ee83dfd/flashcarts.zip",
+    "sha256": "75400300b83a11a9e76aabffbe8ef39a798236baf1baafaae1a84f67a90b8d8f",
+    "size_bytes": 1912
+  },
+  {
+    "save_id": "community-ntqe-ce6e203a8f53",
+    "members": {
+      "summercart64": "SummerCart64/cpak_saves/community-ntqe-ce6e203a8f53.mpk",
+      "everdrive64": "EverDrive64/ED64/gamedata/Tony Hawk's Pro Skater 2 (USA).mpk"
+    },
+    "steps": {
+      "summercart64": [
+        "Back up the physical Controller Pak you want to replace.",
+        "Open SummerCart64 inside the downloaded ZIP. Copy its contents to your device's SD card root.",
+        "Restore the dump to a physical Controller Pak connected to your controller. This replaces the whole Pak; SummerCart64 does not emulate a Controller Pak.",
+        "Use only your device's folder; the save data in both folders is identical."
+      ],
+      "everdrive64": [
+        "Back up your existing save and Controller Pak. Return to the EverDrive menu before powering off.",
+        "Open EverDrive64 inside the downloaded ZIP. Copy its contents to your device's SD card root. ED64/gamedata is for X5/X7 OS 3.07–3.11; older menus may use ED64/save.",
+        "Open the MPK in the file browser and copy it to a physical Controller Pak; this replaces the whole Pak.",
+        "Use only your device's folder; the save data in both folders is identical."
+      ]
+    },
+    "path": "NTSC-U/9fc50ddd/controller-pak/community-ntqe-ce6e203a8f53/flashcarts.zip",
+    "sha256": "5c9dc2c61fdb144eb230c0d1efce6bd7e730f9c1b0a5479304973c355e60932c",
+    "size_bytes": 3930
+  },
+  {
+    "save_id": "community-nbye-9b81e03e5f03",
+    "members": {
+      "summercart64": "SummerCart64/cpak_saves/community-nbye-9b81e03e5f03.mpk",
+      "everdrive64": "EverDrive64/ED64/gamedata/Bug's Life, A (USA).mpk"
+    },
+    "steps": {
+      "summercart64": [
+        "Back up the physical Controller Pak you want to replace.",
+        "Open SummerCart64 inside the downloaded ZIP. Copy its contents to your device's SD card root.",
+        "Restore the dump to a physical Controller Pak connected to your controller. This replaces the whole Pak; SummerCart64 does not emulate a Controller Pak.",
+        "Use only your device's folder; the save data in both folders is identical."
+      ],
+      "everdrive64": [
+        "Back up your existing save and Controller Pak. Return to the EverDrive menu before powering off.",
+        "Open EverDrive64 inside the downloaded ZIP. Copy its contents to your device's SD card root. ED64/gamedata is for X5/X7 OS 3.07–3.11; older menus may use ED64/save.",
+        "Open the MPK in the file browser and copy it to a physical Controller Pak; this replaces the whole Pak.",
+        "Use only your device's folder; the save data in both folders is identical."
+      ]
+    },
+    "path": "NTSC-U/a146e44d/controller-pak/community-nbye-9b81e03e5f03/flashcarts.zip",
+    "sha256": "87d0048f16b2d3215a60b11f44a1411b341fa42aeb067b7789e14c873dab5e12",
+    "size_bytes": 2242
+  },
+  {
+    "save_id": "community-nqke-6903c4217426",
+    "members": {
+      "summercart64": "SummerCart64/cpak_saves/community-nqke-6903c4217426.mpk",
+      "everdrive64": "EverDrive64/ED64/gamedata/Quake (USA).mpk"
+    },
+    "steps": {
+      "summercart64": [
+        "Back up the physical Controller Pak you want to replace.",
+        "Open SummerCart64 inside the downloaded ZIP. Copy its contents to your device's SD card root.",
+        "Restore the dump to a physical Controller Pak connected to your controller. This replaces the whole Pak; SummerCart64 does not emulate a Controller Pak.",
+        "Use only your device's folder; the save data in both folders is identical."
+      ],
+      "everdrive64": [
+        "Back up your existing save and Controller Pak. Return to the EverDrive menu before powering off.",
+        "Open EverDrive64 inside the downloaded ZIP. Copy its contents to your device's SD card root. ED64/gamedata is for X5/X7 OS 3.07–3.11; older menus may use ED64/save.",
+        "Open the MPK in the file browser and copy it to a physical Controller Pak; this replaces the whole Pak.",
+        "Use only your device's folder; the save data in both folders is identical."
+      ]
+    },
+    "path": "NTSC-U/a5ac98e4/controller-pak/community-nqke-6903c4217426/flashcarts.zip",
+    "sha256": "6594d811115b5bb367d8f1d412eb237eb1e76a04166cecf3c9a994fe094d9107",
+    "size_bytes": 10042
+  },
+  {
+    "save_id": "community-nbfe-5f458a2d5e73",
+    "members": {
+      "summercart64": "SummerCart64/cpak_saves/community-nbfe-5f458a2d5e73.mpk",
+      "everdrive64": "EverDrive64/ED64/gamedata/Bio F.R.E.A.K.S. (USA).mpk"
+    },
+    "steps": {
+      "summercart64": [
+        "Back up the physical Controller Pak you want to replace.",
+        "Open SummerCart64 inside the downloaded ZIP. Copy its contents to your device's SD card root.",
+        "Restore the dump to a physical Controller Pak connected to your controller. This replaces the whole Pak; SummerCart64 does not emulate a Controller Pak.",
+        "Use only your device's folder; the save data in both folders is identical."
+      ],
+      "everdrive64": [
+        "Back up your existing save and Controller Pak. Return to the EverDrive menu before powering off.",
+        "Open EverDrive64 inside the downloaded ZIP. Copy its contents to your device's SD card root. ED64/gamedata is for X5/X7 OS 3.07–3.11; older menus may use ED64/save.",
+        "Open the MPK in the file browser and copy it to a physical Controller Pak; this replaces the whole Pak.",
+        "Use only your device's folder; the save data in both folders is identical."
+      ]
+    },
+    "path": "NTSC-U/a73f869f/controller-pak/community-nbfe-5f458a2d5e73/flashcarts.zip",
+    "sha256": "7d67309242cb387893708cda618947dae80cd52188c4e1212cbd98ece6f5548b",
+    "size_bytes": 1276
+  },
+  {
+    "save_id": "community-nbfe-c74ceab7d39f",
+    "members": {
+      "summercart64": "SummerCart64/cpak_saves/community-nbfe-c74ceab7d39f.mpk",
+      "everdrive64": "EverDrive64/ED64/gamedata/Bio F.R.E.A.K.S. (USA).mpk"
+    },
+    "steps": {
+      "summercart64": [
+        "Back up the physical Controller Pak you want to replace.",
+        "Open SummerCart64 inside the downloaded ZIP. Copy its contents to your device's SD card root.",
+        "Restore the dump to a physical Controller Pak connected to your controller. This replaces the whole Pak; SummerCart64 does not emulate a Controller Pak.",
+        "Use only your device's folder; the save data in both folders is identical."
+      ],
+      "everdrive64": [
+        "Back up your existing save and Controller Pak. Return to the EverDrive menu before powering off.",
+        "Open EverDrive64 inside the downloaded ZIP. Copy its contents to your device's SD card root. ED64/gamedata is for X5/X7 OS 3.07–3.11; older menus may use ED64/save.",
+        "Open the MPK in the file browser and copy it to a physical Controller Pak; this replaces the whole Pak.",
+        "Use only your device's folder; the save data in both folders is identical."
+      ]
+    },
+    "path": "NTSC-U/a73f869f/controller-pak/community-nbfe-c74ceab7d39f/flashcarts.zip",
+    "sha256": "0f885b4f1b43a177dd9eb2217470c4462203e2de5a98a236f3453ece9541a7d8",
+    "size_bytes": 1306
+  },
+  {
+    "save_id": "community-nfxe-4adb880552b3",
+    "members": {
+      "summercart64": "SummerCart64/saves/Star Fox 64 (USA) (Rev 1).sav",
+      "everdrive64": "EverDrive64/ED64/gamedata/Star Fox 64 (USA) (Rev 1).eep"
+    },
+    "steps": {
+      "summercart64": [
+        "Back up your existing save and switch the console off.",
+        "Open SummerCart64 inside the downloaded ZIP. Copy its contents into the folder containing your matching game file, keeping Use Saves Folder enabled (the default).",
+        "The game filename must be Star Fox 64 (USA) (Rev 1).z64 (or .n64/.v64). If yours has another name, rename the SAV to match it. With Use Saves Folder off, put the SAV beside the game instead.",
+        "Use only your device's folder; the save data in both folders is identical."
+      ],
+      "everdrive64": [
+        "Back up your existing save and Controller Pak. Return to the EverDrive menu before powering off.",
+        "Open EverDrive64 inside the downloaded ZIP. Copy its contents to your device's SD card root. ED64/gamedata is for X5/X7 OS 3.07–3.11; older menus may use ED64/save.",
+        "Match the save basename to your USA game filename. Start the game; on X5, reset back to the menu after playing before powering off.",
+        "Use only your device's folder; the save data in both folders is identical."
+      ]
+    },
+    "path": "NTSC-U/ac2673fe/cartridge-save/community-nfxe-4adb880552b3/flashcarts.zip",
+    "sha256": "d0c76edb8a92a78e2eedd139f4ba6afb2b67c2d5c791d02e85bb1fdff8337b25",
+    "size_bytes": 786
+  },
+  {
+    "save_id": "community-nfxe-95c34a55c2a8",
+    "members": {
+      "summercart64": "SummerCart64/saves/Star Fox 64 (USA) (Rev 1).sav",
+      "everdrive64": "EverDrive64/ED64/gamedata/Star Fox 64 (USA) (Rev 1).eep"
+    },
+    "steps": {
+      "summercart64": [
+        "Back up your existing save and switch the console off.",
+        "Open SummerCart64 inside the downloaded ZIP. Copy its contents into the folder containing your matching game file, keeping Use Saves Folder enabled (the default).",
+        "The game filename must be Star Fox 64 (USA) (Rev 1).z64 (or .n64/.v64). If yours has another name, rename the SAV to match it. With Use Saves Folder off, put the SAV beside the game instead.",
+        "Use only your device's folder; the save data in both folders is identical."
+      ],
+      "everdrive64": [
+        "Back up your existing save and Controller Pak. Return to the EverDrive menu before powering off.",
+        "Open EverDrive64 inside the downloaded ZIP. Copy its contents to your device's SD card root. ED64/gamedata is for X5/X7 OS 3.07–3.11; older menus may use ED64/save.",
+        "Match the save basename to your USA game filename. Start the game; on X5, reset back to the menu after playing before powering off.",
+        "Use only your device's folder; the save data in both folders is identical."
+      ]
+    },
+    "path": "NTSC-U/ac2673fe/cartridge-save/community-nfxe-95c34a55c2a8/flashcarts.zip",
+    "sha256": "178a42e4b17166316224f0383a1008f9de7bb81c0d33a96dd78c65cf0c1088e3",
+    "size_bytes": 814
+  },
+  {
+    "save_id": "community-nhte-077fd81e6a93",
+    "members": {
+      "summercart64": "SummerCart64/cpak_saves/community-nhte-077fd81e6a93.mpk",
+      "everdrive64": "EverDrive64/ED64/gamedata/Hydro Thunder (USA).mpk"
+    },
+    "steps": {
+      "summercart64": [
+        "Back up the physical Controller Pak you want to replace.",
+        "Open SummerCart64 inside the downloaded ZIP. Copy its contents to your device's SD card root.",
+        "Restore the dump to a physical Controller Pak connected to your controller. This replaces the whole Pak; SummerCart64 does not emulate a Controller Pak.",
+        "Use only your device's folder; the save data in both folders is identical."
+      ],
+      "everdrive64": [
+        "Back up your existing save and Controller Pak. Return to the EverDrive menu before powering off.",
+        "Open EverDrive64 inside the downloaded ZIP. Copy its contents to your device's SD card root. ED64/gamedata is for X5/X7 OS 3.07–3.11; older menus may use ED64/save.",
+        "Open the MPK in the file browser and copy it to a physical Controller Pak; this replaces the whole Pak.",
+        "Use only your device's folder; the save data in both folders is identical."
+      ]
+    },
+    "path": "NTSC-U/ac5f19fa/controller-pak/community-nhte-077fd81e6a93/flashcarts.zip",
+    "sha256": "793e8145084724d3412fd4f76808003fb4431a5dc7c15c1f93f69cc4495847f4",
+    "size_bytes": 7886
+  },
+  {
+    "save_id": "community-ngee-b819c6a67fd8",
+    "members": {
+      "summercart64": "SummerCart64/saves/GoldenEye 007 (USA).sav",
+      "everdrive64": "EverDrive64/ED64/gamedata/GoldenEye 007 (USA).eep"
+    },
+    "steps": {
+      "summercart64": [
+        "Back up your existing save and switch the console off.",
+        "Open SummerCart64 inside the downloaded ZIP. Copy its contents into the folder containing your matching game file, keeping Use Saves Folder enabled (the default).",
+        "The game filename must be GoldenEye 007 (USA).z64 (or .n64/.v64). If yours has another name, rename the SAV to match it. With Use Saves Folder off, put the SAV beside the game instead.",
+        "Use only your device's folder; the save data in both folders is identical."
+      ],
+      "everdrive64": [
+        "Back up your existing save and Controller Pak. Return to the EverDrive menu before powering off.",
+        "Open EverDrive64 inside the downloaded ZIP. Copy its contents to your device's SD card root. ED64/gamedata is for X5/X7 OS 3.07–3.11; older menus may use ED64/save.",
+        "Match the save basename to your USA game filename. Start the game; on X5, reset back to the menu after playing before powering off.",
+        "Use only your device's folder; the save data in both folders is identical."
+      ]
+    },
+    "path": "NTSC-U/ac631da0/cartridge-save/community-ngee-b819c6a67fd8/flashcarts.zip",
+    "sha256": "68887251d5fc9bb6d3a46779f05347b48b86c2425847b902742a736e44f95a6b",
+    "size_bytes": 570
+  },
+  {
+    "save_id": "community-ndqe-2c79bec6b349",
+    "members": {
+      "summercart64": "SummerCart64/cpak_saves/community-ndqe-2c79bec6b349.mpk",
+      "everdrive64": "EverDrive64/ED64/gamedata/Donald Duck - Goin' Quackers (USA) (En,Fr,De,Es,It).mpk"
+    },
+    "steps": {
+      "summercart64": [
+        "Back up the physical Controller Pak you want to replace.",
+        "Open SummerCart64 inside the downloaded ZIP. Copy its contents to your device's SD card root.",
+        "Restore the dump to a physical Controller Pak connected to your controller. This replaces the whole Pak; SummerCart64 does not emulate a Controller Pak.",
+        "Use only your device's folder; the save data in both folders is identical."
+      ],
+      "everdrive64": [
+        "Back up your existing save and Controller Pak. Return to the EverDrive menu before powering off.",
+        "Open EverDrive64 inside the downloaded ZIP. Copy its contents to your device's SD card root. ED64/gamedata is for X5/X7 OS 3.07–3.11; older menus may use ED64/save.",
+        "Open the MPK in the file browser and copy it to a physical Controller Pak; this replaces the whole Pak.",
+        "Use only your device's folder; the save data in both folders is identical."
+      ]
+    },
+    "path": "NTSC-U/ad688513/controller-pak/community-ndqe-2c79bec6b349/flashcarts.zip",
+    "sha256": "f21c5c4fac7bb2a10aaed170a3f3fb3ce9d7fd0c0fa1aa705481fba0e5de2b75",
+    "size_bytes": 928
+  },
+  {
+    "save_id": "community-ndqe-cfc1d2fceed7",
+    "members": {
+      "summercart64": "SummerCart64/cpak_saves/community-ndqe-cfc1d2fceed7.mpk",
+      "everdrive64": "EverDrive64/ED64/gamedata/Donald Duck - Goin' Quackers (USA) (En,Fr,De,Es,It).mpk"
+    },
+    "steps": {
+      "summercart64": [
+        "Back up the physical Controller Pak you want to replace.",
+        "Open SummerCart64 inside the downloaded ZIP. Copy its contents to your device's SD card root.",
+        "Restore the dump to a physical Controller Pak connected to your controller. This replaces the whole Pak; SummerCart64 does not emulate a Controller Pak.",
+        "Use only your device's folder; the save data in both folders is identical."
+      ],
+      "everdrive64": [
+        "Back up your existing save and Controller Pak. Return to the EverDrive menu before powering off.",
+        "Open EverDrive64 inside the downloaded ZIP. Copy its contents to your device's SD card root. ED64/gamedata is for X5/X7 OS 3.07–3.11; older menus may use ED64/save.",
+        "Open the MPK in the file browser and copy it to a physical Controller Pak; this replaces the whole Pak.",
+        "Use only your device's folder; the save data in both folders is identical."
+      ]
+    },
+    "path": "NTSC-U/ad688513/controller-pak/community-ndqe-cfc1d2fceed7/flashcarts.zip",
+    "sha256": "ecd7ca45e8ae9981b853fb36b796d1965e2de841b24446a60a894909079faa59",
+    "size_bytes": 916
+  },
+  {
+    "save_id": "community-nx3e-558b8aa016af",
+    "members": {
+      "summercart64": "SummerCart64/cpak_saves/community-nx3e-558b8aa016af.mpk",
+      "everdrive64": "EverDrive64/ED64/gamedata/Gex 3 - Deep Cover Gecko (USA).mpk"
+    },
+    "steps": {
+      "summercart64": [
+        "Back up the physical Controller Pak you want to replace.",
+        "Open SummerCart64 inside the downloaded ZIP. Copy its contents to your device's SD card root.",
+        "Restore the dump to a physical Controller Pak connected to your controller. This replaces the whole Pak; SummerCart64 does not emulate a Controller Pak.",
+        "Use only your device's folder; the save data in both folders is identical."
+      ],
+      "everdrive64": [
+        "Back up your existing save and Controller Pak. Return to the EverDrive menu before powering off.",
+        "Open EverDrive64 inside the downloaded ZIP. Copy its contents to your device's SD card root. ED64/gamedata is for X5/X7 OS 3.07–3.11; older menus may use ED64/save.",
+        "Open the MPK in the file browser and copy it to a physical Controller Pak; this replaces the whole Pak.",
+        "Use only your device's folder; the save data in both folders is identical."
+      ]
+    },
+    "path": "NTSC-U/adf6fa75/controller-pak/community-nx3e-558b8aa016af/flashcarts.zip",
+    "sha256": "eec08cc3584b7e8cd8249aee45e0d8fd9c24b948504b53edaff312031b804391",
+    "size_bytes": 868
+  },
+  {
+    "save_id": "community-nx3e-5f985592a553",
+    "members": {
+      "summercart64": "SummerCart64/cpak_saves/community-nx3e-5f985592a553.mpk",
+      "everdrive64": "EverDrive64/ED64/gamedata/Gex 3 - Deep Cover Gecko (USA).mpk"
+    },
+    "steps": {
+      "summercart64": [
+        "Back up the physical Controller Pak you want to replace.",
+        "Open SummerCart64 inside the downloaded ZIP. Copy its contents to your device's SD card root.",
+        "Restore the dump to a physical Controller Pak connected to your controller. This replaces the whole Pak; SummerCart64 does not emulate a Controller Pak.",
+        "Use only your device's folder; the save data in both folders is identical."
+      ],
+      "everdrive64": [
+        "Back up your existing save and Controller Pak. Return to the EverDrive menu before powering off.",
+        "Open EverDrive64 inside the downloaded ZIP. Copy its contents to your device's SD card root. ED64/gamedata is for X5/X7 OS 3.07–3.11; older menus may use ED64/save.",
+        "Open the MPK in the file browser and copy it to a physical Controller Pak; this replaces the whole Pak.",
+        "Use only your device's folder; the save data in both folders is identical."
+      ]
+    },
+    "path": "NTSC-U/adf6fa75/controller-pak/community-nx3e-5f985592a553/flashcarts.zip",
+    "sha256": "4f2d24067ef1ee649c468673e1315478dbfe3209ae36ef24acdcd73ad0e13960",
+    "size_bytes": 874
+  },
+  {
+    "save_id": "community-nx3e-ea83fc6f0d2b",
+    "members": {
+      "summercart64": "SummerCart64/cpak_saves/community-nx3e-ea83fc6f0d2b.mpk",
+      "everdrive64": "EverDrive64/ED64/gamedata/Gex 3 - Deep Cover Gecko (USA).mpk"
+    },
+    "steps": {
+      "summercart64": [
+        "Back up the physical Controller Pak you want to replace.",
+        "Open SummerCart64 inside the downloaded ZIP. Copy its contents to your device's SD card root.",
+        "Restore the dump to a physical Controller Pak connected to your controller. This replaces the whole Pak; SummerCart64 does not emulate a Controller Pak.",
+        "Use only your device's folder; the save data in both folders is identical."
+      ],
+      "everdrive64": [
+        "Back up your existing save and Controller Pak. Return to the EverDrive menu before powering off.",
+        "Open EverDrive64 inside the downloaded ZIP. Copy its contents to your device's SD card root. ED64/gamedata is for X5/X7 OS 3.07–3.11; older menus may use ED64/save.",
+        "Open the MPK in the file browser and copy it to a physical Controller Pak; this replaces the whole Pak.",
+        "Use only your device's folder; the save data in both folders is identical."
+      ]
+    },
+    "path": "NTSC-U/adf6fa75/controller-pak/community-nx3e-ea83fc6f0d2b/flashcarts.zip",
+    "sha256": "705cf9cf22abbfbe67c0ec0f834bfad08d2da9529698acbf7ac1070edb1c472f",
+    "size_bytes": 886
+  },
+  {
+    "save_id": "community-nsme-ab2a331b056b",
+    "members": {
+      "summercart64": "SummerCart64/saves/Super Mario 64 (USA).sav",
+      "everdrive64": "EverDrive64/ED64/gamedata/Super Mario 64 (USA).eep"
+    },
+    "steps": {
+      "summercart64": [
+        "Back up your existing save and switch the console off.",
+        "Open SummerCart64 inside the downloaded ZIP. Copy its contents into the folder containing your matching game file, keeping Use Saves Folder enabled (the default).",
+        "The game filename must be Super Mario 64 (USA).z64 (or .n64/.v64). If yours has another name, rename the SAV to match it. With Use Saves Folder off, put the SAV beside the game instead.",
+        "Use only your device's folder; the save data in both folders is identical."
+      ],
+      "everdrive64": [
+        "Back up your existing save and Controller Pak. Return to the EverDrive menu before powering off.",
+        "Open EverDrive64 inside the downloaded ZIP. Copy its contents to your device's SD card root. ED64/gamedata is for X5/X7 OS 3.07–3.11; older menus may use ED64/save.",
+        "Match the save basename to your USA game filename. Start the game; on X5, reset back to the menu after playing before powering off.",
+        "Use only your device's folder; the save data in both folders is identical."
+      ]
+    },
+    "path": "NTSC-U/b393776d/cartridge-save/community-nsme-ab2a331b056b/flashcarts.zip",
+    "sha256": "515679d3be9359bab6f9723b986b5e97a0bbe0498a3fd2d9236a23985b0952a7",
+    "size_bytes": 498
+  },
+  {
+    "save_id": "community-nvle-9e992297ef1a",
+    "members": {
+      "summercart64": "SummerCart64/saves/V-Rally Edition 99 (USA).sav",
+      "everdrive64": "EverDrive64/ED64/gamedata/V-Rally Edition 99 (USA).eep"
+    },
+    "steps": {
+      "summercart64": [
+        "Back up your existing save and switch the console off.",
+        "Open SummerCart64 inside the downloaded ZIP. Copy its contents into the folder containing your matching game file, keeping Use Saves Folder enabled (the default).",
+        "The game filename must be V-Rally Edition 99 (USA).z64 (or .n64/.v64). If yours has another name, rename the SAV to match it. With Use Saves Folder off, put the SAV beside the game instead.",
+        "Use only your device's folder; the save data in both folders is identical."
+      ],
+      "everdrive64": [
+        "Back up your existing save and Controller Pak. Return to the EverDrive menu before powering off.",
+        "Open EverDrive64 inside the downloaded ZIP. Copy its contents to your device's SD card root. ED64/gamedata is for X5/X7 OS 3.07–3.11; older menus may use ED64/save.",
+        "Match the save basename to your USA game filename. Start the game; on X5, reset back to the menu after playing before powering off.",
+        "Use only your device's folder; the save data in both folders is identical."
+      ]
+    },
+    "path": "NTSC-U/b4cdf5d8/cartridge-save/community-nvle-9e992297ef1a/flashcarts.zip",
+    "sha256": "bf1e4ca44b3a322abb19f8bd793734e56ddc04884e3c7f428f68d5bb9ebbcaf1",
+    "size_bytes": 514
+  },
+  {
+    "save_id": "community-nkae-e98fef39e5ce",
+    "members": {
+      "summercart64": "SummerCart64/saves/Fighters Destiny (USA).sav",
+      "everdrive64": "EverDrive64/ED64/gamedata/Fighters Destiny (USA).eep"
+    },
+    "steps": {
+      "summercart64": [
+        "Back up your existing save and switch the console off.",
+        "Open SummerCart64 inside the downloaded ZIP. Copy its contents into the folder containing your matching game file, keeping Use Saves Folder enabled (the default).",
+        "The game filename must be Fighters Destiny (USA).z64 (or .n64/.v64). If yours has another name, rename the SAV to match it. With Use Saves Folder off, put the SAV beside the game instead.",
+        "Use only your device's folder; the save data in both folders is identical."
+      ],
+      "everdrive64": [
+        "Back up your existing save and Controller Pak. Return to the EverDrive menu before powering off.",
+        "Open EverDrive64 inside the downloaded ZIP. Copy its contents to your device's SD card root. ED64/gamedata is for X5/X7 OS 3.07–3.11; older menus may use ED64/save.",
+        "Match the save basename to your USA game filename. Start the game; on X5, reset back to the menu after playing before powering off.",
+        "Use only your device's folder; the save data in both folders is identical."
+      ]
+    },
+    "path": "NTSC-U/b5ce1a05/cartridge-save/community-nkae-e98fef39e5ce/flashcarts.zip",
+    "sha256": "e59f04736d4e053faff1be80d67f923ad31a73f6b50bead2ddf1da15b0ebfd1f",
+    "size_bytes": 822
+  },
+  {
+    "save_id": "community-ntme-fdd15146cd82",
+    "members": {
+      "summercart64": "SummerCart64/saves/Mischief Makers (USA) (Rev 1).sav",
+      "everdrive64": "EverDrive64/ED64/gamedata/Mischief Makers (USA) (Rev 1).eep"
+    },
+    "steps": {
+      "summercart64": [
+        "Back up your existing save and switch the console off.",
+        "Open SummerCart64 inside the downloaded ZIP. Copy its contents into the folder containing your matching game file, keeping Use Saves Folder enabled (the default).",
+        "The game filename must be Mischief Makers (USA) (Rev 1).z64 (or .n64/.v64). If yours has another name, rename the SAV to match it. With Use Saves Folder off, put the SAV beside the game instead.",
+        "Use only your device's folder; the save data in both folders is identical."
+      ],
+      "everdrive64": [
+        "Back up your existing save and Controller Pak. Return to the EverDrive menu before powering off.",
+        "Open EverDrive64 inside the downloaded ZIP. Copy its contents to your device's SD card root. ED64/gamedata is for X5/X7 OS 3.07–3.11; older menus may use ED64/save.",
+        "Match the save basename to your USA game filename. Start the game; on X5, reset back to the menu after playing before powering off.",
+        "Use only your device's folder; the save data in both folders is identical."
+      ]
+    },
+    "path": "NTSC-U/b7108e95/cartridge-save/community-ntme-fdd15146cd82/flashcarts.zip",
+    "sha256": "0109ccf6c627b2a105c9cdea23d860e45d90795977c11444fe98eb5a30f21448",
+    "size_bytes": 620
+  },
+  {
+    "save_id": "community-nbce-365a1a265087",
+    "members": {
+      "summercart64": "SummerCart64/cpak_saves/community-nbce-365a1a265087.mpk",
+      "everdrive64": "EverDrive64/ED64/gamedata/Blast Corps (USA) (Rev 1).mpk"
+    },
+    "steps": {
+      "summercart64": [
+        "Back up the physical Controller Pak you want to replace.",
+        "Open SummerCart64 inside the downloaded ZIP. Copy its contents to your device's SD card root.",
+        "Restore the dump to a physical Controller Pak connected to your controller. This replaces the whole Pak; SummerCart64 does not emulate a Controller Pak.",
+        "Use only your device's folder; the save data in both folders is identical."
+      ],
+      "everdrive64": [
+        "Back up your existing save and Controller Pak. Return to the EverDrive menu before powering off.",
+        "Open EverDrive64 inside the downloaded ZIP. Copy its contents to your device's SD card root. ED64/gamedata is for X5/X7 OS 3.07–3.11; older menus may use ED64/save.",
+        "Open the MPK in the file browser and copy it to a physical Controller Pak; this replaces the whole Pak.",
+        "Use only your device's folder; the save data in both folders is identical."
+      ]
+    },
+    "path": "NTSC-U/b86ab3ba/controller-pak/community-nbce-365a1a265087/flashcarts.zip",
+    "sha256": "dd7e39784755734b772c8e0fc2b6b7430f48ca7f66d656dd421ab1d775a72b29",
+    "size_bytes": 2916
+  },
+  {
+    "save_id": "community-nbce-b3fd500a56ba",
+    "members": {
+      "summercart64": "SummerCart64/cpak_saves/community-nbce-b3fd500a56ba.mpk",
+      "everdrive64": "EverDrive64/ED64/gamedata/Blast Corps (USA) (Rev 1).mpk"
+    },
+    "steps": {
+      "summercart64": [
+        "Back up the physical Controller Pak you want to replace.",
+        "Open SummerCart64 inside the downloaded ZIP. Copy its contents to your device's SD card root.",
+        "Restore the dump to a physical Controller Pak connected to your controller. This replaces the whole Pak; SummerCart64 does not emulate a Controller Pak.",
+        "Use only your device's folder; the save data in both folders is identical."
+      ],
+      "everdrive64": [
+        "Back up your existing save and Controller Pak. Return to the EverDrive menu before powering off.",
+        "Open EverDrive64 inside the downloaded ZIP. Copy its contents to your device's SD card root. ED64/gamedata is for X5/X7 OS 3.07–3.11; older menus may use ED64/save.",
+        "Open the MPK in the file browser and copy it to a physical Controller Pak; this replaces the whole Pak.",
+        "Use only your device's folder; the save data in both folders is identical."
+      ]
+    },
+    "path": "NTSC-U/b86ab3ba/controller-pak/community-nbce-b3fd500a56ba/flashcarts.zip",
+    "sha256": "54fc5f9c6bfe5c7658fa7efc43a951eb1f7fc4d854857eacba90c159d4640c18",
+    "size_bytes": 2300
+  },
+  {
+    "save_id": "community-npre-4bf0623c6ca5",
+    "members": {
+      "summercart64": "SummerCart64/cpak_saves/community-npre-4bf0623c6ca5.mpk",
+      "everdrive64": "EverDrive64/ED64/gamedata/South Park Rally (USA).mpk"
+    },
+    "steps": {
+      "summercart64": [
+        "Back up the physical Controller Pak you want to replace.",
+        "Open SummerCart64 inside the downloaded ZIP. Copy its contents to your device's SD card root.",
+        "Restore the dump to a physical Controller Pak connected to your controller. This replaces the whole Pak; SummerCart64 does not emulate a Controller Pak.",
+        "Use only your device's folder; the save data in both folders is identical."
+      ],
+      "everdrive64": [
+        "Back up your existing save and Controller Pak. Return to the EverDrive menu before powering off.",
+        "Open EverDrive64 inside the downloaded ZIP. Copy its contents to your device's SD card root. ED64/gamedata is for X5/X7 OS 3.07–3.11; older menus may use ED64/save.",
+        "Open the MPK in the file browser and copy it to a physical Controller Pak; this replaces the whole Pak.",
+        "Use only your device's folder; the save data in both folders is identical."
+      ]
+    },
+    "path": "NTSC-U/b908e90c/controller-pak/community-npre-4bf0623c6ca5/flashcarts.zip",
+    "sha256": "97ac4c42580f4d9d0325e06df3d731da42fbfa1d87a81684e1ffd065532faf00",
+    "size_bytes": 834
+  },
+  {
+    "save_id": "community-npre-6c749b82783d",
+    "members": {
+      "summercart64": "SummerCart64/cpak_saves/community-npre-6c749b82783d.mpk",
+      "everdrive64": "EverDrive64/ED64/gamedata/South Park Rally (USA).mpk"
+    },
+    "steps": {
+      "summercart64": [
+        "Back up the physical Controller Pak you want to replace.",
+        "Open SummerCart64 inside the downloaded ZIP. Copy its contents to your device's SD card root.",
+        "Restore the dump to a physical Controller Pak connected to your controller. This replaces the whole Pak; SummerCart64 does not emulate a Controller Pak.",
+        "Use only your device's folder; the save data in both folders is identical."
+      ],
+      "everdrive64": [
+        "Back up your existing save and Controller Pak. Return to the EverDrive menu before powering off.",
+        "Open EverDrive64 inside the downloaded ZIP. Copy its contents to your device's SD card root. ED64/gamedata is for X5/X7 OS 3.07–3.11; older menus may use ED64/save.",
+        "Open the MPK in the file browser and copy it to a physical Controller Pak; this replaces the whole Pak.",
+        "Use only your device's folder; the save data in both folders is identical."
+      ]
+    },
+    "path": "NTSC-U/b908e90c/controller-pak/community-npre-6c749b82783d/flashcarts.zip",
+    "sha256": "020fadc32a2918510d63ea2b42a5114d50047d8965be3bf18bb95f780fbffbf0",
+    "size_bytes": 760
+  },
+  {
+    "save_id": "community-npre-b643ebed489f",
+    "members": {
+      "summercart64": "SummerCart64/cpak_saves/community-npre-b643ebed489f.mpk",
+      "everdrive64": "EverDrive64/ED64/gamedata/South Park Rally (USA).mpk"
+    },
+    "steps": {
+      "summercart64": [
+        "Back up the physical Controller Pak you want to replace.",
+        "Open SummerCart64 inside the downloaded ZIP. Copy its contents to your device's SD card root.",
+        "Restore the dump to a physical Controller Pak connected to your controller. This replaces the whole Pak; SummerCart64 does not emulate a Controller Pak.",
+        "Use only your device's folder; the save data in both folders is identical."
+      ],
+      "everdrive64": [
+        "Back up your existing save and Controller Pak. Return to the EverDrive menu before powering off.",
+        "Open EverDrive64 inside the downloaded ZIP. Copy its contents to your device's SD card root. ED64/gamedata is for X5/X7 OS 3.07–3.11; older menus may use ED64/save.",
+        "Open the MPK in the file browser and copy it to a physical Controller Pak; this replaces the whole Pak.",
+        "Use only your device's folder; the save data in both folders is identical."
+      ]
+    },
+    "path": "NTSC-U/b908e90c/controller-pak/community-npre-b643ebed489f/flashcarts.zip",
+    "sha256": "8f0e4d4539a0c97e321886dc180cbd6fd1b11a4269aa58689976c5b7fd60c816",
+    "size_bytes": 830
+  },
+  {
+    "save_id": "community-ncse-52b7827befaf",
+    "members": {
+      "summercart64": "SummerCart64/cpak_saves/community-ncse-52b7827befaf.mpk",
+      "everdrive64": "EverDrive64/ED64/gamedata/S.C.A.R.S. (USA).mpk"
+    },
+    "steps": {
+      "summercart64": [
+        "Back up the physical Controller Pak you want to replace.",
+        "Open SummerCart64 inside the downloaded ZIP. Copy its contents to your device's SD card root.",
+        "Restore the dump to a physical Controller Pak connected to your controller. This replaces the whole Pak; SummerCart64 does not emulate a Controller Pak.",
+        "Use only your device's folder; the save data in both folders is identical."
+      ],
+      "everdrive64": [
+        "Back up your existing save and Controller Pak. Return to the EverDrive menu before powering off.",
+        "Open EverDrive64 inside the downloaded ZIP. Copy its contents to your device's SD card root. ED64/gamedata is for X5/X7 OS 3.07–3.11; older menus may use ED64/save.",
+        "Open the MPK in the file browser and copy it to a physical Controller Pak; this replaces the whole Pak.",
+        "Use only your device's folder; the save data in both folders is identical."
+      ]
+    },
+    "path": "NTSC-U/b98e996c/controller-pak/community-ncse-52b7827befaf/flashcarts.zip",
+    "sha256": "b07f54ad004f3a0ec8acf380fe7c352e29da971ee7dc1d6c3ed0b46086a72ead",
+    "size_bytes": 1602
+  },
+  {
+    "save_id": "community-ncue-781e1de15776",
+    "members": {
+      "summercart64": "SummerCart64/saves/Cruis'n USA (USA) (Rev 2).sav",
+      "everdrive64": "EverDrive64/ED64/gamedata/Cruis'n USA (USA) (Rev 2).eep"
+    },
+    "steps": {
+      "summercart64": [
+        "Back up your existing save and switch the console off.",
+        "Open SummerCart64 inside the downloaded ZIP. Copy its contents into the folder containing your matching game file, keeping Use Saves Folder enabled (the default).",
+        "The game filename must be Cruis'n USA (USA) (Rev 2).z64 (or .n64/.v64). If yours has another name, rename the SAV to match it. With Use Saves Folder off, put the SAV beside the game instead.",
+        "Use only your device's folder; the save data in both folders is identical."
+      ],
+      "everdrive64": [
+        "Back up your existing save and Controller Pak. Return to the EverDrive menu before powering off.",
+        "Open EverDrive64 inside the downloaded ZIP. Copy its contents to your device's SD card root. ED64/gamedata is for X5/X7 OS 3.07–3.11; older menus may use ED64/save.",
+        "Match the save basename to your USA game filename. Start the game; on X5, reset back to the menu after playing before powering off.",
+        "Use only your device's folder; the save data in both folders is identical."
+      ]
+    },
+    "path": "NTSC-U/ba0a217e/cartridge-save/community-ncue-781e1de15776/flashcarts.zip",
+    "sha256": "079b62bb62284ae2d20e0e0b4c4855efc0a267256645e875417e4d78bcf300aa",
+    "size_bytes": 682
+  },
+  {
+    "save_id": "community-nhwe-618836847846",
+    "members": {
+      "summercart64": "SummerCart64/cpak_saves/community-nhwe-618836847846.mpk",
+      "everdrive64": "EverDrive64/ED64/gamedata/Hot Wheels - Turbo Racing (USA).mpk"
+    },
+    "steps": {
+      "summercart64": [
+        "Back up the physical Controller Pak you want to replace.",
+        "Open SummerCart64 inside the downloaded ZIP. Copy its contents to your device's SD card root.",
+        "Restore the dump to a physical Controller Pak connected to your controller. This replaces the whole Pak; SummerCart64 does not emulate a Controller Pak.",
+        "Use only your device's folder; the save data in both folders is identical."
+      ],
+      "everdrive64": [
+        "Back up your existing save and Controller Pak. Return to the EverDrive menu before powering off.",
+        "Open EverDrive64 inside the downloaded ZIP. Copy its contents to your device's SD card root. ED64/gamedata is for X5/X7 OS 3.07–3.11; older menus may use ED64/save.",
+        "Open the MPK in the file browser and copy it to a physical Controller Pak; this replaces the whole Pak.",
+        "Use only your device's folder; the save data in both folders is identical."
+      ]
+    },
+    "path": "NTSC-U/ba557b6b/controller-pak/community-nhwe-618836847846/flashcarts.zip",
+    "sha256": "111c71c5bba25b937ef36e43421921cbcb1fde2e2bd5dfe9c3410310be64ccdf",
+    "size_bytes": 1954
+  },
+  {
+    "save_id": "community-ns6e-4fac40e9f188",
+    "members": {
+      "summercart64": "SummerCart64/saves/Star Soldier - Vanishing Earth (USA).sav",
+      "everdrive64": "EverDrive64/ED64/gamedata/Star Soldier - Vanishing Earth (USA).eep"
+    },
+    "steps": {
+      "summercart64": [
+        "Back up your existing save and switch the console off.",
+        "Open SummerCart64 inside the downloaded ZIP. Copy its contents into the folder containing your matching game file, keeping Use Saves Folder enabled (the default).",
+        "The game filename must be Star Soldier - Vanishing Earth (USA).z64 (or .n64/.v64). If yours has another name, rename the SAV to match it. With Use Saves Folder off, put the SAV beside the game instead.",
+        "Use only your device's folder; the save data in both folders is identical."
+      ],
+      "everdrive64": [
+        "Back up your existing save and Controller Pak. Return to the EverDrive menu before powering off.",
+        "Open EverDrive64 inside the downloaded ZIP. Copy its contents to your device's SD card root. ED64/gamedata is for X5/X7 OS 3.07–3.11; older menus may use ED64/save.",
+        "Match the save basename to your USA game filename. Start the game; on X5, reset back to the menu after playing before powering off.",
+        "Use only your device's folder; the save data in both folders is identical."
+      ]
+    },
+    "path": "NTSC-U/ba7f5a1a/cartridge-save/community-ns6e-4fac40e9f188/flashcarts.zip",
+    "sha256": "85d6dc36212c2aa9ced8431ca76eeb5a573f5e3a73c36419f2ad1769fac6c0a4",
+    "size_bytes": 1044
+  },
+  {
+    "save_id": "community-nx2e-6bfa22c1e3b5",
+    "members": {
+      "summercart64": "SummerCart64/cpak_saves/community-nx2e-6bfa22c1e3b5.mpk",
+      "everdrive64": "EverDrive64/ED64/gamedata/Gex 64 - Enter the Gecko (USA).mpk"
+    },
+    "steps": {
+      "summercart64": [
+        "Back up the physical Controller Pak you want to replace.",
+        "Open SummerCart64 inside the downloaded ZIP. Copy its contents to your device's SD card root.",
+        "Restore the dump to a physical Controller Pak connected to your controller. This replaces the whole Pak; SummerCart64 does not emulate a Controller Pak.",
+        "Use only your device's folder; the save data in both folders is identical."
+      ],
+      "everdrive64": [
+        "Back up your existing save and Controller Pak. Return to the EverDrive menu before powering off.",
+        "Open EverDrive64 inside the downloaded ZIP. Copy its contents to your device's SD card root. ED64/gamedata is for X5/X7 OS 3.07–3.11; older menus may use ED64/save.",
+        "Open the MPK in the file browser and copy it to a physical Controller Pak; this replaces the whole Pak.",
+        "Use only your device's folder; the save data in both folders is identical."
+      ]
+    },
+    "path": "NTSC-U/bb2a1db7/controller-pak/community-nx2e-6bfa22c1e3b5/flashcarts.zip",
+    "sha256": "6f06aadfdcb936f1949c736624997adea65597a50964593a753331d4cdba6142",
+    "size_bytes": 800
+  },
+  {
+    "save_id": "community-npde-03c13371ac88",
+    "members": {
+      "summercart64": "SummerCart64/saves/Perfect Dark (USA) (Rev 1).sav",
+      "everdrive64": "EverDrive64/ED64/gamedata/Perfect Dark (USA) (Rev 1).eep"
+    },
+    "steps": {
+      "summercart64": [
+        "Back up your existing save and switch the console off.",
+        "Open SummerCart64 inside the downloaded ZIP. Copy its contents into the folder containing your matching game file, keeping Use Saves Folder enabled (the default).",
+        "The game filename must be Perfect Dark (USA) (Rev 1).z64 (or .n64/.v64). If yours has another name, rename the SAV to match it. With Use Saves Folder off, put the SAV beside the game instead.",
+        "Use only your device's folder; the save data in both folders is identical."
+      ],
+      "everdrive64": [
+        "Back up your existing save and Controller Pak. Return to the EverDrive menu before powering off.",
+        "Open EverDrive64 inside the downloaded ZIP. Copy its contents to your device's SD card root. ED64/gamedata is for X5/X7 OS 3.07–3.11; older menus may use ED64/save.",
+        "Match the save basename to your USA game filename. Start the game; on X5, reset back to the menu after playing before powering off.",
+        "Use only your device's folder; the save data in both folders is identical."
+      ]
+    },
+    "path": "NTSC-U/bc576a02/cartridge-save/community-npde-03c13371ac88/flashcarts.zip",
+    "sha256": "b4995df8d77657cb483f16364f2481769e2ad907086f03feaf6cf6eefd9b4a9e",
+    "size_bytes": 1594
+  },
+  {
+    "save_id": "community-npde-fddf500e66b8",
+    "members": {
+      "summercart64": "SummerCart64/cpak_saves/community-npde-fddf500e66b8.mpk",
+      "everdrive64": "EverDrive64/ED64/gamedata/Perfect Dark (USA) (Rev 1).mpk"
+    },
+    "steps": {
+      "summercart64": [
+        "Back up the physical Controller Pak you want to replace.",
+        "Open SummerCart64 inside the downloaded ZIP. Copy its contents to your device's SD card root.",
+        "Restore the dump to a physical Controller Pak connected to your controller. This replaces the whole Pak; SummerCart64 does not emulate a Controller Pak.",
+        "Use only your device's folder; the save data in both folders is identical."
+      ],
+      "everdrive64": [
+        "Back up your existing save and Controller Pak. Return to the EverDrive menu before powering off.",
+        "Open EverDrive64 inside the downloaded ZIP. Copy its contents to your device's SD card root. ED64/gamedata is for X5/X7 OS 3.07–3.11; older menus may use ED64/save.",
+        "Open the MPK in the file browser and copy it to a physical Controller Pak; this replaces the whole Pak.",
+        "Use only your device's folder; the save data in both folders is identical."
+      ]
+    },
+    "path": "NTSC-U/bc576a02/controller-pak/community-npde-fddf500e66b8/flashcarts.zip",
+    "sha256": "e86681bb0515c23aef60cd3f807ae2646950f70be51dd403f43966901c49d784",
+    "size_bytes": 1966
+  },
+  {
+    "save_id": "community-nbke-0cf26ab3829a",
+    "members": {
+      "summercart64": "SummerCart64/saves/Banjo-Kazooie (USA) (Rev 1).sav",
+      "everdrive64": "EverDrive64/ED64/gamedata/Banjo-Kazooie (USA) (Rev 1).eep"
+    },
+    "steps": {
+      "summercart64": [
+        "Back up your existing save and switch the console off.",
+        "Open SummerCart64 inside the downloaded ZIP. Copy its contents into the folder containing your matching game file, keeping Use Saves Folder enabled (the default).",
+        "The game filename must be Banjo-Kazooie (USA) (Rev 1).z64 (or .n64/.v64). If yours has another name, rename the SAV to match it. With Use Saves Folder off, put the SAV beside the game instead.",
+        "Use only your device's folder; the save data in both folders is identical."
+      ],
+      "everdrive64": [
+        "Back up your existing save and Controller Pak. Return to the EverDrive menu before powering off.",
+        "Open EverDrive64 inside the downloaded ZIP. Copy its contents to your device's SD card root. ED64/gamedata is for X5/X7 OS 3.07–3.11; older menus may use ED64/save.",
+        "Match the save basename to your USA game filename. Start the game; on X5, reset back to the menu after playing before powering off.",
+        "Use only your device's folder; the save data in both folders is identical."
+      ]
+    },
+    "path": "NTSC-U/c257e8f3/cartridge-save/community-nbke-0cf26ab3829a/flashcarts.zip",
+    "sha256": "793f24487ea9a07168261a658d3d6f5aaad0ad60c9a42b17a032084c26d12f22",
+    "size_bytes": 896
+  },
+  {
+    "save_id": "community-ntfe-5c88070606a5",
+    "members": {
+      "summercart64": "SummerCart64/cpak_saves/community-ntfe-5c88070606a5.mpk",
+      "everdrive64": "EverDrive64/ED64/gamedata/Tony Hawk's Pro Skater (USA) (Rev 1).mpk"
+    },
+    "steps": {
+      "summercart64": [
+        "Back up the physical Controller Pak you want to replace.",
+        "Open SummerCart64 inside the downloaded ZIP. Copy its contents to your device's SD card root.",
+        "Restore the dump to a physical Controller Pak connected to your controller. This replaces the whole Pak; SummerCart64 does not emulate a Controller Pak.",
+        "Use only your device's folder; the save data in both folders is identical."
+      ],
+      "everdrive64": [
+        "Back up your existing save and Controller Pak. Return to the EverDrive menu before powering off.",
+        "Open EverDrive64 inside the downloaded ZIP. Copy its contents to your device's SD card root. ED64/gamedata is for X5/X7 OS 3.07–3.11; older menus may use ED64/save.",
+        "Open the MPK in the file browser and copy it to a physical Controller Pak; this replaces the whole Pak.",
+        "Use only your device's folder; the save data in both folders is identical."
+      ]
+    },
+    "path": "NTSC-U/c9c86275/controller-pak/community-ntfe-5c88070606a5/flashcarts.zip",
+    "sha256": "26bad996f56e8a0e19b3a41d30f1ee08b728f1b935d4c0f4f9bc7912ed798522",
+    "size_bytes": 2560
+  },
+  {
+    "save_id": "community-ntfe-72f2ec680663",
+    "members": {
+      "summercart64": "SummerCart64/cpak_saves/community-ntfe-72f2ec680663.mpk",
+      "everdrive64": "EverDrive64/ED64/gamedata/Tony Hawk's Pro Skater (USA) (Rev 1).mpk"
+    },
+    "steps": {
+      "summercart64": [
+        "Back up the physical Controller Pak you want to replace.",
+        "Open SummerCart64 inside the downloaded ZIP. Copy its contents to your device's SD card root.",
+        "Restore the dump to a physical Controller Pak connected to your controller. This replaces the whole Pak; SummerCart64 does not emulate a Controller Pak.",
+        "Use only your device's folder; the save data in both folders is identical."
+      ],
+      "everdrive64": [
+        "Back up your existing save and Controller Pak. Return to the EverDrive menu before powering off.",
+        "Open EverDrive64 inside the downloaded ZIP. Copy its contents to your device's SD card root. ED64/gamedata is for X5/X7 OS 3.07–3.11; older menus may use ED64/save.",
+        "Open the MPK in the file browser and copy it to a physical Controller Pak; this replaces the whole Pak.",
+        "Use only your device's folder; the save data in both folders is identical."
+      ]
+    },
+    "path": "NTSC-U/c9c86275/controller-pak/community-ntfe-72f2ec680663/flashcarts.zip",
+    "sha256": "4f490af29a98bd8c0a86888038206134f2e08ebe7be36abf3347c32a04107e5d",
+    "size_bytes": 9572
+  },
+  {
+    "save_id": "community-ntfe-90175906b7c9",
+    "members": {
+      "summercart64": "SummerCart64/cpak_saves/community-ntfe-90175906b7c9.mpk",
+      "everdrive64": "EverDrive64/ED64/gamedata/Tony Hawk's Pro Skater (USA) (Rev 1).mpk"
+    },
+    "steps": {
+      "summercart64": [
+        "Back up the physical Controller Pak you want to replace.",
+        "Open SummerCart64 inside the downloaded ZIP. Copy its contents to your device's SD card root.",
+        "Restore the dump to a physical Controller Pak connected to your controller. This replaces the whole Pak; SummerCart64 does not emulate a Controller Pak.",
+        "Use only your device's folder; the save data in both folders is identical."
+      ],
+      "everdrive64": [
+        "Back up your existing save and Controller Pak. Return to the EverDrive menu before powering off.",
+        "Open EverDrive64 inside the downloaded ZIP. Copy its contents to your device's SD card root. ED64/gamedata is for X5/X7 OS 3.07–3.11; older menus may use ED64/save.",
+        "Open the MPK in the file browser and copy it to a physical Controller Pak; this replaces the whole Pak.",
+        "Use only your device's folder; the save data in both folders is identical."
+      ]
+    },
+    "path": "NTSC-U/c9c86275/controller-pak/community-ntfe-90175906b7c9/flashcarts.zip",
+    "sha256": "675c022d7bb6f9939793fc5a9776a886b1fa7e7d5d9a8df9cab7a26d8bd659f9",
+    "size_bytes": 2558
+  },
+  {
+    "save_id": "community-ntfe-b56fa07bc547",
+    "members": {
+      "summercart64": "SummerCart64/cpak_saves/community-ntfe-b56fa07bc547.mpk",
+      "everdrive64": "EverDrive64/ED64/gamedata/Tony Hawk's Pro Skater (USA) (Rev 1).mpk"
+    },
+    "steps": {
+      "summercart64": [
+        "Back up the physical Controller Pak you want to replace.",
+        "Open SummerCart64 inside the downloaded ZIP. Copy its contents to your device's SD card root.",
+        "Restore the dump to a physical Controller Pak connected to your controller. This replaces the whole Pak; SummerCart64 does not emulate a Controller Pak.",
+        "Use only your device's folder; the save data in both folders is identical."
+      ],
+      "everdrive64": [
+        "Back up your existing save and Controller Pak. Return to the EverDrive menu before powering off.",
+        "Open EverDrive64 inside the downloaded ZIP. Copy its contents to your device's SD card root. ED64/gamedata is for X5/X7 OS 3.07–3.11; older menus may use ED64/save.",
+        "Open the MPK in the file browser and copy it to a physical Controller Pak; this replaces the whole Pak.",
+        "Use only your device's folder; the save data in both folders is identical."
+      ]
+    },
+    "path": "NTSC-U/c9c86275/controller-pak/community-ntfe-b56fa07bc547/flashcarts.zip",
+    "sha256": "4f48cc98bfc5dd5c4646ffa7488f6ac943b8669b0da8fbf028007f569ee15be2",
+    "size_bytes": 2452
+  },
+  {
+    "save_id": "community-nske-037e2a7ac497",
+    "members": {
+      "summercart64": "SummerCart64/cpak_saves/community-nske-037e2a7ac497.mpk",
+      "everdrive64": "EverDrive64/ED64/gamedata/Snowboard Kids (USA).mpk"
+    },
+    "steps": {
+      "summercart64": [
+        "Back up the physical Controller Pak you want to replace.",
+        "Open SummerCart64 inside the downloaded ZIP. Copy its contents to your device's SD card root.",
+        "Restore the dump to a physical Controller Pak connected to your controller. This replaces the whole Pak; SummerCart64 does not emulate a Controller Pak.",
+        "Use only your device's folder; the save data in both folders is identical."
+      ],
+      "everdrive64": [
+        "Back up your existing save and Controller Pak. Return to the EverDrive menu before powering off.",
+        "Open EverDrive64 inside the downloaded ZIP. Copy its contents to your device's SD card root. ED64/gamedata is for X5/X7 OS 3.07–3.11; older menus may use ED64/save.",
+        "Open the MPK in the file browser and copy it to a physical Controller Pak; this replaces the whole Pak.",
+        "Use only your device's folder; the save data in both folders is identical."
+      ]
+    },
+    "path": "NTSC-U/d30ca662/controller-pak/community-nske-037e2a7ac497/flashcarts.zip",
+    "sha256": "1d73702ec546f4fe25b3cca2eb159618ed6a09cf4bdc6e676cc8ec33483e08e0",
+    "size_bytes": 1472
+  },
+  {
+    "save_id": "community-nrde-ac754b33bba6",
+    "members": {
+      "summercart64": "SummerCart64/cpak_saves/community-nrde-ac754b33bba6.mpk",
+      "everdrive64": "EverDrive64/ED64/gamedata/Ready 2 Rumble Boxing (USA).mpk"
+    },
+    "steps": {
+      "summercart64": [
+        "Back up the physical Controller Pak you want to replace.",
+        "Open SummerCart64 inside the downloaded ZIP. Copy its contents to your device's SD card root.",
+        "Restore the dump to a physical Controller Pak connected to your controller. This replaces the whole Pak; SummerCart64 does not emulate a Controller Pak.",
+        "Use only your device's folder; the save data in both folders is identical."
+      ],
+      "everdrive64": [
+        "Back up your existing save and Controller Pak. Return to the EverDrive menu before powering off.",
+        "Open EverDrive64 inside the downloaded ZIP. Copy its contents to your device's SD card root. ED64/gamedata is for X5/X7 OS 3.07–3.11; older menus may use ED64/save.",
+        "Open the MPK in the file browser and copy it to a physical Controller Pak; this replaces the whole Pak.",
+        "Use only your device's folder; the save data in both folders is identical."
+      ]
+    },
+    "path": "NTSC-U/d51d95f6/controller-pak/community-nrde-ac754b33bba6/flashcarts.zip",
+    "sha256": "7786c753ccd37b7403e55da7757c93704d5f39647509273dd71d350b63fdb5cd",
+    "size_bytes": 9862
+  },
+  {
+    "save_id": "community-nwre-9499cfbfd981",
+    "members": {
+      "summercart64": "SummerCart64/saves/Wave Race 64 - Kawasaki Jet Ski (USA) (Rev 1).sav",
+      "everdrive64": "EverDrive64/ED64/gamedata/Wave Race 64 - Kawasaki Jet Ski (USA) (Rev 1).eep"
+    },
+    "steps": {
+      "summercart64": [
+        "Back up your existing save and switch the console off.",
+        "Open SummerCart64 inside the downloaded ZIP. Copy its contents into the folder containing your matching game file, keeping Use Saves Folder enabled (the default).",
+        "The game filename must be Wave Race 64 - Kawasaki Jet Ski (USA) (Rev 1).z64 (or .n64/.v64). If yours has another name, rename the SAV to match it. With Use Saves Folder off, put the SAV beside the game instead.",
+        "Use only your device's folder; the save data in both folders is identical."
+      ],
+      "everdrive64": [
+        "Back up your existing save and Controller Pak. Return to the EverDrive menu before powering off.",
+        "Open EverDrive64 inside the downloaded ZIP. Copy its contents to your device's SD card root. ED64/gamedata is for X5/X7 OS 3.07–3.11; older menus may use ED64/save.",
+        "Match the save basename to your USA game filename. Start the game; on X5, reset back to the menu after playing before powering off.",
+        "Use only your device's folder; the save data in both folders is identical."
+      ]
+    },
+    "path": "NTSC-U/d7361105/cartridge-save/community-nwre-9499cfbfd981/flashcarts.zip",
+    "sha256": "67ef0b0b9e058cab38c664a6203fc60e9503ea305e3d0e988a1d88ecb6406847",
+    "size_bytes": 962
+  },
+  {
+    "save_id": "community-nmye-b512201b5ec5",
+    "members": {
+      "summercart64": "SummerCart64/cpak_saves/community-nmye-b512201b5ec5.mpk",
+      "everdrive64": "EverDrive64/ED64/gamedata/Mortal Kombat Mythologies - Sub-Zero (USA).mpk"
+    },
+    "steps": {
+      "summercart64": [
+        "Back up the physical Controller Pak you want to replace.",
+        "Open SummerCart64 inside the downloaded ZIP. Copy its contents to your device's SD card root.",
+        "Restore the dump to a physical Controller Pak connected to your controller. This replaces the whole Pak; SummerCart64 does not emulate a Controller Pak.",
+        "Use only your device's folder; the save data in both folders is identical."
+      ],
+      "everdrive64": [
+        "Back up your existing save and Controller Pak. Return to the EverDrive menu before powering off.",
+        "Open EverDrive64 inside the downloaded ZIP. Copy its contents to your device's SD card root. ED64/gamedata is for X5/X7 OS 3.07–3.11; older menus may use ED64/save.",
+        "Open the MPK in the file browser and copy it to a physical Controller Pak; this replaces the whole Pak.",
+        "Use only your device's folder; the save data in both folders is identical."
+      ]
+    },
+    "path": "NTSC-U/dd7cbfd6/controller-pak/community-nmye-b512201b5ec5/flashcarts.zip",
+    "sha256": "7727e03ca9b744be5848611098fa6e636a1c005efad20476cfc7ef09bf8f95aa",
+    "size_bytes": 10114
+  },
+  {
+    "save_id": "community-nmie-b8d8f1867586",
+    "members": {
+      "summercart64": "SummerCart64/saves/Mission - Impossible (USA).sav",
+      "everdrive64": "EverDrive64/ED64/gamedata/Mission - Impossible (USA).eep"
+    },
+    "steps": {
+      "summercart64": [
+        "Back up your existing save and switch the console off.",
+        "Open SummerCart64 inside the downloaded ZIP. Copy its contents into the folder containing your matching game file, keeping Use Saves Folder enabled (the default).",
+        "The game filename must be Mission - Impossible (USA).z64 (or .n64/.v64). If yours has another name, rename the SAV to match it. With Use Saves Folder off, put the SAV beside the game instead.",
+        "Use only your device's folder; the save data in both folders is identical."
+      ],
+      "everdrive64": [
+        "Back up your existing save and Controller Pak. Return to the EverDrive menu before powering off.",
+        "Open EverDrive64 inside the downloaded ZIP. Copy its contents to your device's SD card root. ED64/gamedata is for X5/X7 OS 3.07–3.11; older menus may use ED64/save.",
+        "Match the save basename to your USA game filename. Start the game; on X5, reset back to the menu after playing before powering off.",
+        "Use only your device's folder; the save data in both folders is identical."
+      ]
+    },
+    "path": "NTSC-U/de05bebd/cartridge-save/community-nmie-b8d8f1867586/flashcarts.zip",
+    "sha256": "5a23c801ccb220238bdb2407e293cc9696906e1774bf4d1a1d28b9d75889b0b6",
+    "size_bytes": 470
+  },
+  {
+    "save_id": "community-nm4e-3ddbf1c4a174",
+    "members": {
+      "summercart64": "SummerCart64/cpak_saves/community-nm4e-3ddbf1c4a174.mpk",
+      "everdrive64": "EverDrive64/ED64/gamedata/Mortal Kombat 4 (USA).mpk"
+    },
+    "steps": {
+      "summercart64": [
+        "Back up the physical Controller Pak you want to replace.",
+        "Open SummerCart64 inside the downloaded ZIP. Copy its contents to your device's SD card root.",
+        "Restore the dump to a physical Controller Pak connected to your controller. This replaces the whole Pak; SummerCart64 does not emulate a Controller Pak.",
+        "Use only your device's folder; the save data in both folders is identical."
+      ],
+      "everdrive64": [
+        "Back up your existing save and Controller Pak. Return to the EverDrive menu before powering off.",
+        "Open EverDrive64 inside the downloaded ZIP. Copy its contents to your device's SD card root. ED64/gamedata is for X5/X7 OS 3.07–3.11; older menus may use ED64/save.",
+        "Open the MPK in the file browser and copy it to a physical Controller Pak; this replaces the whole Pak.",
+        "Use only your device's folder; the save data in both folders is identical."
+      ]
+    },
+    "path": "NTSC-U/e0a11622/controller-pak/community-nm4e-3ddbf1c4a174/flashcarts.zip",
+    "sha256": "ea53665bca1049d8e33bb759af42d0cf6bd15b7b2335cff21bd5fb1baf7a67ae",
+    "size_bytes": 1568
+  },
+  {
+    "save_id": "community-nfoe-3559977e26f4",
+    "members": {
+      "summercart64": "SummerCart64/cpak_saves/community-nfoe-3559977e26f4.mpk",
+      "everdrive64": "EverDrive64/ED64/gamedata/Forsaken 64 (USA).mpk"
+    },
+    "steps": {
+      "summercart64": [
+        "Back up the physical Controller Pak you want to replace.",
+        "Open SummerCart64 inside the downloaded ZIP. Copy its contents to your device's SD card root.",
+        "Restore the dump to a physical Controller Pak connected to your controller. This replaces the whole Pak; SummerCart64 does not emulate a Controller Pak.",
+        "Use only your device's folder; the save data in both folders is identical."
+      ],
+      "everdrive64": [
+        "Back up your existing save and Controller Pak. Return to the EverDrive menu before powering off.",
+        "Open EverDrive64 inside the downloaded ZIP. Copy its contents to your device's SD card root. ED64/gamedata is for X5/X7 OS 3.07–3.11; older menus may use ED64/save.",
+        "Open the MPK in the file browser and copy it to a physical Controller Pak; this replaces the whole Pak.",
+        "Use only your device's folder; the save data in both folders is identical."
+      ]
+    },
+    "path": "NTSC-U/e2207801/controller-pak/community-nfoe-3559977e26f4/flashcarts.zip",
+    "sha256": "8e34e505ead10f4d1984167ef71e4b627f36d4a2e720fbe1473ed69b49e8d18f",
+    "size_bytes": 6206
+  },
+  {
+    "save_id": "community-ndne-8db5db96fed4",
+    "members": {
+      "summercart64": "SummerCart64/cpak_saves/community-ndne-8db5db96fed4.mpk",
+      "everdrive64": "EverDrive64/ED64/gamedata/Duke Nukem 64 (USA).mpk"
+    },
+    "steps": {
+      "summercart64": [
+        "Back up the physical Controller Pak you want to replace.",
+        "Open SummerCart64 inside the downloaded ZIP. Copy its contents to your device's SD card root.",
+        "Restore the dump to a physical Controller Pak connected to your controller. This replaces the whole Pak; SummerCart64 does not emulate a Controller Pak.",
+        "Use only your device's folder; the save data in both folders is identical."
+      ],
+      "everdrive64": [
+        "Back up your existing save and Controller Pak. Return to the EverDrive menu before powering off.",
+        "Open EverDrive64 inside the downloaded ZIP. Copy its contents to your device's SD card root. ED64/gamedata is for X5/X7 OS 3.07–3.11; older menus may use ED64/save.",
+        "Open the MPK in the file browser and copy it to a physical Controller Pak; this replaces the whole Pak.",
+        "Use only your device's folder; the save data in both folders is identical."
+      ]
+    },
+    "path": "NTSC-U/e2bbf74f/controller-pak/community-ndne-8db5db96fed4/flashcarts.zip",
+    "sha256": "34ef100c8bbbfa6b3ab6f123dbad23359834a76de0c39236cacd52c33e631e48",
+    "size_bytes": 870
+  },
+  {
+    "save_id": "community-nrce-4bcb78f6b858",
+    "members": {
+      "summercart64": "SummerCart64/saves/Top Gear Overdrive (USA).sav",
+      "everdrive64": "EverDrive64/ED64/gamedata/Top Gear Overdrive (USA).eep"
+    },
+    "steps": {
+      "summercart64": [
+        "Back up your existing save and switch the console off.",
+        "Open SummerCart64 inside the downloaded ZIP. Copy its contents into the folder containing your matching game file, keeping Use Saves Folder enabled (the default).",
+        "The game filename must be Top Gear Overdrive (USA).z64 (or .n64/.v64). If yours has another name, rename the SAV to match it. With Use Saves Folder off, put the SAV beside the game instead.",
+        "Use only your device's folder; the save data in both folders is identical."
+      ],
+      "everdrive64": [
+        "Back up your existing save and Controller Pak. Return to the EverDrive menu before powering off.",
+        "Open EverDrive64 inside the downloaded ZIP. Copy its contents to your device's SD card root. ED64/gamedata is for X5/X7 OS 3.07–3.11; older menus may use ED64/save.",
+        "Match the save basename to your USA game filename. Start the game; on X5, reset back to the menu after playing before powering off.",
+        "Use only your device's folder; the save data in both folders is identical."
+      ]
+    },
+    "path": "NTSC-U/e5351549/cartridge-save/community-nrce-4bcb78f6b858/flashcarts.zip",
+    "sha256": "8866afd745c28f87d6aad2f91ef4a1953567804dc43e7c090daa6b62e4184f39",
+    "size_bytes": 508
+  },
+  {
+    "save_id": "community-nsle-62cd51ab6001",
+    "members": {
+      "summercart64": "SummerCart64/cpak_saves/community-nsle-62cd51ab6001.mpk",
+      "everdrive64": "EverDrive64/ED64/gamedata/Spider-Man (USA).mpk"
+    },
+    "steps": {
+      "summercart64": [
+        "Back up the physical Controller Pak you want to replace.",
+        "Open SummerCart64 inside the downloaded ZIP. Copy its contents to your device's SD card root.",
+        "Restore the dump to a physical Controller Pak connected to your controller. This replaces the whole Pak; SummerCart64 does not emulate a Controller Pak.",
+        "Use only your device's folder; the save data in both folders is identical."
+      ],
+      "everdrive64": [
+        "Back up your existing save and Controller Pak. Return to the EverDrive menu before powering off.",
+        "Open EverDrive64 inside the downloaded ZIP. Copy its contents to your device's SD card root. ED64/gamedata is for X5/X7 OS 3.07–3.11; older menus may use ED64/save.",
+        "Open the MPK in the file browser and copy it to a physical Controller Pak; this replaces the whole Pak.",
+        "Use only your device's folder; the save data in both folders is identical."
+      ]
+    },
+    "path": "NTSC-U/e5cded18/controller-pak/community-nsle-62cd51ab6001/flashcarts.zip",
+    "sha256": "13dfc46b79ea527475508e9995ff116b2d408db88852293146b8d1fa7425f506",
+    "size_bytes": 932
+  },
+  {
+    "save_id": "community-nwqe-2fa87adadda4",
+    "members": {
+      "summercart64": "SummerCart64/cpak_saves/community-nwqe-2fa87adadda4.mpk",
+      "everdrive64": "EverDrive64/ED64/gamedata/Rally Challenge 2000 (USA).mpk"
+    },
+    "steps": {
+      "summercart64": [
+        "Back up the physical Controller Pak you want to replace.",
+        "Open SummerCart64 inside the downloaded ZIP. Copy its contents to your device's SD card root.",
+        "Restore the dump to a physical Controller Pak connected to your controller. This replaces the whole Pak; SummerCart64 does not emulate a Controller Pak.",
+        "Use only your device's folder; the save data in both folders is identical."
+      ],
+      "everdrive64": [
+        "Back up your existing save and Controller Pak. Return to the EverDrive menu before powering off.",
+        "Open EverDrive64 inside the downloaded ZIP. Copy its contents to your device's SD card root. ED64/gamedata is for X5/X7 OS 3.07–3.11; older menus may use ED64/save.",
+        "Open the MPK in the file browser and copy it to a physical Controller Pak; this replaces the whole Pak.",
+        "Use only your device's folder; the save data in both folders is identical."
+      ]
+    },
+    "path": "NTSC-U/ead8d623/controller-pak/community-nwqe-2fa87adadda4/flashcarts.zip",
+    "sha256": "c1193fb75c71b0624b5ddd4441f4b45bbd80720e6f80845f5210c88600d01cd3",
+    "size_bytes": 27200
+  },
+  {
+    "save_id": "community-nfwe-48d22f5852df",
+    "members": {
+      "summercart64": "SummerCart64/saves/F-1 World Grand Prix (USA).sav",
+      "everdrive64": "EverDrive64/ED64/gamedata/F-1 World Grand Prix (USA).eep"
+    },
+    "steps": {
+      "summercart64": [
+        "Back up your existing save and switch the console off.",
+        "Open SummerCart64 inside the downloaded ZIP. Copy its contents into the folder containing your matching game file, keeping Use Saves Folder enabled (the default).",
+        "The game filename must be F-1 World Grand Prix (USA).z64 (or .n64/.v64). If yours has another name, rename the SAV to match it. With Use Saves Folder off, put the SAV beside the game instead.",
+        "Use only your device's folder; the save data in both folders is identical."
+      ],
+      "everdrive64": [
+        "Back up your existing save and Controller Pak. Return to the EverDrive menu before powering off.",
+        "Open EverDrive64 inside the downloaded ZIP. Copy its contents to your device's SD card root. ED64/gamedata is for X5/X7 OS 3.07–3.11; older menus may use ED64/save.",
+        "Match the save basename to your USA game filename. Start the game; on X5, reset back to the menu after playing before powering off.",
+        "Use only your device's folder; the save data in both folders is identical."
+      ]
+    },
+    "path": "NTSC-U/eaec4252/cartridge-save/community-nfwe-48d22f5852df/flashcarts.zip",
+    "sha256": "60f1e48dd6c4d8266c230255997fc8ba2ccac8730cbf92ba4dd6e7bac0511637",
+    "size_bytes": 522
+  },
+  {
+    "save_id": "community-nmxe-8fb2ea7cb850",
+    "members": {
+      "summercart64": "SummerCart64/saves/Excitebike 64 (USA) (Rev 1).sav",
+      "everdrive64": "EverDrive64/ED64/gamedata/Excitebike 64 (USA) (Rev 1).eep"
+    },
+    "steps": {
+      "summercart64": [
+        "Back up your existing save and switch the console off.",
+        "Open SummerCart64 inside the downloaded ZIP. Copy its contents into the folder containing your matching game file, keeping Use Saves Folder enabled (the default).",
+        "The game filename must be Excitebike 64 (USA) (Rev 1).z64 (or .n64/.v64). If yours has another name, rename the SAV to match it. With Use Saves Folder off, put the SAV beside the game instead.",
+        "Use only your device's folder; the save data in both folders is identical."
+      ],
+      "everdrive64": [
+        "Back up your existing save and Controller Pak. Return to the EverDrive menu before powering off.",
+        "Open EverDrive64 inside the downloaded ZIP. Copy its contents to your device's SD card root. ED64/gamedata is for X5/X7 OS 3.07–3.11; older menus may use ED64/save.",
+        "Match the save basename to your USA game filename. Start the game; on X5, reset back to the menu after playing before powering off.",
+        "Use only your device's folder; the save data in both folders is identical."
+      ]
+    },
+    "path": "NTSC-U/ec535928/cartridge-save/community-nmxe-8fb2ea7cb850/flashcarts.zip",
+    "sha256": "1babbfb0666e7ea736e7fcde66dafc5251970efef9c6d99e114ae8074cd5c60a",
+    "size_bytes": 1180
+  },
+  {
+    "save_id": "community-nmxe-98a0b5e6f41a",
+    "members": {
+      "summercart64": "SummerCart64/cpak_saves/community-nmxe-98a0b5e6f41a.mpk",
+      "everdrive64": "EverDrive64/ED64/gamedata/Excitebike 64 (USA) (Rev 1).mpk"
+    },
+    "steps": {
+      "summercart64": [
+        "Back up the physical Controller Pak you want to replace.",
+        "Open SummerCart64 inside the downloaded ZIP. Copy its contents to your device's SD card root.",
+        "Restore the dump to a physical Controller Pak connected to your controller. This replaces the whole Pak; SummerCart64 does not emulate a Controller Pak.",
+        "Use only your device's folder; the save data in both folders is identical."
+      ],
+      "everdrive64": [
+        "Back up your existing save and Controller Pak. Return to the EverDrive menu before powering off.",
+        "Open EverDrive64 inside the downloaded ZIP. Copy its contents to your device's SD card root. ED64/gamedata is for X5/X7 OS 3.07–3.11; older menus may use ED64/save.",
+        "Open the MPK in the file browser and copy it to a physical Controller Pak; this replaces the whole Pak.",
+        "Use only your device's folder; the save data in both folders is identical."
+      ]
+    },
+    "path": "NTSC-U/ec535928/controller-pak/community-nmxe-98a0b5e6f41a/flashcarts.zip",
+    "sha256": "64b2d61e9efeee1c62174c50f58e56c1b7c03be36fc71b17c1aaa7db31a5b274",
+    "size_bytes": 830
+  },
+  {
+    "save_id": "community-nmle-6363b24ecf00",
+    "members": {
+      "summercart64": "SummerCart64/saves/Mickey's Speedway USA (USA).sav",
+      "everdrive64": "EverDrive64/ED64/gamedata/Mickey's Speedway USA (USA).eep"
+    },
+    "steps": {
+      "summercart64": [
+        "Back up your existing save and switch the console off.",
+        "Open SummerCart64 inside the downloaded ZIP. Copy its contents into the folder containing your matching game file, keeping Use Saves Folder enabled (the default).",
+        "The game filename must be Mickey's Speedway USA (USA).z64 (or .n64/.v64). If yours has another name, rename the SAV to match it. With Use Saves Folder off, put the SAV beside the game instead.",
+        "Use only your device's folder; the save data in both folders is identical."
+      ],
+      "everdrive64": [
+        "Back up your existing save and Controller Pak. Return to the EverDrive menu before powering off.",
+        "Open EverDrive64 inside the downloaded ZIP. Copy its contents to your device's SD card root. ED64/gamedata is for X5/X7 OS 3.07–3.11; older menus may use ED64/save.",
+        "Match the save basename to your USA game filename. Start the game; on X5, reset back to the menu after playing before powering off.",
+        "Use only your device's folder; the save data in both folders is identical."
+      ]
+    },
+    "path": "NTSC-U/f0280886/cartridge-save/community-nmle-6363b24ecf00/flashcarts.zip",
+    "sha256": "3124b17052ce73ffecbe32e74f0960ae30c7f6231b625479e741dac553e497f4",
+    "size_bytes": 454
+  },
+  {
+    "save_id": "community-ndee-4e3bef4a6037",
+    "members": {
+      "summercart64": "SummerCart64/cpak_saves/community-ndee-4e3bef4a6037.mpk",
+      "everdrive64": "EverDrive64/ED64/gamedata/Destruction Derby 64 (USA).mpk"
+    },
+    "steps": {
+      "summercart64": [
+        "Back up the physical Controller Pak you want to replace.",
+        "Open SummerCart64 inside the downloaded ZIP. Copy its contents to your device's SD card root.",
+        "Restore the dump to a physical Controller Pak connected to your controller. This replaces the whole Pak; SummerCart64 does not emulate a Controller Pak.",
+        "Use only your device's folder; the save data in both folders is identical."
+      ],
+      "everdrive64": [
+        "Back up your existing save and Controller Pak. Return to the EverDrive menu before powering off.",
+        "Open EverDrive64 inside the downloaded ZIP. Copy its contents to your device's SD card root. ED64/gamedata is for X5/X7 OS 3.07–3.11; older menus may use ED64/save.",
+        "Open the MPK in the file browser and copy it to a physical Controller Pak; this replaces the whole Pak.",
+        "Use only your device's folder; the save data in both folders is identical."
+      ]
+    },
+    "path": "NTSC-U/f3ff6662/controller-pak/community-ndee-4e3bef4a6037/flashcarts.zip",
+    "sha256": "1720d8fb53882b6c9c67bab4b0f0135c6a8e1fa26a14d4fd9c04d873cc21e633",
+    "size_bytes": 1440
+  },
+  {
+    "save_id": "community-ndee-d58707d5e130",
+    "members": {
+      "summercart64": "SummerCart64/cpak_saves/community-ndee-d58707d5e130.mpk",
+      "everdrive64": "EverDrive64/ED64/gamedata/Destruction Derby 64 (USA).mpk"
+    },
+    "steps": {
+      "summercart64": [
+        "Back up the physical Controller Pak you want to replace.",
+        "Open SummerCart64 inside the downloaded ZIP. Copy its contents to your device's SD card root.",
+        "Restore the dump to a physical Controller Pak connected to your controller. This replaces the whole Pak; SummerCart64 does not emulate a Controller Pak.",
+        "Use only your device's folder; the save data in both folders is identical."
+      ],
+      "everdrive64": [
+        "Back up your existing save and Controller Pak. Return to the EverDrive menu before powering off.",
+        "Open EverDrive64 inside the downloaded ZIP. Copy its contents to your device's SD card root. ED64/gamedata is for X5/X7 OS 3.07–3.11; older menus may use ED64/save.",
+        "Open the MPK in the file browser and copy it to a physical Controller Pak; this replaces the whole Pak.",
+        "Use only your device's folder; the save data in both folders is identical."
+      ]
+    },
+    "path": "NTSC-U/f3ff6662/controller-pak/community-ndee-d58707d5e130/flashcarts.zip",
+    "sha256": "fd539ac9c23939d97577cd3a2c61a4e68c3e9443cef9d2a3e7d696fd06b86cd0",
+    "size_bytes": 1438
+  },
+  {
+    "save_id": "community-ndee-e446c47080fe",
+    "members": {
+      "summercart64": "SummerCart64/cpak_saves/community-ndee-e446c47080fe.mpk",
+      "everdrive64": "EverDrive64/ED64/gamedata/Destruction Derby 64 (USA).mpk"
+    },
+    "steps": {
+      "summercart64": [
+        "Back up the physical Controller Pak you want to replace.",
+        "Open SummerCart64 inside the downloaded ZIP. Copy its contents to your device's SD card root.",
+        "Restore the dump to a physical Controller Pak connected to your controller. This replaces the whole Pak; SummerCart64 does not emulate a Controller Pak.",
+        "Use only your device's folder; the save data in both folders is identical."
+      ],
+      "everdrive64": [
+        "Back up your existing save and Controller Pak. Return to the EverDrive menu before powering off.",
+        "Open EverDrive64 inside the downloaded ZIP. Copy its contents to your device's SD card root. ED64/gamedata is for X5/X7 OS 3.07–3.11; older menus may use ED64/save.",
+        "Open the MPK in the file browser and copy it to a physical Controller Pak; this replaces the whole Pak.",
+        "Use only your device's folder; the save data in both folders is identical."
+      ]
+    },
+    "path": "NTSC-U/f3ff6662/controller-pak/community-ndee-e446c47080fe/flashcarts.zip",
+    "sha256": "574a6261fb01d54240d5ffac04fceabed456ede6310e8615999a0c1751a9c771",
+    "size_bytes": 1438
+  },
+  {
+    "save_id": "community-nhxe-2d1c2ce06ce4",
+    "members": {
+      "summercart64": "SummerCart64/cpak_saves/community-nhxe-2d1c2ce06ce4.mpk",
+      "everdrive64": "EverDrive64/ED64/gamedata/Hexen (USA).mpk"
+    },
+    "steps": {
+      "summercart64": [
+        "Back up the physical Controller Pak you want to replace.",
+        "Open SummerCart64 inside the downloaded ZIP. Copy its contents to your device's SD card root.",
+        "Restore the dump to a physical Controller Pak connected to your controller. This replaces the whole Pak; SummerCart64 does not emulate a Controller Pak.",
+        "Use only your device's folder; the save data in both folders is identical."
+      ],
+      "everdrive64": [
+        "Back up your existing save and Controller Pak. Return to the EverDrive menu before powering off.",
+        "Open EverDrive64 inside the downloaded ZIP. Copy its contents to your device's SD card root. ED64/gamedata is for X5/X7 OS 3.07–3.11; older menus may use ED64/save.",
+        "Open the MPK in the file browser and copy it to a physical Controller Pak; this replaces the whole Pak.",
+        "Use only your device's folder; the save data in both folders is identical."
+      ]
+    },
+    "path": "NTSC-U/f61d66e3/controller-pak/community-nhxe-2d1c2ce06ce4/flashcarts.zip",
+    "sha256": "77791d16462def464f9a7b69a91eb2ff500a734564fece9842072ce2d43dbdb9",
+    "size_bytes": 10326
+  },
+  {
+    "save_id": "community-nhxe-fbcbb7e06f7f",
+    "members": {
+      "summercart64": "SummerCart64/cpak_saves/community-nhxe-fbcbb7e06f7f.mpk",
+      "everdrive64": "EverDrive64/ED64/gamedata/Hexen (USA).mpk"
+    },
+    "steps": {
+      "summercart64": [
+        "Back up the physical Controller Pak you want to replace.",
+        "Open SummerCart64 inside the downloaded ZIP. Copy its contents to your device's SD card root.",
+        "Restore the dump to a physical Controller Pak connected to your controller. This replaces the whole Pak; SummerCart64 does not emulate a Controller Pak.",
+        "Use only your device's folder; the save data in both folders is identical."
+      ],
+      "everdrive64": [
+        "Back up your existing save and Controller Pak. Return to the EverDrive menu before powering off.",
+        "Open EverDrive64 inside the downloaded ZIP. Copy its contents to your device's SD card root. ED64/gamedata is for X5/X7 OS 3.07–3.11; older menus may use ED64/save.",
+        "Open the MPK in the file browser and copy it to a physical Controller Pak; this replaces the whole Pak.",
+        "Use only your device's folder; the save data in both folders is identical."
+      ]
+    },
+    "path": "NTSC-U/f61d66e3/controller-pak/community-nhxe-fbcbb7e06f7f/flashcarts.zip",
+    "sha256": "ac7cd1f7ed3d12ab6cecc155a39681ed6ce0503d4ef4d8bf9e3095f8b67ec62a",
+    "size_bytes": 6062
+  },
+  {
+    "save_id": "community-nv3e-1d0889950ddf",
+    "members": {
+      "summercart64": "SummerCart64/cpak_saves/community-nv3e-1d0889950ddf.mpk",
+      "everdrive64": "EverDrive64/ED64/gamedata/Micro Machines 64 Turbo (USA).mpk"
+    },
+    "steps": {
+      "summercart64": [
+        "Back up the physical Controller Pak you want to replace.",
+        "Open SummerCart64 inside the downloaded ZIP. Copy its contents to your device's SD card root.",
+        "Restore the dump to a physical Controller Pak connected to your controller. This replaces the whole Pak; SummerCart64 does not emulate a Controller Pak.",
+        "Use only your device's folder; the save data in both folders is identical."
+      ],
+      "everdrive64": [
+        "Back up your existing save and Controller Pak. Return to the EverDrive menu before powering off.",
+        "Open EverDrive64 inside the downloaded ZIP. Copy its contents to your device's SD card root. ED64/gamedata is for X5/X7 OS 3.07–3.11; older menus may use ED64/save.",
+        "Open the MPK in the file browser and copy it to a physical Controller Pak; this replaces the whole Pak.",
+        "Use only your device's folder; the save data in both folders is identical."
+      ]
+    },
+    "path": "NTSC-U/f79f53cf/controller-pak/community-nv3e-1d0889950ddf/flashcarts.zip",
+    "sha256": "95a7ede3757f1d8089479aebdccb0e16fc7d113d4479665e3f36f661f826f6fb",
+    "size_bytes": 1828
+  },
+  {
+    "save_id": "community-nobe-8925ae9c9b02",
+    "members": {
+      "summercart64": "SummerCart64/cpak_saves/community-nobe-8925ae9c9b02.mpk",
+      "everdrive64": "EverDrive64/ED64/gamedata/Ogre Battle 64 - Person of Lordly Caliber (USA) (Rev 1).mpk"
+    },
+    "steps": {
+      "summercart64": [
+        "Back up the physical Controller Pak you want to replace.",
+        "Open SummerCart64 inside the downloaded ZIP. Copy its contents to your device's SD card root.",
+        "Restore the dump to a physical Controller Pak connected to your controller. This replaces the whole Pak; SummerCart64 does not emulate a Controller Pak.",
+        "Use only your device's folder; the save data in both folders is identical."
+      ],
+      "everdrive64": [
+        "Back up your existing save and Controller Pak. Return to the EverDrive menu before powering off.",
+        "Open EverDrive64 inside the downloaded ZIP. Copy its contents to your device's SD card root. ED64/gamedata is for X5/X7 OS 3.07–3.11; older menus may use ED64/save.",
+        "Open the MPK in the file browser and copy it to a physical Controller Pak; this replaces the whole Pak.",
+        "Use only your device's folder; the save data in both folders is identical."
+      ]
+    },
+    "path": "NTSC-U/fb04c6ac/controller-pak/community-nobe-8925ae9c9b02/flashcarts.zip",
+    "sha256": "58de968afa3b84f6d656246f581fb2944a599c39f507cf80b956791267ba93a7",
+    "size_bytes": 5258
+  },
+  {
+    "save_id": "community-nrie-3d3bceea5b1a",
+    "members": {
+      "summercart64": "SummerCart64/cpak_saves/community-nrie-3d3bceea5b1a.mpk",
+      "everdrive64": "EverDrive64/ED64/gamedata/New Tetris, The (USA).mpk"
+    },
+    "steps": {
+      "summercart64": [
+        "Back up the physical Controller Pak you want to replace.",
+        "Open SummerCart64 inside the downloaded ZIP. Copy its contents to your device's SD card root.",
+        "Restore the dump to a physical Controller Pak connected to your controller. This replaces the whole Pak; SummerCart64 does not emulate a Controller Pak.",
+        "Use only your device's folder; the save data in both folders is identical."
+      ],
+      "everdrive64": [
+        "Back up your existing save and Controller Pak. Return to the EverDrive menu before powering off.",
+        "Open EverDrive64 inside the downloaded ZIP. Copy its contents to your device's SD card root. ED64/gamedata is for X5/X7 OS 3.07–3.11; older menus may use ED64/save.",
+        "Open the MPK in the file browser and copy it to a physical Controller Pak; this replaces the whole Pak.",
+        "Use only your device's folder; the save data in both folders is identical."
+      ]
+    },
+    "path": "NTSC-U/fb847357/controller-pak/community-nrie-3d3bceea5b1a/flashcarts.zip",
+    "sha256": "ed2719d5f1e6cc37febcca8681727a832c32e5fbe05b6605ba83fe2b0879b9d1",
+    "size_bytes": 888
+  }
+]

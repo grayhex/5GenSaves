@@ -1,0 +1,62 @@
+{
+  "id": "community-ntue-7705328a7c6b",
+  "game": "Turok - Dinosaur Hunter (USA)",
+  "cartridge_id": "49326676",
+  "region": "NTSC-U",
+  "revision": null,
+  "type": "controller-pak",
+  "progress_label": "Untested",
+  "description": "Untested. Progress not documented.",
+  "author": "Unknown (collection shared by grayhex)",
+  "source": {
+    "page_url": "https://github.com/grayhex/Analogue3DSaves/blob/main/docs/maintainers/community-saves-2026-11.md",
+    "download_url": null,
+    "format": "raw",
+    "sha256": "ff910a7a2c5ca7d67409cfba25a7bd4b8b1b39a2a3bb2f0e548bdc6cc001c02f",
+    "size_bytes": 3537541
+  },
+  "distribution": {
+    "mode": "bundled",
+    "permission": "contributor-grant",
+    "evidence_url": "https://github.com/grayhex/Analogue3DSaves/blob/main/docs/maintainers/community-saves-2026-11.md"
+  },
+  "artifact": {
+    "path": "NTSC-U/49326676/controller-pak/community-ntue-7705328a7c6b/controller_pak.img",
+    "sha256": "7705328a7c6b96acc63d30ef50202dba7729a7ec672a50381d6ecf8dbfb61982",
+    "size_bytes": 32768
+  },
+  "conversion": {
+    "repair_dex_checksums": false,
+    "pad_free_pages": false,
+    "archive_member": "Saves/t/Turok - Dinosaur Hunter (U) (V1.2) [!].mpk"
+  },
+  "compatibility": {
+    "status": "format-validated",
+    "hardware_tested": false,
+    "three_dos_version": null,
+    "evidence_url": null,
+    "notes": "Format checked only. Progress, game-specific integrity and console restore are untested. Cartridge revision is a metadata target, not a hardware compatibility claim."
+  },
+  "installation": {
+    "category": "direct",
+    "method": "sd-card-controller-pak",
+    "requirements": [
+      "Back up your existing save",
+      "Matching NTSC-U game",
+      "Physical Controller Pak for flashcart exports"
+    ]
+  },
+  "inspection": {
+    "notes": [
+      {
+        "slot": 0,
+        "game_code": "NTUE",
+        "company_code": "51",
+        "pages": 16,
+        "payload_sha256": "2905f5021b860efa7c7766ca130fb9b64072425b6f6595d0457ac7cbe492082d"
+      }
+    ],
+    "used_pages": 16,
+    "valid_id_copies": 4
+  }
+}

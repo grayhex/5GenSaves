@@ -1,0 +1,51 @@
+{
+  "id": "community-ns6e-4fac40e9f188",
+  "game": "Star Soldier - Vanishing Earth (USA)",
+  "cartridge_id": "ba7f5a1a",
+  "region": "NTSC-U",
+  "revision": "0",
+  "type": "cartridge-save",
+  "progress_label": "Untested",
+  "description": "Untested. Progress not documented.",
+  "author": "Unknown (collection shared by grayhex)",
+  "source": {
+    "page_url": "https://github.com/grayhex/Analogue3DSaves/blob/main/docs/maintainers/community-saves-2026-11.md",
+    "download_url": null,
+    "format": "project64",
+    "sha256": "ff910a7a2c5ca7d67409cfba25a7bd4b8b1b39a2a3bb2f0e548bdc6cc001c02f",
+    "size_bytes": 3537541
+  },
+  "distribution": {
+    "mode": "bundled",
+    "permission": "contributor-grant",
+    "evidence_url": "https://github.com/grayhex/Analogue3DSaves/blob/main/docs/maintainers/community-saves-2026-11.md"
+  },
+  "artifact": {
+    "path": "NTSC-U/ba7f5a1a/cartridge-save/community-ns6e-4fac40e9f188/save.eep",
+    "sha256": "4fac40e9f188c542dbe9ae16bd0f83da7cbbb197c4ab69baf93846d6d2134e74",
+    "size_bytes": 512,
+    "byte_order": "big-endian"
+  },
+  "conversion": {
+    "repair_dex_checksums": false,
+    "pad_free_pages": false,
+    "archive_member": "Saves/s/Star Soldier - Vanishing Earth (U) [!].eep"
+  },
+  "compatibility": {
+    "status": "format-validated",
+    "hardware_tested": false,
+    "three_dos_version": null,
+    "evidence_url": null,
+    "notes": "Format checked only. Progress, game-specific integrity and console restore are untested. Cartridge revision is a metadata target, not a hardware compatibility claim."
+  },
+  "installation": {
+    "category": "hardware-required",
+    "method": "programmer-or-flashcart",
+    "requirements": [
+      "Back up your existing save",
+      "Matching NTSC-U game",
+      "Compatible flashcart or cartridge programmer"
+    ]
+  },
+  "memory_type": "eeprom-4k"
+}

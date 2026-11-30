@@ -1044,6 +1044,285 @@
       "revision": "0",
       "revision_status": "metadata-mapped",
       "source": "https://github.com/heyjonanderson/N64GameSaves/blob/5356501d464ca33016aede05386f153e6bc7cc9c/data/games.csv"
+    },
+    {
+      "cartridge_id": "a146e44d",
+      "game": "Bug's Life, A (USA)",
+      "game_code": "NBYE",
+      "region": "NTSC-U",
+      "revision": "0",
+      "revision_status": "metadata-mapped",
+      "source": "https://github.com/heyjonanderson/N64GameSaves/blob/5356501d464ca33016aede05386f153e6bc7cc9c/data/games.csv"
+    },
+    {
+      "cartridge_id": "940f1395",
+      "game": "All-Star Baseball 2000 (USA)",
+      "game_code": "NBEE",
+      "region": "NTSC-U",
+      "revision": "0",
+      "revision_status": "metadata-mapped",
+      "source": "https://github.com/heyjonanderson/N64GameSaves/blob/5356501d464ca33016aede05386f153e6bc7cc9c/data/games.csv"
+    },
+    {
+      "cartridge_id": "ec535928",
+      "game": "Excitebike 64 (USA) (Rev 1)",
+      "game_code": "NMXE",
+      "region": "NTSC-U",
+      "revision": "1",
+      "revision_status": "metadata-mapped",
+      "source": "https://github.com/heyjonanderson/N64GameSaves/blob/5356501d464ca33016aede05386f153e6bc7cc9c/data/games.csv"
+    },
+    {
+      "cartridge_id": "adf6fa75",
+      "game": "Gex 3 - Deep Cover Gecko (USA)",
+      "game_code": "NX3E",
+      "region": "NTSC-U",
+      "revision": "0",
+      "revision_status": "metadata-mapped",
+      "source": "https://github.com/heyjonanderson/N64GameSaves/blob/5356501d464ca33016aede05386f153e6bc7cc9c/data/games.csv"
+    },
+    {
+      "cartridge_id": "f61d66e3",
+      "game": "Hexen (USA)",
+      "game_code": "NHXE",
+      "region": "NTSC-U",
+      "revision": "0",
+      "revision_status": "metadata-mapped",
+      "source": "https://github.com/heyjonanderson/N64GameSaves/blob/5356501d464ca33016aede05386f153e6bc7cc9c/data/games.csv"
+    },
+    {
+      "cartridge_id": "9df2a0fb",
+      "game": "Killer Instinct Gold (USA) (Rev 2)",
+      "game_code": "NKIE",
+      "region": "NTSC-U",
+      "revision": "2",
+      "revision_status": "metadata-mapped",
+      "source": "https://github.com/heyjonanderson/N64GameSaves/blob/5356501d464ca33016aede05386f153e6bc7cc9c/data/games.csv"
+    },
+    {
+      "cartridge_id": "f79f53cf",
+      "game": "Micro Machines 64 Turbo (USA)",
+      "game_code": "NV3E",
+      "region": "NTSC-U",
+      "revision": "0",
+      "revision_status": "metadata-mapped",
+      "source": "https://github.com/heyjonanderson/N64GameSaves/blob/5356501d464ca33016aede05386f153e6bc7cc9c/data/games.csv"
+    },
+    {
+      "cartridge_id": "dd7cbfd6",
+      "game": "Mortal Kombat Mythologies - Sub-Zero (USA)",
+      "game_code": "NMYE",
+      "region": "NTSC-U",
+      "revision": "0",
+      "revision_status": "metadata-mapped",
+      "source": "https://github.com/heyjonanderson/N64GameSaves/blob/5356501d464ca33016aede05386f153e6bc7cc9c/data/games.csv"
+    },
+    {
+      "cartridge_id": "377e874d",
+      "game": "MRC - Multi-Racing Championship (USA)",
+      "game_code": "NMRE",
+      "region": "NTSC-U",
+      "revision": "0",
+      "revision_status": "metadata-mapped",
+      "source": "https://github.com/heyjonanderson/N64GameSaves/blob/5356501d464ca33016aede05386f153e6bc7cc9c/data/games.csv"
+    },
+    {
+      "cartridge_id": "a5ac98e4",
+      "game": "Quake (USA)",
+      "game_code": "NQKE",
+      "region": "NTSC-U",
+      "revision": "0",
+      "revision_status": "metadata-mapped",
+      "source": "https://github.com/heyjonanderson/N64GameSaves/blob/5356501d464ca33016aede05386f153e6bc7cc9c/data/games.csv"
+    },
+    {
+      "cartridge_id": "9009a21a",
+      "game": "Quest 64 (USA)",
+      "game_code": "NETE",
+      "region": "NTSC-U",
+      "revision": "0",
+      "revision_status": "metadata-mapped",
+      "source": "https://github.com/heyjonanderson/N64GameSaves/blob/5356501d464ca33016aede05386f153e6bc7cc9c/data/games.csv"
+    },
+    {
+      "cartridge_id": "ead8d623",
+      "game": "Rally Challenge 2000 (USA)",
+      "game_code": "NWQE",
+      "region": "NTSC-U",
+      "revision": "0",
+      "revision_status": "metadata-mapped",
+      "source": "https://github.com/heyjonanderson/N64GameSaves/blob/5356501d464ca33016aede05386f153e6bc7cc9c/data/games.csv"
+    },
+    {
+      "cartridge_id": "d51d95f6",
+      "game": "Ready 2 Rumble Boxing (USA)",
+      "game_code": "NRDE",
+      "region": "NTSC-U",
+      "revision": "0",
+      "revision_status": "metadata-mapped",
+      "source": "https://github.com/heyjonanderson/N64GameSaves/blob/5356501d464ca33016aede05386f153e6bc7cc9c/data/games.csv"
+    },
+    {
+      "cartridge_id": "b98e996c",
+      "game": "S.C.A.R.S. (USA)",
+      "game_code": "NCSE",
+      "region": "NTSC-U",
+      "revision": "0",
+      "revision_status": "metadata-mapped",
+      "source": "https://github.com/heyjonanderson/N64GameSaves/blob/5356501d464ca33016aede05386f153e6bc7cc9c/data/games.csv"
+    },
+    {
+      "cartridge_id": "8b0f5e93",
+      "game": "San Francisco Rush 2049 (USA)",
+      "game_code": "NRUE",
+      "region": "NTSC-U",
+      "revision": "0",
+      "revision_status": "metadata-mapped",
+      "source": "https://github.com/heyjonanderson/N64GameSaves/blob/5356501d464ca33016aede05386f153e6bc7cc9c/data/games.csv"
+    },
+    {
+      "cartridge_id": "2dde91e1",
+      "game": "Tom Clancy's Rainbow Six (USA)",
+      "game_code": "NR6E",
+      "region": "NTSC-U",
+      "revision": "0",
+      "revision_status": "metadata-mapped",
+      "source": "https://github.com/heyjonanderson/N64GameSaves/blob/5356501d464ca33016aede05386f153e6bc7cc9c/data/games.csv"
+    },
+    {
+      "cartridge_id": "228c0bc9",
+      "game": "Top Gear Rally 2 (USA)",
+      "game_code": "NL2E",
+      "region": "NTSC-U",
+      "revision": "0",
+      "revision_status": "metadata-mapped",
+      "source": "https://github.com/heyjonanderson/N64GameSaves/blob/5356501d464ca33016aede05386f153e6bc7cc9c/data/games.csv"
+    },
+    {
+      "cartridge_id": "534e58e0",
+      "game": "Vigilante 8 - 2nd Offense (USA)",
+      "game_code": "NVGE",
+      "region": "NTSC-U",
+      "revision": "0",
+      "revision_status": "metadata-mapped",
+      "source": "https://github.com/heyjonanderson/N64GameSaves/blob/5356501d464ca33016aede05386f153e6bc7cc9c/data/games.csv"
+    },
+    {
+      "cartridge_id": "924b4b58",
+      "game": "Wipeout 64 (USA)",
+      "game_code": "NWPE",
+      "region": "NTSC-U",
+      "revision": "0",
+      "revision_status": "metadata-mapped",
+      "source": "https://github.com/heyjonanderson/N64GameSaves/blob/5356501d464ca33016aede05386f153e6bc7cc9c/data/games.csv"
+    },
+    {
+      "cartridge_id": "1ef07919",
+      "game": "World Driver Championship (USA)",
+      "game_code": "NWOE",
+      "region": "NTSC-U",
+      "revision": "0",
+      "revision_status": "metadata-mapped",
+      "source": "https://github.com/heyjonanderson/N64GameSaves/blob/5356501d464ca33016aede05386f153e6bc7cc9c/data/games.csv"
+    },
+    {
+      "cartridge_id": "c257e8f3",
+      "game": "Banjo-Kazooie (USA) (Rev 1)",
+      "game_code": "NBKE",
+      "region": "NTSC-U",
+      "revision": "1",
+      "revision_status": "metadata-mapped",
+      "source": "https://github.com/heyjonanderson/N64GameSaves/blob/5356501d464ca33016aede05386f153e6bc7cc9c/data/games.csv"
+    },
+    {
+      "cartridge_id": "2c00e5f4",
+      "game": "Cruis'n Exotica (USA)",
+      "game_code": "NXOE",
+      "region": "NTSC-U",
+      "revision": "0",
+      "revision_status": "metadata-mapped",
+      "source": "https://github.com/heyjonanderson/N64GameSaves/blob/5356501d464ca33016aede05386f153e6bc7cc9c/data/games.csv"
+    },
+    {
+      "cartridge_id": "290e8150",
+      "game": "Cruis'n World (USA)",
+      "game_code": "NCWE",
+      "region": "NTSC-U",
+      "revision": "0",
+      "revision_status": "metadata-mapped",
+      "source": "https://github.com/heyjonanderson/N64GameSaves/blob/5356501d464ca33016aede05386f153e6bc7cc9c/data/games.csv"
+    },
+    {
+      "cartridge_id": "eaec4252",
+      "game": "F-1 World Grand Prix (USA)",
+      "game_code": "NFWE",
+      "region": "NTSC-U",
+      "revision": "0",
+      "revision_status": "metadata-mapped",
+      "source": "https://github.com/heyjonanderson/N64GameSaves/blob/5356501d464ca33016aede05386f153e6bc7cc9c/data/games.csv"
+    },
+    {
+      "cartridge_id": "53d8a515",
+      "game": "Legend of Zelda, The - Ocarina of Time (USA) (Rev 1)",
+      "game_code": "CZLE",
+      "region": "NTSC-U",
+      "revision": "1",
+      "revision_status": "metadata-mapped",
+      "source": "https://github.com/heyjonanderson/N64GameSaves/blob/5356501d464ca33016aede05386f153e6bc7cc9c/data/games.csv"
+    },
+    {
+      "cartridge_id": "f0280886",
+      "game": "Mickey's Speedway USA (USA)",
+      "game_code": "NMLE",
+      "region": "NTSC-U",
+      "revision": "0",
+      "revision_status": "metadata-mapped",
+      "source": "https://github.com/heyjonanderson/N64GameSaves/blob/5356501d464ca33016aede05386f153e6bc7cc9c/data/games.csv"
+    },
+    {
+      "cartridge_id": "b7108e95",
+      "game": "Mischief Makers (USA) (Rev 1)",
+      "game_code": "NTME",
+      "region": "NTSC-U",
+      "revision": "1",
+      "revision_status": "metadata-mapped",
+      "source": "https://github.com/heyjonanderson/N64GameSaves/blob/5356501d464ca33016aede05386f153e6bc7cc9c/data/games.csv"
+    },
+    {
+      "cartridge_id": "838fadd3",
+      "game": "RR64 - Ridge Racer 64 (USA)",
+      "game_code": "NRZE",
+      "region": "NTSC-U",
+      "revision": "0",
+      "revision_status": "metadata-mapped",
+      "source": "https://github.com/heyjonanderson/N64GameSaves/blob/5356501d464ca33016aede05386f153e6bc7cc9c/data/games.csv"
+    },
+    {
+      "cartridge_id": "8ea56d16",
+      "game": "Star Wars - Shadows of the Empire (USA) (Rev 2)",
+      "game_code": "NSWE",
+      "region": "NTSC-U",
+      "revision": "2",
+      "revision_status": "metadata-mapped",
+      "source": "https://github.com/heyjonanderson/N64GameSaves/blob/5356501d464ca33016aede05386f153e6bc7cc9c/data/games.csv"
+    },
+    {
+      "cartridge_id": "e5351549",
+      "game": "Top Gear Overdrive (USA)",
+      "game_code": "NRCE",
+      "region": "NTSC-U",
+      "revision": "0",
+      "revision_status": "metadata-mapped",
+      "source": "https://github.com/heyjonanderson/N64GameSaves/blob/5356501d464ca33016aede05386f153e6bc7cc9c/data/games.csv"
+    },
+    {
+      "cartridge_id": "b4cdf5d8",
+      "game": "V-Rally Edition 99 (USA)",
+      "game_code": "NVLE",
+      "region": "NTSC-U",
+      "revision": "0",
+      "revision_status": "metadata-mapped",
+      "source": "https://github.com/heyjonanderson/N64GameSaves/blob/5356501d464ca33016aede05386f153e6bc7cc9c/data/games.csv"
     }
   ]
 }

@@ -1,0 +1,62 @@
+{
+  "id": "community-nvge-9197e774be54",
+  "game": "Vigilante 8 - 2nd Offense (USA)",
+  "cartridge_id": "534e58e0",
+  "region": "NTSC-U",
+  "revision": "0",
+  "type": "controller-pak",
+  "progress_label": "Untested",
+  "description": "Untested. Progress not documented.",
+  "author": "Unknown (collection shared by grayhex)",
+  "source": {
+    "page_url": "https://github.com/grayhex/Analogue3DSaves/blob/main/docs/maintainers/community-saves-2026-11.md",
+    "download_url": null,
+    "format": "raw",
+    "sha256": "ff910a7a2c5ca7d67409cfba25a7bd4b8b1b39a2a3bb2f0e548bdc6cc001c02f",
+    "size_bytes": 3537541
+  },
+  "distribution": {
+    "mode": "bundled",
+    "permission": "contributor-grant",
+    "evidence_url": "https://github.com/grayhex/Analogue3DSaves/blob/main/docs/maintainers/community-saves-2026-11.md"
+  },
+  "artifact": {
+    "path": "NTSC-U/534e58e0/controller-pak/community-nvge-9197e774be54/controller_pak.img",
+    "sha256": "9197e774be54cb9a03c40b7d8c2053fccf30dbb2e39b74711ece63365f83a39b",
+    "size_bytes": 32768
+  },
+  "conversion": {
+    "repair_dex_checksums": false,
+    "pad_free_pages": false,
+    "archive_member": "Saves/v/Vigilante 8 - 2nd Offense (U) [!].mpk"
+  },
+  "compatibility": {
+    "status": "format-validated",
+    "hardware_tested": false,
+    "three_dos_version": null,
+    "evidence_url": null,
+    "notes": "Format checked only. Progress, game-specific integrity and console restore are untested. Cartridge revision is a metadata target, not a hardware compatibility claim."
+  },
+  "installation": {
+    "category": "direct",
+    "method": "sd-card-controller-pak",
+    "requirements": [
+      "Back up your existing save",
+      "Matching NTSC-U game",
+      "Physical Controller Pak for flashcart exports"
+    ]
+  },
+  "inspection": {
+    "notes": [
+      {
+        "slot": 0,
+        "game_code": "NVGE",
+        "company_code": "52",
+        "pages": 1,
+        "payload_sha256": "f8efe65a0d5ebfffbc8f71c08fde1063dbbc0d55e4ae041bf0eaeda53828f366"
+      }
+    ],
+    "used_pages": 1,
+    "valid_id_copies": 4
+  }
+}

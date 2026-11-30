@@ -118,14 +118,41 @@ test("ready device download needs no source, file selection or conversion", asyn
 test("public packages download unchanged; unavailable Memories have disabled buttons", async ({
   page,
 }) => {
-  for (const save of catalog.saves.filter((s) =>
-    s.downloads.some((d) => d.delivery !== "external"),
-  )) {
+  // Python validates every committed ZIP; exercise a real browser download for
+  // every device/medium/memory profile without navigating hundreds of variants.
+  const profiles = new Set();
+  for (const save of catalog.saves) {
+    const candidates = [
+      ...save.downloads.filter(
+        (d) =>
+          d.delivery !== "external" && d.device === "analogue3d-controller-pak",
+      ),
+      ...(save.flashcart_bundle
+        ? [{ ...save.flashcart_bundle, device: "flashcarts" }]
+        : []),
+    ];
+    const targets = candidates.filter((d) => {
+      const key = `${d.device}/${save.type}/${save.memory_type || "pak"}`;
+      if (profiles.has(key)) return false;
+      profiles.add(key);
+      return true;
+    });
+    if (!targets.length) continue;
     const game = catalog.games.find((g) => g.save_ids.includes(save.id));
     await page.goto(`/games/${game.id}/`);
-    for (const target of save.downloads.filter(
-      (d) => d.delivery !== "external",
-    )) {
+    for (const target of targets) {
+      const row = page.locator(`[data-save-id="${save.id}"] .device-downloads`);
+      const memory = row.locator(".device-option").first().locator("button");
+      await expect(memory).toBeDisabled();
+      await expect(memory).toHaveAccessibleName("Analogue 3D Memory");
+      const icon = row.locator(`.device-${target.device} img`).first();
+      await expect(icon).toBeVisible();
+      expect(
+        await icon.evaluate((el) => el.complete && el.naturalWidth > 0),
+      ).toBe(true);
+      await expect(page.locator(`[data-save-id="${save.id}"] h3`)).toHaveText(
+        "Untested",
+      );
       const downloading = page.waitForEvent("download");
       await page
         .locator(`[data-save-id="${save.id}"] .device-${target.device}`)
@@ -134,8 +161,12 @@ test("public packages download unchanged; unavailable Memories have disabled but
       const data = readFileSync(await download.path());
       expect(digest(data)).toBe(target.sha256);
       const files = unzipSync(data);
-      expect(Object.keys(files)).toEqual([target.member]);
-      expect(digest(files[target.member])).toBe(save.artifact.sha256);
+      const members = target.members
+        ? Object.values(target.members)
+        : [target.member];
+      expect(Object.keys(files)).toEqual(members);
+      for (const member of members)
+        expect(digest(files[member])).toBe(save.artifact.sha256);
     }
   }
   const empty = catalog.games.find((g) => g.ready_save_count === 0);
@@ -232,29 +263,60 @@ test("prepared archive files have direct device links and EverDrive installation
   const save = catalog.saves.find(
     (s) =>
       s.memory_type === "sram" &&
-      s.downloads.some((d) => d.device === "everdrive64"),
+      s.downloads.some(
+        (d) => d.device === "everdrive64" && d.delivery === "external",
+      ),
   );
   const game = catalog.games.find((g) => g.save_ids.includes(save.id));
   const target = save.downloads.find((d) => d.device === "everdrive64");
   await page.goto(`/games/${game.id}/`);
-  await expect(
-    page.locator(`[data-save-id="${save.id}"] .device-everdrive64`),
-  ).toHaveAttribute("href", target.url);
-  await expect(
-    page.locator(`[data-save-id="${save.id}"] .device-everdrive64`),
-  ).toHaveAttribute("download", target.filename);
-  await page
-    .locator(`[data-save="${save.id}"][data-device="everdrive64"]`)
+  const row = page.locator(`[data-save-id="${save.id}"]`);
+  await expect(row.locator(".device-everdrive64")).toHaveCount(0);
+  await row
+    .getByRole("button", { name: "SummerCart64 / EverDrive 64", exact: true })
     .click();
-  await expect(page.getByRole("dialog")).toContainText("ED64/gamedata");
-  await expect(page.getByRole("dialog")).toContainText("3.07–3.11");
-  await expect(page.getByRole("dialog")).not.toContainText("N64FlashcartMenu");
-  await expect(page.getByRole("dialog")).toContainText(
-    "Console restore not yet tested",
+  const dialog = page.getByRole("dialog");
+  await expect(dialog.locator(".device-everdrive64")).toHaveAttribute(
+    "href",
+    target.url,
   );
-  await expect(
-    page.getByRole("dialog").getByRole("link", { name: "Download Save" }),
-  ).toHaveAttribute("href", target.url);
+  await expect(dialog.locator(".device-everdrive64")).toHaveAttribute(
+    "download",
+    target.filename,
+  );
+  await expect(dialog).toContainText("The save data is identical");
+  await expect(dialog).toContainText("ED64/gamedata");
+  await expect(dialog).toContainText("3.07–3.11");
+  await expect(dialog).toContainText("Console restore not yet tested");
+  await expect(dialog).toContainText("N64FlashcartMenu");
+});
+
+test("all four count labels stay on one line at every card breakpoint", async ({
+  page,
+}) => {
+  for (const width of [1440, 1100, 900, 780, 600, 430, 390, 320]) {
+    await page.setViewportSize({ width, height: 900 });
+    await page.goto("/?q=Mario+Party");
+    await page.locator(".game-card").first().waitFor();
+    const cards = await page.locator(".save-type-counts").evaluateAll((rows) =>
+      rows.map((row) => {
+        const rect = row.getBoundingClientRect();
+        const chips = [...row.children].map((chip) =>
+          chip.getBoundingClientRect(),
+        );
+        return {
+          tops: chips.map((chip) => chip.top),
+          inside: chips.every(
+            (chip) => chip.left >= rect.left && chip.right <= rect.right + 1,
+          ),
+        };
+      }),
+    );
+    for (const card of cards) {
+      expect(new Set(card.tops).size).toBe(1);
+      expect(card.inside).toBe(true);
+    }
+  }
 });
 
 test("landscape box art is fully contained on desktop and mobile", async ({

@@ -5,6 +5,7 @@ from jsonschema import Draft202012Validator
 from releases import validate_download
 from linked import validate_external
 from cartridge import MEMORY_SIZES, FORMATS
+from bundles import validate_bundle
 
 
 def enrich(root, saves, cartridges, load, safe_path):
@@ -14,6 +15,8 @@ def enrich(root, saves, cartridges, load, safe_path):
     for save in saves:
         if save.get("downloads"):
             raise ValueError("declare prepared downloads only in data/downloads.json")
+        if save.get("flashcart_bundle"):
+            raise ValueError("declare shared packages only in data/bundles.json")
         save["downloads"] = []
     downloads = load(root / "data/downloads.json")
     seen = set()
@@ -41,6 +44,19 @@ def enrich(root, saves, cartridges, load, safe_path):
         else:
             validate_download(save, download, root, safe_path)
         save["downloads"].append(download)
+    bundle_path = root / "data/bundles.json"
+    bundle_ids = set()
+    for record in load(bundle_path) if bundle_path.exists() else []:
+        identity = record["save_id"]
+        if identity not in by_save or identity in bundle_ids:
+            raise ValueError("unknown or duplicate shared package save ID")
+        bundle_ids.add(identity)
+        bundle = {k: v for k, v in record.items() if k != "save_id"}
+        Draft202012Validator(
+            load(root / "schema/save.schema.json")["properties"]["flashcart_bundle"]
+        ).validate(bundle)
+        validate_bundle(by_save[identity], bundle, root, safe_path)
+        by_save[identity]["flashcart_bundle"] = bundle
     schema = load(root / "schema/catalog.schema.json")["properties"][
         "historical_sources"
     ]["items"]

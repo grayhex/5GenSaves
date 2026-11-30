@@ -1,0 +1,62 @@
+{
+  "id": "community-nmxe-98a0b5e6f41a",
+  "game": "Excitebike 64 (USA) (Rev 1)",
+  "cartridge_id": "ec535928",
+  "region": "NTSC-U",
+  "revision": "1",
+  "type": "controller-pak",
+  "progress_label": "Untested",
+  "description": "Untested. Progress not documented.",
+  "author": "Unknown (collection shared by grayhex)",
+  "source": {
+    "page_url": "https://github.com/grayhex/Analogue3DSaves/blob/main/docs/maintainers/community-saves-2026-11.md",
+    "download_url": null,
+    "format": "dexdrive",
+    "sha256": "ff910a7a2c5ca7d67409cfba25a7bd4b8b1b39a2a3bb2f0e548bdc6cc001c02f",
+    "size_bytes": 3537541
+  },
+  "distribution": {
+    "mode": "bundled",
+    "permission": "contributor-grant",
+    "evidence_url": "https://github.com/grayhex/Analogue3DSaves/blob/main/docs/maintainers/community-saves-2026-11.md"
+  },
+  "artifact": {
+    "path": "NTSC-U/ec535928/controller-pak/community-nmxe-98a0b5e6f41a/controller_pak.img",
+    "sha256": "98a0b5e6f41ad5aee5a26eaf93b7a6f6d0d9a4368eea48568c83eecb1cf18c88",
+    "size_bytes": 32768
+  },
+  "conversion": {
+    "repair_dex_checksums": true,
+    "pad_free_pages": true,
+    "archive_member": "Saves/e/Excitebike 64 (US).n64"
+  },
+  "compatibility": {
+    "status": "format-validated",
+    "hardware_tested": false,
+    "three_dos_version": null,
+    "evidence_url": null,
+    "notes": "Format checked only. Progress, game-specific integrity and console restore are untested. Cartridge revision is a metadata target, not a hardware compatibility claim."
+  },
+  "installation": {
+    "category": "direct",
+    "method": "sd-card-controller-pak",
+    "requirements": [
+      "Back up your existing save",
+      "Matching NTSC-U game",
+      "Physical Controller Pak for flashcart exports"
+    ]
+  },
+  "inspection": {
+    "notes": [
+      {
+        "slot": 0,
+        "game_code": "NMXE",
+        "company_code": "01",
+        "pages": 4,
+        "payload_sha256": "f9ed82f79206789cb71fdbab0c7e60000ee3737660926efbf710ba2105953c2f"
+      }
+    ],
+    "used_pages": 4,
+    "valid_id_copies": 1
+  }
+}

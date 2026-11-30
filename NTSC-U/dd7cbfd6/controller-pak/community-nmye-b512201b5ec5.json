@@ -1,0 +1,62 @@
+{
+  "id": "community-nmye-b512201b5ec5",
+  "game": "Mortal Kombat Mythologies - Sub-Zero (USA)",
+  "cartridge_id": "dd7cbfd6",
+  "region": "NTSC-U",
+  "revision": "0",
+  "type": "controller-pak",
+  "progress_label": "Untested",
+  "description": "Untested. Progress not documented.",
+  "author": "Unknown (collection shared by grayhex)",
+  "source": {
+    "page_url": "https://github.com/grayhex/Analogue3DSaves/blob/main/docs/maintainers/community-saves-2026-11.md",
+    "download_url": null,
+    "format": "dexdrive",
+    "sha256": "ff910a7a2c5ca7d67409cfba25a7bd4b8b1b39a2a3bb2f0e548bdc6cc001c02f",
+    "size_bytes": 3537541
+  },
+  "distribution": {
+    "mode": "bundled",
+    "permission": "contributor-grant",
+    "evidence_url": "https://github.com/grayhex/Analogue3DSaves/blob/main/docs/maintainers/community-saves-2026-11.md"
+  },
+  "artifact": {
+    "path": "NTSC-U/dd7cbfd6/controller-pak/community-nmye-b512201b5ec5/controller_pak.img",
+    "sha256": "b512201b5ec5708b8e104e0cf5bd440fa12e1840744dc0e45aba566a9b815c27",
+    "size_bytes": 32768
+  },
+  "conversion": {
+    "repair_dex_checksums": false,
+    "pad_free_pages": false,
+    "archive_member": "Saves/m/mkmsz.N64"
+  },
+  "compatibility": {
+    "status": "format-validated",
+    "hardware_tested": false,
+    "three_dos_version": null,
+    "evidence_url": null,
+    "notes": "Format checked only. Progress, game-specific integrity and console restore are untested. Cartridge revision is a metadata target, not a hardware compatibility claim."
+  },
+  "installation": {
+    "category": "direct",
+    "method": "sd-card-controller-pak",
+    "requirements": [
+      "Back up your existing save",
+      "Matching NTSC-U game",
+      "Physical Controller Pak for flashcart exports"
+    ]
+  },
+  "inspection": {
+    "notes": [
+      {
+        "slot": 5,
+        "game_code": "NMYE",
+        "company_code": "5D",
+        "pages": 8,
+        "payload_sha256": "29b77d06652f49a864faf5f379b2ee2e7134852731b28ffb951896bb0e5e1693"
+      }
+    ],
+    "used_pages": 8,
+    "valid_id_copies": 4
+  }
+}

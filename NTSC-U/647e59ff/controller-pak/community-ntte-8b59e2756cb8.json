@@ -1,0 +1,69 @@
+{
+  "id": "community-ntte-8b59e2756cb8",
+  "game": "Tonic Trouble (USA) (Rev 1)",
+  "cartridge_id": "647e59ff",
+  "region": "NTSC-U",
+  "revision": "1",
+  "type": "controller-pak",
+  "progress_label": "Untested",
+  "description": "Untested. Progress not documented.",
+  "author": "Unknown (collection shared by grayhex)",
+  "source": {
+    "page_url": "https://github.com/grayhex/Analogue3DSaves/blob/main/docs/maintainers/community-saves-2026-11.md",
+    "download_url": null,
+    "format": "dexdrive",
+    "sha256": "ff910a7a2c5ca7d67409cfba25a7bd4b8b1b39a2a3bb2f0e548bdc6cc001c02f",
+    "size_bytes": 3537541
+  },
+  "distribution": {
+    "mode": "bundled",
+    "permission": "contributor-grant",
+    "evidence_url": "https://github.com/grayhex/Analogue3DSaves/blob/main/docs/maintainers/community-saves-2026-11.md"
+  },
+  "artifact": {
+    "path": "NTSC-U/647e59ff/controller-pak/community-ntte-8b59e2756cb8/controller_pak.img",
+    "sha256": "8b59e2756cb84fbd7043463024de626c9c45901368c7731663a32481f62fe996",
+    "size_bytes": 32768
+  },
+  "conversion": {
+    "repair_dex_checksums": true,
+    "pad_free_pages": true,
+    "archive_member": "Saves/t/Tonic Trouble.n64"
+  },
+  "compatibility": {
+    "status": "format-validated",
+    "hardware_tested": false,
+    "three_dos_version": null,
+    "evidence_url": null,
+    "notes": "Format checked only. Progress, game-specific integrity and console restore are untested. Cartridge revision is a metadata target, not a hardware compatibility claim."
+  },
+  "installation": {
+    "category": "direct",
+    "method": "sd-card-controller-pak",
+    "requirements": [
+      "Back up your existing save",
+      "Matching NTSC-U game",
+      "Physical Controller Pak for flashcart exports"
+    ]
+  },
+  "inspection": {
+    "notes": [
+      {
+        "slot": 0,
+        "game_code": "NTTE",
+        "company_code": "41",
+        "pages": 38,
+        "payload_sha256": "ad97b12ac80394910702c34689e5cd055d089b07bb16f88a053be5a47493be64"
+      },
+      {
+        "slot": 1,
+        "game_code": "NTTE",
+        "company_code": "41",
+        "pages": 38,
+        "payload_sha256": "75553d1c8e53b95882a9b4e80a3f40c9f70429c2fe4c21700b113b5f0a606210"
+      }
+    ],
+    "used_pages": 76,
+    "valid_id_copies": 1
+  }
+}

@@ -1,0 +1,63 @@
+{
+  "id": "community-nm4e-3ddbf1c4a174",
+  "game": "Mortal Kombat 4 (USA)",
+  "cartridge_id": "e0a11622",
+  "region": "NTSC-U",
+  "revision": "0",
+  "type": "controller-pak",
+  "progress_label": "Untested",
+  "description": "Untested. Progress not documented.",
+  "author": "madmodder123 (repo)",
+  "source": {
+    "page_url": "https://github.com/grayhex/Analogue3DSaves/blob/main/docs/maintainers/community-saves-2026-11.md",
+    "download_url": null,
+    "format": "multipak",
+    "sha256": "ff910a7a2c5ca7d67409cfba25a7bd4b8b1b39a2a3bb2f0e548bdc6cc001c02f",
+    "size_bytes": 3537541
+  },
+  "distribution": {
+    "mode": "bundled",
+    "permission": "contributor-grant",
+    "evidence_url": "https://github.com/grayhex/Analogue3DSaves/blob/main/docs/maintainers/community-saves-2026-11.md"
+  },
+  "artifact": {
+    "path": "NTSC-U/e0a11622/controller-pak/community-nm4e-3ddbf1c4a174/controller_pak.img",
+    "sha256": "3ddbf1c4a1743f85d52768360944cb9cf29072315c8b4e03d2b48c9da602b34a",
+    "size_bytes": 32768
+  },
+  "conversion": {
+    "repair_dex_checksums": false,
+    "pad_free_pages": false,
+    "archive_member": "Saves/m/Mertal Kombat 4.mpk",
+    "bank": 0
+  },
+  "compatibility": {
+    "status": "format-validated",
+    "hardware_tested": false,
+    "three_dos_version": null,
+    "evidence_url": null,
+    "notes": "Format checked only. Progress, game-specific integrity and console restore are untested. Cartridge revision is a metadata target, not a hardware compatibility claim."
+  },
+  "installation": {
+    "category": "direct",
+    "method": "sd-card-controller-pak",
+    "requirements": [
+      "Back up your existing save",
+      "Matching NTSC-U game",
+      "Physical Controller Pak for flashcart exports"
+    ]
+  },
+  "inspection": {
+    "notes": [
+      {
+        "slot": 0,
+        "game_code": "NM4E",
+        "company_code": "5D",
+        "pages": 8,
+        "payload_sha256": "d35482a78f846af9b69e82c4005c8913053e6d702e02ed120dd2be5c3b54ea07"
+      }
+    ],
+    "used_pages": 8,
+    "valid_id_copies": 4
+  }
+}

@@ -1,0 +1,62 @@
+{
+  "id": "community-nrde-ac754b33bba6",
+  "game": "Ready 2 Rumble Boxing (USA)",
+  "cartridge_id": "d51d95f6",
+  "region": "NTSC-U",
+  "revision": "0",
+  "type": "controller-pak",
+  "progress_label": "Untested",
+  "description": "Untested. Progress not documented.",
+  "author": "Unknown (collection shared by grayhex)",
+  "source": {
+    "page_url": "https://github.com/grayhex/Analogue3DSaves/blob/main/docs/maintainers/community-saves-2026-11.md",
+    "download_url": null,
+    "format": "raw",
+    "sha256": "ff910a7a2c5ca7d67409cfba25a7bd4b8b1b39a2a3bb2f0e548bdc6cc001c02f",
+    "size_bytes": 3537541
+  },
+  "distribution": {
+    "mode": "bundled",
+    "permission": "contributor-grant",
+    "evidence_url": "https://github.com/grayhex/Analogue3DSaves/blob/main/docs/maintainers/community-saves-2026-11.md"
+  },
+  "artifact": {
+    "path": "NTSC-U/d51d95f6/controller-pak/community-nrde-ac754b33bba6/controller_pak.img",
+    "sha256": "ac754b33bba6dbcb492eb4333036322bb63b0debf051c87b8c9bc76a0acb1bcc",
+    "size_bytes": 32768
+  },
+  "conversion": {
+    "repair_dex_checksums": false,
+    "pad_free_pages": false,
+    "archive_member": "Saves/r/Ready 2 Rumble Boxing.mpk"
+  },
+  "compatibility": {
+    "status": "format-validated",
+    "hardware_tested": false,
+    "three_dos_version": null,
+    "evidence_url": null,
+    "notes": "Format checked only. Progress, game-specific integrity and console restore are untested. Cartridge revision is a metadata target, not a hardware compatibility claim."
+  },
+  "installation": {
+    "category": "direct",
+    "method": "sd-card-controller-pak",
+    "requirements": [
+      "Back up your existing save",
+      "Matching NTSC-U game",
+      "Physical Controller Pak for flashcart exports"
+    ]
+  },
+  "inspection": {
+    "notes": [
+      {
+        "slot": 2,
+        "game_code": "NRDE",
+        "company_code": "5D",
+        "pages": 9,
+        "payload_sha256": "18facd5cd19220f911178cf8c70e7a73afb25a230380c67b034bd7c6d2ff91d4"
+      }
+    ],
+    "used_pages": 9,
+    "valid_id_copies": 4
+  }
+}

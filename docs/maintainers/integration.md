@@ -1,6 +1,8 @@
 # Integration contract v4
 
-Read `catalog.json` at a pinned Git commit or release together with its packages. `schema_version=4` is the API major; `catalog_version=0.4.1` is this content release. Reject unsupported majors. The current schema is maintained under `schema/`; previous versions remain in Git history. Existing save IDs, source hashes, canonical artifact hashes and region/cartridge/type paths are preserved.
+Read `catalog.json` at a pinned Git commit or release together with its packages. `schema_version=4` is the API major; `catalog_version=0.5.0` is this content release. Reject unsupported majors. The current schema is maintained under `schema/`; previous versions remain in Git history. Existing save IDs, source hashes, canonical artifact hashes and region/cartridge/type paths are preserved.
+
+This release adds permission-approved community ZIPs and the additive `distribution.permission=contributor-grant` value, distinguished from an original author's grant or a license. Its evidence URL records the contributor's authorization and provenance; retain it with attribution. `progress_label=Untested` means progress is undocumented, even when structural validation passed. New submissions do not change existing save IDs or external URLs.
 
 ## Games, saves and ready downloads
 
@@ -21,6 +23,8 @@ Read `catalog.json` at a pinned Git commit or release together with its packages
 | `game_folder` / `rom_basename` | Verified destination name where applicable |
 
 For **bundled ZIPs**, on Pages download URLs are `data/<download.path>` relative to the site's base. On GitHub use the **same pinned commit** as the catalog. Only `downloads` produce player buttons. Bundled ZIPs require permission evidence. Every export requires validated compatibility and non-experimental installation. Verify ZIP hash, size and contents before installation.
+
+Optional `saves[].flashcart_bundle` adds one player ZIP with `path`, `sha256`, `size_bytes`, per-device `members` and `steps`. Its two members contain identical canonical bytes in explicitly prefixed `SummerCart64/` and `EverDrive64/` folders. It does not replace `downloads[]`; clients may continue consuming individual device exports. Device counts still count each save once for each supported target, not the extra bundle. `data/bundles.json` is the declaration source.
 
 Version 4 adds **external RAW links** with `delivery=external`, `url`, `format=raw`, `filename`, `destination`, `checked_on` and a `verification` receipt. They have no local `path` or ZIP `member`: use `url` directly, never prefix it with the Pages base. The URL is pinned to the audited source-archive commit. `distribution.mode` remains `external` and `permission` may remain `not-established`; this permits linking, not republishing. Do not fetch these files into a mirror or automatically install them without the user's action.
 

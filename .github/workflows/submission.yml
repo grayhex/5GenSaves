@@ -1,0 +1,40 @@
+name: Review a community save ZIP
+on:
+  workflow_dispatch:
+    inputs:
+      attachment_url:
+        description: Public GitHub ZIP attachment from the submission issue
+        required: true
+        type: string
+      plan:
+        description: Optional reviewed JSON plan path in this branch (blank inspects only)
+        required: false
+        type: string
+permissions:
+  contents: read
+jobs:
+  inspect:
+    runs-on: ubuntu-24.04
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+      - run: python -m pip install -r requirements.txt
+      - name: Fetch a bounded GitHub attachment
+        env:
+          ATTACHMENT_URL: ${{ inputs.attachment_url }}
+        run: python scripts/fetch_submission.py "$ATTACHMENT_URL" "$RUNNER_TEMP/submission.zip"
+      - name: Inspect and normalize reviewed selections
+        env:
+          PLAN: ${{ inputs.plan }}
+        shell: bash
+        run: |
+          args=()
+          if [ -n "$PLAN" ]; then args+=(--plan "$PLAN"); fi
+          python scripts/intake_submission.py "$RUNNER_TEMP/submission.zip" --output "$RUNNER_TEMP/review" "${args[@]}"
+      - uses: actions/upload-artifact@v4
+        with:
+          name: submission-review-${{ github.run_id }}
+          path: ${{ runner.temp }}/review/
+          retention-days: 14
