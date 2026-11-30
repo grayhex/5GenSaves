@@ -1,3 +1,4 @@
+import { repositoryUrl } from "./site.mjs";
 export const DEVICE_NAMES = {
   "analogue3d-memory": "Analogue 3D Memory",
   "analogue3d-controller-pak": "Analogue 3D Controller Pak",
@@ -165,7 +166,7 @@ export function testReportUrl(save) {
     save_id: save.id,
     game: gameTitle(save),
   });
-  return `https://github.com/grayhex/Analogue3DSaves/issues/new?${params}`;
+  return `${repositoryUrl}/issues/new?${params}`;
 }
 export function matchesGame(catalog, game, filters = {}) {
   const q = (filters.q || "").toLowerCase().trim().split(/\s+/).filter(Boolean);
@@ -202,5 +203,5 @@ export function shareUrl(game) {
     title: game ? `[Save] ${gameTitle(game)}` : "[Save] Share Your Memory",
   });
   if (game) params.set("game", gameTitle(game));
-  return `https://github.com/grayhex/Analogue3DSaves/issues/new?${params}`;
+  return `${repositoryUrl}/issues/new?${params}`;
 }

@@ -28,4 +28,4 @@ If you found a historical save whose sharing permission is unclear, [send a sour
 
 [Open a report](https://github.com/grayhex/Analogue3DSaves/issues/new) with the game, the archive's save ID, your cartridge ID and 3DOS version. Describe what you tried and what happened. Console test reports help everyone choose saves that work with their setup.
 
-[Player installation guide](https://grayhex.github.io/Analogue3DSaves/guide.html) · [Maintainer contribution instructions](docs/maintainers/contributions.md).
+[Player installation guide](README.md#install-directly-to-your-sd-card) · [Maintainer contribution instructions](docs/maintainers/contributions.md).

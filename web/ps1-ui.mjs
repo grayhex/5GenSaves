@@ -1,3 +1,4 @@
+import { progressTabs } from "./progress-tabs.mjs";
 import {
   PS1_PROFILES,
   PS1_REGIONS,
@@ -26,7 +27,10 @@ let collection,
 let profile = "memcard-pro",
   channel = 8;
 try {
-  const p = JSON.parse(localStorage.getItem("a3d-ps1-settings"));
+  const p = JSON.parse(
+    localStorage.getItem("5gensaves-ps1-settings") ||
+      localStorage.getItem("a3d-ps1-settings"),
+  );
   if (
     p &&
     PS1_PROFILES[p.profile] &&
@@ -70,7 +74,7 @@ function bindSettings(render) {
         channel = Number($("[data-ps1-channel]").value);
         try {
           localStorage.setItem(
-            "a3d-ps1-settings",
+            "5gensaves-ps1-settings",
             JSON.stringify({ profile, channel }),
           );
         } catch {}
@@ -183,7 +187,7 @@ async function zipInWorker(files, notes, signal) {
 }
 function packageNotes(plan, selectedProfile, firstChannel) {
   const warnings = plan.filter((p) => !installable(p.save));
-  return `Analogue3DSaves — PlayStation\nDevice: ${PS1_PROFILES[selectedProfile].name}\nFirst channel: ${firstChannel}\n\nTurn the console off and back up your MemCard PRO SD card. Extract this ZIP to that SD card root, keeping folders. Multiple variants use distinct channels; open the channel shown on your MemCard PRO. xStation can select the matching GameID when running supported firmware. Region and detected GameID must match; use the card buttons/web UI to select another channel. PRO uses MemoryCards; PRO2 uses PS1. Put these PS1 MCDs in the PS1 directory on PRO2, never in its PS2 directory.\n\nOriginal MCD bytes are unchanged and SHA-256 verified. Progress descriptions are source claims; restoration has not been hardware-tested by this archive.\n\n${warnings.length} cards have source warnings or are empty. The SD installer skips these cards. Check them before manual installation:\n${warnings.map((p) => `${p.path}: ${p.save.compatibility.status}; ${p.save.inspection.warnings.join("; ")}`).join("\n")}\n\nSources and authors:\n${plan.map((p) => `${p.path}\nAuthor: ${p.save.author}\nSource: ${p.save.source.page_url}\nDescription: ${p.save.description}\n`).join("\n")}`;
+  return `5GenSaves — PlayStation\nDevice: ${PS1_PROFILES[selectedProfile].name}\nFirst channel: ${firstChannel}\n\nTurn the console off and back up your MemCard PRO SD card. Extract this ZIP to that SD card root, keeping folders. Multiple variants use distinct channels; open the channel shown on your MemCard PRO. xStation can select the matching GameID when running supported firmware. Region and detected GameID must match; use the card buttons/web UI to select another channel. PRO uses MemoryCards; PRO2 uses PS1. Put these PS1 MCDs in the PS1 directory on PRO2, never in its PS2 directory.\n\nOriginal MCD bytes are unchanged and SHA-256 verified. Progress descriptions are source claims; restoration has not been hardware-tested by this archive.\n\n${warnings.length} cards have source warnings or are empty. The SD installer skips these cards. Check them before manual installation:\n${warnings.map((p) => `${p.path}: ${p.save.compatibility.status}; ${p.save.inspection.warnings.join("; ")}`).join("\n")}\n\nSources and authors:\n${plan.map((p) => `${p.path}\nAuthor: ${p.save.author}\nSource: ${p.save.source.page_url}\nDescription: ${p.save.description}\n`).join("\n")}`;
 }
 function runZip(saves, name) {
   const selectedProfile = profile,
@@ -253,7 +257,7 @@ function runInstall(saves) {
   // Invoke the native picker in the original click gesture, before any fetch.
   const rootTask = window.showDirectoryPicker({
     mode: "readwrite",
-    id: "analogue3dsaves-ps1",
+    id: "5gensaves-ps1",
   });
   return operation("Install to SD Card", async (signal) => {
     const root = await rootTask;
@@ -348,12 +352,12 @@ export function browsePlayStation() {
   const tools = document.createElement("section");
   tools.className = "ps1-collection-tools";
   tools.innerHTML = `${settingsHtml()}<div class="ps1-collection-actions"><button type="button" class="button device-memcard-pro ps1-action" data-enabled="true" id="download-ps1-collection">${icon}<span>Download collection</span></button><button type="button" class="text-button ps1-action" data-enabled="${Boolean(window.showDirectoryPicker)}" id="install-ps1-collection"${window.showDirectoryPicker ? "" : " disabled"}>Install collection to SD Card</button><small>${window.showDirectoryPicker ? "Checks conflicts and backs up replaced cards." : "SD installation is available in Chrome and Edge. ZIP downloads work in other browsers."}</small></div>`;
-  $("#game-grid").before(tools);
+  $("#platform-tools").append(tools);
   $("#game-grid").classList.add("ps1-list");
   const pager = document.createElement("nav");
   pager.className = "ps1-pagination";
   pager.setAttribute("aria-label", "PlayStation game pages");
-  $("#game-grid").after(pager);
+  $("#catalog-pagination").append(pager);
   let current = Math.max(1, Number(params.get("page")) || 1),
     size = 24;
   function render() {
@@ -386,10 +390,6 @@ export function browsePlayStation() {
         (b.onclick = () => {
           current += b.dataset.page === "next" ? 1 : -1;
           render();
-          $("#archive-title").scrollIntoView({
-            block: "start",
-            behavior: "instant",
-          });
         }),
     );
     const url = new URL(location.href);
@@ -427,7 +427,7 @@ export function playStationGame(id) {
     const plan = plannedCards(saves, profile, channel),
       byId = new Map(plan.map((p) => [p.save.id, p]));
     $("#game-content").innerHTML =
-      `<a class="text-link back-link" href="./?platform=playstation#archive">← PlayStation games</a><section class="game-intro"><div class="game-page-art ps1-page-art">${cover(game, "eager")}</div><div><p class="eyebrow">PlayStation · ${game.regions.map((r) => PS1_REGIONS[r]).join(" / ")}</p><h1>${esc(game.title)}</h1><p>Choose your progress. Each download is one original memory card.</p><a class="button button-dark" data-share href="${esc(ps1ShareUrl(game))}">Share Your Memory <span class="arrow-icon" aria-hidden="true"></span></a></div></section>${settingsHtml()}<section aria-labelledby="progress-title"><div class="section-heading progress-heading"><h2 id="progress-title">Choose your card.</h2><span>${saves.length} ${saves.length === 1 ? "card" : "cards"}</span></div><div class="progress-list">${saves
+      `<a class="text-link back-link" href="./?platform=playstation">← PlayStation games</a><section class="game-intro"><div class="game-page-art ps1-page-art">${cover(game, "eager")}</div><div><p class="eyebrow">PlayStation · ${game.regions.map((r) => PS1_REGIONS[r]).join(" / ")}</p><h1>${esc(game.title)}</h1><p>Choose your progress. Each download is one original memory card.</p><a class="button button-dark" data-share href="${esc(ps1ShareUrl(game))}">Share Your Memory <span class="arrow-icon" aria-hidden="true"></span></a></div></section>${settingsHtml()}<section aria-labelledby="progress-title"><div class="section-heading progress-heading"><h2 id="progress-title">Choose your card.</h2><span>${saves.length} ${saves.length === 1 ? "card" : "cards"}</span></div><div class="progress-list">${saves
         .map((save, i) => {
           const p = byId.get(save.id),
             ready = installable(save);
@@ -438,6 +438,12 @@ export function playStationGame(id) {
         )}</div></section>${saves.length > 1 ? '<button type="button" class="button device-memcard-pro ps1-action" data-enabled="true" id="download-ps1-game">Download all cards for this game</button>' : ""}<details class="save-advanced"><summary>Original game notes &amp; credits</summary>${game.source_notes.map((n) => `<p class="ps1-source-notes">${esc(n.text)}</p>`).join("") || "<p>No description or author notes were supplied for this game.</p>"}</details>`;
     $("#game-content").setAttribute("aria-busy", "false");
     shareLinks(game);
+    progressTabs(
+      $("#game-content"),
+      saves.map((s, i) =>
+        s.inspection.empty ? `Empty card #${i + 1}` : `Card ${i + 1}`,
+      ),
+    );
     bindSettings(render);
     document
       .querySelectorAll("[data-zip]")

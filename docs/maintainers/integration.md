@@ -1,6 +1,6 @@
 # Integration contract v4
 
-Read `catalog.json` at a pinned Git commit or release together with its packages. `schema_version=4` is the API major; `catalog_version=0.6.0` is this content release. Reject unsupported majors. The current schema is maintained under `schema/`; previous versions remain in Git history. Existing save IDs, source hashes, canonical artifact hashes and region/cartridge/type paths are preserved.
+Read `catalog.json` at a pinned Git commit or release together with its packages. `schema_version=4` is the API major; `catalog_version=0.7.0` is this content release. Reject unsupported majors. The current schema is maintained under `schema/`; previous versions remain in Git history. Existing save IDs, source hashes, canonical artifact hashes and region/cartridge/type paths are preserved.
 
 This release adds permission-approved community ZIPs and the additive `distribution.permission=contributor-grant` value, distinguished from an original author's grant or a license. Its evidence URL records the contributor's authorization and provenance; retain it with attribution. `progress_label=Untested` means progress is undocumented, even when structural validation passed. New submissions do not change existing save IDs or external URLs.
 
@@ -55,7 +55,7 @@ The reserved `experiments` field is an empty array for v4 compatibility. The ret
 
 Source manifests are under `region/cartridge-id/type/`. Ready package declarations are in `data/downloads.json`; do not put downloads in individual manifests. `scripts/catalog.py` validates and joins all metadata, checks bundled binaries/packages, and sorts output without a volatile timestamp. The Pages build preserves the exact catalog bytes and copies only authorized declared packages.
 
-The player application has no conversion, source-upload or file-selection flow. Converter code remains under `scripts/`, with its own maintainer regression checks, excluded from the production bundle. Third-party clients should use prepared exports by default. A3D Manager and Analogue3DDesktop integrations remain future work in those applications.
+The player application has no conversion or source-save upload flow. Optional SD installation selects a destination card and matching game filename; ROM contents are never read. Converter code remains under `scripts/`, with its own maintainer regression checks, excluded from the production bundle. Third-party clients should use prepared exports by default. A3D Manager and Analogue3DDesktop integrations remain future work in those applications.
 
 ## Content identity and progress reports
 

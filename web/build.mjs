@@ -14,6 +14,14 @@ import { fileURLToPath } from "node:url";
 
 const root = resolve(dirname(fileURLToPath(import.meta.url)), "..");
 const output = join(root, "_site");
+const repository = process.env.GITHUB_REPOSITORY || "grayhex/Analogue3DSaves";
+if (!/^[A-Za-z0-9_.-]+\/[A-Za-z0-9_.-]+$/.test(repository))
+  throw new Error("Invalid repository identity");
+const brandLinks = (text) =>
+  text.replaceAll(
+    "https://github.com/grayhex/Analogue3DSaves",
+    `https://github.com/${repository}`,
+  );
 const catalog = JSON.parse(readFileSync(join(root, "catalog.json"), "utf8"));
 if (catalog.schema_version !== 4)
   throw new Error("The player archive requires catalog schema v4.");
@@ -26,7 +34,7 @@ const brand = readFileSync(
 for (const file of ["index.html", "guide.html", "credits.html"])
   writeFileSync(
     join(output, file),
-    readFileSync(join(root, "web", file), "utf8").replaceAll(
+    brandLinks(readFileSync(join(root, "web", file), "utf8")).replaceAll(
       "__BRAND_MARK__",
       brand,
     ),
@@ -39,7 +47,7 @@ cpSync(join(root, "web/ps1-art.json"), join(output, "data/ps1-art.json"));
 writeFileSync(join(output, ".nojekyll"), "");
 mkdirSync(join(output, "licenses"), { recursive: true });
 for (const [source, name] of [
-  ["LICENSE", "analogue3dsaves.txt"],
+  ["LICENSE", "5gensaves.txt"],
   ["LICENSES/A3D-Manager.txt", "A3D-Manager.txt"],
   ["LICENSES/N64GameSaves-metadata.txt", "N64GameSaves-metadata.txt"],
   ["LICENSES/MemCard-Pro-Packs.txt", "MemCard-Pro-Packs.txt"],
@@ -62,7 +70,7 @@ for (const game of [...catalog.games, ...catalog.playstation.games]) {
   mkdirSync(folder, { recursive: true });
   writeFileSync(
     join(folder, "index.html"),
-    template
+    brandLinks(template)
       .replaceAll("__BRAND_MARK__", brand)
       .replaceAll("__GAME_TITLE__", escapeHtml(game.title))
       .replaceAll("__GAME_ID__", game.id),
@@ -90,6 +98,7 @@ for (const save of catalog.saves) {
 }
 await build({
   entryPoints: [join(root, "web/app.mjs")],
+  define: { __FIVEGEN_REPOSITORY__: JSON.stringify(repository) },
   outfile: join(output, "app.js"),
   bundle: true,
   format: "esm",
@@ -126,12 +135,21 @@ const revision = createHash("sha256")
       "styles.css",
       "ps1-zip-worker.js",
       "data/catalog.json",
+      "assets/archive-hero.png",
     ]
       .map((file) => readFileSync(join(output, file)))
       .join(""),
   )
   .digest("hex")
   .slice(0, 12);
+const stylesPath = join(output, "styles.css");
+writeFileSync(
+  stylesPath,
+  readFileSync(stylesPath, "utf8").replaceAll(
+    'url("assets/archive-hero.png")',
+    `url("assets/archive-hero.png?v=${revision}")`,
+  ),
+);
 for (const file of [
   "index.html",
   "guide.html",
@@ -144,7 +162,7 @@ for (const file of [
   writeFileSync(
     path,
     readFileSync(path, "utf8").replace(
-      /(src|href)="(app\.js|theme\.js|styles\.css)"/g,
+      /(src|href)="(app\.js|theme\.js|styles\.css|assets\/brand-mark\.svg)"/g,
       `$1="$2?v=${revision}"`,
     ),
   );
@@ -152,7 +170,17 @@ for (const file of [
 
 if (process.argv.includes("--update-readme")) {
   const path = join(root, "README.md");
-  const original = readFileSync(path, "utf8");
+  let original = brandLinks(readFileSync(path, "utf8")).replaceAll(
+    "https://grayhex.github.io/Analogue3DSaves/",
+    `https://${repository.split("/")[0]}.github.io/${repository.split("/")[1]}/`,
+  );
+  original = original.replace(
+    /src="web\/assets\/archive-hero\.png(?:\?v=[a-f0-9]+)?"/,
+    `src="web/assets/archive-hero.png?v=${createHash("sha256")
+      .update(readFileSync(join(root, "web/assets/archive-hero.png")))
+      .digest("hex")
+      .slice(0, 12)}"`,
+  );
   const counts = deviceCounts(catalog.saves);
   const readyGames = catalog.games.filter(
     (game) => game.ready_save_count > 0,

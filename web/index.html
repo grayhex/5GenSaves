@@ -6,9 +6,9 @@
     <meta name="theme-color" content="#171b19" />
     <meta
       name="description"
-      content="Find a save. Play. Share your progress. A community archive of game saves for Analogue 3D."
+      content="Find a save. Play. Share your progress. Nintendo 64 and PlayStation saves for your console."
     />
-    <title>Analogue3DSaves — Find a save. Play.</title>
+    <title>5GenSaves — Find a save. Play.</title>
     <link rel="icon" href="assets/brand-mark.svg" type="image/svg+xml" />
 
     <script src="theme.js"></script>
@@ -18,9 +18,9 @@
   <body>
     <a class="skip-link" href="#archive">Skip to the games</a>
     <header class="site-header wrap">
-      <a class="brand" href="./" aria-label="Analogue3DSaves home"
+      <a class="brand" href="./" aria-label="5GenSaves home"
         >__BRAND_MARK__<span
-          >Analogue3D<span class="brand-light">Saves</span></span
+          >5Gen<span class="brand-light">Saves</span></span
         ></a
       >
       <nav aria-label="Main navigation">
@@ -68,110 +68,113 @@
       </nav>
     </header>
     <nav class="platform-switch wrap" aria-label="Platform">
-      <a data-platform="nintendo-64" href="./?platform=nintendo-64#archive"
+      <a data-platform="nintendo-64" href="./?platform=nintendo-64"
         >Nintendo 64</a
       >
-      <a data-platform="playstation" href="./?platform=playstation#archive"
+      <a data-platform="playstation" href="./?platform=playstation"
         >PlayStation</a
       >
     </nav>
 
     <main>
-      <section class="hero wrap" aria-labelledby="hero-title">
-        <div class="hero-image" aria-hidden="true"></div>
-        <div class="hero-copy">
-          <p class="eyebrow light">
-            <span class="live-dot" aria-hidden="true"></span> A community
-            archive for Analogue 3D
-          </p>
-          <h1 id="hero-title">Find a save.<br /><span>Play.</span></h1>
-          <p class="hero-description">
-            The unlocks. The last level. The game you<br
-              class="desktop-break"
-            />
-            want to pick up again. Shared by players.
-          </p>
-          <a class="button button-cream" href="#archive"
-            >Explore the archive
-            <span aria-hidden="true" class="arrow-icon arrow-back"></span
-          ></a>
-        </div>
-        <div class="hero-bottom">
-          <p>Good progress deserves to be shared.</p>
-          <span
-            id="hero-stats"
-            class="hero-type-counts"
-            aria-label="Available saves by device"
-            >Loading the archive…</span
+      <section class="catalog-top wrap" aria-label="Find your next save">
+        <section class="hero" aria-labelledby="hero-title">
+          <div class="hero-image" aria-hidden="true"></div>
+          <div class="hero-copy">
+            <p class="eyebrow light">
+              <span class="live-dot" aria-hidden="true"></span> A community
+              archive for Nintendo 64
+            </p>
+            <h1 id="hero-title">Find a save.<br /><span>Play.</span></h1>
+            <p class="hero-description">
+              Your next checkpoint. Shared by players.
+            </p>
+            <a class="button button-cream" href="#archive"
+              >Explore the archive
+              <span aria-hidden="true" class="arrow-icon arrow-back"></span
+            ></a>
+          </div>
+          <div class="hero-bottom">
+            <span
+              id="hero-stats"
+              class="hero-type-counts"
+              aria-label="Available saves by device"
+              >Loading the archive…</span
+            >
+          </div>
+        </section>
+
+        <div class="catalog-controls">
+          <div class="section-heading">
+            <div>
+              <p class="eyebrow">Pick up where someone left off</p>
+              <h2 id="archive-title">
+                The save shelf<span class="heading-dot">.</span>
+              </h2>
+            </div>
+            <p class="section-note">
+              Choose your game. Pick your progress.<br />Download for your
+              device.
+            </p>
+          </div>
+          <form
+            id="filters"
+            class="filters"
+            role="search"
+            aria-label="Find a game"
           >
+            <div class="primary-filters">
+              <label class="search-box"
+                ><span aria-hidden="true" class="search-icon"></span
+                ><span class="sr-only">Search games</span
+                ><input
+                  id="search"
+                  name="q"
+                  type="search"
+                  placeholder="Find your game…"
+                  autocomplete="off"
+              /></label>
+              <label class="select-wrap"
+                ><span class="sr-only">Device</span
+                ><select id="device-filter" name="device" aria-label="Device">
+                  <option value="">All devices</option>
+                  <option value="analogue3d-memory">Analogue 3D Memory</option>
+                  <option value="analogue3d-controller-pak">
+                    Analogue 3D Controller Pak
+                  </option>
+                  <option value="summercart64">SummerCart64</option>
+                  <option value="everdrive64">EverDrive 64</option>
+                </select></label
+              >
+              <label class="select-wrap"
+                ><span class="sr-only">Region</span
+                ><select id="region-filter" name="region" aria-label="Region">
+                  <option value="">All regions</option>
+                </select></label
+              >
+            </div>
+            <label class="ready-toggle"
+              ><input type="checkbox" id="ready-filter" name="ready" /> Ready to
+              download only</label
+            >
+          </form>
+          <div class="results-bar">
+            <p id="results-count" role="status" aria-live="polite">
+              Opening the games…
+            </p>
+            <button id="clear-filters" class="text-button" type="button" hidden>
+              Clear filters <span aria-hidden="true">×</span>
+            </button>
+          </div>
+          <div id="platform-tools"></div>
+          <div id="catalog-pagination"></div>
         </div>
       </section>
-
       <section
         id="archive"
         class="archive wrap"
         aria-labelledby="archive-title"
       >
-        <div class="section-heading">
-          <div>
-            <p class="eyebrow">Pick up where someone left off</p>
-            <h2 id="archive-title">
-              The save shelf<span class="heading-dot">.</span>
-            </h2>
-          </div>
-          <p class="section-note">
-            Choose your game. Pick your progress.<br />Download for your device.
-          </p>
-        </div>
-        <form
-          id="filters"
-          class="filters"
-          role="search"
-          aria-label="Find a game"
-        >
-          <div class="primary-filters">
-            <label class="search-box"
-              ><span aria-hidden="true" class="search-icon"></span
-              ><span class="sr-only">Search games</span
-              ><input
-                id="search"
-                name="q"
-                type="search"
-                placeholder="Find your game…"
-                autocomplete="off"
-            /></label>
-            <label class="select-wrap"
-              ><span class="sr-only">Device</span
-              ><select id="device-filter" name="device" aria-label="Device">
-                <option value="">All devices</option>
-                <option value="analogue3d-memory">Analogue 3D Memory</option>
-                <option value="analogue3d-controller-pak">
-                  Analogue 3D Controller Pak
-                </option>
-                <option value="summercart64">SummerCart64</option>
-                <option value="everdrive64">EverDrive 64</option>
-              </select></label
-            >
-            <label class="select-wrap"
-              ><span class="sr-only">Region</span
-              ><select id="region-filter" name="region" aria-label="Region">
-                <option value="">All regions</option>
-              </select></label
-            >
-          </div>
-          <label class="ready-toggle"
-            ><input type="checkbox" id="ready-filter" name="ready" /> Ready to
-            download only</label
-          >
-        </form>
-        <div class="results-bar">
-          <p id="results-count" role="status" aria-live="polite">
-            Opening the games…
-          </p>
-          <button id="clear-filters" class="text-button" type="button" hidden>
-            Clear filters <span aria-hidden="true">×</span>
-          </button>
-        </div>
         <div id="game-grid" class="save-grid game-grid" aria-busy="true"></div>
         <div id="empty-state" class="empty-state" hidden>
           <h3>No games found.</h3>
@@ -264,7 +267,7 @@
       </section>
     </main>
     <footer class="site-footer wrap">
-      <a class="brand footer-brand" href="./">Analogue3DSaves</a>
+      <a class="brand footer-brand" href="./">5GenSaves</a>
       <p>An independent, community-maintained archive.</p>
       <div>
         <a href="guide.html">Help</a

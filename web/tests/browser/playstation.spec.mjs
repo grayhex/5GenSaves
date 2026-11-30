@@ -126,6 +126,7 @@ test("real ZIP worker gives each variant its own channel and preserves exact car
   await expect(page.locator(".save-medium").nth(1)).toHaveText(
     "PlayStation memory card · Channel 4",
   );
+  await page.getByRole("tab", { name: "Card 2", exact: true }).click();
   const single = page.waitForEvent("download");
   await page.locator(".progress-card").nth(1).locator("[data-zip]").click();
   const d = await single;
@@ -231,14 +232,10 @@ test("browser SD flow preserves existing cards until explicit backup-and-replace
     ),
   ).toBe(31);
   const backup = await page.evaluate(async (path) => {
-    const dir = await window.testSdRoot.getDirectoryHandle(
-      "Analogue3DSaves-backups",
-    );
+    const dir = await window.testSdRoot.getDirectoryHandle("5GenSaves-backups");
     const session = [...dir.entries.keys()][0];
     return (
-      await window.testSdRoot.read(
-        "Analogue3DSaves-backups/" + session + "/" + path,
-      )
+      await window.testSdRoot.read("5GenSaves-backups/" + session + "/" + path)
     )[8292];
   }, plan[0].path);
   expect(backup).toBe(91);

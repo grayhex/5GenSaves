@@ -1,3 +1,6 @@
+import { repositoryUrl } from "./site.mjs";
+import { digest } from "./integrity.mjs";
+export { digest } from "./integrity.mjs";
 export const PS1_PROFILES = {
   "memcard-pro": { name: "MemCard PRO", directory: "MemoryCards" },
   "memcard-pro2": { name: "MemCard PRO2", directory: "PS1" },
@@ -44,11 +47,6 @@ export function plannedCards(saves, profile = "memcard-pro", firstChannel = 8) {
   }
   return result;
 }
-export async function digest(bytes) {
-  return [...new Uint8Array(await crypto.subtle.digest("SHA-256", bytes))]
-    .map((n) => n.toString(16).padStart(2, "0"))
-    .join("");
-}
 export function validateMcd(bytes, strict = false) {
   if (bytes.length !== 131072 || bytes[0] !== 77 || bytes[1] !== 67)
     throw new Error("This is not an intact 128 KB PlayStation card.");
@@ -92,7 +90,7 @@ export async function loadCard(save, { signal, fetcher = fetch } = {}) {
   if (signal?.aborted) throw new DOMException("Cancelled", "AbortError");
   const url = save.source.url;
   if (
-    !/^https:\/\/raw\.githubusercontent\.com\/(?:Pezz82\/MemCard-Pro-Packs|grayhex\/Analogue3DSaves)\/[0-9a-f]{40}\/(?:Individual(?:%20| )Games|PlayStation)\//.test(
+    !/^https:\/\/raw\.githubusercontent\.com\/(?:Pezz82\/MemCard-Pro-Packs|grayhex\/(?:5GenSaves|Analogue3DSaves))\/[0-9a-f]{40}\/(?:Individual(?:%20| )Games|PlayStation)\//.test(
       url,
     )
   )
@@ -143,5 +141,5 @@ export function ps1ShareUrl(game) {
     params.set("game", game.title);
     params.set("game_id", game.game_ids.join(", "));
   }
-  return `https://github.com/grayhex/Analogue3DSaves/issues/new?${params}`;
+  return `${repositoryUrl}/issues/new?${params}`;
 }

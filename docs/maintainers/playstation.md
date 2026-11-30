@@ -39,7 +39,7 @@ Evidence: [Pezz82's pinned instructions](https://github.com/Pezz82/MemCard-Pro-P
 
 ZIPs are produced by a fflate Web Worker after source SHA/structure checks; buffers are copied before transfer. The complete ZIP includes an installation/credits/warnings report. The SD installer uses File System Access API in a secure context, with the directory picker invoked during the original click gesture. Browsers without the API retain ZIP downloads.
 
-Before writing, the installer loads and checks the whole plan and reads existing destination hashes. Keeping existing files is the default. Replacement requires an explicit separate confirmation. Each replaced file is copied to `Analogue3DSaves-backups/<dated-unique-session>/<original-path>` and read-back verified before replacement. Destination changes after preflight abort the operation; writes are read-back verified. Cancellation/failure can leave completed cards and backups; progress is reported. This is not a filesystem-wide transaction or protection against concurrent external writers: the console should be off. No SD handles leave the browser.
+Before writing, the installer loads and checks the whole plan and reads existing destination hashes. Keeping existing files is the default. Replacement requires an explicit separate confirmation. Each replaced file is copied to `5GenSaves-backups/<dated-unique-session>/<original-path>` and read-back verified before replacement. Destination changes after preflight abort the operation; writes are read-back verified. Cancellation/failure can leave completed cards and backups; progress is reported. This is not a filesystem-wide transaction or protection against concurrent external writers: the console should be off. No SD handles leave the browser.
 
 ## Automated updates
 
@@ -53,7 +53,7 @@ The player form is `.github/ISSUE_TEMPLATE/submit-ps1-save.yml`. Original `.mcd`
 
 1. Review the author's redistribution grant, identity, progress and test evidence. Inspect all card slots and personal data.
 2. Commit an approved unchanged MCD under `PlayStation/<GameID>/<save-id>.mcd` first. Record that immutable commit SHA; no current PS1 source binaries are mirrored.
-3. Add the card metadata to `data/playstation/community.json`, following `schema/playstation.schema.json`. Use repository `grayhex/Analogue3DSaves`, the pinned payload commit, exact raw URL, SHA-256, Git blob hash, inspection and author-grant/license evidence URL. New games go in `community.games`; existing game IDs are referenced without redefining them. Allocate the next unused ordinal per GameID. Both adapter and community records share the eight-channel limit.
+3. Add the card metadata to `data/playstation/community.json`, following `schema/playstation.schema.json`. Use the current repository identity (`grayhex/5GenSaves` after renaming), the pinned payload commit, exact raw URL, SHA-256, Git blob hash, inspection and author-grant/license evidence URL. New games go in `community.games`; existing game IDs are referenced without redefining them. Allocate the next unused ordinal per GameID. Both adapter and community records share the eight-channel limit.
 4. Regenerate the catalog and run tests/build in a PR. The combined validator checks the owned local payload and permission evidence. Publication follows review.
 
 The initial collection schema conservatively requires `hardware_tested: false`. A future schema change must define evidence and distinguish devices before accepting positive hardware verification; never promote a player report to every model automatically.

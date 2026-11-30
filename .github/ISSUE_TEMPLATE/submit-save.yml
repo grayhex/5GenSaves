@@ -113,7 +113,7 @@ body:
     attributes:
       label: Permission and privacy
       options:
-        - label: I have the right to share this file and grant Analogue3DSaves permission to reproduce, validate, convert where applicable and publicly redistribute my contributed save with attribution, including through compatible catalog clients, to the extent of my rights.
+        - label: I have the right to share this file and grant 5GenSaves permission to reproduce, validate, convert where applicable and publicly redistribute my contributed save with attribution, including through compatible catalog clients, to the extent of my rights.
           required: true
         - label: I understand that this issue and attachment are public. I have checked for private or unrelated data and have not included ROMs or firmware.
           required: true

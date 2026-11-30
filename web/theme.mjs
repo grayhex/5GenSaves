@@ -1,7 +1,15 @@
+// Platform colors are selected before paint, including direct game-page links.
+document.documentElement.dataset.platform =
+  new URLSearchParams(location.search).get("platform") === "playstation" ||
+  location.pathname.includes("/games/ps1-")
+    ? "playstation"
+    : "nintendo-64";
 // Set the theme before paint; all pages work even if storage is unavailable.
 let preference;
 try {
-  preference = localStorage.getItem("a3d-theme");
+  preference =
+    localStorage.getItem("5gensaves-theme") ||
+    localStorage.getItem("a3d-theme");
 } catch {
   /* Optional preference. */
 }
@@ -26,7 +34,7 @@ document.addEventListener("DOMContentLoaded", () => {
       preference =
         document.documentElement.dataset.theme === "dark" ? "light" : "dark";
       try {
-        localStorage.setItem("a3d-theme", preference);
+        localStorage.setItem("5gensaves-theme", preference);
       } catch {
         /* Keep this session working. */
       }

@@ -41,4 +41,4 @@ The archive's MIT license explicitly excludes its save binaries. We link to its 
 
 As an independent format reference, [Save File Converter's N64 flashcart code](https://github.com/euan-forrester/save-file-converter/blob/main/frontend/src/save-formats/FlashCarts/N64/N64.js) and [N64 utilities](https://github.com/euan-forrester/save-file-converter/blob/main/frontend/src/util/N64.js) distinguish unchanged EEPROM from the 32-bit word swap between Project64-style data and flashcart data. No converter source or binary fixtures are copied into this project. The small `pilona/n64saves` collection was also considered but adds Japanese/bad-dump-labelled variants without sufficiently established revision mapping; it is not promoted as an additional compatible set.
 
-No game ROMs or EverDrive OS firmware are distributed by Analogue3DSaves.
+No game ROMs or EverDrive OS firmware are distributed by 5GenSaves.
