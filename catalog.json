@@ -54180,7 +54180,7 @@
     "audited_on": "2026-11-29"
   },
   "schema_version": 4,
-  "catalog_version": "0.6.0",
+  "catalog_version": "0.7.0",
   "regions": [
     "NTSC-U"
   ],

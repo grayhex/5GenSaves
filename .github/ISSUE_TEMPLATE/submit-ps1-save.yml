@@ -75,7 +75,7 @@ body:
     attributes:
       label: Permission and privacy
       options:
-        - label: I have the right to share this card and permit Analogue3DSaves to host, verify, package and redistribute it with attribution to the extent of my rights. I have included the original author and permission evidence if it is someone else's save.
+        - label: I have the right to share this card and permit 5GenSaves to host, verify, package and redistribute it with attribution to the extent of my rights. I have included the original author and permission evidence if it is someone else's save.
           required: true
         - label: I checked all saves on this card for private or unrelated data. No ROMs, disc images or firmware are included.
           required: true

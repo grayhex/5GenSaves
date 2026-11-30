@@ -4,7 +4,7 @@
     <meta charset="utf-8" />
     <meta name="viewport" content="width=device-width,initial-scale=1" />
     <meta name="theme-color" content="#171b19" />
-    <title>Install & share a save — Analogue3DSaves</title>
+    <title>Install & share a save — 5GenSaves</title>
     <link rel="icon" href="assets/brand-mark.svg" type="image/svg+xml" />
     <script src="theme.js"></script>
     <link rel="stylesheet" href="styles.css" />
@@ -12,9 +12,9 @@
   <body>
     <a class="skip-link" href="#guide">Skip to the guide</a>
     <header class="site-header wrap">
-      <a class="brand" href="./" aria-label="Analogue3DSaves home"
+      <a class="brand" href="./" aria-label="5GenSaves home"
         >__BRAND_MARK__<span
-          >Analogue3D<span class="brand-light">Saves</span></span
+          >5Gen<span class="brand-light">Saves</span></span
         ></a
       >
       <nav aria-label="Main navigation">
@@ -60,10 +60,10 @@
       </nav>
     </header>
     <nav class="platform-switch wrap" aria-label="Platform">
-      <a data-platform="nintendo-64" href="./?platform=nintendo-64#archive"
+      <a data-platform="nintendo-64" href="./?platform=nintendo-64"
         >Nintendo 64</a
       >
-      <a data-platform="playstation" href="./?platform=playstation#archive"
+      <a data-platform="playstation" href="./?platform=playstation"
         >PlayStation</a
       >
     </nav>
@@ -118,6 +118,36 @@
         and follow its instructions. Some archive-hosted cartridge saves ask you
         to choose your device first so the downloaded filename is correct.
       </p>
+      <h2>Install N64 saves directly to SD</h2>
+      <p>
+        In Chrome or Edge, choose <strong>Install to SD Card</strong> under a
+        download. Turn off the console and choose your SD card. The installer
+        checks the downloaded file before writing. It keeps existing saves
+        unless you explicitly choose <strong>Back up &amp; replace</strong>; a
+        verified backup is created before replacement. Backups stay in
+        <strong>5GenSaves-backups</strong>, with dated session folders
+        preserving the original paths. Existing older backups remain valid.
+      </p>
+      <p>
+        <strong>Analogue 3D:</strong> start the exact cartridge once on your
+        console first. The installer finds its existing game folder by cartridge
+        ID. A whole Controller Pak replaces every note in that Pak. Native
+        Memory downloads retain their original PNG bytes and filenames.
+      </p>
+      <p>
+        <strong>SummerCart64 / EverDrive 64:</strong> select your matching
+        NTSC-U game filename from the SD card. Only filenames are read.
+        SummerCart64 defaults to the saves folder beside that game; turn off
+        <strong>Use Saves Folder</strong> in the installer if you turned it off
+        in your menu. EverDrive defaults to ED64/gamedata; the older-menu option
+        uses ED64/save. Controller Pak files still need restoring to a physical
+        Pak from the flashcart menu after copying to SD.
+      </p>
+      <p>
+        Other browsers can download the prepared ZIP. Copying a file to SD is
+        not a hardware restoration test. Different saves appear in tabs, each
+        with its own progress description and downloads.
+      </p>
       <h2>PlayStation · MemCard PRO / PRO2</h2>
       <p>
         Choose your card model and first channel, then download the card or
@@ -146,7 +176,7 @@
         channels are kept by default.
         <strong>Back up &amp; replace</strong> requires your confirmation and
         verifies a backup before each replacement. Backups are in
-        <strong>Analogue3DSaves-backups</strong>, with the original folder paths
+        <strong>5GenSaves-backups</strong>, with the original folder paths
         inside a dated session folder. To restore one, turn off the console and
         copy that file back to its original location. If installation stops,
         completed files remain and the message reports progress.
@@ -214,7 +244,7 @@
       ></a>
     </main>
     <footer class="site-footer wrap">
-      <a class="brand footer-brand" href="./">Analogue3DSaves</a>
+      <a class="brand footer-brand" href="./">5GenSaves</a>
       <p>An independent, community-maintained archive.</p>
       <div>
         <a href="./#archive">Browse</a

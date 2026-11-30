@@ -1,4 +1,4 @@
-# Share a save with Analogue3DSaves
+# Share a save with 5GenSaves
 
 **[Submit a save](https://github.com/grayhex/Analogue3DSaves/issues/new?template=submit-save.yml)**
 

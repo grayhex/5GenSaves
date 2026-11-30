@@ -1,3 +1,6 @@
+import { repositoryUrl } from "./site.mjs";
+import { progressTabs, numberedProgress } from "./progress-tabs.mjs";
+import { openN64Install } from "./n64-install-ui.mjs";
 import {
   initPlayStation,
   browsePlayStation,
@@ -64,8 +67,11 @@ function unavailableDevice(device) {
       : `${buttonIcon(device)}<span>${DEVICE_NAMES[device]}</span>`;
   return `<div class="device-option"><button class="button device-button device-${device}" type="button" disabled aria-label="${device === "flashcarts" ? "SummerCart64 / EverDrive 64" : DEVICE_NAMES[device]}">${content}</button><small>Not available yet</small></div>`;
 }
+function sdButton(save, device) {
+  return `<button type="button" class="text-button sd-install-button" data-n64-sd="${escape(device)}" data-save="${escape(save.id)}"${window.showDirectoryPicker ? "" : ' disabled title="Use Chrome or Edge for direct SD installation"'}>Install to SD Card</button>`;
+}
 function deviceOption(save, d) {
-  return `<div class="device-option"><a class="button device-button device-${escape(d.device)}" href="${escape(downloadUrl(d, base))}" download="${escape(d.filename || "")}">${buttonIcon(d.device)}<span>${DEVICE_NAMES[d.device]}</span></a>${["summercart64", "everdrive64"].includes(d.device) ? `<small>${save.type === "controller-pak" ? "Requires a physical Controller Pak" : d.device === "everdrive64" ? "X5 / X7 · OS 3.07–3.11" : "Cartridge save · SummerCart64"}</small>` : ""}<button type="button" class="text-button install-button" data-save="${escape(save.id)}" data-device="${escape(d.device)}">How to install</button></div>`;
+  return `<div class="device-option"><a class="button device-button device-${escape(d.device)}" href="${escape(downloadUrl(d, base))}" download="${escape(d.filename || "")}">${buttonIcon(d.device)}<span>${DEVICE_NAMES[d.device]}</span></a>${sdButton(save, d.device)}${["summercart64", "everdrive64"].includes(d.device) ? `<small>${save.type === "controller-pak" ? "Requires a physical Controller Pak" : d.device === "everdrive64" ? "X5 / X7 · OS 3.07–3.11" : "Cartridge save · SummerCart64"}</small>` : ""}<button type="button" class="text-button install-button" data-save="${escape(save.id)}" data-device="${escape(d.device)}">How to install</button></div>`;
 }
 function flashcartButton(save, offer) {
   const content = `<span class="flashcart-icons">${buttonIcon("summercart64")}${buttonIcon("everdrive64")}</span><span>SC64 / ED64</span>`;
@@ -87,7 +93,7 @@ function downloadOptions(save) {
   );
   const offer = save && flashcartOffer(save);
   const flash = offer
-    ? `<div class="device-option">${flashcartButton(save, offer)}<small>${save.type === "controller-pak" ? "Controller Pak · requires a physical Pak" : offer.kind === "choose" ? "Cartridge save · choose your device" : "Cartridge save · both flashcarts"}</small><button class="text-button install-button" type="button" data-save="${escape(save.id)}" data-device="flashcarts">How to install</button></div>`
+    ? `<div class="device-option">${flashcartButton(save, offer)}${sdButton(save, "flashcarts")}<small>${save.type === "controller-pak" ? "Controller Pak · requires a physical Pak" : offer.kind === "choose" ? "Cartridge save · choose your device" : "Cartridge save · both flashcarts"}</small><button class="text-button install-button" type="button" data-save="${escape(save.id)}" data-device="flashcarts">How to install</button></div>`
     : targets.length
       ? `<div class="flashcart-alternatives">${targets.map((d) => deviceOption(save, d)).join("")}</div>`
       : unavailableDevice("flashcarts");
@@ -176,17 +182,31 @@ function gamePage(id) {
   const game = catalog.games.find((g) => g.id === id);
   if (!game) throw new Error("Unknown game");
   const saves = progressVariants(catalog, game);
+  const titles = numberedProgress(saves, progressTitle);
   $("#game-content").innerHTML =
     `<a class="text-link back-link" href="./#archive">← All games</a><section class="game-intro"><div class="game-page-art">${cover(game, "eager")}</div><div><p class="eyebrow">${escape(game.region)}</p><h1>${escape(gameTitle(game))}</h1><p>${saves.length ? "Choose your progress. Download for your device." : "Be the first to share your progress."}</p><a class="button button-dark" data-share href="${escape(shareUrl(game))}">Share Your Memory <span aria-hidden="true" class="arrow-icon"></span></a></div></section><section aria-labelledby="progress-title"><div class="section-heading progress-heading"><h2 id="progress-title">${saves.length ? "Choose your save." : "A new shelf, waiting for a save."}</h2>${saves.length ? `<span>${saves.length} ${saves.length === 1 ? "save" : "saves"} available</span>` : ""}</div><div class="progress-list">${saves
       .map(
-        (save) =>
-          `<article class="progress-card" data-save-id="${escape(save.id)}"><div class="progress-copy"><p class="save-medium">${mediumLabel(save)}</p><h3>${escape(progressTitle(save))}</h3><p>${escape(save.description)}</p><p class="content-scope">All available downloads in this row contain the same game progress.</p><p class="save-credit">Shared by ${escape(save.author)} · ${escape(compatibilityLabel(save))}${save.type === "memories" && save.compatibility.three_dos_version ? ` · Captured on 3DOS ${escape(save.compatibility.three_dos_version)}` : ""}</p></div>${readyDownloads(save).some((d) => d.delivery === "external") ? `<p class="archive-host-note">Prepared files hosted by N64GameSaves. Downloaded directly from the archive.</p>` : ""}<div class="device-downloads">${downloadOptions(save)}</div><a class="report-save-link text-link" href="${escape(testReportUrl(save))}">Tested this save? Add progress details <span aria-hidden="true" class="arrow-icon"></span></a><details class="save-advanced"><summary>About this save</summary><p>Cartridge ID ${escape(save.cartridge_id)}${save.revision !== null ? ` · revision ${escape(save.revision)}` : ""}. ${escape(save.compatibility.notes)}</p><a href="${escape(save.source.page_url)}" target="_blank" rel="noopener noreferrer">Source &amp; author</a> · <a href="https://github.com/grayhex/Analogue3DSaves/blob/main/${escape(save.region + "/" + save.cartridge_id + "/" + save.type + "/" + save.id + ".json")}">Technical record</a>${save.description_source !== save.source.page_url ? ` · <a href="${escape(save.description_source)}" target="_blank" rel="noopener noreferrer">Progress description source</a>` : ""}${save.progress_evidence_url ? ` · <a href="${escape(save.progress_evidence_url)}" target="_blank" rel="noopener noreferrer">Player progress report</a>` : ""}${save.equivalent_sources.length > 1 ? `<p>Identical game content from ${save.equivalent_sources.length} sources, shown once. Filesystem headers may differ.</p>` : ""}</details></article>`,
+        (save, index) =>
+          `<article class="progress-card" data-save-id="${escape(save.id)}"><div class="progress-copy"><p class="save-medium">${mediumLabel(save)}</p><h3>${escape(titles[index])}</h3><p>${escape(save.description)}</p><p class="content-scope">All available downloads in this row contain the same game progress.</p><p class="save-credit">Shared by ${escape(save.author)} · ${escape(compatibilityLabel(save))}${save.type === "memories" && save.compatibility.three_dos_version ? ` · Captured on 3DOS ${escape(save.compatibility.three_dos_version)}` : ""}</p></div>${readyDownloads(save).some((d) => d.delivery === "external") ? `<p class="archive-host-note">Prepared files hosted by N64GameSaves. Downloaded directly from the archive.</p>` : ""}<div class="device-downloads">${downloadOptions(save)}</div><a class="report-save-link text-link" href="${escape(testReportUrl(save))}">Tested this save? Add progress details <span aria-hidden="true" class="arrow-icon"></span></a><details class="save-advanced"><summary>About this save</summary><p>Cartridge ID ${escape(save.cartridge_id)}${save.revision !== null ? ` · revision ${escape(save.revision)}` : ""}. ${escape(save.compatibility.notes)}</p><a href="${escape(save.source.page_url)}" target="_blank" rel="noopener noreferrer">Source &amp; author</a> · <a href="${repositoryUrl}/blob/main/${escape(save.region + "/" + save.cartridge_id + "/" + save.type + "/" + save.id + ".json")}">Technical record</a>${save.description_source !== save.source.page_url ? ` · <a href="${escape(save.description_source)}" target="_blank" rel="noopener noreferrer">Progress description source</a>` : ""}${save.progress_evidence_url ? ` · <a href="${escape(save.progress_evidence_url)}" target="_blank" rel="noopener noreferrer">Player progress report</a>` : ""}${save.equivalent_sources.length > 1 ? `<p>Identical game content from ${save.equivalent_sources.length} sources, shown once. Filesystem headers may differ.</p>` : ""}</details></article>`,
       )
       .join(
         "",
       )}</div>${!saves.length ? `<div class="device-downloads">${downloadOptions(null)}</div>` : ""}${!saves.length ? '<p class="availability-note">No verified downloads are available for this game yet. Historical sources with unresolved format or compatibility issues stay in the maintainer archive.</p>' : ""}</section>`;
   $("#game-content").setAttribute("aria-busy", "false");
   shareLinks(game);
+  progressTabs($("#game-content"), titles);
+  document.querySelectorAll("[data-n64-sd]").forEach(
+    (button) =>
+      (button.onclick = () => {
+        const save = saves.find((s) => s.id === button.dataset.save);
+        const targets = readyDownloads(save).filter((d) =>
+          button.dataset.n64Sd === "flashcarts"
+            ? ["summercart64", "everdrive64"].includes(d.device)
+            : d.device === button.dataset.n64Sd,
+        );
+        openN64Install(save, targets, base);
+      }),
+  );
   const dialog = $("#install-dialog");
   $("#close-install").addEventListener("click", () => dialog.close());
   dialog.addEventListener("click", (e) => {
@@ -243,7 +263,8 @@ try {
       new URLSearchParams(location.search).get("platform") === "playstation")
       ? "playstation"
       : "nintendo-64";
-  document.querySelectorAll("[data-platform]").forEach((link) => {
+  document.documentElement.dataset.platform = platform;
+  document.querySelectorAll("a[data-platform]").forEach((link) => {
     if (link.dataset.platform === platform)
       link.setAttribute("aria-current", "page");
     else link.removeAttribute("aria-current");

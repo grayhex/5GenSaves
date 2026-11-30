@@ -28,9 +28,10 @@ export function cardFixture(marker = 1, empty = false) {
   return bytes;
 }
 export class MemoryFile {
-  constructor(bytes = new Uint8Array(), fail = false) {
+  constructor(bytes = new Uint8Array(), fail = false, onClose = null) {
     this.bytes = bytes.slice();
     this.fail = fail;
+    this.onClose = onClose;
   }
   async getFile() {
     return new Blob([this.bytes]);
@@ -45,6 +46,7 @@ export class MemoryFile {
       async close() {
         if (file.fail) throw new Error("Simulated backup failure");
         file.bytes = pending;
+        if (file.onClose) await file.onClose();
       },
       async abort() {},
     };
@@ -56,6 +58,13 @@ export class MemoryDirectory {
     this.entries = new Map();
     this.options = options;
   }
+  async *values() {
+    for (const [name, entry] of this.entries) {
+      entry.name = name;
+      entry.kind = entry instanceof MemoryDirectory ? "directory" : "file";
+      yield entry;
+    }
+  }
   async getDirectoryHandle(name, { create = false } = {}) {
     if (!this.entries.has(name)) {
       if (!create) throw new DOMException("Missing", "NotFoundError");
@@ -63,7 +72,7 @@ export class MemoryDirectory {
         name,
         new MemoryDirectory(name, {
           ...this.options,
-          inBackup: this.options.inBackup || name === "Analogue3DSaves-backups",
+          inBackup: this.options.inBackup || name === "5GenSaves-backups",
         }),
       );
     }
@@ -80,6 +89,7 @@ export class MemoryDirectory {
         new MemoryFile(
           new Uint8Array(),
           this.options.inBackup && this.options.failBackups,
+          this.options.inBackup ? this.options.afterBackup : null,
         ),
       );
     }

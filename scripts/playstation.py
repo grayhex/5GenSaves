@@ -52,7 +52,7 @@ def collection(root, load):
         ):
             raise ValueError("PlayStation card and game identity disagree")
         source = save["source"]
-        if source["repository"] == "grayhex/Analogue3DSaves":
+        if source["repository"] in ("grayhex/5GenSaves", "grayhex/Analogue3DSaves"):
             path = PurePosixPath(source["path"])
             target = root / path
             if (

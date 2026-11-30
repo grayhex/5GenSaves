@@ -1,3 +1,4 @@
+import { numberedProgress } from "../../progress-tabs.mjs";
 import { deviceCounts, progressVariants, progressTitle } from "../../model.mjs";
 import { test, expect } from "@playwright/test";
 import { readFileSync, writeFileSync, unlinkSync } from "node:fs";
@@ -140,7 +141,7 @@ test("public packages download unchanged; unavailable Memories have disabled but
     });
     if (!targets.length) continue;
     const game = catalog.games.find((g) => g.save_ids.includes(save.id));
-    await page.goto(`/games/${game.id}/`);
+    await page.goto(`/games/${game.id}/?save=${save.id}`);
     for (const target of targets) {
       const row = page.locator(`[data-save-id="${save.id}"] .device-downloads`);
       const memory = row.locator(".device-option").first().locator("button");
@@ -155,7 +156,9 @@ test("public packages download unchanged; unavailable Memories have disabled but
         (v) => v.id === save.id,
       );
       await expect(page.locator(`[data-save-id="${save.id}"] h3`)).toHaveText(
-        progressTitle(variant),
+        numberedProgress(progressVariants(catalog, game), progressTitle)[
+          progressVariants(catalog, game).findIndex((v) => v.id === variant.id)
+        ],
       );
       const downloading = page.waitForEvent("download");
       await page
@@ -432,9 +435,9 @@ test("dark is the default even on a light system and a manual choice persists ac
       .locator(".hero-image")
       .evaluate((el) => getComputedStyle(el).filter),
   ).toContain("invert(1)");
-  expect(await page.evaluate(() => localStorage.getItem("a3d-theme"))).toBe(
-    "light",
-  );
+  expect(
+    await page.evaluate(() => localStorage.getItem("5gensaves-theme")),
+  ).toBe("light");
   for (const path of ["/guide.html", "/credits.html", "/games/ntsc-u-clbe/"]) {
     await page.goto(path);
     await expect(page.locator("html")).toHaveAttribute("data-theme", "light");

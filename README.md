@@ -1,6 +1,8 @@
-<p align="center"><a href="https://grayhex.github.io/Analogue3DSaves/"><img src="web/assets/archive-hero.png" alt="Analogue3DSaves — a community archive of shared progress" width="100%"></a></p>
+<p align="center"><a href="https://grayhex.github.io/Analogue3DSaves/"><img src="web/assets/archive-hero.png?v=89c5ff1d77d1" alt="5GenSaves — a community archive of shared progress" width="100%"></a></p>
 
-# Find a save. Play. Share your progress.
+# 5GenSaves
+
+**Find a save. Play. Share your progress.**
 
 A community save archive for **Nintendo 64 and PlayStation** players. Choose your platform, find your game and download your progress for Analogue 3D, SummerCart64, EverDrive 64 or MemCard PRO / PRO2. No converters needed. The N64 collection focuses on NTSC-U; PlayStation includes USA, European and Japanese releases.
 
@@ -35,15 +37,25 @@ Active buttons download an available file. A dimmed Memory button marked “Not 
 
 Use the small corner switch to choose a light or dark theme; your preference is remembered.
 
+## Install directly to your SD card
+
+In Chrome or Edge, choose **Install to SD Card** beneath an available download. Turn off your console, select your SD card and follow the short prompts. Other browsers can use the prepared ZIPs.
+
+- **Analogue 3D:** the installer finds the existing game folder by its exact cartridge ID. Run that cartridge once on the console first. Native Memories keep their original filenames and folders.
+- **SummerCart64 / EverDrive 64:** choose your matching NTSC-U game filename from the SD card. The installer uses its name and the selected menu layout. It reads filenames only; ROM contents stay on your card. For a Controller Pak download, restore the copied file to a physical Pak through the flashcart menu afterward.
+- **Existing saves stay untouched** unless you choose **Back up & replace**. Each backup is checked before replacement; copied files are checked again. Backups are stored under `5GenSaves-backups/`. Older backups retain their original folder names.
+
+Game pages show one save at a time in tabs. Unidentified N64 variants are numbered **Untested #1**, **Untested #2**, and so on. Each tab keeps its own description, credit and device downloads.
+
 ## PlayStation and MemCard PRO
 
-[Browse 404 PlayStation games →](https://grayhex.github.io/Analogue3DSaves/?platform=playstation#archive)
+[Browse 404 PlayStation games →](https://grayhex.github.io/Analogue3DSaves/?platform=playstation)
 
 Choose **MemCard PRO** or **MemCard PRO2** and your first channel (default **8**). Multiple cards for one GameID use separate channels, wrapping from 8 to 1, so they never overwrite one another inside a download. Each card shows its assigned channel. Download one card, all cards for a game, or the whole collection.
 
 Extract the ZIP to your **MemCard PRO's SD card root**. PRO uses `MemoryCards/<GameID>/`; PRO2 uses `PS1/<GameID>/`. For xStation, match the game's regional GameID and select the displayed channel. These files go on the memory card's SD, not xStation's game SD.
 
-In Chrome or Edge, **Install to SD Card** can copy checked cards directly. Select the SD card root. Existing cards are kept unless you explicitly choose **Back up & replace**; replacement backups are verified first and stored under `Analogue3DSaves-backups/`. ZIP downloads work in other modern browsers.
+In Chrome or Edge, **Install to SD Card** can copy checked cards directly. Select the SD card root. Existing cards are kept unless you explicitly choose **Back up & replace**; replacement backups are verified first and stored under `5GenSaves-backups/`. ZIP downloads work in other modern browsers.
 
 The imported collection contains **521 original cards** from [Pezz82/MemCard-Pro-Packs, Individual Games](https://github.com/Pezz82/MemCard-Pro-Packs/tree/87f07b48ae0a1ec9835595d219daa44023eadb94/Individual%20Games). **473 pass structural checks**, **34 need review**, and **14 are empty**. The complete download preserves all originals with a warning report; automatic SD installation skips empty or unreviewed cards. Progress descriptions are credited source claims. No PS1 restoration is marked hardware-tested. Original MCDs are fetched from pinned source links, checked and packaged unchanged; they are not mirrored in this repository.
 

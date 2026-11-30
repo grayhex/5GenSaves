@@ -14,7 +14,7 @@ Reproduce the audit from the repository root:
 
 ```sh
 python -m pip install -r requirements.txt
-python scripts/import_historical.py --cache /tmp/analogue3dsaves-audit
+python scripts/import_historical.py --cache /tmp/5gensaves-audit
 python scripts/catalog.py
 ```
 
@@ -27,7 +27,7 @@ Blocked originals stay blocked: missing EEPROM/Flash bytes are not invented, uns
 `scripts/index_prepared.py` verifies the existing prepared files in the pinned N64GameSaves archive and writes external download declarations plus standard save manifests. Originals and prepared binaries stay in the private cache. It does not upload or republish them. Their redistribution permission remains `not-established`, never changed to an author grant on the repository owner's behalf.
 
 ```sh
-python scripts/index_prepared.py --cache /tmp/analogue3dsaves-audit
+python scripts/index_prepared.py --cache /tmp/5gensaves-audit
 python scripts/catalog.py
 ```
 
@@ -39,7 +39,7 @@ Every cartridge export must match the strict canonical output byte for byte. A r
 
 Use the [permission record form](https://github.com/grayhex/Analogue3DSaves/issues/new?template=permission.yml) to track a request or supply an author's grant. A maintainer may draft the following message for the credited author; contact them only with authorization to send it.
 
-> May Analogue3DSaves host your save “[title / description]”, originally published at [source URL], SHA-256 [hash]? We would credit you as [name], retain the source link, normalize compatible formats and distribute prepared files through our public GitHub archive, GitHub Pages and compatible catalog clients. May we make these conversions and redistribute them? Please state any attribution, commercial-use or other conditions. We cannot assume permission from the original download page.
+> May 5GenSaves host your save “[title / description]”, originally published at [source URL], SHA-256 [hash]? We would credit you as [name], retain the source link, normalize compatible formats and distribute prepared files through our public GitHub archive, GitHub Pages and compatible catalog clients. May we make these conversions and redistribute them? Please state any attribution, commercial-use or other conditions. We cannot assume permission from the original download page.
 
 Record the author's actual response and its scope at a durable public URL. Verify their authority and compatible conditions; do not infer a grant from silence or from `repost_restricted=no`. A contributor can provide their own original console capture instead. Do not upload an uncertain binary while requesting permission.
 
