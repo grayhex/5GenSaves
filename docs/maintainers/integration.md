@@ -1,18 +1,18 @@
-# Integration contract v3
+# Integration contract v4
 
-Read `catalog.json` at a pinned Git commit or release together with its packages. `schema_version=3` is the API major; `catalog_version=0.3.0` is this content release. Reject unsupported majors. Version 2 schemas remain in `schema/v2/`; existing save IDs, source hashes, canonical artifact hashes and region/cartridge/type paths are preserved.
+Read `catalog.json` at a pinned Git commit or release together with its packages. `schema_version=4` is the API major; `catalog_version=0.4.0` is this content release. Reject unsupported majors. Previous schemas remain in `schema/v2/` and `schema/v3/`; existing save IDs, source hashes, canonical artifact hashes and region/cartridge/type paths are preserved.
 
 ## Games, saves and ready downloads
 
 `games[]` groups entries by region and game code, **for browsing only**. It lists exact `cartridge_ids`, stable `save_ids`, `historical_source_ids` and `ready_save_count`. Revision variants remain separate identities. Never infer that a Memory works with every revision grouped under a game.
 
-`saves[]` retains the v2 contract: identity, author, description, source, canonical artifact, conversion recipe, distribution, compatibility and installation. A canonical external `artifact.path` is a local materialization destination, not a public URL. External saves cannot have ready downloads.
+`saves[]` retains the v2 contract: identity, author, description, source, canonical artifact, conversion recipe, distribution, compatibility and installation. A canonical external `artifact.path` is a local materialization destination, not a public URL. External saves can now link to checked prepared files on their source archive. They do not acquire redistribution permission.
 
-The new **`saves[].downloads[]`** contains zero or more prepared exports of the same semantic save. Do not count each device export as a separate progress variant. Each export includes:
+**`saves[].downloads[]`** contains zero or more prepared exports of the same semantic save. Do not count each device export as a separate progress variant. Each export includes:
 
 | Field | Meaning |
 | --- | --- |
-| `device` | `analogue3d-memory`, `analogue3d-controller-pak` or `summercart64` |
+| `device` | `analogue3d-memory`, `analogue3d-controller-pak`, `summercart64` or `everdrive64` |
 | `media` | `memories`, `controller-pak` or `cartridge-save`; must match the canonical save |
 | `path`, `sha256`, `size_bytes` | Committed ZIP relative to the repository root, verified independently from the canonical artifact |
 | `member` | Exact ZIP member path; its bytes match the canonical artifact hash |
@@ -20,13 +20,17 @@ The new **`saves[].downloads[]`** contains zero or more prepared exports of the 
 | `menu_version`, `menu_source` | SummerCart menu profile reviewed; null for Analogue exports |
 | `game_folder` / `rom_basename` | Verified destination name where applicable |
 
-On Pages, download URLs are `data/<download.path>` relative to the site's base. On GitHub use the **same pinned commit** as the catalog. Only `downloads` produce player download buttons. Check that the source save is bundled, permission evidence exists, compatibility is validated, and installation is not experimental. Verify ZIP hash, size and contents before installation.
+For **bundled ZIPs**, on Pages download URLs are `data/<download.path>` relative to the site's base. On GitHub use the **same pinned commit** as the catalog. Only `downloads` produce player buttons. Bundled ZIPs require permission evidence. Every export requires validated compatibility and non-experimental installation. Verify ZIP hash, size and contents before installation.
 
-Gold targets are original Memories only. Blue targets are native Virtual Controller Paks only. Green targets are native cartridge saves or physical Controller Pak dumps, with distinct instructions. Do not extract EEPROM from a Memory or infer native Memory compatibility from a cartridge file. [Exact release profiles](releases.md).
+Version 4 adds **external RAW links** with `delivery=external`, `url`, `format=raw`, `filename`, `destination`, `checked_on` and a `verification` receipt. They have no local `path` or ZIP `member`: use `url` directly, never prefix it with the Pages base. The URL is pinned to the audited source-archive commit. `distribution.mode` remains `external` and `permission` may remain `not-established`; this permits linking, not republishing. Do not fetch these files into a mirror or automatically install them without the user's action.
+
+`verification.method=byte-identical` requires the external SHA-256 to match the canonical artifact. `controller-pak-notes` permits only audited PFS reallocation while preserving all notes, names, extensions and duplicates. The export hash can differ from the canonical hash; verify it against the **download's** hash. Its `canonical_sha256` retains the stable original reference. The audit code compares raw directory entries and records `directory_sha256`; offline CI checks receipt consistency, while optional reindexing redownloads and rechecks the actual bytes.
+
+Gold targets are original Memories only. Blue targets are native Virtual Controller Paks only. Green SummerCart64 and purple EverDrive 64 targets are native cartridge saves or physical Controller Pak dumps, with distinct instructions. EverDrive SRAM uses `.srm` (32 KiB), not a RetroArch aggregate container. Do not extract EEPROM from a Memory or infer native Memory compatibility from a cartridge file. [Exact release profiles](releases.md).
 
 ## Historical sources
 
-`historical_sources[]` adds 142 real measured originals and their provenance. `historical_provenance` records the pinned metadata commit, CSV hashes and license boundary. These records are deliberately **not saves ready for download**. They retain original source/mirror URLs, author claims, region/revision metadata, input size/hash, distribution state, curator warnings and strict normalization results.
+`historical_sources[]` adds 142 real measured originals and their provenance. `historical_provenance` records the pinned metadata commit, CSV hashes and license boundary. These research records are not themselves downloads; a checked prepared export must be attached to a standard `saves[]` manifest. They retain original source/mirror URLs, author claims, region/revision metadata, input size/hash, distribution state, curator warnings and strict normalization results.
 
 `normalization.status=validated` includes profile, explicit recipe, output hash/size and PFS inspection where applicable. `blocked` includes the reason; do not replace this with invented padding or imply compatibility. Successfully parsing a file does not remove curator revision warnings. The historical manifest's declared original format is human-readable; use `normalization.profile` for reproducible conversion when validated.
 

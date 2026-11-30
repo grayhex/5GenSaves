@@ -1,0 +1,56 @@
+{
+  "id": "historical-ncre-pak",
+  "game": "Penny Racers (USA)",
+  "cartridge_id": "5a98de60",
+  "region": "NTSC-U",
+  "revision": "0",
+  "type": "controller-pak",
+  "description": "All 114 parts saved",
+  "author": "Teary_Eyes",
+  "source": {
+    "page_url": "https://gamefaqs.gamespot.com/n64/198272-penny-racers/saves",
+    "download_url": "https://raw.githubusercontent.com/heyjonanderson/N64GameSaves/5356501d464ca33016aede05386f153e6bc7cc9c/originals/_controller_pak/Penny%20Racers/penny-racers.15518.n64",
+    "format": "dexdrive",
+    "sha256": "ae474931aefd742d753db9afe4791761d4f52d41eb33260714dd115d8d05061c",
+    "size_bytes": 36928
+  },
+  "distribution": {
+    "mode": "external",
+    "permission": "not-established",
+    "evidence_url": null
+  },
+  "conversion": {
+    "repair_dex_checksums": false,
+    "pad_free_pages": false
+  },
+  "artifact": {
+    "path": "NTSC-U/5a98de60/controller-pak/historical-ncre-pak/controller_pak.img",
+    "sha256": "afbde8993543840f460718248ced1806afa82ab2aa9291126b537d14ff1fd8be",
+    "size_bytes": 32768
+  },
+  "compatibility": {
+    "status": "structurally-validated",
+    "hardware_tested": false,
+    "three_dos_version": null,
+    "evidence_url": null,
+    "notes": "Format and source-archive output hashes checked; console restoration and progress have not been tested. Archive review: "
+  },
+  "installation": {
+    "category": "direct",
+    "method": "sd-card-controller-pak",
+    "requirements": []
+  },
+  "inspection": {
+    "notes": [
+      {
+        "slot": 0,
+        "game_code": "NCRE",
+        "company_code": "78",
+        "pages": 68,
+        "payload_sha256": "b3c17415f6e6530e0da3e3949a8ee1be9b60e76e0cf321936e5663a4c02a01b3"
+      }
+    ],
+    "used_pages": 68,
+    "valid_id_copies": 4
+  }
+}

@@ -2,6 +2,7 @@ export const DEVICE_NAMES = {
   "analogue3d-memory": "Analogue 3D Memory",
   "analogue3d-controller-pak": "Analogue 3D Controller Pak",
   summercart64: "SummerCart64",
+  everdrive64: "EverDrive 64",
 };
 export function gameTitle(save) {
   return (save.title || save.game)
@@ -18,22 +19,55 @@ export function isHardwareTested(save) {
 }
 export function readyDownloads(save) {
   if (
-    save.distribution.mode !== "bundled" ||
-    save.distribution.permission === "not-established" ||
-    !save.distribution.evidence_url ||
     save.installation.category === "experimental" ||
     ["incompatible", "unverified"].includes(save.compatibility.status)
   )
     return [];
-  return (save.downloads || []).filter(
-    (d) =>
-      d.media === save.type &&
-      ((d.device === "analogue3d-memory" && save.type === "memories") ||
-        (d.device === "analogue3d-controller-pak" &&
-          save.type === "controller-pak") ||
-        (d.device === "summercart64" &&
-          ["cartridge-save", "controller-pak"].includes(save.type))),
-  );
+  return (save.downloads || [])
+    .filter((d) => {
+      const compatible =
+        d.media === save.type &&
+        ((d.device === "analogue3d-memory" && save.type === "memories") ||
+          (d.device === "analogue3d-controller-pak" &&
+            save.type === "controller-pak") ||
+          (["summercart64", "everdrive64"].includes(d.device) &&
+            ["cartridge-save", "controller-pak"].includes(save.type)));
+      if (!compatible) return false;
+      if (d.delivery === "external")
+        return (
+          save.distribution.mode === "external" &&
+          d.device !== "analogue3d-memory" &&
+          /^https:\/\/raw\.githubusercontent\.com\/heyjonanderson\/N64GameSaves\/[0-9a-f]{40}\/saves\//.test(
+            d.url,
+          ) &&
+          Boolean(d.verification)
+        );
+      return (
+        save.distribution.mode === "bundled" &&
+        save.distribution.permission !== "not-established" &&
+        Boolean(save.distribution.evidence_url)
+      );
+    })
+    .sort(
+      (a, b) =>
+        [
+          "analogue3d-memory",
+          "analogue3d-controller-pak",
+          "summercart64",
+          "everdrive64",
+        ].indexOf(a.device) -
+        [
+          "analogue3d-memory",
+          "analogue3d-controller-pak",
+          "summercart64",
+          "everdrive64",
+        ].indexOf(b.device),
+    );
+}
+export function downloadUrl(download, base) {
+  return download.delivery === "external"
+    ? download.url
+    : new URL("data/" + download.path, base).href;
 }
 export function savesForGame(catalog, game, device = "") {
   return catalog.saves.filter(

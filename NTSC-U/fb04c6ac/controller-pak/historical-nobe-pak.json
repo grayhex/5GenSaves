@@ -1,0 +1,57 @@
+{
+  "id": "historical-nobe-pak",
+  "game": "Ogre Battle 64 - Person of Lordly Caliber (USA) (Rev 1)",
+  "cartridge_id": "fb04c6ac",
+  "region": "NTSC-U",
+  "revision": "1",
+  "type": "controller-pak",
+  "description": "Last scene, perfect chaos frame, tons of money and equipment, and powerful units. ALL hero classes, including a few that aren't avaliable normally.",
+  "author": "Cralex",
+  "source": {
+    "page_url": "https://gamefaqs.gamespot.com/n64/198230-ogre-battle-64-person-of-lordly-caliber/saves",
+    "download_url": "https://raw.githubusercontent.com/heyjonanderson/N64GameSaves/5356501d464ca33016aede05386f153e6bc7cc9c/originals/_controller_pak/Ogre%20Battle%2064%20Person%20of%20Lordly%20Caliber/ogre-battle-64-person-of-lordly-caliber.21310.n64",
+    "format": "dexdrive",
+    "sha256": "284221cdf746ee52c0289b4f49f114e4a1df3591ccbb2800d1c9118e4a0a16b3",
+    "size_bytes": 36928
+  },
+  "distribution": {
+    "mode": "external",
+    "permission": "not-established",
+    "evidence_url": null
+  },
+  "conversion": {
+    "repair_dex_checksums": false,
+    "pad_free_pages": false
+  },
+  "artifact": {
+    "path": "NTSC-U/fb04c6ac/controller-pak/historical-nobe-pak/controller_pak.img",
+    "sha256": "c216e21db00f2d81b486340f7a1ea6a8bb7acf1e5c5bd9b1aa1a5109134460ff",
+    "size_bytes": 32768
+  },
+  "compatibility": {
+    "status": "structurally-validated",
+    "hardware_tested": false,
+    "three_dos_version": null,
+    "evidence_url": null,
+    "notes": "Format and source-archive output hashes checked; console restoration and progress have not been tested. Archive review: Saved at the last scene, not 100%. Ogre Battle 64 saves to the cartridge; this is the game's optional Controller Pak save."
+  },
+  "installation": {
+    "category": "direct",
+    "method": "sd-card-controller-pak",
+    "requirements": []
+  },
+  "inspection": {
+    "notes": [
+      {
+        "slot": 0,
+        "game_code": "NOBE",
+        "company_code": "EB",
+        "pages": 25,
+        "payload_sha256": "8c31d8ede93e80508d69328cda7c3533189c026ee9c165af978ac00724d99e45"
+      }
+    ],
+    "used_pages": 25,
+    "valid_id_copies": 4
+  },
+  "progress_label": "Shared Progress"
+}

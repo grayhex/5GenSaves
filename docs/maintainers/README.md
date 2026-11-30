@@ -35,11 +35,11 @@ When using an existing system Chromium locally, set `PLAYWRIGHT_CHROMIUM_EXECUTA
 - `web/guide.html` and `credits.html` are player-facing English pages.
 - `npm run build -- --update-readme` refreshes the delimited README statistics from the catalog. The main-branch update job commits changed statistics and the generated catalog.
 
-Build output preserves the catalog bytes and copies only permission-approved bundled payloads. Build cleanup prevents stale files from surviving a later removal. External originals and local preparation results remain outside the repository and Pages artifact.
+Build output preserves the catalog bytes and copies only permission-approved bundled payloads. External RAW links are never fetched or copied into the deployment artifact. Build cleanup prevents stale files from surviving a later removal. External originals and local preparation results remain outside the repository and Pages artifact.
 
 ## Player downloads
 
-The site groups by game, then progress, then device. Only approved `saves[].downloads` receive buttons. [Release preparation](releases.md) documents ZIP paths, permission gates and current SummerCart64 menu behavior. [Historical audit](historical-archive.md) covers real external sources that do not yet have public exports.
+The site groups by game, then progress, then device. Only validated prepared `saves[].downloads` receive buttons. `delivery=external` links directly to an already prepared source-archive file without mirroring it; bundled packages still require explicit redistribution permission. [Release preparation](releases.md) documents ZIP paths, permission gates and current SummerCart64 menu behavior. [Historical audit](historical-archive.md) covers real external sources that do not yet have public exports.
 
 `web/conversion.mjs` remains a maintainer regression reference, excluded from the production bundle. There is no player upload, source selection or browser conversion flow.
 

@@ -1,0 +1,56 @@
+{
+  "id": "historical-nwde-pak",
+  "game": "WinBack - Covert Operations (USA)",
+  "cartridge_id": "6153de1c",
+  "region": "NTSC-U",
+  "revision": "0",
+  "type": "controller-pak",
+  "description": "Sudden Death, Max Power, and Trial modes unlocked, All Hidden Characters unlocked and game beaten on easy, normal, and hard",
+  "author": "Zdaw1",
+  "source": {
+    "page_url": "https://gamefaqs.gamespot.com/n64/199307-winback-covert-operations/saves",
+    "download_url": "https://raw.githubusercontent.com/heyjonanderson/N64GameSaves/5356501d464ca33016aede05386f153e6bc7cc9c/originals/_controller_pak/WinBack%20Covert%20Operations/winback-covert-operations.1282.n64",
+    "format": "dexdrive",
+    "sha256": "65a9d56b3f79342351f00d3d964a0f5a06eb2e8fb3d6c86254cb18aa85ca0e29",
+    "size_bytes": 36928
+  },
+  "distribution": {
+    "mode": "external",
+    "permission": "not-established",
+    "evidence_url": null
+  },
+  "conversion": {
+    "repair_dex_checksums": true,
+    "pad_free_pages": false
+  },
+  "artifact": {
+    "path": "NTSC-U/6153de1c/controller-pak/historical-nwde-pak/controller_pak.img",
+    "sha256": "7c9acd8f345c98cb629fdc7c159f0f20e94b1b54f16d60a16a87ca2eed1d3af7",
+    "size_bytes": 32768
+  },
+  "compatibility": {
+    "status": "structurally-validated",
+    "hardware_tested": false,
+    "three_dos_version": null,
+    "evidence_url": null,
+    "notes": "Format and source-archive output hashes checked; console restoration and progress have not been tested. Archive review: "
+  },
+  "installation": {
+    "category": "direct",
+    "method": "sd-card-controller-pak",
+    "requirements": []
+  },
+  "inspection": {
+    "notes": [
+      {
+        "slot": 0,
+        "game_code": "NWDE",
+        "company_code": "C8",
+        "pages": 9,
+        "payload_sha256": "f6e6f1cb7771f16f426cf40779a7731a275bcb76071d700e5804937dce34a40c"
+      }
+    ],
+    "used_pages": 9,
+    "valid_id_copies": 1
+  }
+}

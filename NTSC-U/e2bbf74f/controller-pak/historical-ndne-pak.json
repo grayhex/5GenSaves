@@ -1,0 +1,57 @@
+{
+  "id": "historical-ndne-pak",
+  "game": "Duke Nukem 64 (USA)",
+  "cartridge_id": "e2bbf74f",
+  "region": "NTSC-U",
+  "revision": "0",
+  "type": "controller-pak",
+  "description": "Level 23 on the hardest diffculty setting.",
+  "author": "KeeperBvK",
+  "source": {
+    "page_url": "https://gamefaqs.gamespot.com/n64/197176-duke-nukem-64/saves",
+    "download_url": "https://raw.githubusercontent.com/heyjonanderson/N64GameSaves/5356501d464ca33016aede05386f153e6bc7cc9c/originals/_controller_pak/Duke%20Nukem%2064/duke-nukem-64.11994.n64",
+    "format": "dexdrive",
+    "sha256": "ce35c99b4180a9d3c0a0069dabec4a2b86c1c38ba0b8a9dd1a759d309fbc9e6a",
+    "size_bytes": 36928
+  },
+  "distribution": {
+    "mode": "external",
+    "permission": "not-established",
+    "evidence_url": null
+  },
+  "conversion": {
+    "repair_dex_checksums": true,
+    "pad_free_pages": false
+  },
+  "artifact": {
+    "path": "NTSC-U/e2bbf74f/controller-pak/historical-ndne-pak/controller_pak.img",
+    "sha256": "be1c136771e292e8c3cc3144c36e19d4261ad6e3c4227e8ef896b6ae5d61c133",
+    "size_bytes": 32768
+  },
+  "compatibility": {
+    "status": "structurally-validated",
+    "hardware_tested": false,
+    "three_dos_version": null,
+    "evidence_url": null,
+    "notes": "Format and source-archive output hashes checked; console restoration and progress have not been tested. Archive review: Level 23 on hardest difficulty (one of 32 level saves)."
+  },
+  "installation": {
+    "category": "direct",
+    "method": "sd-card-controller-pak",
+    "requirements": []
+  },
+  "inspection": {
+    "notes": [
+      {
+        "slot": 0,
+        "game_code": "NDNE",
+        "company_code": "4X",
+        "pages": 2,
+        "payload_sha256": "8a3c8ffb87aa9629b5281bd12e76c4db4a169e1a4f6d99fcc116e593bb936d3f"
+      }
+    ],
+    "used_pages": 2,
+    "valid_id_copies": 1
+  },
+  "progress_label": "Checkpoint"
+}

@@ -1734,3 +1734,24 @@ dialog::backdrop {
 .primary-filters {
   display: grid;
 }
+
+/* Original N64 box art stays landscape and fully visible at every breakpoint. */
+.game-art {
+  aspect-ratio: 1.4;
+}
+.game-cover {
+  object-fit: contain;
+  object-position: center;
+}
+.device-everdrive64 {
+  background: #67528f;
+  color: #fff;
+}
+.device-everdrive64:hover {
+  background: #514074;
+}
+.archive-host-note {
+  margin: 18px 0 0;
+  color: #62685f;
+  font-size: 12px;
+}

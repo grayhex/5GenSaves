@@ -1,0 +1,56 @@
+{
+  "id": "historical-nt4e-pak",
+  "game": "CyberTiger (USA)",
+  "cartridge_id": "39a56f04",
+  "region": "NTSC-U",
+  "revision": "0",
+  "type": "controller-pak",
+  "description": "All bonus costumes, characters and hidden volcano course unlocked.",
+  "author": "n64man",
+  "source": {
+    "page_url": "https://gamefaqs.gamespot.com/n64/197025-cybertiger/saves",
+    "download_url": "https://raw.githubusercontent.com/heyjonanderson/N64GameSaves/5356501d464ca33016aede05386f153e6bc7cc9c/originals/_controller_pak/CyberTiger/cybertiger.1990.n64",
+    "format": "dexdrive",
+    "sha256": "e11f2c04e9f28c0fa7b87efdc24aee6adefc86e55fdcdbc2f345b48f1aab9ef9",
+    "size_bytes": 36928
+  },
+  "distribution": {
+    "mode": "external",
+    "permission": "not-established",
+    "evidence_url": null
+  },
+  "conversion": {
+    "repair_dex_checksums": true,
+    "pad_free_pages": false
+  },
+  "artifact": {
+    "path": "NTSC-U/39a56f04/controller-pak/historical-nt4e-pak/controller_pak.img",
+    "sha256": "77040ce0064c176f6e81e0963fc10df903fdf65ef1f1e08e9d1253f62d033420",
+    "size_bytes": 32768
+  },
+  "compatibility": {
+    "status": "structurally-validated",
+    "hardware_tested": false,
+    "three_dos_version": null,
+    "evidence_url": null,
+    "notes": "Format and source-archive output hashes checked; console restoration and progress have not been tested. Archive review: "
+  },
+  "installation": {
+    "category": "direct",
+    "method": "sd-card-controller-pak",
+    "requirements": []
+  },
+  "inspection": {
+    "notes": [
+      {
+        "slot": 0,
+        "game_code": "NT4E",
+        "company_code": "69",
+        "pages": 48,
+        "payload_sha256": "02806d1f9d57d07a064d722024dcc84b870b74b1186b9b47d766fea349538d6b"
+      }
+    ],
+    "used_pages": 48,
+    "valid_id_copies": 1
+  }
+}

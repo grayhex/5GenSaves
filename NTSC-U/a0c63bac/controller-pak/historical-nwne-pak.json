@@ -1,0 +1,56 @@
+{
+  "id": "historical-nwne-pak",
+  "game": "WCW vs. nWo - World Tour (USA) (Rev 1)",
+  "cartridge_id": "a0c63bac",
+  "region": "NTSC-U",
+  "revision": "1",
+  "type": "controller-pak",
+  "description": "Every title won and all the secret wrestlers unlocked",
+  "author": "TenebrusoM",
+  "source": {
+    "page_url": "https://gamefaqs.gamespot.com/n64/199286-wcw-vs-nwo-world-tour/saves",
+    "download_url": "https://raw.githubusercontent.com/heyjonanderson/N64GameSaves/5356501d464ca33016aede05386f153e6bc7cc9c/originals/_controller_pak/WCW%20vs.%20nWo%20World%20Tour/wcw-vs-nwo-world-tour.1064.n64",
+    "format": "dexdrive",
+    "sha256": "faf82748df8b73823375413c9bf89458c835a8d8a4d4feb26e633864ac9e9dcd",
+    "size_bytes": 36928
+  },
+  "distribution": {
+    "mode": "external",
+    "permission": "not-established",
+    "evidence_url": null
+  },
+  "conversion": {
+    "repair_dex_checksums": true,
+    "pad_free_pages": false
+  },
+  "artifact": {
+    "path": "NTSC-U/a0c63bac/controller-pak/historical-nwne-pak/controller_pak.img",
+    "sha256": "63c4bde41be02ff8049099c800bc89a6645540fc8018c0fa8c1069466e70b500",
+    "size_bytes": 32768
+  },
+  "compatibility": {
+    "status": "structurally-validated",
+    "hardware_tested": false,
+    "three_dos_version": null,
+    "evidence_url": null,
+    "notes": "Format and source-archive output hashes checked; console restoration and progress have not been tested. Archive review: "
+  },
+  "installation": {
+    "category": "direct",
+    "method": "sd-card-controller-pak",
+    "requirements": []
+  },
+  "inspection": {
+    "notes": [
+      {
+        "slot": 0,
+        "game_code": "NWNE",
+        "company_code": "78",
+        "pages": 3,
+        "payload_sha256": "7ea685e37a51c17f149b9c51fb46290239508b258965a48049021f6b52df4042"
+      }
+    ],
+    "used_pages": 3,
+    "valid_id_copies": 1
+  }
+}

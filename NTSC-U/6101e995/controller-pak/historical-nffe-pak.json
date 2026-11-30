@@ -1,0 +1,57 @@
+{
+  "id": "historical-nffe-pak",
+  "game": "Fighting Force 64 (USA)",
+  "cartridge_id": "6101e995",
+  "region": "NTSC-U",
+  "revision": "0",
+  "type": "controller-pak",
+  "description": "Starts you at the final save point in the game",
+  "author": "TenebrusoM",
+  "source": {
+    "page_url": "https://gamefaqs.gamespot.com/n64/197332-fighting-force-64/saves",
+    "download_url": "https://raw.githubusercontent.com/heyjonanderson/N64GameSaves/5356501d464ca33016aede05386f153e6bc7cc9c/originals/_controller_pak/Fighting%20Force%2064/fighting-force-64.1076.n64",
+    "format": "dexdrive",
+    "sha256": "206c73570589b83b6392e34036b3b68066a6e502289239735f046599f630625c",
+    "size_bytes": 36928
+  },
+  "distribution": {
+    "mode": "external",
+    "permission": "not-established",
+    "evidence_url": null
+  },
+  "conversion": {
+    "repair_dex_checksums": false,
+    "pad_free_pages": false
+  },
+  "artifact": {
+    "path": "NTSC-U/6101e995/controller-pak/historical-nffe-pak/controller_pak.img",
+    "sha256": "87e7702146d24789a8a3f5e6ac1490dc5baef178c1468a2bbb2155e02bb3e7d1",
+    "size_bytes": 32768
+  },
+  "compatibility": {
+    "status": "structurally-validated",
+    "hardware_tested": false,
+    "three_dos_version": null,
+    "evidence_url": null,
+    "notes": "Format and source-archive output hashes checked; console restoration and progress have not been tested. Archive review: Final save point, unlocks not stated."
+  },
+  "installation": {
+    "category": "direct",
+    "method": "sd-card-controller-pak",
+    "requirements": []
+  },
+  "inspection": {
+    "notes": [
+      {
+        "slot": 0,
+        "game_code": "NFFE",
+        "company_code": "4Z",
+        "pages": 1,
+        "payload_sha256": "fc8db6e62e95941cb1dcab9c6d116f0ae34a4262bd578e738bb56c49eb54ca2e"
+      }
+    ],
+    "used_pages": 1,
+    "valid_id_copies": 4
+  },
+  "progress_label": "Checkpoint"
+}

@@ -1,0 +1,49 @@
+{
+  "id": "historical-nmie-cart",
+  "game": "Mission - Impossible (USA)",
+  "cartridge_id": "de05bebd",
+  "region": "NTSC-U",
+  "revision": "0",
+  "type": "cartridge-save",
+  "description": "T64 M:I save with all missions completed, everything unlocked. | In-file DexDrive comment: \"Mission: Impossible - All Levels/ Game Done\"",
+  "author": "ACA",
+  "source": {
+    "page_url": "https://gamefaqs.gamespot.com/n64/197954-mission-impossible/saves",
+    "download_url": "https://raw.githubusercontent.com/heyjonanderson/N64GameSaves/5356501d464ca33016aede05386f153e6bc7cc9c/originals/Mission%20Impossible/mission-impossible-1998.1135.n64",
+    "format": "dexdrive-gameshark",
+    "sha256": "5a89daf9b65a21351dfe279ebe830d52864e4f90d127db5e2f110cb3231bf209",
+    "size_bytes": 36928
+  },
+  "distribution": {
+    "mode": "external",
+    "permission": "not-established",
+    "evidence_url": null
+  },
+  "conversion": {
+    "repair_dex_checksums": false,
+    "pad_free_pages": false,
+    "note_slot": 0
+  },
+  "artifact": {
+    "path": "NTSC-U/de05bebd/cartridge-save/historical-nmie-cart/save.eep",
+    "sha256": "b8d8f18675863681f166e6cc0737f3cac8532adc8c5d126af3ec75dd72fe3fc7",
+    "size_bytes": 512,
+    "byte_order": "big-endian"
+  },
+  "compatibility": {
+    "status": "format-validated",
+    "hardware_tested": false,
+    "three_dos_version": null,
+    "evidence_url": null,
+    "notes": "Format and source-archive output hashes checked; console restoration and progress have not been tested. Archive review: Round 2. TenebrusoM's upload (#1081, \"Everything completed\") contains the identical EEPROM."
+  },
+  "installation": {
+    "category": "hardware-required",
+    "method": "programmer-or-flashcart",
+    "requirements": [
+      "Compatible flashcart or cartridge programmer",
+      "Matching USA game and a backup of the existing save"
+    ]
+  },
+  "memory_type": "eeprom-4k"
+}

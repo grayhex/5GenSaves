@@ -1,0 +1,56 @@
+{
+  "id": "historical-nrxe-pak",
+  "game": "Robotron 64 (USA)",
+  "cartridge_id": "40bb5e42",
+  "region": "NTSC-U",
+  "revision": "0",
+  "type": "controller-pak",
+  "description": "Saves at lvl200(Easy), lvl200(Hard), and intervalic saves on Normal up to lvl200",
+  "author": "slodeth",
+  "source": {
+    "page_url": "https://gamefaqs.gamespot.com/n64/198501-robotron-64/saves",
+    "download_url": "https://raw.githubusercontent.com/heyjonanderson/N64GameSaves/5356501d464ca33016aede05386f153e6bc7cc9c/originals/_controller_pak/Robotron%2064/robotron-64.859.n64",
+    "format": "dexdrive",
+    "sha256": "9689345e4f31f848cbf3918a772d98c714dfabdaccc1e76212b585b72d9a9880",
+    "size_bytes": 36928
+  },
+  "distribution": {
+    "mode": "external",
+    "permission": "not-established",
+    "evidence_url": null
+  },
+  "conversion": {
+    "repair_dex_checksums": true,
+    "pad_free_pages": false
+  },
+  "artifact": {
+    "path": "NTSC-U/40bb5e42/controller-pak/historical-nrxe-pak/controller_pak.img",
+    "sha256": "c3d4aa5e5171316fb0af1f32c3e21dac8010a0e88ad53328a25f8306ccd9c829",
+    "size_bytes": 32768
+  },
+  "compatibility": {
+    "status": "structurally-validated",
+    "hardware_tested": false,
+    "three_dos_version": null,
+    "evidence_url": null,
+    "notes": "Format and source-archive output hashes checked; console restoration and progress have not been tested. Archive review: "
+  },
+  "installation": {
+    "category": "direct",
+    "method": "sd-card-controller-pak",
+    "requirements": []
+  },
+  "inspection": {
+    "notes": [
+      {
+        "slot": 0,
+        "game_code": "NRXE",
+        "company_code": "4Z",
+        "pages": 16,
+        "payload_sha256": "343b97e9b3fed4dda15622c33c127d3e2e101771decceeb58e740114110de3c3"
+      }
+    ],
+    "used_pages": 16,
+    "valid_id_copies": 1
+  }
+}

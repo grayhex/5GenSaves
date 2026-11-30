@@ -61,6 +61,7 @@ test("ready device download needs no source, file selection or conversion", asyn
     ...source,
     id: "artificial-test",
     description: "All characters unlocked",
+    progress_label: "All Unlockables",
     distribution: {
       mode: "bundled",
       permission: "author-grant",
@@ -117,10 +118,14 @@ test("ready device download needs no source, file selection or conversion", asyn
 test("public packages download unchanged; empty games solicit original Memories", async ({
   page,
 }) => {
-  for (const save of catalog.saves.filter((s) => s.downloads.length)) {
+  for (const save of catalog.saves.filter((s) =>
+    s.downloads.some((d) => d.delivery !== "external"),
+  )) {
     const game = catalog.games.find((g) => g.save_ids.includes(save.id));
     await page.goto(`/games/${game.id}/`);
-    for (const target of save.downloads) {
+    for (const target of save.downloads.filter(
+      (d) => d.delivery !== "external",
+    )) {
       const downloading = page.waitForEvent("download");
       await page
         .locator(`[data-save-id="${save.id}"] .device-${target.device}`)
@@ -202,4 +207,92 @@ test("one progress variant can offer blue and green Pak exports without offering
   await expect(
     page.getByText("Requires a physical Controller Pak", { exact: true }),
   ).toBeVisible();
+});
+
+test("prepared archive files have direct device links and EverDrive installation help", async ({
+  page,
+}) => {
+  await page.goto("/?device=everdrive64");
+  await expect(page.locator(".game-card")).toHaveCount(
+    catalog.games.filter((g) =>
+      g.save_ids.some((id) =>
+        catalog.saves
+          .find((s) => s.id === id)
+          ?.downloads.some((d) => d.device === "everdrive64"),
+      ),
+    ).length,
+  );
+  const save = catalog.saves.find(
+    (s) =>
+      s.memory_type === "sram" &&
+      s.downloads.some((d) => d.device === "everdrive64"),
+  );
+  const game = catalog.games.find((g) => g.save_ids.includes(save.id));
+  const target = save.downloads.find((d) => d.device === "everdrive64");
+  await page.goto(`/games/${game.id}/`);
+  await expect(
+    page.locator(`[data-save-id="${save.id}"] .device-everdrive64`),
+  ).toHaveAttribute("href", target.url);
+  await expect(
+    page.locator(`[data-save-id="${save.id}"] .device-everdrive64`),
+  ).toHaveAttribute("download", target.filename);
+  await page
+    .locator(`[data-save="${save.id}"][data-device="everdrive64"]`)
+    .click();
+  await expect(page.getByRole("dialog")).toContainText("ED64/gamedata");
+  await expect(page.getByRole("dialog")).toContainText("3.07–3.11");
+  await expect(page.getByRole("dialog")).not.toContainText("N64FlashcartMenu");
+  await expect(page.getByRole("dialog")).toContainText(
+    "Console restore not yet tested",
+  );
+  await expect(
+    page.getByRole("dialog").getByRole("link", { name: "Download Save" }),
+  ).toHaveAttribute("href", target.url);
+});
+
+test("landscape box art is fully contained on desktop and mobile", async ({
+  page,
+}) => {
+  const wideImage = readFileSync("web/assets/archive-hero.png");
+  // Wide image exercises containment; this test substitution is never deployed.
+  await page.unroute(
+    "https://raw.githubusercontent.com/libretro-thumbnails/**",
+  );
+  await page.route(
+    "https://raw.githubusercontent.com/libretro-thumbnails/**",
+    (route) => route.fulfill({ body: wideImage, contentType: "image/png" }),
+  );
+  for (const width of [1440, 390]) {
+    await page.setViewportSize({ width, height: 900 });
+    await page.goto("/?q=Mario+Party");
+    const img = page.locator(".game-card .game-cover").first();
+    await img.evaluate(async (el) => {
+      if (!el.complete) await new Promise((resolve) => (el.onload = resolve));
+    });
+    const geometry = await img.evaluate((el) => {
+      const r = el.getBoundingClientRect(),
+        f = el.parentElement.getBoundingClientRect();
+      return {
+        fit: getComputedStyle(el).objectFit,
+        natural: el.naturalWidth / el.naturalHeight,
+        frame: f.width / f.height,
+        inside:
+          r.left >= f.left &&
+          r.right <= f.right &&
+          r.top >= f.top &&
+          r.bottom <= f.bottom,
+      };
+    });
+    expect(geometry.fit).toBe("contain");
+    expect(geometry.natural).toBeGreaterThan(1);
+    expect(geometry.frame).toBeGreaterThan(1);
+    expect(geometry.inside).toBe(true);
+    await page.goto("/games/ntsc-u-clbe/");
+    await expect(page.locator(".game-page-art .game-cover")).toBeVisible();
+    expect(
+      await page
+        .locator(".game-page-art .game-cover")
+        .evaluate((el) => getComputedStyle(el).objectFit),
+    ).toBe("contain");
+  }
 });

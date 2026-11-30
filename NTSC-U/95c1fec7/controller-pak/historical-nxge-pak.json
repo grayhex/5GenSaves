@@ -1,0 +1,57 @@
+{
+  "id": "historical-nxge-pak",
+  "game": "NBA Hangtime (USA)",
+  "cartridge_id": "95c1fec7",
+  "region": "NTSC-U",
+  "revision": "0",
+  "type": "controller-pak",
+  "description": "Created player. Maxed out stats. All records set.",
+  "author": "SGreenwell",
+  "source": {
+    "page_url": "https://gamefaqs.gamespot.com/n64/198062-nba-hangtime/saves",
+    "download_url": "https://raw.githubusercontent.com/heyjonanderson/N64GameSaves/5356501d464ca33016aede05386f153e6bc7cc9c/originals/_controller_pak/NBA%20Hangtime/nba-hangtime.1044.n64",
+    "format": "dexdrive",
+    "sha256": "4b0707c9d20f9418f89a228ca57468d54f4f5f2af89cd78af127d9259a921809",
+    "size_bytes": 36928
+  },
+  "distribution": {
+    "mode": "external",
+    "permission": "not-established",
+    "evidence_url": null
+  },
+  "conversion": {
+    "repair_dex_checksums": false,
+    "pad_free_pages": false
+  },
+  "artifact": {
+    "path": "NTSC-U/95c1fec7/controller-pak/historical-nxge-pak/controller_pak.img",
+    "sha256": "7be2fa374efc05e4777baa0cdf06c64b9e21efdcaf82307d6607f78121592402",
+    "size_bytes": 32768
+  },
+  "compatibility": {
+    "status": "structurally-validated",
+    "hardware_tested": false,
+    "three_dos_version": null,
+    "evidence_url": null,
+    "notes": "Format and source-archive output hashes checked; console restoration and progress have not been tested. Archive review: Created player and records, not an unlock save."
+  },
+  "installation": {
+    "category": "direct",
+    "method": "sd-card-controller-pak",
+    "requirements": []
+  },
+  "inspection": {
+    "notes": [
+      {
+        "slot": 0,
+        "game_code": "NXGE",
+        "company_code": "5D",
+        "pages": 7,
+        "payload_sha256": "183e7c0a55c2432a84b61afc071fa20ec0aa154782d06255faa05c57b3f6ac04"
+      }
+    ],
+    "used_pages": 7,
+    "valid_id_copies": 4
+  },
+  "progress_label": "Shared Progress"
+}

@@ -1,0 +1,56 @@
+{
+  "id": "historical-no7e-pak",
+  "game": "007 - The World Is Not Enough (USA)",
+  "cartridge_id": "7f3a3558",
+  "region": "NTSC-U",
+  "revision": "0",
+  "type": "controller-pak",
+  "description": "Everything done and unlocked",
+  "author": "TenebrusoM",
+  "source": {
+    "page_url": "https://gamefaqs.gamespot.com/n64/914163-007-the-world-is-not-enough/saves",
+    "download_url": "https://raw.githubusercontent.com/heyjonanderson/N64GameSaves/5356501d464ca33016aede05386f153e6bc7cc9c/originals/_controller_pak/007%20The%20World%20Is%20Not%20Enough/007-the-world-is-not-enough.1083.n64",
+    "format": "dexdrive",
+    "sha256": "b3040648b475b155dab426d4c957a452a73604432654ad3c27e08251c16ecf25",
+    "size_bytes": 36928
+  },
+  "distribution": {
+    "mode": "external",
+    "permission": "not-established",
+    "evidence_url": null
+  },
+  "conversion": {
+    "repair_dex_checksums": false,
+    "pad_free_pages": false
+  },
+  "artifact": {
+    "path": "NTSC-U/7f3a3558/controller-pak/historical-no7e-pak/controller_pak.img",
+    "sha256": "37cb247d5d5dd561097f5b358be7a06c585746cc97ee937901c96366dfc4047f",
+    "size_bytes": 32768
+  },
+  "compatibility": {
+    "status": "structurally-validated",
+    "hardware_tested": false,
+    "three_dos_version": null,
+    "evidence_url": null,
+    "notes": "Format and source-archive output hashes checked; console restoration and progress have not been tested. Archive review: "
+  },
+  "installation": {
+    "category": "direct",
+    "method": "sd-card-controller-pak",
+    "requirements": []
+  },
+  "inspection": {
+    "notes": [
+      {
+        "slot": 0,
+        "game_code": "NO7E",
+        "company_code": "69",
+        "pages": 2,
+        "payload_sha256": "dcd8a32d5d2b55f1d64267874870f078dd4184926adf27c6e4ec15a285262f82"
+      }
+    ],
+    "used_pages": 2,
+    "valid_id_copies": 4
+  }
+}

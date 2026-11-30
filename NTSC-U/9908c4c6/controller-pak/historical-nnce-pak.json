@@ -1,0 +1,56 @@
+{
+  "id": "historical-nnce-pak",
+  "game": "Nightmare Creatures (USA)",
+  "cartridge_id": "9908c4c6",
+  "region": "NTSC-U",
+  "revision": "0",
+  "type": "controller-pak",
+  "description": "T64's game entirely unlocked.",
+  "author": "ACA",
+  "source": {
+    "page_url": "https://gamefaqs.gamespot.com/n64/198197-nightmare-creatures/saves",
+    "download_url": "https://raw.githubusercontent.com/heyjonanderson/N64GameSaves/5356501d464ca33016aede05386f153e6bc7cc9c/originals/_controller_pak/Nightmare%20Creatures/nightmare-creatures.1134.n64",
+    "format": "dexdrive",
+    "sha256": "cbbde336608c7c24e4e3b78df2da632e0c983cece114c7bd5cf97650fb0771c3",
+    "size_bytes": 36928
+  },
+  "distribution": {
+    "mode": "external",
+    "permission": "not-established",
+    "evidence_url": null
+  },
+  "conversion": {
+    "repair_dex_checksums": true,
+    "pad_free_pages": false
+  },
+  "artifact": {
+    "path": "NTSC-U/9908c4c6/controller-pak/historical-nnce-pak/controller_pak.img",
+    "sha256": "9b1670d0c9f00d5305c02e8efca5995080e7e39c4d782be0447cf7f81744d55f",
+    "size_bytes": 32768
+  },
+  "compatibility": {
+    "status": "structurally-validated",
+    "hardware_tested": false,
+    "three_dos_version": null,
+    "evidence_url": null,
+    "notes": "Format and source-archive output hashes checked; console restoration and progress have not been tested. Archive review: "
+  },
+  "installation": {
+    "category": "direct",
+    "method": "sd-card-controller-pak",
+    "requirements": []
+  },
+  "inspection": {
+    "notes": [
+      {
+        "slot": 0,
+        "game_code": "NNCE",
+        "company_code": "52",
+        "pages": 2,
+        "payload_sha256": "f508b2a0f56d316b95f2bfb7bd66c283b6c51bd796524c8c6bdbc597721da7c7"
+      }
+    ],
+    "used_pages": 2,
+    "valid_id_copies": 1
+  }
+}

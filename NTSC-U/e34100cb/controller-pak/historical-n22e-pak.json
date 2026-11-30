@@ -1,0 +1,56 @@
+{
+  "id": "historical-n22e-pak",
+  "game": "Ready 2 Rumble Boxing - Round 2 (USA)",
+  "cartridge_id": "e34100cb",
+  "region": "NTSC-U",
+  "revision": "0",
+  "type": "controller-pak",
+  "description": "All boxers are unlocked",
+  "author": "Zdaw1",
+  "source": {
+    "page_url": "https://gamefaqs.gamespot.com/n64/437242-ready-2-rumble-boxing-round-2/saves",
+    "download_url": "https://raw.githubusercontent.com/heyjonanderson/N64GameSaves/5356501d464ca33016aede05386f153e6bc7cc9c/originals/_controller_pak/Ready%202%20Rumble%20Boxing%20Round%202/ready-2-rumble-boxing-round-2.1174.n64",
+    "format": "dexdrive",
+    "sha256": "989463ed8332e5cacd95a0cfcec22a43c12b8bc6b77619a47cf0adab840ad3bf",
+    "size_bytes": 5952
+  },
+  "distribution": {
+    "mode": "external",
+    "permission": "not-established",
+    "evidence_url": null
+  },
+  "conversion": {
+    "repair_dex_checksums": true,
+    "pad_free_pages": true
+  },
+  "artifact": {
+    "path": "NTSC-U/e34100cb/controller-pak/historical-n22e-pak/controller_pak.img",
+    "sha256": "0d68fe6b09825f1a0e1a7e728b4bd795eb158d7443d303bbcfceb4c62e6aa673",
+    "size_bytes": 32768
+  },
+  "compatibility": {
+    "status": "structurally-validated",
+    "hardware_tested": false,
+    "three_dos_version": null,
+    "evidence_url": null,
+    "notes": "Format and source-archive output hashes checked; console restoration and progress have not been tested. Archive review: "
+  },
+  "installation": {
+    "category": "direct",
+    "method": "sd-card-controller-pak",
+    "requirements": []
+  },
+  "inspection": {
+    "notes": [
+      {
+        "slot": 0,
+        "game_code": "N22E",
+        "company_code": "5D",
+        "pages": 2,
+        "payload_sha256": "53f4ac9310f8f6c7a3789ca9e3da4184e743a6ec09f00a3cedc3f3d87da4c3fe"
+      }
+    ],
+    "used_pages": 2,
+    "valid_id_copies": 4
+  }
+}

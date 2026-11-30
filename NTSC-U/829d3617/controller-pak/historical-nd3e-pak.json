@@ -1,0 +1,57 @@
+{
+  "id": "historical-nd3e-pak",
+  "game": "Castlevania (USA) (Rev 2)",
+  "cartridge_id": "829d3617",
+  "region": "NTSC-U",
+  "revision": "2",
+  "type": "controller-pak",
+  "description": "T64 at final area with two characters to kill Dracula.",
+  "author": "ACA",
+  "source": {
+    "page_url": "https://gamefaqs.gamespot.com/n64/196882-castlevania/saves",
+    "download_url": "https://raw.githubusercontent.com/heyjonanderson/N64GameSaves/5356501d464ca33016aede05386f153e6bc7cc9c/originals/_controller_pak/Castlevania/castlevania.1151.n64",
+    "format": "dexdrive",
+    "sha256": "b87e8bf7cdd28ce7048e04000217db550357304fcbaaacfad12cae2300942aa3",
+    "size_bytes": 36928
+  },
+  "distribution": {
+    "mode": "external",
+    "permission": "not-established",
+    "evidence_url": null
+  },
+  "conversion": {
+    "repair_dex_checksums": true,
+    "pad_free_pages": false
+  },
+  "artifact": {
+    "path": "NTSC-U/829d3617/controller-pak/historical-nd3e-pak/controller_pak.img",
+    "sha256": "0fe2c7a91aaf7c53fc3f8b3d76a71665d68e9588c5e40c51c2e1d4f8f68377d5",
+    "size_bytes": 32768
+  },
+  "compatibility": {
+    "status": "structurally-validated",
+    "hardware_tested": false,
+    "three_dos_version": null,
+    "evidence_url": null,
+    "notes": "Format and source-archive output hashes checked; console restoration and progress have not been tested. Archive review: Saved at the final area with two characters, not 100%."
+  },
+  "installation": {
+    "category": "direct",
+    "method": "sd-card-controller-pak",
+    "requirements": []
+  },
+  "inspection": {
+    "notes": [
+      {
+        "slot": 1,
+        "game_code": "ND3E",
+        "company_code": "A4",
+        "pages": 9,
+        "payload_sha256": "28a80250ea65db908ff1c31dc7c8b90f56a1cfb4741389dddde86c2bc0e2f7b9"
+      }
+    ],
+    "used_pages": 9,
+    "valid_id_copies": 1
+  },
+  "progress_label": "Checkpoint"
+}

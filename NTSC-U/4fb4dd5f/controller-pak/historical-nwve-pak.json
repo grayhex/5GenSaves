@@ -1,0 +1,56 @@
+{
+  "id": "historical-nwve-pak",
+  "game": "WCW Backstage Assault (USA)",
+  "cartridge_id": "4fb4dd5f",
+  "region": "NTSC-U",
+  "revision": "0",
+  "type": "controller-pak",
+  "description": "All wrestlers, costumes, and moves unlocked",
+  "author": "Zdaw1",
+  "source": {
+    "page_url": "https://gamefaqs.gamespot.com/n64/367004-wcw-backstage-assault/saves",
+    "download_url": "https://raw.githubusercontent.com/heyjonanderson/N64GameSaves/5356501d464ca33016aede05386f153e6bc7cc9c/originals/_controller_pak/WCW%20Backstage%20Assault/wcw-backstage-assault.1224.n64",
+    "format": "dexdrive",
+    "sha256": "3dfcac792f26df979ead3a76b51ed1bc16eeaeffefab7ae82315a85419322bef",
+    "size_bytes": 36928
+  },
+  "distribution": {
+    "mode": "external",
+    "permission": "not-established",
+    "evidence_url": null
+  },
+  "conversion": {
+    "repair_dex_checksums": true,
+    "pad_free_pages": false
+  },
+  "artifact": {
+    "path": "NTSC-U/4fb4dd5f/controller-pak/historical-nwve-pak/controller_pak.img",
+    "sha256": "64fd2d89400c29a7dc1d96aea57a7ea6927ef3b0e23eabc4effdeaaef1f9e48e",
+    "size_bytes": 32768
+  },
+  "compatibility": {
+    "status": "structurally-validated",
+    "hardware_tested": false,
+    "three_dos_version": null,
+    "evidence_url": null,
+    "notes": "Format and source-archive output hashes checked; console restoration and progress have not been tested. Archive review: "
+  },
+  "installation": {
+    "category": "direct",
+    "method": "sd-card-controller-pak",
+    "requirements": []
+  },
+  "inspection": {
+    "notes": [
+      {
+        "slot": 0,
+        "game_code": "NWVE",
+        "company_code": "69",
+        "pages": 33,
+        "payload_sha256": "6091c4db107c43f655c19e95b9fdf2a1b668b7d61e8ffa886f25987e8a21c06a"
+      }
+    ],
+    "used_pages": 33,
+    "valid_id_copies": 1
+  }
+}

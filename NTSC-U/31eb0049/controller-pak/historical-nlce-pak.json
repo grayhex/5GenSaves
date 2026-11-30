@@ -1,0 +1,56 @@
+{
+  "id": "historical-nlce-pak",
+  "game": "Automobili Lamborghini (USA)",
+  "cartridge_id": "31eb0049",
+  "region": "NTSC-U",
+  "revision": "0",
+  "type": "controller-pak",
+  "description": "All cars and reverse modes unlocked by T64.",
+  "author": "ACA",
+  "source": {
+    "page_url": "https://gamefaqs.gamespot.com/n64/196671-automobili-lamborghini/saves",
+    "download_url": "https://raw.githubusercontent.com/heyjonanderson/N64GameSaves/5356501d464ca33016aede05386f153e6bc7cc9c/originals/_controller_pak/Automobili%20Lamborghini/automobili-lamborghini.1140.n64",
+    "format": "dexdrive",
+    "sha256": "44e89f5d4352555a8ec194345e57403ace5ee8f2226a99dcf83b95bd7c7a45ad",
+    "size_bytes": 36928
+  },
+  "distribution": {
+    "mode": "external",
+    "permission": "not-established",
+    "evidence_url": null
+  },
+  "conversion": {
+    "repair_dex_checksums": true,
+    "pad_free_pages": false
+  },
+  "artifact": {
+    "path": "NTSC-U/31eb0049/controller-pak/historical-nlce-pak/controller_pak.img",
+    "sha256": "2e81e3b6c091b868b96ee5249b4efc8dd1fe807bc108308f8f5b169e0412dfd5",
+    "size_bytes": 32768
+  },
+  "compatibility": {
+    "status": "structurally-validated",
+    "hardware_tested": false,
+    "three_dos_version": null,
+    "evidence_url": null,
+    "notes": "Format and source-archive output hashes checked; console restoration and progress have not been tested. Archive review: "
+  },
+  "installation": {
+    "category": "direct",
+    "method": "sd-card-controller-pak",
+    "requirements": []
+  },
+  "inspection": {
+    "notes": [
+      {
+        "slot": 0,
+        "game_code": "NLCE",
+        "company_code": "60",
+        "pages": 7,
+        "payload_sha256": "761ab26042dfe66d31526cd45958a12f579b86406c7b66d9122220e6d8d4c21c"
+      }
+    ],
+    "used_pages": 7,
+    "valid_id_copies": 1
+  }
+}

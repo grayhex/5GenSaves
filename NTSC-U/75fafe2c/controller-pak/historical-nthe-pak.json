@@ -1,0 +1,56 @@
+{
+  "id": "historical-nthe-pak",
+  "game": "Toy Story 2 - Buzz Lightyear to the Rescue! (USA)",
+  "cartridge_id": "75fafe2c",
+  "region": "NTSC-U",
+  "revision": "0",
+  "type": "controller-pak",
+  "description": "All levels unlocked and all 50 pizza planet tokens earned.",
+  "author": "n64man",
+  "source": {
+    "page_url": "https://gamefaqs.gamespot.com/n64/199097-disney-pixar-toy-story-2-buzz-lightyear-to-the-rescue/saves",
+    "download_url": "https://raw.githubusercontent.com/heyjonanderson/N64GameSaves/5356501d464ca33016aede05386f153e6bc7cc9c/originals/_controller_pak/Toy%20Story%202%20Buzz%20Lightyear%20to%20the%20Rescue%21/disney-pixar-toy-story-2-buzz-lightyear-to-the-rescue.2011.n64",
+    "format": "dexdrive",
+    "sha256": "e5957f0663344ca863f7ee78e5241ae6e80b34ce890a8299f4b2785eb2b470f7",
+    "size_bytes": 36928
+  },
+  "distribution": {
+    "mode": "external",
+    "permission": "not-established",
+    "evidence_url": null
+  },
+  "conversion": {
+    "repair_dex_checksums": true,
+    "pad_free_pages": false
+  },
+  "artifact": {
+    "path": "NTSC-U/75fafe2c/controller-pak/historical-nthe-pak/controller_pak.img",
+    "sha256": "4f70840912fee5552ee9925b8cdd512f96fd8ff48b643f8a1a7018e00b112c27",
+    "size_bytes": 32768
+  },
+  "compatibility": {
+    "status": "structurally-validated",
+    "hardware_tested": false,
+    "three_dos_version": null,
+    "evidence_url": null,
+    "notes": "Format and source-archive output hashes checked; console restoration and progress have not been tested. Archive review: "
+  },
+  "installation": {
+    "category": "direct",
+    "method": "sd-card-controller-pak",
+    "requirements": []
+  },
+  "inspection": {
+    "notes": [
+      {
+        "slot": 0,
+        "game_code": "NTHE",
+        "company_code": "52",
+        "pages": 12,
+        "payload_sha256": "8e8788f7c4bd3162c4ddb28b4b9de9a0a0e2d03ded173087cac61cee3f5a8516"
+      }
+    ],
+    "used_pages": 12,
+    "valid_id_copies": 1
+  }
+}

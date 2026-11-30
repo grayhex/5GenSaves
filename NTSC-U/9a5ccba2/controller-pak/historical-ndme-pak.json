@@ -1,0 +1,57 @@
+{
+  "id": "historical-ndme-pak",
+  "game": "Doom 64 (USA) (Rev 1)",
+  "cartridge_id": "9a5ccba2",
+  "region": "NTSC-U",
+  "revision": "1",
+  "type": "controller-pak",
+  "description": "Saves for most levels",
+  "author": "slodeth",
+  "source": {
+    "page_url": "https://gamefaqs.gamespot.com/n64/197141-doom-64/saves",
+    "download_url": "https://raw.githubusercontent.com/heyjonanderson/N64GameSaves/5356501d464ca33016aede05386f153e6bc7cc9c/originals/_controller_pak/Doom%2064/doom-64.864.n64",
+    "format": "dexdrive",
+    "sha256": "e073927968220aee0e104822b94aa542f74d75801bac26786967558b9c698a3d",
+    "size_bytes": 36928
+  },
+  "distribution": {
+    "mode": "external",
+    "permission": "not-established",
+    "evidence_url": null
+  },
+  "conversion": {
+    "repair_dex_checksums": true,
+    "pad_free_pages": false
+  },
+  "artifact": {
+    "path": "NTSC-U/9a5ccba2/controller-pak/historical-ndme-pak/controller_pak.img",
+    "sha256": "17a71a4fbc8848dfc3b68c560e6de82d9159d98a3cbe77afe19018d6969a4d0d",
+    "size_bytes": 32768
+  },
+  "compatibility": {
+    "status": "structurally-validated",
+    "hardware_tested": false,
+    "three_dos_version": null,
+    "evidence_url": null,
+    "notes": "Format and source-archive output hashes checked; console restoration and progress have not been tested. Archive review: Saves for most levels, not 100%. Doom 64 also uses passwords."
+  },
+  "installation": {
+    "category": "direct",
+    "method": "sd-card-controller-pak",
+    "requirements": []
+  },
+  "inspection": {
+    "notes": [
+      {
+        "slot": 0,
+        "game_code": "NDME",
+        "company_code": "5D",
+        "pages": 2,
+        "payload_sha256": "b8368e6c659f52caad5953f97144ccab0a1f87a850f69acfd61ac6901e05e2ef"
+      }
+    ],
+    "used_pages": 2,
+    "valid_id_copies": 1
+  },
+  "progress_label": "Shared Progress"
+}

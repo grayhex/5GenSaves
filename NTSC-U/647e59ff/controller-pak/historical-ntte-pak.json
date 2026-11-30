@@ -1,0 +1,57 @@
+{
+  "id": "historical-ntte-pak",
+  "game": "Tonic Trouble (USA) (Rev 1)",
+  "cartridge_id": "647e59ff",
+  "region": "NTSC-U",
+  "revision": "1",
+  "type": "controller-pak",
+  "description": "Groghs Kingdom can be reached",
+  "author": "Nintendo-Mike",
+  "source": {
+    "page_url": "https://gamefaqs.gamespot.com/n64/199055-tonic-trouble/saves",
+    "download_url": "https://raw.githubusercontent.com/heyjonanderson/N64GameSaves/5356501d464ca33016aede05386f153e6bc7cc9c/originals/_controller_pak/Tonic%20Trouble/tonic-trouble.26094.n64",
+    "format": "dexdrive",
+    "sha256": "6c7552823eef42d5970a77a9d933ea015976dadbfbf34ce8dc7dba758463b495",
+    "size_bytes": 36928
+  },
+  "distribution": {
+    "mode": "external",
+    "permission": "not-established",
+    "evidence_url": null
+  },
+  "conversion": {
+    "repair_dex_checksums": true,
+    "pad_free_pages": false
+  },
+  "artifact": {
+    "path": "NTSC-U/647e59ff/controller-pak/historical-ntte-pak/controller_pak.img",
+    "sha256": "2553a95d5a34d65432ea394f29f1fd08cb4a2a8df3e8d42c4cb70fba5b6a72a4",
+    "size_bytes": 32768
+  },
+  "compatibility": {
+    "status": "structurally-validated",
+    "hardware_tested": false,
+    "three_dos_version": null,
+    "evidence_url": null,
+    "notes": "Format and source-archive output hashes checked; console restoration and progress have not been tested. Archive review: Mid/late-game save, not 100%."
+  },
+  "installation": {
+    "category": "direct",
+    "method": "sd-card-controller-pak",
+    "requirements": []
+  },
+  "inspection": {
+    "notes": [
+      {
+        "slot": 0,
+        "game_code": "NTTE",
+        "company_code": "41",
+        "pages": 38,
+        "payload_sha256": "0ca26083812047e11e225ccc7dd83c3f51abc0cdb16534e9679ac212114facd2"
+      }
+    ],
+    "used_pages": 38,
+    "valid_id_copies": 1
+  },
+  "progress_label": "Checkpoint"
+}

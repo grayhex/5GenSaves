@@ -1,0 +1,56 @@
+{
+  "id": "historical-ny2e-pak",
+  "game": "Rayman 2 - The Great Escape (USA) (En,Fr,De,Es,It)",
+  "cartridge_id": "e487fef7",
+  "region": "NTSC-U",
+  "revision": "0",
+  "type": "controller-pak",
+  "description": "100% complete, all lums, all cages, full energy, and at the last boss.",
+  "author": "havok6188",
+  "source": {
+    "page_url": "https://gamefaqs.gamespot.com/n64/198423-rayman-2-the-great-escape/saves",
+    "download_url": "https://raw.githubusercontent.com/heyjonanderson/N64GameSaves/5356501d464ca33016aede05386f153e6bc7cc9c/originals/_controller_pak/Rayman%202%20The%20Great%20Escape/rayman-2-the-great-escape.2312.n64",
+    "format": "dexdrive",
+    "sha256": "3f4822f34927cf2f30cc184153654c268876c8b18b4539d9e11706a4c7f2466a",
+    "size_bytes": 36928
+  },
+  "distribution": {
+    "mode": "external",
+    "permission": "not-established",
+    "evidence_url": null
+  },
+  "conversion": {
+    "repair_dex_checksums": true,
+    "pad_free_pages": false
+  },
+  "artifact": {
+    "path": "NTSC-U/e487fef7/controller-pak/historical-ny2e-pak/controller_pak.img",
+    "sha256": "44471e2798bdd9a82bcd48d125167763dbb45c760efbe35603edf5792f2fcc1b",
+    "size_bytes": 32768
+  },
+  "compatibility": {
+    "status": "structurally-validated",
+    "hardware_tested": false,
+    "three_dos_version": null,
+    "evidence_url": null,
+    "notes": "Format and source-archive output hashes checked; console restoration and progress have not been tested. Archive review: "
+  },
+  "installation": {
+    "category": "direct",
+    "method": "sd-card-controller-pak",
+    "requirements": []
+  },
+  "inspection": {
+    "notes": [
+      {
+        "slot": 0,
+        "game_code": "NY2E",
+        "company_code": "41",
+        "pages": 1,
+        "payload_sha256": "c5c0ddca57c342f8c528444c842b11ae8604c99c6a8bd71afb2902f17831d6a2"
+      }
+    ],
+    "used_pages": 1,
+    "valid_id_copies": 1
+  }
+}

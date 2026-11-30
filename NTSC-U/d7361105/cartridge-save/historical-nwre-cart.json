@@ -1,0 +1,48 @@
+{
+  "id": "historical-nwre-cart",
+  "game": "Wave Race 64 - Kawasaki Jet Ski (USA) (Rev 1)",
+  "cartridge_id": "d7361105",
+  "region": "NTSC-U",
+  "revision": "1",
+  "type": "cartridge-save",
+  "description": "All championship modes unlocked including reverse mode, Glacier Coast and Twilight City courses unlocked, and dolphin code unlocked (100%)",
+  "author": "MattKimura (collection maintainer; original save author not credited)",
+  "source": {
+    "page_url": "https://github.com/MattKimura/Emulator-Saves",
+    "download_url": "https://raw.githubusercontent.com/heyjonanderson/N64GameSaves/5356501d464ca33016aede05386f153e6bc7cc9c/originals/Wave%20Race%2064/WAVE%20RACE%2064.eep",
+    "format": "project64",
+    "sha256": "4fbb09a048d743d1122b52c27a24cfb2ac35ca14bd0a594d968917fd26b9b533",
+    "size_bytes": 512
+  },
+  "distribution": {
+    "mode": "external",
+    "permission": "not-established",
+    "evidence_url": null
+  },
+  "conversion": {
+    "repair_dex_checksums": false,
+    "pad_free_pages": false
+  },
+  "artifact": {
+    "path": "NTSC-U/d7361105/cartridge-save/historical-nwre-cart/save.eep",
+    "sha256": "4fbb09a048d743d1122b52c27a24cfb2ac35ca14bd0a594d968917fd26b9b533",
+    "size_bytes": 512,
+    "byte_order": "big-endian"
+  },
+  "compatibility": {
+    "status": "format-validated",
+    "hardware_tested": false,
+    "three_dos_version": null,
+    "evidence_url": null,
+    "notes": "Format and source-archive output hashes checked; console restoration and progress have not been tested. Archive review: GameFAQs VC save (all cups) is less complete; this one includes the dolphin. ROM is Rev 1; source revision unknown."
+  },
+  "installation": {
+    "category": "hardware-required",
+    "method": "programmer-or-flashcart",
+    "requirements": [
+      "Compatible flashcart or cartridge programmer",
+      "Matching USA game and a backup of the existing save"
+    ]
+  },
+  "memory_type": "eeprom-4k"
+}

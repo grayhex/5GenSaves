@@ -1,0 +1,48 @@
+{
+  "id": "historical-cfze-cart",
+  "game": "F-Zero X (USA)",
+  "cartridge_id": "7a9cfa1e",
+  "region": "NTSC-U",
+  "revision": "0",
+  "type": "cartridge-save",
+  "description": "All cups unlocked and complete, all vehicles and difficulties unlocked, all staff ghosts beaten, every single trophy collected for every racer for every cup for every difficulty (100%)",
+  "author": "MattKimura (collection maintainer; original save author not credited)",
+  "source": {
+    "page_url": "https://github.com/MattKimura/Emulator-Saves",
+    "download_url": "https://raw.githubusercontent.com/heyjonanderson/N64GameSaves/5356501d464ca33016aede05386f153e6bc7cc9c/originals/F-Zero%20X/F-ZERO%20X.sra",
+    "format": "project64",
+    "sha256": "03a150e0cd52ee6829da41079fbce22bd04bed86fc98bda425c91ce18b298a80",
+    "size_bytes": 32768
+  },
+  "distribution": {
+    "mode": "external",
+    "permission": "not-established",
+    "evidence_url": null
+  },
+  "conversion": {
+    "repair_dex_checksums": false,
+    "pad_free_pages": false
+  },
+  "artifact": {
+    "path": "NTSC-U/7a9cfa1e/cartridge-save/historical-cfze-cart/save.sra",
+    "sha256": "72033705a47f254d3becc5f0d1c0d209c7d6a715f0fe665b9a37dfe5efdbf054",
+    "size_bytes": 32768,
+    "byte_order": "big-endian"
+  },
+  "compatibility": {
+    "status": "format-validated",
+    "hardware_tested": false,
+    "three_dos_version": null,
+    "evidence_url": null,
+    "notes": "Format and source-archive output hashes checked; console restoration and progress have not been tested. Archive review: GameFAQs has only partial saves (Master Class / Expert, and one \"Japan\" upload). This 100% one used instead. \"F-ZERO X\" header reads correctly after byteswap."
+  },
+  "installation": {
+    "category": "hardware-required",
+    "method": "programmer-or-flashcart",
+    "requirements": [
+      "Compatible flashcart or cartridge programmer",
+      "Matching USA game and a backup of the existing save"
+    ]
+  },
+  "memory_type": "sram"
+}

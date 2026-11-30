@@ -1,0 +1,49 @@
+{
+  "id": "historical-nbme-cart",
+  "game": "Bomberman 64 (USA)",
+  "cartridge_id": "89eefc64",
+  "region": "NTSC-U",
+  "revision": "0",
+  "type": "cartridge-save",
+  "description": "File 1: Hard Mode, game cleared with all Gold Cards and Costume Pieces obtained. File 2: Normal Mode, game cleared with all Gold Cards and Costume Pieces obtained. Music player, view credits, and full power mode available in the options menu. Custom Bomberman \"BOMBER\" (100%)",
+  "author": "MattKimura (collection maintainer; original save author not credited)",
+  "source": {
+    "page_url": "https://github.com/MattKimura/Emulator-Saves",
+    "download_url": "https://raw.githubusercontent.com/heyjonanderson/N64GameSaves/5356501d464ca33016aede05386f153e6bc7cc9c/originals/Bomberman%2064/Bomberman%2064.zip",
+    "format": "project64",
+    "sha256": "4444f51832763ef860446ee32faf21c29d72ad4f336bcffcea0a4b6d83386cbf",
+    "size_bytes": 1226
+  },
+  "distribution": {
+    "mode": "external",
+    "permission": "not-established",
+    "evidence_url": null
+  },
+  "conversion": {
+    "repair_dex_checksums": false,
+    "pad_free_pages": false,
+    "archive_member": "Bomberman 64 (U) [!].eep"
+  },
+  "artifact": {
+    "path": "NTSC-U/89eefc64/cartridge-save/historical-nbme-cart/save.eep",
+    "sha256": "4466cca47953fd4899772ae849b2a6e05be28e5df1a0519db72786b5f00b2660",
+    "size_bytes": 512,
+    "byte_order": "big-endian"
+  },
+  "compatibility": {
+    "status": "format-validated",
+    "hardware_tested": false,
+    "three_dos_version": null,
+    "evidence_url": null,
+    "notes": "Format and source-archive output hashes checked; console restoration and progress have not been tested. Archive review: GameFAQs only has a Controller Pak character note."
+  },
+  "installation": {
+    "category": "hardware-required",
+    "method": "programmer-or-flashcart",
+    "requirements": [
+      "Compatible flashcart or cartridge programmer",
+      "Matching USA game and a backup of the existing save"
+    ]
+  },
+  "memory_type": "eeprom-4k"
+}

@@ -1,0 +1,56 @@
+{
+  "id": "historical-ngme-pak",
+  "game": "Goemon's Great Adventure (USA)",
+  "cartridge_id": "17e9b6a1",
+  "region": "NTSC-U",
+  "revision": "0",
+  "type": "controller-pak",
+  "description": "The game is 100% completed. All 44 passes obtained. All 12 alternative costumes unlocked. 99 Lives. 999 coins.",
+  "author": "LifeIsABeach2",
+  "source": {
+    "page_url": "https://gamefaqs.gamespot.com/n64/915334-goemons-great-adventure/saves",
+    "download_url": "https://raw.githubusercontent.com/heyjonanderson/N64GameSaves/5356501d464ca33016aede05386f153e6bc7cc9c/originals/_controller_pak/Goemon%27s%20Great%20Adventure/goemons-great-adventure.29441.n64",
+    "format": "dexdrive",
+    "sha256": "65908256a0ad3eee063302470533aec46c879e10b528ff5008c9baab75bc6b15",
+    "size_bytes": 36928
+  },
+  "distribution": {
+    "mode": "external",
+    "permission": "not-established",
+    "evidence_url": null
+  },
+  "conversion": {
+    "repair_dex_checksums": false,
+    "pad_free_pages": false
+  },
+  "artifact": {
+    "path": "NTSC-U/17e9b6a1/controller-pak/historical-ngme-pak/controller_pak.img",
+    "sha256": "c88839c09a6d8a50776d651fb115bcc24ef5dbbcb1dadc6d4e6016792eec6148",
+    "size_bytes": 32768
+  },
+  "compatibility": {
+    "status": "structurally-validated",
+    "hardware_tested": false,
+    "three_dos_version": null,
+    "evidence_url": null,
+    "notes": "Format and source-archive output hashes checked; console restoration and progress have not been tested. Archive review: "
+  },
+  "installation": {
+    "category": "direct",
+    "method": "sd-card-controller-pak",
+    "requirements": []
+  },
+  "inspection": {
+    "notes": [
+      {
+        "slot": 3,
+        "game_code": "NGME",
+        "company_code": "A4",
+        "pages": 7,
+        "payload_sha256": "929bf514df211878da3f1cc4e7f771b27215d9d9cdae5d5bc63d7aee6ced4fe4"
+      }
+    ],
+    "used_pages": 7,
+    "valid_id_copies": 4
+  }
+}

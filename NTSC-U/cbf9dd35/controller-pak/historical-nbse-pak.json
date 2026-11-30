@@ -1,0 +1,64 @@
+{
+  "id": "historical-nbse-pak",
+  "game": "All-Star Baseball 99 (USA)",
+  "cartridge_id": "cbf9dd35",
+  "region": "NTSC-U",
+  "revision": "0",
+  "type": "controller-pak",
+  "description": "This contains T64's all-star roster for the Pirates. It has all the big named players.",
+  "author": "ACA",
+  "source": {
+    "page_url": "https://gamefaqs.gamespot.com/n64/196585-all-star-baseball-99/saves",
+    "download_url": "https://raw.githubusercontent.com/heyjonanderson/N64GameSaves/5356501d464ca33016aede05386f153e6bc7cc9c/originals/_controller_pak/All-Star%20Baseball%2099/all-star-baseball-99.1131.n64",
+    "format": "dexdrive",
+    "sha256": "f7e6fd6a01a8797ca381d824b735b4eae14920a219a10f1d8342f7416c5390e4",
+    "size_bytes": 36928
+  },
+  "distribution": {
+    "mode": "external",
+    "permission": "not-established",
+    "evidence_url": null
+  },
+  "conversion": {
+    "repair_dex_checksums": true,
+    "pad_free_pages": false
+  },
+  "artifact": {
+    "path": "NTSC-U/cbf9dd35/controller-pak/historical-nbse-pak/controller_pak.img",
+    "sha256": "a58dfa9d500439e82e980bcfbeb3036b372ab04a1babbb7606e644669c9ad507",
+    "size_bytes": 32768
+  },
+  "compatibility": {
+    "status": "structurally-validated",
+    "hardware_tested": false,
+    "three_dos_version": null,
+    "evidence_url": null,
+    "notes": "Format and source-archive output hashes checked; console restoration and progress have not been tested. Archive review: Roster/season data, not an unlock save."
+  },
+  "installation": {
+    "category": "direct",
+    "method": "sd-card-controller-pak",
+    "requirements": []
+  },
+  "inspection": {
+    "notes": [
+      {
+        "slot": 0,
+        "game_code": "NBSE",
+        "company_code": "51",
+        "pages": 107,
+        "payload_sha256": "55282033bc527ea97a74547a7cddf15cec78415c8cb08394715c6815a37d668d"
+      },
+      {
+        "slot": 1,
+        "game_code": "NBSE",
+        "company_code": "51",
+        "pages": 15,
+        "payload_sha256": "5dd128f114b921eec35d84e74174b8365eb2b952cd8e721c0a4bf374cf91b12a"
+      }
+    ],
+    "used_pages": 122,
+    "valid_id_copies": 1
+  },
+  "progress_label": "Shared Progress"
+}

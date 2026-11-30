@@ -1,0 +1,56 @@
+{
+  "id": "historical-nxfe-pak",
+  "game": "Xena - Warrior Princess - The Talisman of Fate (USA)",
+  "cartridge_id": "9684939c",
+  "region": "NTSC-U",
+  "revision": "0",
+  "type": "controller-pak",
+  "description": "This is a save containing Despair as a playable character unlocked by T64.",
+  "author": "ACA",
+  "source": {
+    "page_url": "https://gamefaqs.gamespot.com/n64/199364-xena-warrior-princess-the-talisman-of-fate/saves",
+    "download_url": "https://raw.githubusercontent.com/heyjonanderson/N64GameSaves/5356501d464ca33016aede05386f153e6bc7cc9c/originals/_controller_pak/Xena%20Warrior%20Princess%20The%20Talisman%20of%20Fate/xena-warrior-princess-the-talisman-of-fate.1554.n64",
+    "format": "dexdrive",
+    "sha256": "9f779fe85c8bd4144001af7cf4123716dfe0e4ec4f82bb759f349674de2ad831",
+    "size_bytes": 36928
+  },
+  "distribution": {
+    "mode": "external",
+    "permission": "not-established",
+    "evidence_url": null
+  },
+  "conversion": {
+    "repair_dex_checksums": true,
+    "pad_free_pages": false
+  },
+  "artifact": {
+    "path": "NTSC-U/9684939c/controller-pak/historical-nxfe-pak/controller_pak.img",
+    "sha256": "a9d3cac97fa13e60e9cfba8fb0072100461d46c0bffb3c58476a9f15dbb37a36",
+    "size_bytes": 32768
+  },
+  "compatibility": {
+    "status": "structurally-validated",
+    "hardware_tested": false,
+    "three_dos_version": null,
+    "evidence_url": null,
+    "notes": "Format and source-archive output hashes checked; console restoration and progress have not been tested. Archive review: "
+  },
+  "installation": {
+    "category": "direct",
+    "method": "sd-card-controller-pak",
+    "requirements": []
+  },
+  "inspection": {
+    "notes": [
+      {
+        "slot": 0,
+        "game_code": "NXFE",
+        "company_code": "6O",
+        "pages": 1,
+        "payload_sha256": "212df382731d276c949401a4f6b0051f68e8eadcfedf3b4ad03f2e009e0d679f"
+      }
+    ],
+    "used_pages": 1,
+    "valid_id_copies": 1
+  }
+}

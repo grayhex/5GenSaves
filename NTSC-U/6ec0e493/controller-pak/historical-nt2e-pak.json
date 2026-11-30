@@ -1,0 +1,56 @@
+{
+  "id": "historical-nt2e-pak",
+  "game": "Turok 2 - Seeds of Evil (USA) (Rev 1)",
+  "cartridge_id": "6ec0e493",
+  "region": "NTSC-U",
+  "revision": "1",
+  "type": "controller-pak",
+  "description": "All keys, Talismans, and nuke pieces and starts you at final save point in the game",
+  "author": "TenebrusoM",
+  "source": {
+    "page_url": "https://gamefaqs.gamespot.com/n64/199127-turok-2-seeds-of-evil/saves",
+    "download_url": "https://raw.githubusercontent.com/heyjonanderson/N64GameSaves/5356501d464ca33016aede05386f153e6bc7cc9c/originals/_controller_pak/Turok%202%20Seeds%20of%20Evil/turok-2-seeds-of-evil.1084.n64",
+    "format": "dexdrive",
+    "sha256": "54346bfff0e273ec33fab235f53c9289b11d96da4b1c687a10913dc5669f19d9",
+    "size_bytes": 36928
+  },
+  "distribution": {
+    "mode": "external",
+    "permission": "not-established",
+    "evidence_url": null
+  },
+  "conversion": {
+    "repair_dex_checksums": true,
+    "pad_free_pages": false
+  },
+  "artifact": {
+    "path": "NTSC-U/6ec0e493/controller-pak/historical-nt2e-pak/controller_pak.img",
+    "sha256": "05c9f9f18895a3605ed4ba2eaeba876907e28b2804532b44b5ce8b6f4e7e2af3",
+    "size_bytes": 32768
+  },
+  "compatibility": {
+    "status": "structurally-validated",
+    "hardware_tested": false,
+    "three_dos_version": null,
+    "evidence_url": null,
+    "notes": "Format and source-archive output hashes checked; console restoration and progress have not been tested. Archive review: "
+  },
+  "installation": {
+    "category": "direct",
+    "method": "sd-card-controller-pak",
+    "requirements": []
+  },
+  "inspection": {
+    "notes": [
+      {
+        "slot": 0,
+        "game_code": "NT2E",
+        "company_code": "51",
+        "pages": 90,
+        "payload_sha256": "67e70657a44f56aa53ee756fb9b4e7d50ecf7701bae62cd544f60627c2b5f19d"
+      }
+    ],
+    "used_pages": 90,
+    "valid_id_copies": 1
+  }
+}

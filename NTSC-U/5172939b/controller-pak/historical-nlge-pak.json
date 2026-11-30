@@ -1,0 +1,58 @@
+{
+  "id": "historical-nlge-pak",
+  "game": "LEGO Racers (USA) (En,Fr,De,Es,It,Nl,Sv,No,Da,Fi)",
+  "cartridge_id": "5172939b",
+  "region": "NTSC-U",
+  "revision": "0",
+  "type": "controller-pak",
+  "description": "Not stated",
+  "author": "madmodder123 (repo)",
+  "source": {
+    "page_url": "https://github.com/madmodder123/retropie_saves/tree/2848dd20b5c3b4958db6750f098ae1f62f1a2e6e/n64",
+    "download_url": "https://raw.githubusercontent.com/heyjonanderson/N64GameSaves/5356501d464ca33016aede05386f153e6bc7cc9c/originals/_controller_pak/LEGO%20Racers/LEGO%20Racers%20%28U%29%20%5B%21%5D.mpk",
+    "format": "multipak",
+    "sha256": "f0b8cae960aaece12dfb01adb2a244b2d600b13dc9144b447d2520e28b88221b",
+    "size_bytes": 131072
+  },
+  "distribution": {
+    "mode": "external",
+    "permission": "not-established",
+    "evidence_url": null
+  },
+  "conversion": {
+    "repair_dex_checksums": false,
+    "pad_free_pages": false,
+    "bank": 0
+  },
+  "artifact": {
+    "path": "NTSC-U/5172939b/controller-pak/historical-nlge-pak/controller_pak.img",
+    "sha256": "eb61eb55e4e2db005abecadfd383f37ffc920bf44ad7c0d1d1966493fad3786d",
+    "size_bytes": 32768
+  },
+  "compatibility": {
+    "status": "structurally-validated",
+    "hardware_tested": false,
+    "three_dos_version": null,
+    "evidence_url": null,
+    "notes": "Format and source-archive output hashes checked; console restoration and progress have not been tested. Archive review: Completion not stated."
+  },
+  "installation": {
+    "category": "direct",
+    "method": "sd-card-controller-pak",
+    "requirements": []
+  },
+  "inspection": {
+    "notes": [
+      {
+        "slot": 0,
+        "game_code": "NLGE",
+        "company_code": "5Q",
+        "pages": 62,
+        "payload_sha256": "7f76fa38ec0b710c16cd60734427c5ddecce97b46ee584ee747c976ca9cf2ff4"
+      }
+    ],
+    "used_pages": 62,
+    "valid_id_copies": 4
+  },
+  "progress_label": "Shared Progress"
+}
