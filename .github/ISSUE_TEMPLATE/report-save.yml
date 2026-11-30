@@ -1,0 +1,74 @@
+name: Describe a save you tested
+description: Tell players what an existing save contains, or report a loading problem. No new upload needed.
+title: "[Test report] "
+body:
+  - type: markdown
+    attributes:
+      value: |
+        Tested an Untested save? Help everyone choose their progress.
+        Tell us what you actually observed. A maintainer updates the existing entry after reviewing your report; you do not need to upload the save again or edit the repository.
+        This report is public. Do not attach ROMs, firmware or private information.
+  - type: input
+    id: save_id
+    attributes:
+      label: Save ID
+      description: Prefilled from the save card. Keep it so we update the exact download you tested.
+    validations:
+      required: true
+  - type: input
+    id: game
+    attributes:
+      label: Game
+    validations:
+      required: true
+  - type: dropdown
+    id: device
+    attributes:
+      label: Where did you test it?
+      options:
+        - Analogue 3D - Virtual Controller Pak
+        - Analogue 3D - Memory
+        - SummerCart64 - physical Controller Pak
+        - SummerCart64 - cartridge save
+        - EverDrive 64 - physical Controller Pak
+        - EverDrive 64 - cartridge save
+        - Emulator (include name and version below)
+    validations:
+      required: true
+  - type: dropdown
+    id: outcome
+    attributes:
+      label: What happened?
+      options:
+        - Loaded and played successfully
+        - Loaded but the progress differs from the description
+        - Could not load or encountered problems
+    validations:
+      required: true
+  - type: textarea
+    id: progress
+    attributes:
+      label: What progress did you observe?
+      description: Mention save slot, checkpoint, levels, characters, minigames, tracks or secrets. Describe only what you checked; avoid guessing 100% completion.
+      placeholder: "Slot 1 starts on the last level. I loaded it and played the opening section. Other slots were empty."
+    validations:
+      required: true
+  - type: textarea
+    id: setup
+    attributes:
+      label: Device and game details
+      description: Include your menu/emulator version and matching game region/revision if known. For Analogue 3D, include the 3DOS version and eight-digit game-folder ID. Say what you know; do not guess.
+    validations:
+      required: true
+  - type: textarea
+    id: evidence
+    attributes:
+      label: Test steps and evidence
+      description: Explain how you restored the file, which menu/slot you opened, and whether normal saving and reloading worked. Screenshots or a video link can help; no ROM or save upload is required.
+  - type: checkboxes
+    id: confirmation
+    attributes:
+      label: Confirmation
+      options:
+        - label: I tested the archive's exact downloaded save and described my observations on the device above. Copying a file alone is not a successful restore test.
+          required: true

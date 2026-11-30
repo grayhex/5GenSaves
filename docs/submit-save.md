@@ -44,3 +44,7 @@ A maintainer reviews the issue, checks file integrity and cartridge identity, re
 You can also submit a save yourself using a pull request; see [CONTRIBUTING.md](../CONTRIBUTING.md).
 
 > Maintainers: see the [intake checklist](maintainers/intake.md) and [release preparation](maintainers/releases.md).
+
+## Describe an existing save after testing it
+
+On the game's page, choose **Tested this save? Add progress details** under the exact save you downloaded. The report form fills in the game and save ID. Choose your device, explain whether it loaded, and describe the progress you observed. Include firmware/menu details you know and optional evidence. You do not need to re-upload the file. After review, a maintainer updates the existing description and links your report. Testing on a flashcart does not count as testing on Analogue 3D.

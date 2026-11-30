@@ -65,6 +65,10 @@ Project and source-metadata license notices are copied into the Pages `licenses/
 
 ## Themes and counts
 
-`web/theme.mjs` applies the saved light/dark preference before paint and otherwise follows the system theme. The same toggle is available on every page. The hero artwork is light in light mode and dark in dark mode; retail covers retain their colors and aspect ratios. The shared SVG mark supplies the header logo and favicon.
+`web/theme.mjs` applies the saved light/dark preference before paint and defaults to dark for new visitors, regardless of the system theme. The same toggle is available on every page. The hero artwork is light in light mode and dark in dark mode; retail covers retain their colors and aspect ratios. The shared SVG mark supplies the header logo and favicon.
 
-Card and banner labels derive from `readyDownloads` and count distinct save IDs per device, never research-only sources or unavailable placeholders. One save offered on SC64 and ED64 is counted once in each device label. Missing native Memories use a disabled gold button with no download URL.
+Card and banner labels derive from `readyDownloads` and count distinct audited game-content identities per device (save IDs when no audit exists), never research-only sources or unavailable placeholders. One save offered on SC64 and ED64 is counted once in each device label. Every row reserves Memory, Controller Pak and flashcart positions; unavailable targets use disabled buttons without download URLs.
+
+## Content audit and player descriptions
+
+[Content audit](content-audit.md) documents the full original-to-export comparison, equivalent-source grouping and the player test-report form. Run it when prepared exports change. Existing descriptions and file hashes remain scoped to a specific content identity. Player reports are reviewed before updating the existing manifest; flashcart tests never become Analogue 3D hardware verification automatically.

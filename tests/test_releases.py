@@ -213,10 +213,12 @@ class ReleaseTests(unittest.TestCase):
         for game in catalog["games"]:
             self.assertEqual(
                 game["ready_save_count"],
-                sum(
-                    bool(s["downloads"])
-                    for s in catalog["saves"]
-                    if s["id"] in game["save_ids"]
+                len(
+                    {
+                        s.get("content_id", s["id"])
+                        for s in catalog["saves"]
+                        if s["id"] in game["save_ids"] and s["downloads"]
+                    }
                 ),
             )
 

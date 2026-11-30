@@ -7,9 +7,9 @@ A community archive for **Analogue 3D** players. Find your game, choose your pro
 **[Browse the save shelf →](https://grayhex.github.io/Analogue3DSaves/)** · **[Share Your Memory →](https://github.com/grayhex/Analogue3DSaves/issues/new?template=submit-save.yml)**
 
 <!-- catalog-stats:start -->
-**139 games with downloads · 0 A3D Memories · 175 C-Pack · 239 SC64 · 239 ED64**
+**139 games with downloads · 0 A3D Memories · 158 C-Pack · 220 SC64 · 220 ED64**
 
-Counts show distinct available saves for each device. Console restoration tests are pending.
+Counts show distinct progress variants for each device. Console restoration tests are pending.
 <!-- catalog-stats:end -->
 
 ## Download a save
@@ -37,6 +37,8 @@ Use the small corner switch to choose a light or dark theme; your preference is 
 Choose **Share Your Memory** on a game's page. Sign in to GitHub, describe your progress and attach a ZIP of your original Memory, Controller Pak, flashcart or emulator save. Confirm that you have the right to share it. A maintainer handles format checks, supported conversions and publication with your credit. Unknown progress is labeled **Untested**.
 
 You do not need Git, Python or a converter. See the [submission guide](docs/submit-save.md) for help finding your file.
+
+**Played an Untested save?** Select **Tested this save? Add progress details** beneath its downloads. Describe the checkpoint, unlocks or slots you actually checked and which device you used. A maintainer reviews the report and updates that save's description; no new upload is needed.
 
 ## About the archive
 

@@ -681,6 +681,14 @@
         "steps"
       ],
       "additionalProperties": false
+    },
+    "content_id": {
+      "type": "string",
+      "pattern": "^[0-9a-f]{64}$"
+    },
+    "progress_evidence_url": {
+      "type": "string",
+      "pattern": "^https://[^\\s]+$"
     }
   },
   "required": [

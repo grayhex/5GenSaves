@@ -1880,19 +1880,6 @@ button:disabled {
   flex: 0 0 56px;
   object-fit: contain;
 }
-.button .share-icon,
-.game-intro .button-icon {
-  width: 34px;
-  height: 34px;
-  flex-basis: 34px;
-}
-.button:has(.share-icon),
-.game-intro .button:has(.button-icon) {
-  gap: 4px;
-}
-.site-header .button:has(.share-icon) {
-  padding: 5px 10px 5px 4px;
-}
 .device-downloads {
   display: grid;
   grid-template-columns: repeat(4, minmax(0, 1fr));
@@ -1925,22 +1912,7 @@ button:disabled {
     grid-template-columns: 1fr;
   }
 }
-@media (max-width: 430px) {
-  .site-header .share-icon {
-    width: 26px;
-    height: 26px;
-    flex-basis: 26px;
-  }
-  .site-header .button:has(.share-icon) {
-    padding-inline: 2px 6px;
-    gap: 0;
-  }
-}
 
-.share-icon,
-.game-intro .button-icon {
-  filter: brightness(2);
-}
 /* Device labels are text, not the larger decorative arrow spans. */
 .device-button > span {
   font-size: 12px;
@@ -1988,5 +1960,36 @@ button:disabled {
   .flashcart-instructions {
     grid-template-columns: 1fr;
     gap: 12px;
+  }
+}
+/* Each progress variant reserves the same Memory, Pak and flashcart slots. */
+.device-downloads {
+  grid-template-columns: repeat(3, minmax(0, 1fr));
+}
+.flashcart-alternatives {
+  display: grid;
+  gap: 10px;
+}
+.save-medium {
+  margin: 0 0 10px;
+  font-size: 11px;
+  font-weight: 650;
+  color: var(--muted);
+}
+.progress-copy .content-scope {
+  font-size: 12px;
+  color: var(--muted);
+  margin-bottom: 8px;
+}
+.report-save-link {
+  margin-top: 20px;
+  font-size: 12px;
+  gap: 8px;
+  text-decoration: underline;
+  text-underline-offset: 3px;
+}
+@media (max-width: 900px) {
+  .device-downloads {
+    grid-template-columns: 1fr;
   }
 }

@@ -10,6 +10,8 @@ import {
   shareUrl,
   deviceCounts,
   flashcartOffer,
+  progressVariants,
+  testReportUrl,
 } from "../model.mjs";
 
 const catalog = JSON.parse(
@@ -136,6 +138,7 @@ test("device counters count distinct available save IDs, not exports or pending 
   const second = {
     ...structuredClone(first),
     id: "two",
+    content_id: "different-progress",
     downloads: [{ device: "summercart64", media: "controller-pak" }],
   };
   const unavailable = {
@@ -155,4 +158,29 @@ test("device counters count distinct available save IDs, not exports or pending 
     summercart64: 0,
     everdrive64: 0,
   });
+});
+
+test("Quake II equivalent sources share one progress row; different Perfect Dark media remain separate", () => {
+  const quake = catalog.games.find((g) => g.game_code === "NQ2E");
+  const variants = progressVariants(catalog, quake);
+  assert.equal(variants.length, 1);
+  assert.equal(
+    variants[0].description,
+    "This will take you to the last level.",
+  );
+  assert.equal(variants[0].distribution.mode, "bundled");
+  assert.equal(variants[0].equivalent_sources.length, 2);
+  assert.equal(variants[0].compatibility.hardware_tested, false);
+  const dark = catalog.games.find((g) => g.game_code === "NPDE");
+  assert.equal(progressVariants(catalog, dark).length, 2);
+  assert.deepEqual(
+    new Set(progressVariants(catalog, dark).map((s) => s.type)),
+    new Set(["cartridge-save", "controller-pak"]),
+  );
+  const report = new URL(testReportUrl(variants[0]));
+  assert.equal(report.searchParams.get("template"), "report-save.yml");
+  assert.equal(report.searchParams.get("save_id"), variants[0].id);
+  const copies = structuredClone(variants);
+  copies.push({ ...copies[0], id: "same-game-content-another-source" });
+  assert.equal(deviceCounts(copies).summercart64, 1);
 });

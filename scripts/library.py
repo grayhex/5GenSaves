@@ -6,13 +6,16 @@ from releases import validate_download
 from linked import validate_external
 from cartridge import MEMORY_SIZES, FORMATS
 from bundles import validate_bundle
+from content import attach_content
 
 
-def enrich(root, saves, cartridges, load, safe_path):
+def enrich(root, saves, cartridges, load, safe_path, *, check_content=True):
     by_save = {s["id"]: s for s in saves}
     report = load(root / "data/historical.json")
     historical = {s["id"]: s for s in report["sources"]}
     for save in saves:
+        if "content_id" in save:
+            raise ValueError("content identities are generated from the content audit")
         if save.get("downloads"):
             raise ValueError("declare prepared downloads only in data/downloads.json")
         if save.get("flashcart_bundle"):
@@ -57,6 +60,8 @@ def enrich(root, saves, cartridges, load, safe_path):
         ).validate(bundle)
         validate_bundle(by_save[identity], bundle, root, safe_path)
         by_save[identity]["flashcart_bundle"] = bundle
+    if check_content:
+        attach_content(root, saves, cartridges, load)
     schema = load(root / "schema/catalog.schema.json")["properties"][
         "historical_sources"
     ]["items"]
@@ -161,9 +166,14 @@ def enrich(root, saves, cartridges, load, safe_path):
             identity, title, save["region"], cart["game_code"], save["cartridge_id"]
         )
         game["save_ids"].append(save["id"])
-        if save["downloads"]:
-            game["ready_save_count"] += 1
     for game in games.values():
+        game["ready_save_count"] = len(
+            {
+                by_save[s].get("content_id", s)
+                for s in game["save_ids"]
+                if by_save[s]["downloads"]
+            }
+        )
         for field in ("cartridge_ids", "save_ids", "historical_source_ids"):
             game[field].sort()
     return {

@@ -139,7 +139,7 @@ if (process.argv.includes("--update-readme")) {
   const tested = catalog.saves.filter(
     (save) => save.compatibility.hardware_tested,
   ).length;
-  const statistics = `<!-- catalog-stats:start -->\n**${readyGames} games with downloads · ${counts["analogue3d-memory"]} A3D Memories · ${counts["analogue3d-controller-pak"]} C-Pack · ${counts.summercart64} SC64 · ${counts.everdrive64} ED64**\n\nCounts show distinct available saves for each device. ${tested ? `${tested} saves have documented console tests.` : "Console restoration tests are pending."}\n<!-- catalog-stats:end -->`;
+  const statistics = `<!-- catalog-stats:start -->\n**${readyGames} games with downloads · ${counts["analogue3d-memory"]} A3D Memories · ${counts["analogue3d-controller-pak"]} C-Pack · ${counts.summercart64} SC64 · ${counts.everdrive64} ED64**\n\nCounts show distinct progress variants for each device. ${tested ? `${tested} saves have documented console tests.` : "Console restoration tests are pending."}\n<!-- catalog-stats:end -->`;
   if (
     !original.includes("<!-- catalog-stats:start -->") ||
     !original.includes("<!-- catalog-stats:end -->")
