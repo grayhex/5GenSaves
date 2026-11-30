@@ -1,0 +1,57 @@
+{
+  "id": "historical-nrpe-pak",
+  "game": "Rampage - World Tour (USA)",
+  "cartridge_id": "86766168",
+  "region": "NTSC-U",
+  "revision": "0",
+  "type": "controller-pak",
+  "description": "High levels available",
+  "author": "slodeth",
+  "source": {
+    "page_url": "https://gamefaqs.gamespot.com/n64/198410-rampage-world-tour/saves",
+    "download_url": "https://raw.githubusercontent.com/heyjonanderson/N64GameSaves/5356501d464ca33016aede05386f153e6bc7cc9c/originals/_controller_pak/Rampage%20World%20Tour/rampage-world-tour.862.n64",
+    "format": "dexdrive",
+    "sha256": "bc14177fb0c6aaa5879bcd6ca3e49588e5f55064a4df76dd6db47f582f923472",
+    "size_bytes": 36928
+  },
+  "distribution": {
+    "mode": "external",
+    "permission": "not-established",
+    "evidence_url": null
+  },
+  "conversion": {
+    "repair_dex_checksums": true,
+    "pad_free_pages": false
+  },
+  "artifact": {
+    "path": "NTSC-U/86766168/controller-pak/historical-nrpe-pak/controller_pak.img",
+    "sha256": "2f3cacf57fc0f64e1f47ecf0eee63f6458adcf4617268e99792e69948bed4bbf",
+    "size_bytes": 32768
+  },
+  "compatibility": {
+    "status": "structurally-validated",
+    "hardware_tested": false,
+    "three_dos_version": null,
+    "evidence_url": null,
+    "notes": "Format and source-archive output hashes checked; console restoration and progress have not been tested. Archive review: High levels, completion unclear."
+  },
+  "installation": {
+    "category": "direct",
+    "method": "sd-card-controller-pak",
+    "requirements": []
+  },
+  "inspection": {
+    "notes": [
+      {
+        "slot": 0,
+        "game_code": "NRPE",
+        "company_code": "5D",
+        "pages": 7,
+        "payload_sha256": "2b6a0e8b70619af9e570767a047376e54885c3c88e3fc63c56d3634133feb701"
+      }
+    ],
+    "used_pages": 7,
+    "valid_id_copies": 1
+  },
+  "progress_label": "Shared Progress"
+}

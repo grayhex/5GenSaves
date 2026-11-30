@@ -1,0 +1,56 @@
+{
+  "id": "historical-nwme-pak",
+  "game": "WCW Mayhem (USA)",
+  "cartridge_id": "d90e6a67",
+  "region": "NTSC-U",
+  "revision": "0",
+  "type": "controller-pak",
+  "description": "All the hidden wrestlers unlocked.",
+  "author": "nyctenebruso",
+  "source": {
+    "page_url": "https://gamefaqs.gamespot.com/n64/199281-wcw-mayhem/saves",
+    "download_url": "https://raw.githubusercontent.com/heyjonanderson/N64GameSaves/5356501d464ca33016aede05386f153e6bc7cc9c/originals/_controller_pak/WCW%20Mayhem/wcw-mayhem.1003.n64",
+    "format": "dexdrive",
+    "sha256": "40cae36f1b16aa49aef52dd6ea75ebca841a28f98a187f9227f4a4843d64422f",
+    "size_bytes": 36928
+  },
+  "distribution": {
+    "mode": "external",
+    "permission": "not-established",
+    "evidence_url": null
+  },
+  "conversion": {
+    "repair_dex_checksums": true,
+    "pad_free_pages": false
+  },
+  "artifact": {
+    "path": "NTSC-U/d90e6a67/controller-pak/historical-nwme-pak/controller_pak.img",
+    "sha256": "9e8ab28941d82fc898906e54231d82bb149302d2afa8c1d7e2677c1baf48f523",
+    "size_bytes": 32768
+  },
+  "compatibility": {
+    "status": "structurally-validated",
+    "hardware_tested": false,
+    "three_dos_version": null,
+    "evidence_url": null,
+    "notes": "Format and source-archive output hashes checked; console restoration and progress have not been tested. Archive review: "
+  },
+  "installation": {
+    "category": "direct",
+    "method": "sd-card-controller-pak",
+    "requirements": []
+  },
+  "inspection": {
+    "notes": [
+      {
+        "slot": 0,
+        "game_code": "NWME",
+        "company_code": "69",
+        "pages": 22,
+        "payload_sha256": "c834d9ec5eb2004bb3e92b27350c5e70f85e9ba987845de0ded7e28f67f37eec"
+      }
+    ],
+    "used_pages": 22,
+    "valid_id_copies": 1
+  }
+}

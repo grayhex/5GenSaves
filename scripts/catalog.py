@@ -288,7 +288,7 @@ def build(root=ROOT, artifact_root=None):
     bundled = {
         s["artifact"]["path"] for s in saves if s["distribution"]["mode"] == "bundled"
     }
-    bundled.update(d["path"] for s in saves for d in s["downloads"])
+    bundled.update(d["path"] for s in saves for d in s["downloads"] if d.get("delivery") != "external")
     # Unmanifested binaries must never enter the public region trees.
     for region in REGIONS:
         for path in (root / region).rglob("*"):
@@ -320,8 +320,8 @@ def build(root=ROOT, artifact_root=None):
     return {
         "experiments": experiments,
         **library,
-        "schema_version": 3,
-        "catalog_version": "0.3.0",
+        "schema_version": 4,
+        "catalog_version": "0.4.0",
         "regions": sorted(REGIONS),
         "saves": sorted(
             saves, key=lambda s: (s["region"], s["cartridge_id"], s["type"], s["id"])

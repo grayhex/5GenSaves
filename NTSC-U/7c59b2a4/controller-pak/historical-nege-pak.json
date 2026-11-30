@@ -1,0 +1,56 @@
+{
+  "id": "historical-nege-pak",
+  "game": "Extreme-G (USA)",
+  "cartridge_id": "7c59b2a4",
+  "region": "NTSC-U",
+  "revision": "0",
+  "type": "controller-pak",
+  "description": "Both extra bikes and the extra track unlocked (100 % complete)",
+  "author": "KeeperBvK",
+  "source": {
+    "page_url": "https://gamefaqs.gamespot.com/n64/197261-extreme-g/saves",
+    "download_url": "https://raw.githubusercontent.com/heyjonanderson/N64GameSaves/5356501d464ca33016aede05386f153e6bc7cc9c/originals/_controller_pak/Extreme-G/extreme-g.9432.n64",
+    "format": "dexdrive",
+    "sha256": "114caa19e21569712fe1873e78619ef5229c3262f43fe201da7dd4d03a13e3a5",
+    "size_bytes": 36928
+  },
+  "distribution": {
+    "mode": "external",
+    "permission": "not-established",
+    "evidence_url": null
+  },
+  "conversion": {
+    "repair_dex_checksums": false,
+    "pad_free_pages": false
+  },
+  "artifact": {
+    "path": "NTSC-U/7c59b2a4/controller-pak/historical-nege-pak/controller_pak.img",
+    "sha256": "11bfebaca2b909d454ea161ad2975116749230cd88975fcb9733a9a91537ce99",
+    "size_bytes": 32768
+  },
+  "compatibility": {
+    "status": "structurally-validated",
+    "hardware_tested": false,
+    "three_dos_version": null,
+    "evidence_url": null,
+    "notes": "Format and source-archive output hashes checked; console restoration and progress have not been tested. Archive review: "
+  },
+  "installation": {
+    "category": "direct",
+    "method": "sd-card-controller-pak",
+    "requirements": []
+  },
+  "inspection": {
+    "notes": [
+      {
+        "slot": 2,
+        "game_code": "NEGE",
+        "company_code": "51",
+        "pages": 9,
+        "payload_sha256": "ef93a5080b9c6b6a445eed183293dc637aab91caadd1941b4dfd46b4fb6edafd"
+      }
+    ],
+    "used_pages": 9,
+    "valid_id_copies": 4
+  }
+}

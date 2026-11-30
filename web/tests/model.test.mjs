@@ -55,9 +55,15 @@ test("game search and ready filters never count historical references as downloa
     "Mario Party",
   );
   const pending = structuredClone(catalog.saves[0]);
-  pending.compatibility = { status: "format-validated", hardware_tested: false };
+  pending.compatibility = {
+    status: "format-validated",
+    hardware_tested: false,
+  };
   assert.equal(isHardwareTested(pending), false);
-  pending.compatibility = { status: "hardware-verified", hardware_tested: true };
+  pending.compatibility = {
+    status: "hardware-verified",
+    hardware_tested: true,
+  };
   assert.equal(isHardwareTested(pending), true);
   assert.ok(catalog.games.length >= 100);
 });
@@ -102,6 +108,7 @@ test("cartridge profiles preserve known physical byte order and reject undeclare
   for (const [format, input] of [
     ["project64", project64],
     ["everdrive", everdrive],
+    ["everdrive-native", physical],
     ["wii-vc", physical],
     ["retroarch", srm],
   ]) {
@@ -153,4 +160,23 @@ test("ZIP preparation extracts only the declared save member", async () => {
   assert.deepEqual(await prepareSave(save, archive), raw);
   save.conversion.archive_member = "missing.mpk";
   await assert.rejects(prepareSave(save, archive), /missing/);
+});
+
+test("checked external files can be linked without implying permission to mirror them", () => {
+  const save = catalog.saves.find((s) =>
+    s.downloads?.some((d) => d.delivery === "external"),
+  );
+  assert.ok(save);
+  assert.equal(save.distribution.permission, "not-established");
+  assert.ok(readyDownloads(save).length > 0);
+  const wrong = structuredClone(save);
+  wrong.downloads[0].url = "https://example.com/unreviewed.eep";
+  assert.ok(!readyDownloads(wrong).includes(wrong.downloads[0]));
+  const memory = structuredClone(save);
+  memory.type = "memories";
+  memory.downloads.forEach((d) => {
+    d.media = "memories";
+    d.device = "analogue3d-memory";
+  });
+  assert.deepEqual(readyDownloads(memory), []);
 });

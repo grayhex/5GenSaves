@@ -1,0 +1,56 @@
+{
+  "id": "historical-ndhe-pak",
+  "game": "Dual Heroes (USA)",
+  "cartridge_id": "1935aa23",
+  "region": "NTSC-U",
+  "revision": "0",
+  "type": "controller-pak",
+  "description": "Everything done",
+  "author": "TenebrusoM",
+  "source": {
+    "page_url": "https://gamefaqs.gamespot.com/n64/197169-dual-heroes/saves",
+    "download_url": "https://raw.githubusercontent.com/heyjonanderson/N64GameSaves/5356501d464ca33016aede05386f153e6bc7cc9c/originals/_controller_pak/Dual%20Heroes/dual-heroes.1092.n64",
+    "format": "dexdrive",
+    "sha256": "ed287d02e17e2ff23d7b28ce0252035993d2ec71ded98824c9173f43ec3024ba",
+    "size_bytes": 36928
+  },
+  "distribution": {
+    "mode": "external",
+    "permission": "not-established",
+    "evidence_url": null
+  },
+  "conversion": {
+    "repair_dex_checksums": true,
+    "pad_free_pages": false
+  },
+  "artifact": {
+    "path": "NTSC-U/1935aa23/controller-pak/historical-ndhe-pak/controller_pak.img",
+    "sha256": "f4155b7c4b89a672fc4f77340bab58c4f8c04c1ae0e8f86b8aab5567eab14ebe",
+    "size_bytes": 32768
+  },
+  "compatibility": {
+    "status": "structurally-validated",
+    "hardware_tested": false,
+    "three_dos_version": null,
+    "evidence_url": null,
+    "notes": "Format and source-archive output hashes checked; console restoration and progress have not been tested. Archive review: "
+  },
+  "installation": {
+    "category": "direct",
+    "method": "sd-card-controller-pak",
+    "requirements": []
+  },
+  "inspection": {
+    "notes": [
+      {
+        "slot": 0,
+        "game_code": "NDHE",
+        "company_code": "6F",
+        "pages": 20,
+        "payload_sha256": "af1396ba7ff863b0169a1b1ed9561ac8552c1acc9bfeef86e953ddd6f273ae87"
+      }
+    ],
+    "used_pages": 20,
+    "valid_id_copies": 1
+  }
+}

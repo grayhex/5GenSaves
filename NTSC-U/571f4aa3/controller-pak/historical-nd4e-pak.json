@@ -1,0 +1,56 @@
+{
+  "id": "historical-nd4e-pak",
+  "game": "Castlevania - Legacy of Darkness (USA)",
+  "cartridge_id": "571f4aa3",
+  "region": "NTSC-U",
+  "revision": "0",
+  "type": "controller-pak",
+  "description": "100%, All Characters, All Costumes, Hard Mode Unlocked",
+  "author": "grimakis",
+  "source": {
+    "page_url": "https://gamefaqs.gamespot.com/n64/196883-castlevania-legacy-of-darkness/saves",
+    "download_url": "https://raw.githubusercontent.com/heyjonanderson/N64GameSaves/5356501d464ca33016aede05386f153e6bc7cc9c/originals/_controller_pak/Castlevania%20Legacy%20of%20Darkness/castlevania-legacy-of-darkness.22810.n64",
+    "format": "dexdrive",
+    "sha256": "bd315e14ccabdbd5f7057f2e74e5e665fa363206811207ffa574d24009d39600",
+    "size_bytes": 9792
+  },
+  "distribution": {
+    "mode": "external",
+    "permission": "not-established",
+    "evidence_url": null
+  },
+  "conversion": {
+    "repair_dex_checksums": true,
+    "pad_free_pages": true
+  },
+  "artifact": {
+    "path": "NTSC-U/571f4aa3/controller-pak/historical-nd4e-pak/controller_pak.img",
+    "sha256": "3f546599460f9fd3a78f80d01b1c3535375e4ed91b9d00d4a5b8230abb87197f",
+    "size_bytes": 32768
+  },
+  "compatibility": {
+    "status": "structurally-validated",
+    "hardware_tested": false,
+    "three_dos_version": null,
+    "evidence_url": null,
+    "notes": "Format and source-archive output hashes checked; console restoration and progress have not been tested. Archive review: "
+  },
+  "installation": {
+    "category": "direct",
+    "method": "sd-card-controller-pak",
+    "requirements": []
+  },
+  "inspection": {
+    "notes": [
+      {
+        "slot": 0,
+        "game_code": "ND4E",
+        "company_code": "A4",
+        "pages": 17,
+        "payload_sha256": "7b42182752867d33f0a5ec322648742db08e512a953fc0828d6a4f0608e2a016"
+      }
+    ],
+    "used_pages": 17,
+    "valid_id_copies": 4
+  }
+}

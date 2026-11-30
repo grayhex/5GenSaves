@@ -1,0 +1,56 @@
+{
+  "id": "historical-nsle-pak",
+  "game": "Spider-Man (USA)",
+  "cartridge_id": "e5cded18",
+  "region": "NTSC-U",
+  "revision": "0",
+  "type": "controller-pak",
+  "description": "100% completed",
+  "author": "TenebrusoM",
+  "source": {
+    "page_url": "https://gamefaqs.gamespot.com/n64/366269-spider-man/saves",
+    "download_url": "https://raw.githubusercontent.com/heyjonanderson/N64GameSaves/5356501d464ca33016aede05386f153e6bc7cc9c/originals/_controller_pak/Spider-Man/spider-man.1089.n64",
+    "format": "dexdrive",
+    "sha256": "77c2c996bdfe7394face269161bdce2783cf9090a57957fe8ca4750ae3be12f7",
+    "size_bytes": 36928
+  },
+  "distribution": {
+    "mode": "external",
+    "permission": "not-established",
+    "evidence_url": null
+  },
+  "conversion": {
+    "repair_dex_checksums": false,
+    "pad_free_pages": false
+  },
+  "artifact": {
+    "path": "NTSC-U/e5cded18/controller-pak/historical-nsle-pak/controller_pak.img",
+    "sha256": "9b82ddb31b185f3743c9da279c28697354fb22192bd76b997d962360d49c32b1",
+    "size_bytes": 32768
+  },
+  "compatibility": {
+    "status": "structurally-validated",
+    "hardware_tested": false,
+    "three_dos_version": null,
+    "evidence_url": null,
+    "notes": "Format and source-archive output hashes checked; console restoration and progress have not been tested. Archive review: "
+  },
+  "installation": {
+    "category": "direct",
+    "method": "sd-card-controller-pak",
+    "requirements": []
+  },
+  "inspection": {
+    "notes": [
+      {
+        "slot": 0,
+        "game_code": "NSLE",
+        "company_code": "52",
+        "pages": 4,
+        "payload_sha256": "d8e31488d95ed02d076f65bceba4006c673859eb3f42bef3eed64b1d8ecaf877"
+      }
+    ],
+    "used_pages": 4,
+    "valid_id_copies": 4
+  }
+}

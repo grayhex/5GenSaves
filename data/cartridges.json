@@ -2,6 +2,78 @@
   "schema_version": 1,
   "cartridges": [
     {
+      "cartridge_id": "7f3a3558",
+      "game": "007 - The World Is Not Enough (USA)",
+      "game_code": "NO7E",
+      "region": "NTSC-U",
+      "revision": "0",
+      "revision_status": "metadata-mapped",
+      "source": "https://github.com/heyjonanderson/N64GameSaves/blob/5356501d464ca33016aede05386f153e6bc7cc9c/data/games.csv"
+    },
+    {
+      "cartridge_id": "17c5222c",
+      "game": "1080 Snowboarding (Japan, USA) (En,Ja)",
+      "game_code": "NTEA",
+      "region": "NTSC-U",
+      "revision": "0",
+      "revision_status": "metadata-mapped",
+      "source": "https://github.com/heyjonanderson/N64GameSaves/blob/5356501d464ca33016aede05386f153e6bc7cc9c/data/games.csv"
+    },
+    {
+      "cartridge_id": "f035b4c4",
+      "game": "Aidyn Chronicles - The First Mage (USA) (Rev 1)",
+      "game_code": "NAYE",
+      "region": "NTSC-U",
+      "revision": "1",
+      "revision_status": "metadata-mapped",
+      "source": "https://github.com/heyjonanderson/N64GameSaves/blob/5356501d464ca33016aede05386f153e6bc7cc9c/data/games.csv"
+    },
+    {
+      "cartridge_id": "cbf9dd35",
+      "game": "All-Star Baseball 99 (USA)",
+      "game_code": "NBSE",
+      "region": "NTSC-U",
+      "revision": "0",
+      "revision_status": "metadata-mapped",
+      "source": "https://github.com/heyjonanderson/N64GameSaves/blob/5356501d464ca33016aede05386f153e6bc7cc9c/data/games.csv"
+    },
+    {
+      "cartridge_id": "be1523cd",
+      "game": "Army Men - Sarge's Heroes 2 (USA)",
+      "game_code": "N32E",
+      "region": "NTSC-U",
+      "revision": "0",
+      "revision_status": "metadata-mapped",
+      "source": "https://github.com/heyjonanderson/N64GameSaves/blob/5356501d464ca33016aede05386f153e6bc7cc9c/data/games.csv"
+    },
+    {
+      "cartridge_id": "31eb0049",
+      "game": "Automobili Lamborghini (USA)",
+      "game_code": "NLCE",
+      "region": "NTSC-U",
+      "revision": "0",
+      "revision_status": "metadata-mapped",
+      "source": "https://github.com/heyjonanderson/N64GameSaves/blob/5356501d464ca33016aede05386f153e6bc7cc9c/data/games.csv"
+    },
+    {
+      "cartridge_id": "4f9832d9",
+      "game": "Banjo-Tooie (USA)",
+      "game_code": "NB7E",
+      "region": "NTSC-U",
+      "revision": "0",
+      "revision_status": "metadata-mapped",
+      "source": "https://github.com/heyjonanderson/N64GameSaves/blob/5356501d464ca33016aede05386f153e6bc7cc9c/data/games.csv"
+    },
+    {
+      "cartridge_id": "09708fb9",
+      "game": "BattleTanx - Global Assault (USA)",
+      "game_code": "NBQE",
+      "region": "NTSC-U",
+      "revision": "0",
+      "revision_status": "metadata-mapped",
+      "source": "https://github.com/heyjonanderson/N64GameSaves/blob/5356501d464ca33016aede05386f153e6bc7cc9c/data/games.csv"
+    },
+    {
       "cartridge_id": "229dd6a9",
       "game": "Beetle Adventure Racing! (USA) (En,Fr,De)",
       "game_code": "NNSE",
@@ -9,6 +81,141 @@
       "revision": null,
       "revision_status": "unknown",
       "source": "https://github.com/TheLeggett/A3D-Manager/blob/e95fb8a2a9444553b53f34730c90c904240f655c/data/cart-names.json"
+    },
+    {
+      "cartridge_id": "a73f869f",
+      "game": "Bio F.R.E.A.K.S. (USA)",
+      "game_code": "NBFE",
+      "region": "NTSC-U",
+      "revision": "0",
+      "revision_status": "metadata-mapped",
+      "source": "https://github.com/heyjonanderson/N64GameSaves/blob/5356501d464ca33016aede05386f153e6bc7cc9c/data/games.csv"
+    },
+    {
+      "cartridge_id": "b86ab3ba",
+      "game": "Blast Corps (USA) (Rev 1)",
+      "game_code": "NBCE",
+      "region": "NTSC-U",
+      "revision": "1",
+      "revision_status": "metadata-mapped",
+      "source": "https://github.com/heyjonanderson/N64GameSaves/blob/5356501d464ca33016aede05386f153e6bc7cc9c/data/games.csv"
+    },
+    {
+      "cartridge_id": "89eefc64",
+      "game": "Bomberman 64 (USA)",
+      "game_code": "NBME",
+      "region": "NTSC-U",
+      "revision": "0",
+      "revision_status": "metadata-mapped",
+      "source": "https://github.com/heyjonanderson/N64GameSaves/blob/5356501d464ca33016aede05386f153e6bc7cc9c/data/games.csv"
+    },
+    {
+      "cartridge_id": "3897882c",
+      "game": "Bomberman 64 - The Second Attack! (USA)",
+      "game_code": "NBVE",
+      "region": "NTSC-U",
+      "revision": "0",
+      "revision_status": "metadata-mapped",
+      "source": "https://github.com/heyjonanderson/N64GameSaves/blob/5356501d464ca33016aede05386f153e6bc7cc9c/data/games.csv"
+    },
+    {
+      "cartridge_id": "8a11842c",
+      "game": "Bomberman Hero (USA)",
+      "game_code": "NBDE",
+      "region": "NTSC-U",
+      "revision": "0",
+      "revision_status": "metadata-mapped",
+      "source": "https://github.com/heyjonanderson/N64GameSaves/blob/5356501d464ca33016aede05386f153e6bc7cc9c/data/games.csv"
+    },
+    {
+      "cartridge_id": "d827b5d2",
+      "game": "Buck Bumble (USA)",
+      "game_code": "NBLE",
+      "region": "NTSC-U",
+      "revision": "0",
+      "revision_status": "metadata-mapped",
+      "source": "https://github.com/heyjonanderson/N64GameSaves/blob/5356501d464ca33016aede05386f153e6bc7cc9c/data/games.csv"
+    },
+    {
+      "cartridge_id": "9677be48",
+      "game": "Bust-A-Move '99 (USA)",
+      "game_code": "NB3E",
+      "region": "NTSC-U",
+      "revision": "0",
+      "revision_status": "metadata-mapped",
+      "source": "https://github.com/heyjonanderson/N64GameSaves/blob/5356501d464ca33016aede05386f153e6bc7cc9c/data/games.csv"
+    },
+    {
+      "cartridge_id": "9a776b7c",
+      "game": "California Speed (USA)",
+      "game_code": "NCLE",
+      "region": "NTSC-U",
+      "revision": "0",
+      "revision_status": "metadata-mapped",
+      "source": "https://github.com/heyjonanderson/N64GameSaves/blob/5356501d464ca33016aede05386f153e6bc7cc9c/data/games.csv"
+    },
+    {
+      "cartridge_id": "829d3617",
+      "game": "Castlevania (USA) (Rev 2)",
+      "game_code": "ND3E",
+      "region": "NTSC-U",
+      "revision": "2",
+      "revision_status": "metadata-mapped",
+      "source": "https://github.com/heyjonanderson/N64GameSaves/blob/5356501d464ca33016aede05386f153e6bc7cc9c/data/games.csv"
+    },
+    {
+      "cartridge_id": "571f4aa3",
+      "game": "Castlevania - Legacy of Darkness (USA)",
+      "game_code": "ND4E",
+      "region": "NTSC-U",
+      "revision": "0",
+      "revision_status": "metadata-mapped",
+      "source": "https://github.com/heyjonanderson/N64GameSaves/blob/5356501d464ca33016aede05386f153e6bc7cc9c/data/games.csv"
+    },
+    {
+      "cartridge_id": "6e74e8e6",
+      "game": "Chameleon Twist 2 (USA)",
+      "game_code": "N2VE",
+      "region": "NTSC-U",
+      "revision": "0",
+      "revision_status": "metadata-mapped",
+      "source": "https://github.com/heyjonanderson/N64GameSaves/blob/5356501d464ca33016aede05386f153e6bc7cc9c/data/games.csv"
+    },
+    {
+      "cartridge_id": "ba0a217e",
+      "game": "Cruis'n USA (USA) (Rev 2)",
+      "game_code": "NCUE",
+      "region": "NTSC-U",
+      "revision": "2",
+      "revision_status": "metadata-mapped",
+      "source": "https://github.com/heyjonanderson/N64GameSaves/blob/5356501d464ca33016aede05386f153e6bc7cc9c/data/games.csv"
+    },
+    {
+      "cartridge_id": "39a56f04",
+      "game": "CyberTiger (USA)",
+      "game_code": "NT4E",
+      "region": "NTSC-U",
+      "revision": "0",
+      "revision_status": "metadata-mapped",
+      "source": "https://github.com/heyjonanderson/N64GameSaves/blob/5356501d464ca33016aede05386f153e6bc7cc9c/data/games.csv"
+    },
+    {
+      "cartridge_id": "7721bb23",
+      "game": "Deadly Arts (USA)",
+      "game_code": "NGAE",
+      "region": "NTSC-U",
+      "revision": "0",
+      "revision_status": "metadata-mapped",
+      "source": "https://github.com/heyjonanderson/N64GameSaves/blob/5356501d464ca33016aede05386f153e6bc7cc9c/data/games.csv"
+    },
+    {
+      "cartridge_id": "f3ff6662",
+      "game": "Destruction Derby 64 (USA)",
+      "game_code": "NDEE",
+      "region": "NTSC-U",
+      "revision": "0",
+      "revision_status": "metadata-mapped",
+      "source": "https://github.com/heyjonanderson/N64GameSaves/blob/5356501d464ca33016aede05386f153e6bc7cc9c/data/games.csv"
     },
     {
       "cartridge_id": "40de0109",
@@ -20,6 +227,15 @@
       "source": "https://github.com/TheLeggett/A3D-Manager/blob/e95fb8a2a9444553b53f34730c90c904240f655c/data/cart-names.json"
     },
     {
+      "cartridge_id": "ad688513",
+      "game": "Donald Duck - Goin' Quackers (USA) (En,Fr,De,Es,It)",
+      "game_code": "NDQE",
+      "region": "NTSC-U",
+      "revision": "0",
+      "revision_status": "metadata-mapped",
+      "source": "https://github.com/heyjonanderson/N64GameSaves/blob/5356501d464ca33016aede05386f153e6bc7cc9c/data/games.csv"
+    },
+    {
       "cartridge_id": "a2a5229d",
       "game": "Doom 64 (USA)",
       "game_code": "NDME",
@@ -27,6 +243,114 @@
       "revision": null,
       "revision_status": "unknown",
       "source": "https://github.com/TheLeggett/A3D-Manager/blob/e95fb8a2a9444553b53f34730c90c904240f655c/data/cart-names.json"
+    },
+    {
+      "cartridge_id": "9a5ccba2",
+      "game": "Doom 64 (USA) (Rev 1)",
+      "game_code": "NDME",
+      "region": "NTSC-U",
+      "revision": "1",
+      "revision_status": "metadata-mapped",
+      "source": "https://github.com/heyjonanderson/N64GameSaves/blob/5356501d464ca33016aede05386f153e6bc7cc9c/data/games.csv"
+    },
+    {
+      "cartridge_id": "3b356814",
+      "game": "Dr. Mario 64 (USA)",
+      "game_code": "NN6E",
+      "region": "NTSC-U",
+      "revision": "0",
+      "revision_status": "metadata-mapped",
+      "source": "https://github.com/heyjonanderson/N64GameSaves/blob/5356501d464ca33016aede05386f153e6bc7cc9c/data/games.csv"
+    },
+    {
+      "cartridge_id": "1935aa23",
+      "game": "Dual Heroes (USA)",
+      "game_code": "NDHE",
+      "region": "NTSC-U",
+      "revision": "0",
+      "revision_status": "metadata-mapped",
+      "source": "https://github.com/heyjonanderson/N64GameSaves/blob/5356501d464ca33016aede05386f153e6bc7cc9c/data/games.csv"
+    },
+    {
+      "cartridge_id": "4a45416e",
+      "game": "Duke Nukem - Zero Hour (USA)",
+      "game_code": "NDZE",
+      "region": "NTSC-U",
+      "revision": "0",
+      "revision_status": "metadata-mapped",
+      "source": "https://github.com/heyjonanderson/N64GameSaves/blob/5356501d464ca33016aede05386f153e6bc7cc9c/data/games.csv"
+    },
+    {
+      "cartridge_id": "e2bbf74f",
+      "game": "Duke Nukem 64 (USA)",
+      "game_code": "NDNE",
+      "region": "NTSC-U",
+      "revision": "0",
+      "revision_status": "metadata-mapped",
+      "source": "https://github.com/heyjonanderson/N64GameSaves/blob/5356501d464ca33016aede05386f153e6bc7cc9c/data/games.csv"
+    },
+    {
+      "cartridge_id": "7093d06a",
+      "game": "ECW Hardcore Revolution (USA)",
+      "game_code": "NWIE",
+      "region": "NTSC-U",
+      "revision": "0",
+      "revision_status": "metadata-mapped",
+      "source": "https://github.com/heyjonanderson/N64GameSaves/blob/5356501d464ca33016aede05386f153e6bc7cc9c/data/games.csv"
+    },
+    {
+      "cartridge_id": "7c59b2a4",
+      "game": "Extreme-G (USA)",
+      "game_code": "NEGE",
+      "region": "NTSC-U",
+      "revision": "0",
+      "revision_status": "metadata-mapped",
+      "source": "https://github.com/heyjonanderson/N64GameSaves/blob/5356501d464ca33016aede05386f153e6bc7cc9c/data/games.csv"
+    },
+    {
+      "cartridge_id": "7a9cfa1e",
+      "game": "F-Zero X (USA)",
+      "game_code": "CFZE",
+      "region": "NTSC-U",
+      "revision": "0",
+      "revision_status": "metadata-mapped",
+      "source": "https://github.com/heyjonanderson/N64GameSaves/blob/5356501d464ca33016aede05386f153e6bc7cc9c/data/games.csv"
+    },
+    {
+      "cartridge_id": "e0ea96b2",
+      "game": "F1 Pole Position 64 (USA) (En,Fr,De)",
+      "game_code": "NHGE",
+      "region": "NTSC-U",
+      "revision": "0",
+      "revision_status": "metadata-mapped",
+      "source": "https://github.com/heyjonanderson/N64GameSaves/blob/5356501d464ca33016aede05386f153e6bc7cc9c/data/games.csv"
+    },
+    {
+      "cartridge_id": "5218eb6c",
+      "game": "Fighter Destiny 2 (USA)",
+      "game_code": "NFGE",
+      "region": "NTSC-U",
+      "revision": "0",
+      "revision_status": "metadata-mapped",
+      "source": "https://github.com/heyjonanderson/N64GameSaves/blob/5356501d464ca33016aede05386f153e6bc7cc9c/data/games.csv"
+    },
+    {
+      "cartridge_id": "b5ce1a05",
+      "game": "Fighters Destiny (USA)",
+      "game_code": "NKAE",
+      "region": "NTSC-U",
+      "revision": "0",
+      "revision_status": "metadata-mapped",
+      "source": "https://github.com/heyjonanderson/N64GameSaves/blob/5356501d464ca33016aede05386f153e6bc7cc9c/data/games.csv"
+    },
+    {
+      "cartridge_id": "6101e995",
+      "game": "Fighting Force 64 (USA)",
+      "game_code": "NFFE",
+      "region": "NTSC-U",
+      "revision": "0",
+      "revision_status": "metadata-mapped",
+      "source": "https://github.com/heyjonanderson/N64GameSaves/blob/5356501d464ca33016aede05386f153e6bc7cc9c/data/games.csv"
     },
     {
       "cartridge_id": "e2207801",
@@ -38,6 +362,33 @@
       "source": "https://github.com/TheLeggett/A3D-Manager/blob/e95fb8a2a9444553b53f34730c90c904240f655c/data/cart-names.json"
     },
     {
+      "cartridge_id": "f43db086",
+      "game": "Gauntlet Legends (USA)",
+      "game_code": "NGXE",
+      "region": "NTSC-U",
+      "revision": "0",
+      "revision_status": "metadata-mapped",
+      "source": "https://github.com/heyjonanderson/N64GameSaves/blob/5356501d464ca33016aede05386f153e6bc7cc9c/data/games.csv"
+    },
+    {
+      "cartridge_id": "bb2a1db7",
+      "game": "Gex 64 - Enter the Gecko (USA)",
+      "game_code": "NX2E",
+      "region": "NTSC-U",
+      "revision": "0",
+      "revision_status": "metadata-mapped",
+      "source": "https://github.com/heyjonanderson/N64GameSaves/blob/5356501d464ca33016aede05386f153e6bc7cc9c/data/games.csv"
+    },
+    {
+      "cartridge_id": "17e9b6a1",
+      "game": "Goemon's Great Adventure (USA)",
+      "game_code": "NGME",
+      "region": "NTSC-U",
+      "revision": "0",
+      "revision_status": "metadata-mapped",
+      "source": "https://github.com/heyjonanderson/N64GameSaves/blob/5356501d464ca33016aede05386f153e6bc7cc9c/data/games.csv"
+    },
+    {
       "cartridge_id": "ac631da0",
       "game": "GoldenEye 007 (USA)",
       "game_code": "NGEE",
@@ -45,6 +396,42 @@
       "revision": null,
       "revision_status": "unknown",
       "source": "https://github.com/TheLeggett/A3D-Manager/blob/e95fb8a2a9444553b53f34730c90c904240f655c/data/cart-names.json"
+    },
+    {
+      "cartridge_id": "8c6894b8",
+      "game": "Hercules - The Legendary Journeys (USA)",
+      "game_code": "NHCE",
+      "region": "NTSC-U",
+      "revision": "0",
+      "revision_status": "metadata-mapped",
+      "source": "https://github.com/heyjonanderson/N64GameSaves/blob/5356501d464ca33016aede05386f153e6bc7cc9c/data/games.csv"
+    },
+    {
+      "cartridge_id": "ba557b6b",
+      "game": "Hot Wheels - Turbo Racing (USA)",
+      "game_code": "NHWE",
+      "region": "NTSC-U",
+      "revision": "0",
+      "revision_status": "metadata-mapped",
+      "source": "https://github.com/heyjonanderson/N64GameSaves/blob/5356501d464ca33016aede05386f153e6bc7cc9c/data/games.csv"
+    },
+    {
+      "cartridge_id": "ac5f19fa",
+      "game": "Hydro Thunder (USA)",
+      "game_code": "NHTE",
+      "region": "NTSC-U",
+      "revision": "0",
+      "revision_status": "metadata-mapped",
+      "source": "https://github.com/heyjonanderson/N64GameSaves/blob/5356501d464ca33016aede05386f153e6bc7cc9c/data/games.csv"
+    },
+    {
+      "cartridge_id": "5172939b",
+      "game": "LEGO Racers (USA) (En,Fr,De,Es,It,Nl,Sv,No,Da,Fi)",
+      "game_code": "NLGE",
+      "region": "NTSC-U",
+      "revision": "0",
+      "revision_status": "metadata-mapped",
+      "source": "https://github.com/heyjonanderson/N64GameSaves/blob/5356501d464ca33016aede05386f153e6bc7cc9c/data/games.csv"
     },
     {
       "cartridge_id": "8e94f2dd",
@@ -65,6 +452,15 @@
       "source": "https://github.com/TheLeggett/A3D-Manager/blob/e95fb8a2a9444553b53f34730c90c904240f655c/data/cart-names.json"
     },
     {
+      "cartridge_id": "03cc04ee",
+      "game": "Mario Kart 64 (USA)",
+      "game_code": "NKTE",
+      "region": "NTSC-U",
+      "revision": null,
+      "revision_status": "unknown",
+      "source": "https://github.com/TheLeggett/A3D-Manager/blob/e95fb8a2a9444553b53f34730c90c904240f655c/data/cart-names.json"
+    },
+    {
       "cartridge_id": "36bc864b",
       "game": "Mario Kart 64 (USA)",
       "game_code": "NKTE",
@@ -74,9 +470,9 @@
       "source": "https://github.com/TheLeggett/A3D-Manager/blob/e95fb8a2a9444553b53f34730c90c904240f655c/data/cart-names.json"
     },
     {
-      "cartridge_id": "03cc04ee",
-      "game": "Mario Kart 64 (USA)",
-      "game_code": "NKTE",
+      "cartridge_id": "025b1beb",
+      "game": "Mario Party (USA)",
+      "game_code": "CLBE",
       "region": "NTSC-U",
       "revision": null,
       "revision_status": "unknown",
@@ -92,6 +488,105 @@
       "source": "https://github.com/TheLeggett/A3D-Manager/blob/e95fb8a2a9444553b53f34730c90c904240f655c/data/cart-names.json"
     },
     {
+      "cartridge_id": "9613a218",
+      "game": "Mario Party 3 (USA)",
+      "game_code": "NMVE",
+      "region": "NTSC-U",
+      "revision": null,
+      "revision_status": "unknown",
+      "source": "https://github.com/TheLeggett/A3D-Manager/blob/e95fb8a2a9444553b53f34730c90c904240f655c/data/cart-names.json"
+    },
+    {
+      "cartridge_id": "6a8078f5",
+      "game": "Mario Tennis (USA)",
+      "game_code": "NM8E",
+      "region": "NTSC-U",
+      "revision": null,
+      "revision_status": "unknown",
+      "source": "https://github.com/TheLeggett/A3D-Manager/blob/e95fb8a2a9444553b53f34730c90c904240f655c/data/cart-names.json"
+    },
+    {
+      "cartridge_id": "de05bebd",
+      "game": "Mission - Impossible (USA)",
+      "game_code": "NMIE",
+      "region": "NTSC-U",
+      "revision": "0",
+      "revision_status": "metadata-mapped",
+      "source": "https://github.com/heyjonanderson/N64GameSaves/blob/5356501d464ca33016aede05386f153e6bc7cc9c/data/games.csv"
+    },
+    {
+      "cartridge_id": "e0a11622",
+      "game": "Mortal Kombat 4 (USA)",
+      "game_code": "NM4E",
+      "region": "NTSC-U",
+      "revision": "0",
+      "revision_status": "metadata-mapped",
+      "source": "https://github.com/heyjonanderson/N64GameSaves/blob/5356501d464ca33016aede05386f153e6bc7cc9c/data/games.csv"
+    },
+    {
+      "cartridge_id": "7bf2d3eb",
+      "game": "NASCAR 2000 (USA)",
+      "game_code": "NN2E",
+      "region": "NTSC-U",
+      "revision": "0",
+      "revision_status": "metadata-mapped",
+      "source": "https://github.com/heyjonanderson/N64GameSaves/blob/5356501d464ca33016aede05386f153e6bc7cc9c/data/games.csv"
+    },
+    {
+      "cartridge_id": "95c1fec7",
+      "game": "NBA Hangtime (USA)",
+      "game_code": "NXGE",
+      "region": "NTSC-U",
+      "revision": "0",
+      "revision_status": "metadata-mapped",
+      "source": "https://github.com/heyjonanderson/N64GameSaves/blob/5356501d464ca33016aede05386f153e6bc7cc9c/data/games.csv"
+    },
+    {
+      "cartridge_id": "fb847357",
+      "game": "New Tetris, The (USA)",
+      "game_code": "NRIE",
+      "region": "NTSC-U",
+      "revision": "0",
+      "revision_status": "metadata-mapped",
+      "source": "https://github.com/heyjonanderson/N64GameSaves/blob/5356501d464ca33016aede05386f153e6bc7cc9c/data/games.csv"
+    },
+    {
+      "cartridge_id": "9908c4c6",
+      "game": "Nightmare Creatures (USA)",
+      "game_code": "NNCE",
+      "region": "NTSC-U",
+      "revision": "0",
+      "revision_status": "metadata-mapped",
+      "source": "https://github.com/heyjonanderson/N64GameSaves/blob/5356501d464ca33016aede05386f153e6bc7cc9c/data/games.csv"
+    },
+    {
+      "cartridge_id": "fb04c6ac",
+      "game": "Ogre Battle 64 - Person of Lordly Caliber (USA) (Rev 1)",
+      "game_code": "NOBE",
+      "region": "NTSC-U",
+      "revision": "1",
+      "revision_status": "metadata-mapped",
+      "source": "https://github.com/heyjonanderson/N64GameSaves/blob/5356501d464ca33016aede05386f153e6bc7cc9c/data/games.csv"
+    },
+    {
+      "cartridge_id": "be5799f3",
+      "game": "Paper Mario (USA)",
+      "game_code": "NMQE",
+      "region": "NTSC-U",
+      "revision": "0",
+      "revision_status": "metadata-mapped",
+      "source": "https://github.com/heyjonanderson/N64GameSaves/blob/5356501d464ca33016aede05386f153e6bc7cc9c/data/games.csv"
+    },
+    {
+      "cartridge_id": "5a98de60",
+      "game": "Penny Racers (USA)",
+      "game_code": "NCRE",
+      "region": "NTSC-U",
+      "revision": "0",
+      "revision_status": "metadata-mapped",
+      "source": "https://github.com/heyjonanderson/N64GameSaves/blob/5356501d464ca33016aede05386f153e6bc7cc9c/data/games.csv"
+    },
+    {
       "cartridge_id": "bc576a02",
       "game": "Perfect Dark (USA)",
       "game_code": "NPDE",
@@ -99,6 +594,105 @@
       "revision": null,
       "revision_status": "unknown",
       "source": "https://github.com/TheLeggett/A3D-Manager/blob/e95fb8a2a9444553b53f34730c90c904240f655c/data/cart-names.json"
+    },
+    {
+      "cartridge_id": "71d82dc2",
+      "game": "Pilotwings 64 (USA)",
+      "game_code": "NPWE",
+      "region": "NTSC-U",
+      "revision": "0",
+      "revision_status": "metadata-mapped",
+      "source": "https://github.com/heyjonanderson/N64GameSaves/blob/5356501d464ca33016aede05386f153e6bc7cc9c/data/games.csv"
+    },
+    {
+      "cartridge_id": "f7a5d91b",
+      "game": "Polaris SnoCross (USA)",
+      "game_code": "NPXE",
+      "region": "NTSC-U",
+      "revision": "0",
+      "revision_status": "metadata-mapped",
+      "source": "https://github.com/heyjonanderson/N64GameSaves/blob/5356501d464ca33016aede05386f153e6bc7cc9c/data/games.csv"
+    },
+    {
+      "cartridge_id": "bf3c8a26",
+      "game": "Power Rangers - Lightspeed Rescue (USA)",
+      "game_code": "NPUE",
+      "region": "NTSC-U",
+      "revision": "0",
+      "revision_status": "metadata-mapped",
+      "source": "https://github.com/heyjonanderson/N64GameSaves/blob/5356501d464ca33016aede05386f153e6bc7cc9c/data/games.csv"
+    },
+    {
+      "cartridge_id": "37579204",
+      "game": "Quake II (USA)",
+      "game_code": "NQ2E",
+      "region": "NTSC-U",
+      "revision": "0",
+      "revision_status": "metadata-mapped",
+      "source": "https://github.com/heyjonanderson/N64GameSaves/blob/5356501d464ca33016aede05386f153e6bc7cc9c/data/games.csv"
+    },
+    {
+      "cartridge_id": "86766168",
+      "game": "Rampage - World Tour (USA)",
+      "game_code": "NRPE",
+      "region": "NTSC-U",
+      "revision": "0",
+      "revision_status": "metadata-mapped",
+      "source": "https://github.com/heyjonanderson/N64GameSaves/blob/5356501d464ca33016aede05386f153e6bc7cc9c/data/games.csv"
+    },
+    {
+      "cartridge_id": "e487fef7",
+      "game": "Rayman 2 - The Great Escape (USA) (En,Fr,De,Es,It)",
+      "game_code": "NY2E",
+      "region": "NTSC-U",
+      "revision": "0",
+      "revision_status": "metadata-mapped",
+      "source": "https://github.com/heyjonanderson/N64GameSaves/blob/5356501d464ca33016aede05386f153e6bc7cc9c/data/games.csv"
+    },
+    {
+      "cartridge_id": "c88d19da",
+      "game": "Re-Volt (USA)",
+      "game_code": "NRVE",
+      "region": "NTSC-U",
+      "revision": "0",
+      "revision_status": "metadata-mapped",
+      "source": "https://github.com/heyjonanderson/N64GameSaves/blob/5356501d464ca33016aede05386f153e6bc7cc9c/data/games.csv"
+    },
+    {
+      "cartridge_id": "e34100cb",
+      "game": "Ready 2 Rumble Boxing - Round 2 (USA)",
+      "game_code": "N22E",
+      "region": "NTSC-U",
+      "revision": "0",
+      "revision_status": "metadata-mapped",
+      "source": "https://github.com/heyjonanderson/N64GameSaves/blob/5356501d464ca33016aede05386f153e6bc7cc9c/data/games.csv"
+    },
+    {
+      "cartridge_id": "94329154",
+      "game": "Road Rash 64 (USA)",
+      "game_code": "NROE",
+      "region": "NTSC-U",
+      "revision": "0",
+      "revision_status": "metadata-mapped",
+      "source": "https://github.com/heyjonanderson/N64GameSaves/blob/5356501d464ca33016aede05386f153e6bc7cc9c/data/games.csv"
+    },
+    {
+      "cartridge_id": "40bb5e42",
+      "game": "Robotron 64 (USA)",
+      "game_code": "NRXE",
+      "region": "NTSC-U",
+      "revision": "0",
+      "revision_status": "metadata-mapped",
+      "source": "https://github.com/heyjonanderson/N64GameSaves/blob/5356501d464ca33016aede05386f153e6bc7cc9c/data/games.csv"
+    },
+    {
+      "cartridge_id": "431a0df7",
+      "game": "Rush 2 - Extreme Racing USA (USA)",
+      "game_code": "NR2E",
+      "region": "NTSC-U",
+      "revision": "0",
+      "revision_status": "metadata-mapped",
+      "source": "https://github.com/heyjonanderson/N64GameSaves/blob/5356501d464ca33016aede05386f153e6bc7cc9c/data/games.csv"
     },
     {
       "cartridge_id": "44fc8855",
@@ -110,6 +704,42 @@
       "source": "https://github.com/TheLeggett/A3D-Manager/blob/e95fb8a2a9444553b53f34730c90c904240f655c/data/cart-names.json"
     },
     {
+      "cartridge_id": "5d505ffa",
+      "game": "San Francisco Rush - Extreme Racing (USA) (En,Fr,De) (Rev 1)",
+      "game_code": "NSFE",
+      "region": "NTSC-U",
+      "revision": "1",
+      "revision_status": "metadata-mapped",
+      "source": "https://github.com/heyjonanderson/N64GameSaves/blob/5356501d464ca33016aede05386f153e6bc7cc9c/data/games.csv"
+    },
+    {
+      "cartridge_id": "7fd2d858",
+      "game": "Shadow Man (USA)",
+      "game_code": "NSDE",
+      "region": "NTSC-U",
+      "revision": "0",
+      "revision_status": "metadata-mapped",
+      "source": "https://github.com/heyjonanderson/N64GameSaves/blob/5356501d464ca33016aede05386f153e6bc7cc9c/data/games.csv"
+    },
+    {
+      "cartridge_id": "8decd965",
+      "game": "Shadowgate 64 - Trials of the Four Towers (USA) (En,Es)",
+      "game_code": "NSGE",
+      "region": "NTSC-U",
+      "revision": "0",
+      "revision_status": "metadata-mapped",
+      "source": "https://github.com/heyjonanderson/N64GameSaves/blob/5356501d464ca33016aede05386f153e6bc7cc9c/data/games.csv"
+    },
+    {
+      "cartridge_id": "d30ca662",
+      "game": "Snowboard Kids (USA)",
+      "game_code": "NSKE",
+      "region": "NTSC-U",
+      "revision": "0",
+      "revision_status": "metadata-mapped",
+      "source": "https://github.com/heyjonanderson/N64GameSaves/blob/5356501d464ca33016aede05386f153e6bc7cc9c/data/games.csv"
+    },
+    {
       "cartridge_id": "72ebd4e4",
       "game": "South Park (USA)",
       "game_code": "NDTE",
@@ -117,6 +747,51 @@
       "revision": null,
       "revision_status": "unknown",
       "source": "https://github.com/TheLeggett/A3D-Manager/blob/e95fb8a2a9444553b53f34730c90c904240f655c/data/cart-names.json"
+    },
+    {
+      "cartridge_id": "b908e90c",
+      "game": "South Park Rally (USA)",
+      "game_code": "NPRE",
+      "region": "NTSC-U",
+      "revision": "0",
+      "revision_status": "metadata-mapped",
+      "source": "https://github.com/heyjonanderson/N64GameSaves/blob/5356501d464ca33016aede05386f153e6bc7cc9c/data/games.csv"
+    },
+    {
+      "cartridge_id": "06f96131",
+      "game": "Space Invaders (USA)",
+      "game_code": "NIVE",
+      "region": "NTSC-U",
+      "revision": "0",
+      "revision_status": "metadata-mapped",
+      "source": "https://github.com/heyjonanderson/N64GameSaves/blob/5356501d464ca33016aede05386f153e6bc7cc9c/data/games.csv"
+    },
+    {
+      "cartridge_id": "e5cded18",
+      "game": "Spider-Man (USA)",
+      "game_code": "NSLE",
+      "region": "NTSC-U",
+      "revision": "0",
+      "revision_status": "metadata-mapped",
+      "source": "https://github.com/heyjonanderson/N64GameSaves/blob/5356501d464ca33016aede05386f153e6bc7cc9c/data/games.csv"
+    },
+    {
+      "cartridge_id": "ac2673fe",
+      "game": "Star Fox 64 (USA) (Rev 1)",
+      "game_code": "NFXE",
+      "region": "NTSC-U",
+      "revision": "1",
+      "revision_status": "metadata-mapped",
+      "source": "https://github.com/heyjonanderson/N64GameSaves/blob/5356501d464ca33016aede05386f153e6bc7cc9c/data/games.csv"
+    },
+    {
+      "cartridge_id": "ba7f5a1a",
+      "game": "Star Soldier - Vanishing Earth (USA)",
+      "game_code": "NS6E",
+      "region": "NTSC-U",
+      "revision": "0",
+      "revision_status": "metadata-mapped",
+      "source": "https://github.com/heyjonanderson/N64GameSaves/blob/5356501d464ca33016aede05386f153e6bc7cc9c/data/games.csv"
     },
     {
       "cartridge_id": "b393776d",
@@ -137,40 +812,13 @@
       "source": "https://github.com/TheLeggett/A3D-Manager/blob/e95fb8a2a9444553b53f34730c90c904240f655c/data/cart-names.json"
     },
     {
-      "cartridge_id": "49326676",
-      "game": "Turok - Dinosaur Hunter (USA)",
-      "game_code": "NTUE",
+      "cartridge_id": "647e59ff",
+      "game": "Tonic Trouble (USA) (Rev 1)",
+      "game_code": "NTTE",
       "region": "NTSC-U",
-      "revision": null,
-      "revision_status": "unknown",
-      "source": "https://github.com/TheLeggett/A3D-Manager/blob/e95fb8a2a9444553b53f34730c90c904240f655c/data/cart-names.json"
-    },
-    {
-      "cartridge_id": "d976e47c",
-      "game": "Turok - Rage Wars (USA)",
-      "game_code": "NRWE",
-      "region": "NTSC-U",
-      "revision": null,
-      "revision_status": "unknown",
-      "source": "https://github.com/TheLeggett/A3D-Manager/blob/e95fb8a2a9444553b53f34730c90c904240f655c/data/cart-names.json"
-    },
-    {
-      "cartridge_id": "54baf797",
-      "game": "Turok 2 - Seeds of Evil (USA)",
-      "game_code": "NT2E",
-      "region": "NTSC-U",
-      "revision": null,
-      "revision_status": "unknown",
-      "source": "https://github.com/TheLeggett/A3D-Manager/blob/e95fb8a2a9444553b53f34730c90c904240f655c/data/cart-names.json"
-    },
-    {
-      "cartridge_id": "96be960f",
-      "game": "Turok 3 - Shadow of Oblivion (USA)",
-      "game_code": "NTKE",
-      "region": "NTSC-U",
-      "revision": null,
-      "revision_status": "unknown",
-      "source": "https://github.com/TheLeggett/A3D-Manager/blob/e95fb8a2a9444553b53f34730c90c904240f655c/data/cart-names.json"
+      "revision": "1",
+      "revision_status": "metadata-mapped",
+      "source": "https://github.com/heyjonanderson/N64GameSaves/blob/5356501d464ca33016aede05386f153e6bc7cc9c/data/games.csv"
     },
     {
       "cartridge_id": "c7fc35d3",
@@ -180,6 +828,15 @@
       "revision": null,
       "revision_status": "unknown",
       "source": "https://github.com/TheLeggett/A3D-Manager/blob/e95fb8a2a9444553b53f34730c90c904240f655c/data/cart-names.json"
+    },
+    {
+      "cartridge_id": "c9c86275",
+      "game": "Tony Hawk's Pro Skater (USA) (Rev 1)",
+      "game_code": "NTFE",
+      "region": "NTSC-U",
+      "revision": "1",
+      "revision_status": "metadata-mapped",
+      "source": "https://github.com/heyjonanderson/N64GameSaves/blob/5356501d464ca33016aede05386f153e6bc7cc9c/data/games.csv"
     },
     {
       "cartridge_id": "9fc50ddd",
@@ -200,31 +857,193 @@
       "source": "https://github.com/TheLeggett/A3D-Manager/blob/e95fb8a2a9444553b53f34730c90c904240f655c/data/cart-names.json"
     },
     {
-      "cartridge_id": "025b1beb",
-      "game": "Mario Party (USA)",
-      "game_code": "CLBE",
+      "cartridge_id": "75fafe2c",
+      "game": "Toy Story 2 - Buzz Lightyear to the Rescue! (USA)",
+      "game_code": "NTHE",
+      "region": "NTSC-U",
+      "revision": "0",
+      "revision_status": "metadata-mapped",
+      "source": "https://github.com/heyjonanderson/N64GameSaves/blob/5356501d464ca33016aede05386f153e6bc7cc9c/data/games.csv"
+    },
+    {
+      "cartridge_id": "49326676",
+      "game": "Turok - Dinosaur Hunter (USA)",
+      "game_code": "NTUE",
       "region": "NTSC-U",
       "revision": null,
       "revision_status": "unknown",
       "source": "https://github.com/TheLeggett/A3D-Manager/blob/e95fb8a2a9444553b53f34730c90c904240f655c/data/cart-names.json"
     },
     {
-      "cartridge_id": "6a8078f5",
-      "game": "Mario Tennis (USA)",
-      "game_code": "NM8E",
+      "cartridge_id": "d976e47c",
+      "game": "Turok - Rage Wars (USA)",
+      "game_code": "NRWE",
       "region": "NTSC-U",
       "revision": null,
       "revision_status": "unknown",
       "source": "https://github.com/TheLeggett/A3D-Manager/blob/e95fb8a2a9444553b53f34730c90c904240f655c/data/cart-names.json"
     },
     {
-      "cartridge_id": "9613a218",
-      "game": "Mario Party 3 (USA)",
-      "game_code": "NMVE",
+      "cartridge_id": "28853bf6",
+      "game": "Turok - Rage Wars (USA) (Rev 1)",
+      "game_code": "NRWE",
+      "region": "NTSC-U",
+      "revision": "1",
+      "revision_status": "metadata-mapped",
+      "source": "https://github.com/heyjonanderson/N64GameSaves/blob/5356501d464ca33016aede05386f153e6bc7cc9c/data/games.csv"
+    },
+    {
+      "cartridge_id": "54baf797",
+      "game": "Turok 2 - Seeds of Evil (USA)",
+      "game_code": "NT2E",
       "region": "NTSC-U",
       "revision": null,
       "revision_status": "unknown",
       "source": "https://github.com/TheLeggett/A3D-Manager/blob/e95fb8a2a9444553b53f34730c90c904240f655c/data/cart-names.json"
+    },
+    {
+      "cartridge_id": "6ec0e493",
+      "game": "Turok 2 - Seeds of Evil (USA) (Rev 1)",
+      "game_code": "NT2E",
+      "region": "NTSC-U",
+      "revision": "1",
+      "revision_status": "metadata-mapped",
+      "source": "https://github.com/heyjonanderson/N64GameSaves/blob/5356501d464ca33016aede05386f153e6bc7cc9c/data/games.csv"
+    },
+    {
+      "cartridge_id": "96be960f",
+      "game": "Turok 3 - Shadow of Oblivion (USA)",
+      "game_code": "NTKE",
+      "region": "NTSC-U",
+      "revision": null,
+      "revision_status": "unknown",
+      "source": "https://github.com/TheLeggett/A3D-Manager/blob/e95fb8a2a9444553b53f34730c90c904240f655c/data/cart-names.json"
+    },
+    {
+      "cartridge_id": "c9ae94fb",
+      "game": "Vigilante 8 (USA)",
+      "game_code": "NV8E",
+      "region": "NTSC-U",
+      "revision": "0",
+      "revision_status": "metadata-mapped",
+      "source": "https://github.com/heyjonanderson/N64GameSaves/blob/5356501d464ca33016aede05386f153e6bc7cc9c/data/games.csv"
+    },
+    {
+      "cartridge_id": "4fb4dd5f",
+      "game": "WCW Backstage Assault (USA)",
+      "game_code": "NWVE",
+      "region": "NTSC-U",
+      "revision": "0",
+      "revision_status": "metadata-mapped",
+      "source": "https://github.com/heyjonanderson/N64GameSaves/blob/5356501d464ca33016aede05386f153e6bc7cc9c/data/games.csv"
+    },
+    {
+      "cartridge_id": "d90e6a67",
+      "game": "WCW Mayhem (USA)",
+      "game_code": "NWME",
+      "region": "NTSC-U",
+      "revision": "0",
+      "revision_status": "metadata-mapped",
+      "source": "https://github.com/heyjonanderson/N64GameSaves/blob/5356501d464ca33016aede05386f153e6bc7cc9c/data/games.csv"
+    },
+    {
+      "cartridge_id": "4d845967",
+      "game": "WCW Nitro (USA)",
+      "game_code": "NW3E",
+      "region": "NTSC-U",
+      "revision": "0",
+      "revision_status": "metadata-mapped",
+      "source": "https://github.com/heyjonanderson/N64GameSaves/blob/5356501d464ca33016aede05386f153e6bc7cc9c/data/games.csv"
+    },
+    {
+      "cartridge_id": "a0c63bac",
+      "game": "WCW vs. nWo - World Tour (USA) (Rev 1)",
+      "game_code": "NWNE",
+      "region": "NTSC-U",
+      "revision": "1",
+      "revision_status": "metadata-mapped",
+      "source": "https://github.com/heyjonanderson/N64GameSaves/blob/5356501d464ca33016aede05386f153e6bc7cc9c/data/games.csv"
+    },
+    {
+      "cartridge_id": "34a31993",
+      "game": "WCW-nWo Revenge (USA)",
+      "game_code": "NW2E",
+      "region": "NTSC-U",
+      "revision": "0",
+      "revision_status": "metadata-mapped",
+      "source": "https://github.com/heyjonanderson/N64GameSaves/blob/5356501d464ca33016aede05386f153e6bc7cc9c/data/games.csv"
+    },
+    {
+      "cartridge_id": "1dc8597e",
+      "game": "WWF Attitude (USA)",
+      "game_code": "NTIE",
+      "region": "NTSC-U",
+      "revision": "0",
+      "revision_status": "metadata-mapped",
+      "source": "https://github.com/heyjonanderson/N64GameSaves/blob/5356501d464ca33016aede05386f153e6bc7cc9c/data/games.csv"
+    },
+    {
+      "cartridge_id": "71dd7d13",
+      "game": "WWF No Mercy (USA) (Rev 1)",
+      "game_code": "NW4E",
+      "region": "NTSC-U",
+      "revision": "1",
+      "revision_status": "metadata-mapped",
+      "source": "https://github.com/heyjonanderson/N64GameSaves/blob/5356501d464ca33016aede05386f153e6bc7cc9c/data/games.csv"
+    },
+    {
+      "cartridge_id": "c5c6ed65",
+      "game": "WWF War Zone (USA)",
+      "game_code": "NWWE",
+      "region": "NTSC-U",
+      "revision": "0",
+      "revision_status": "metadata-mapped",
+      "source": "https://github.com/heyjonanderson/N64GameSaves/blob/5356501d464ca33016aede05386f153e6bc7cc9c/data/games.csv"
+    },
+    {
+      "cartridge_id": "6d6e21df",
+      "game": "WWF WrestleMania 2000 (USA)",
+      "game_code": "NWXE",
+      "region": "NTSC-U",
+      "revision": "0",
+      "revision_status": "metadata-mapped",
+      "source": "https://github.com/heyjonanderson/N64GameSaves/blob/5356501d464ca33016aede05386f153e6bc7cc9c/data/games.csv"
+    },
+    {
+      "cartridge_id": "d7361105",
+      "game": "Wave Race 64 - Kawasaki Jet Ski (USA) (Rev 1)",
+      "game_code": "NWRE",
+      "region": "NTSC-U",
+      "revision": "1",
+      "revision_status": "metadata-mapped",
+      "source": "https://github.com/heyjonanderson/N64GameSaves/blob/5356501d464ca33016aede05386f153e6bc7cc9c/data/games.csv"
+    },
+    {
+      "cartridge_id": "6153de1c",
+      "game": "WinBack - Covert Operations (USA)",
+      "game_code": "NWDE",
+      "region": "NTSC-U",
+      "revision": "0",
+      "revision_status": "metadata-mapped",
+      "source": "https://github.com/heyjonanderson/N64GameSaves/blob/5356501d464ca33016aede05386f153e6bc7cc9c/data/games.csv"
+    },
+    {
+      "cartridge_id": "9684939c",
+      "game": "Xena - Warrior Princess - The Talisman of Fate (USA)",
+      "game_code": "NXFE",
+      "region": "NTSC-U",
+      "revision": "0",
+      "revision_status": "metadata-mapped",
+      "source": "https://github.com/heyjonanderson/N64GameSaves/blob/5356501d464ca33016aede05386f153e6bc7cc9c/data/games.csv"
+    },
+    {
+      "cartridge_id": "324dfa08",
+      "game": "Yoshi's Story (USA) (En,Ja)",
+      "game_code": "NYSE",
+      "region": "NTSC-U",
+      "revision": "0",
+      "revision_status": "metadata-mapped",
+      "source": "https://github.com/heyjonanderson/N64GameSaves/blob/5356501d464ca33016aede05386f153e6bc7cc9c/data/games.csv"
     }
   ]
 }

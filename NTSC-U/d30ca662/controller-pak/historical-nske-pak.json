@@ -1,0 +1,58 @@
+{
+  "id": "historical-nske-pak",
+  "game": "Snowboard Kids (USA)",
+  "cartridge_id": "d30ca662",
+  "region": "NTSC-U",
+  "revision": "0",
+  "type": "controller-pak",
+  "description": "Not stated",
+  "author": "madmodder123 (repo)",
+  "source": {
+    "page_url": "https://github.com/madmodder123/retropie_saves/tree/2848dd20b5c3b4958db6750f098ae1f62f1a2e6e/n64",
+    "download_url": "https://raw.githubusercontent.com/heyjonanderson/N64GameSaves/5356501d464ca33016aede05386f153e6bc7cc9c/originals/_controller_pak/Snowboard%20Kids/Snowboard%20Kids%20%28U%29%20%5B%21%5D.mpk",
+    "format": "multipak",
+    "sha256": "f49b838f9576c396a3eba9bd52a4e7a566f4e3800af837986fdf76e4c3500a32",
+    "size_bytes": 262144
+  },
+  "distribution": {
+    "mode": "external",
+    "permission": "not-established",
+    "evidence_url": null
+  },
+  "conversion": {
+    "repair_dex_checksums": false,
+    "pad_free_pages": false,
+    "bank": 0
+  },
+  "artifact": {
+    "path": "NTSC-U/d30ca662/controller-pak/historical-nske-pak/controller_pak.img",
+    "sha256": "12d47506ab616c02865d2cddd6c26c5f7136b030789369c411c4e4189fb99315",
+    "size_bytes": 32768
+  },
+  "compatibility": {
+    "status": "structurally-validated",
+    "hardware_tested": false,
+    "three_dos_version": null,
+    "evidence_url": null,
+    "notes": "Format and source-archive output hashes checked; console restoration and progress have not been tested. Archive review: Completion not stated."
+  },
+  "installation": {
+    "category": "direct",
+    "method": "sd-card-controller-pak",
+    "requirements": []
+  },
+  "inspection": {
+    "notes": [
+      {
+        "slot": 0,
+        "game_code": "NSKE",
+        "company_code": "EB",
+        "pages": 121,
+        "payload_sha256": "4bfd597bda0f95b6d28a41d8f542c6ce2611e355afad6be1dddd1a47035d3ccb"
+      }
+    ],
+    "used_pages": 121,
+    "valid_id_copies": 4
+  },
+  "progress_label": "Shared Progress"
+}

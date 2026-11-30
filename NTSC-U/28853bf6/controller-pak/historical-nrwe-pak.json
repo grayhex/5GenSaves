@@ -1,0 +1,56 @@
+{
+  "id": "historical-nrwe-pak",
+  "game": "Turok - Rage Wars (USA) (Rev 1)",
+  "cartridge_id": "28853bf6",
+  "region": "NTSC-U",
+  "revision": "1",
+  "type": "controller-pak",
+  "description": "48 medals, all mini-game icons, all cheats, all weapon upgrades and all extra game modes.",
+  "author": "DSieli",
+  "source": {
+    "page_url": "https://gamefaqs.gamespot.com/n64/199132-turok-rage-wars/saves",
+    "download_url": "https://raw.githubusercontent.com/heyjonanderson/N64GameSaves/5356501d464ca33016aede05386f153e6bc7cc9c/originals/_controller_pak/Turok%20Rage%20Wars/turok-rage-wars.849.n64",
+    "format": "dexdrive",
+    "sha256": "2b459aa2de6560ae827b3b80b036fae1ddfe776bda7055a1f44c9f69437d01a6",
+    "size_bytes": 36928
+  },
+  "distribution": {
+    "mode": "external",
+    "permission": "not-established",
+    "evidence_url": null
+  },
+  "conversion": {
+    "repair_dex_checksums": true,
+    "pad_free_pages": false
+  },
+  "artifact": {
+    "path": "NTSC-U/28853bf6/controller-pak/historical-nrwe-pak/controller_pak.img",
+    "sha256": "39efc5c7ad3a1ee49b536aa98547eb3192cdf7578cd67e1774fe62c1dc7b5eb5",
+    "size_bytes": 32768
+  },
+  "compatibility": {
+    "status": "structurally-validated",
+    "hardware_tested": false,
+    "three_dos_version": null,
+    "evidence_url": null,
+    "notes": "Format and source-archive output hashes checked; console restoration and progress have not been tested. Archive review: "
+  },
+  "installation": {
+    "category": "direct",
+    "method": "sd-card-controller-pak",
+    "requirements": []
+  },
+  "inspection": {
+    "notes": [
+      {
+        "slot": 0,
+        "game_code": "NRWE",
+        "company_code": "51",
+        "pages": 7,
+        "payload_sha256": "75b467f936bb775eba63ac1770fcb1c93941b3e21735f93c5ebad9e8bd20bd65"
+      }
+    ],
+    "used_pages": 7,
+    "valid_id_copies": 1
+  }
+}

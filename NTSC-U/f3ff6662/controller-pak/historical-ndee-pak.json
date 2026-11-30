@@ -1,0 +1,56 @@
+{
+  "id": "historical-ndee-pak",
+  "game": "Destruction Derby 64 (USA)",
+  "cartridge_id": "f3ff6662",
+  "region": "NTSC-U",
+  "revision": "0",
+  "type": "controller-pak",
+  "description": "Has all tracks, cars and even some killer times and scores to beat!",
+  "author": "ZHankla",
+  "source": {
+    "page_url": "https://gamefaqs.gamespot.com/n64/197105-destruction-derby-64/saves",
+    "download_url": "https://raw.githubusercontent.com/heyjonanderson/N64GameSaves/5356501d464ca33016aede05386f153e6bc7cc9c/originals/_controller_pak/Destruction%20Derby%2064/destruction-derby-64.1356.n64",
+    "format": "dexdrive",
+    "sha256": "0e01a42b884238f4cfbe24788741aff153ca907b51188674e6e4fcf75c25a7d9",
+    "size_bytes": 36928
+  },
+  "distribution": {
+    "mode": "external",
+    "permission": "not-established",
+    "evidence_url": null
+  },
+  "conversion": {
+    "repair_dex_checksums": false,
+    "pad_free_pages": false
+  },
+  "artifact": {
+    "path": "NTSC-U/f3ff6662/controller-pak/historical-ndee-pak/controller_pak.img",
+    "sha256": "d7b9c19f01e3fcb58a05d2e08a7e23ca570fd070a3456a5d2171dd2c5e9564dc",
+    "size_bytes": 32768
+  },
+  "compatibility": {
+    "status": "structurally-validated",
+    "hardware_tested": false,
+    "three_dos_version": null,
+    "evidence_url": null,
+    "notes": "Format and source-archive output hashes checked; console restoration and progress have not been tested. Archive review: "
+  },
+  "installation": {
+    "category": "direct",
+    "method": "sd-card-controller-pak",
+    "requirements": []
+  },
+  "inspection": {
+    "notes": [
+      {
+        "slot": 0,
+        "game_code": "NDEE",
+        "company_code": "78",
+        "pages": 4,
+        "payload_sha256": "be5490d4346d4c5b586090a58392f416962d98a9d8004a1edaeab09863f0787c"
+      }
+    ],
+    "used_pages": 4,
+    "valid_id_copies": 4
+  }
+}

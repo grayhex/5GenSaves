@@ -17,6 +17,7 @@ Super Smash Bros. uses SRAM. The earlier research log incorrectly called it EEPR
 | --- | --- |
 | raw | Exact-size physical-order data |
 | project64 | EEPROM unchanged. SRAM/FlashRAM reversed within each 32-bit word |
+| everdrive-native | Modern native big-endian files; EEPROM 512/2048 B, SRAM 32768 B, FlashRAM 131072 B. SRAM extension is `.srm`. |
 | everdrive | Historical 16-bit-swapped SRAM/FlashRAM reversed within each byte pair. EEPROM unchanged |
 | wii-vc | Already extracted `EEP_`/`RAM_` member in physical order |
 | wii-vc-export | Decrypt a Wii SD `data.bin` export and select an explicit `EEP_`/`RAM_` member |
@@ -24,7 +25,7 @@ Super Smash Bros. uses SRAM. The earlier research log incorrectly called it EEPR
 | retroarch-be | The same SRM layout with physical-order SRAM/FlashRAM, for explicitly identified big-endian exports |
 | dexdrive-gameshark | Extract an explicitly selected GameShark EEPROM backup note with marker `3badd1e5fade` |
 
-EverDrive firmware and exporters differ. Use `everdrive` only for the historical 16-bit-swapped convention. A modern physical-order file uses `raw`. RetroArch core name and host byte order matter. Arbitrary `.srm` formats from other cores are rejected by the Mupen64Plus-Next size check.
+EverDrive firmware and exporters differ. Use `everdrive` only for the historical 16-bit-swapped convention. A modern physical-order file uses `everdrive-native` (or `raw`). This is distinct from a 296960-byte RetroArch `.srm` container. See [EverDrive research](everdrive64.md). RetroArch core name and host byte order matter. Arbitrary `.srm` formats from other cores are rejected by the Mupen64Plus-Next size check.
 
 The SRM layout is EEPROM at `0x00000..0x00800`, four paks at `0x00800..0x20800`, SRAM at `0x20800..0x28800`, and FlashRAM at `0x28800..0x48800`. Total size is 296,960 bytes. EEPROM 4K uses the first 512 bytes of its 2,048-byte region, with explicit validation of any discarded padding.
 

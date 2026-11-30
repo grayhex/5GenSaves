@@ -3,11 +3,14 @@
 import re
 from jsonschema import Draft202012Validator
 from releases import validate_download
+from linked import validate_external
 from cartridge import MEMORY_SIZES, FORMATS
 
 
 def enrich(root, saves, cartridges, load, safe_path):
     by_save = {s["id"]: s for s in saves}
+    report = load(root / "data/historical.json")
+    historical = {s["id"]: s for s in report["sources"]}
     for save in saves:
         if save.get("downloads"):
             raise ValueError("declare prepared downloads only in data/downloads.json")
@@ -22,14 +25,22 @@ def enrich(root, saves, cartridges, load, safe_path):
         if key in seen:
             raise ValueError("duplicate device download")
         seen.add(key)
-        download = {k: v for k, v in record.items() if k != "save_id"}
+        download = {
+            k: v
+            for k, v in record.items()
+            if k not in ("save_id", "historical_source_id")
+        }
         download_schema = load(root / "schema/save.schema.json")["properties"][
             "downloads"
         ]["items"]
         Draft202012Validator(download_schema).validate(download)
-        validate_download(save, download, root, safe_path)
+        if download.get("delivery") == "external":
+            validate_external(
+                save, download, historical.get(record.get("historical_source_id"))
+            )
+        else:
+            validate_download(save, download, root, safe_path)
         save["downloads"].append(download)
-    report = load(root / "data/historical.json")
     schema = load(root / "schema/catalog.schema.json")["properties"][
         "historical_sources"
     ]["items"]

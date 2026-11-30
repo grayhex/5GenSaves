@@ -1,0 +1,57 @@
+{
+  "id": "historical-nhce-pak",
+  "game": "Hercules - The Legendary Journeys (USA)",
+  "cartridge_id": "8c6894b8",
+  "region": "NTSC-U",
+  "revision": "0",
+  "type": "controller-pak",
+  "description": "Up to town San Tomanicus, ready to beat the third minotaur.",
+  "author": "DGenerateKane",
+  "source": {
+    "page_url": "https://gamefaqs.gamespot.com/n64/197546-hercules-the-legendary-journeys/saves",
+    "download_url": "https://raw.githubusercontent.com/heyjonanderson/N64GameSaves/5356501d464ca33016aede05386f153e6bc7cc9c/originals/_controller_pak/Hercules%20The%20Legendary%20Journeys/hercules-the-legendary-journeys.255.n64",
+    "format": "dexdrive",
+    "sha256": "32de7761eafba4f388f0775f4b747efb88b5e3ed2ff76c6bbdb10f2bf2e1d8b9",
+    "size_bytes": 36928
+  },
+  "distribution": {
+    "mode": "external",
+    "permission": "not-established",
+    "evidence_url": null
+  },
+  "conversion": {
+    "repair_dex_checksums": true,
+    "pad_free_pages": false
+  },
+  "artifact": {
+    "path": "NTSC-U/8c6894b8/controller-pak/historical-nhce-pak/controller_pak.img",
+    "sha256": "5cfd2466245142330b4d53bc09965f82e0c6e9ce036f436c6279ed2727939991",
+    "size_bytes": 32768
+  },
+  "compatibility": {
+    "status": "structurally-validated",
+    "hardware_tested": false,
+    "three_dos_version": null,
+    "evidence_url": null,
+    "notes": "Format and source-archive output hashes checked; console restoration and progress have not been tested. Archive review: Mid-game save, not 100%."
+  },
+  "installation": {
+    "category": "direct",
+    "method": "sd-card-controller-pak",
+    "requirements": []
+  },
+  "inspection": {
+    "notes": [
+      {
+        "slot": 0,
+        "game_code": "NHCE",
+        "company_code": "60",
+        "pages": 16,
+        "payload_sha256": "e016a99958ede754398a0de1f3d83b4ad07efaea20d7273fa176602660fe48d6"
+      }
+    ],
+    "used_pages": 16,
+    "valid_id_copies": 1
+  },
+  "progress_label": "Checkpoint"
+}

@@ -14,7 +14,12 @@ def main():
     parser.add_argument(
         "--device",
         required=True,
-        choices=["analogue3d-memory", "analogue3d-controller-pak", "summercart64"],
+        choices=[
+            "analogue3d-memory",
+            "analogue3d-controller-pak",
+            "summercart64",
+            "everdrive64",
+        ],
     )
     parser.add_argument(
         "--game-folder", help="Verified exact Analogue folder, including cartridge ID"

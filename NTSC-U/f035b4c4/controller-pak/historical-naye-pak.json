@@ -1,0 +1,64 @@
+{
+  "id": "historical-naye-pak",
+  "game": "Aidyn Chronicles - The First Mage (USA) (Rev 1)",
+  "cartridge_id": "f035b4c4",
+  "region": "NTSC-U",
+  "revision": "1",
+  "type": "controller-pak",
+  "description": "Save files near the end of the game. One before the final battle, and one on the way to Erromon.",
+  "author": "TerrisUS",
+  "source": {
+    "page_url": "https://gamefaqs.gamespot.com/n64/196565-aidyn-chronicles-the-first-mage/saves",
+    "download_url": "https://raw.githubusercontent.com/heyjonanderson/N64GameSaves/5356501d464ca33016aede05386f153e6bc7cc9c/originals/_controller_pak/Aidyn%20Chronicles%20The%20First%20Mage/aidyn-chronicles-the-first-mage.14077.n64",
+    "format": "dexdrive",
+    "sha256": "7f87ae467cb2f68561c2ccda50545cbcb9d298e152603439e36b739537c12b8c",
+    "size_bytes": 36928
+  },
+  "distribution": {
+    "mode": "external",
+    "permission": "not-established",
+    "evidence_url": null
+  },
+  "conversion": {
+    "repair_dex_checksums": true,
+    "pad_free_pages": false
+  },
+  "artifact": {
+    "path": "NTSC-U/f035b4c4/controller-pak/historical-naye-pak/controller_pak.img",
+    "sha256": "e58fd9807ed8007eb7da1907fa4cf948f7ca0e6d16be080e17eae529fd0ed21c",
+    "size_bytes": 32768
+  },
+  "compatibility": {
+    "status": "structurally-validated",
+    "hardware_tested": false,
+    "three_dos_version": null,
+    "evidence_url": null,
+    "notes": "Format and source-archive output hashes checked; console restoration and progress have not been tested. Archive review: Late-game saves, not 100%."
+  },
+  "installation": {
+    "category": "direct",
+    "method": "sd-card-controller-pak",
+    "requirements": []
+  },
+  "inspection": {
+    "notes": [
+      {
+        "slot": 0,
+        "game_code": "NAYE",
+        "company_code": "78",
+        "pages": 28,
+        "payload_sha256": "57f6dfafd15492b98577a89d7cdbf557033a07b6accb0b74bb0ff89355781921"
+      },
+      {
+        "slot": 1,
+        "game_code": "NAYE",
+        "company_code": "78",
+        "pages": 28,
+        "payload_sha256": "468cbc7498866f074afb4148f9dda3b5163eebdaa9ba1b1db8705fee60aed7c4"
+      }
+    ],
+    "used_pages": 56,
+    "valid_id_copies": 1
+  },
+  "progress_label": "Checkpoint"
+}

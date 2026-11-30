@@ -1,0 +1,77 @@
+{
+  "id": "historical-nbce-pak",
+  "game": "Blast Corps (USA) (Rev 1)",
+  "cartridge_id": "b86ab3ba",
+  "region": "NTSC-U",
+  "revision": "1",
+  "type": "controller-pak",
+  "description": "T64 fully unlocked save file.",
+  "author": "ACA",
+  "source": {
+    "page_url": "https://gamefaqs.gamespot.com/n64/196774-blast-corps/saves",
+    "download_url": "https://raw.githubusercontent.com/heyjonanderson/N64GameSaves/5356501d464ca33016aede05386f153e6bc7cc9c/originals/_controller_pak/Blast%20Corps/blast-corps.1145.n64",
+    "format": "dexdrive",
+    "sha256": "240cc94accd7924dc9897f3b4826558f631e68f6bf9cf9fc1e737b13f1284881",
+    "size_bytes": 36928
+  },
+  "distribution": {
+    "mode": "external",
+    "permission": "not-established",
+    "evidence_url": null
+  },
+  "conversion": {
+    "repair_dex_checksums": false,
+    "pad_free_pages": false
+  },
+  "artifact": {
+    "path": "NTSC-U/b86ab3ba/controller-pak/historical-nbce-pak/controller_pak.img",
+    "sha256": "79b3aa569be0b917890f1095153a186af3fdfc69bc8a59f7532939c5132bfaef",
+    "size_bytes": 32768
+  },
+  "compatibility": {
+    "status": "structurally-validated",
+    "hardware_tested": false,
+    "three_dos_version": null,
+    "evidence_url": null,
+    "notes": "Format and source-archive output hashes checked; console restoration and progress have not been tested. Archive review: "
+  },
+  "installation": {
+    "category": "direct",
+    "method": "sd-card-controller-pak",
+    "requirements": []
+  },
+  "inspection": {
+    "notes": [
+      {
+        "slot": 2,
+        "game_code": "NBCE",
+        "company_code": "01",
+        "pages": 14,
+        "payload_sha256": "4ec9c4d9f4f9f8609870460f8795d6cdf30c5d7044d103159e0d85058f88f73a"
+      },
+      {
+        "slot": 3,
+        "game_code": "NBCE",
+        "company_code": "01",
+        "pages": 14,
+        "payload_sha256": "596332272a647a4a3b86c56de0a19a998f0d8a8a99a20ae4a1f5db5f3949a16c"
+      },
+      {
+        "slot": 4,
+        "game_code": "NBCE",
+        "company_code": "01",
+        "pages": 14,
+        "payload_sha256": "596332272a647a4a3b86c56de0a19a998f0d8a8a99a20ae4a1f5db5f3949a16c"
+      },
+      {
+        "slot": 5,
+        "game_code": "NBCE",
+        "company_code": "01",
+        "pages": 14,
+        "payload_sha256": "6295bf1d9500a57e4bb5917e319fe8fd0b9a7bafe45f79541aea761679d9bbe6"
+      }
+    ],
+    "used_pages": 56,
+    "valid_id_copies": 4
+  }
+}

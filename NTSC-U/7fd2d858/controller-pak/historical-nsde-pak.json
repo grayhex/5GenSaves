@@ -1,0 +1,56 @@
+{
+  "id": "historical-nsde-pak",
+  "game": "Shadow Man (USA)",
+  "cartridge_id": "7fd2d858",
+  "region": "NTSC-U",
+  "revision": "0",
+  "type": "controller-pak",
+  "description": "Everything completed",
+  "author": "TenebrusoM",
+  "source": {
+    "page_url": "https://gamefaqs.gamespot.com/n64/198601-shadow-man/saves",
+    "download_url": "https://raw.githubusercontent.com/heyjonanderson/N64GameSaves/5356501d464ca33016aede05386f153e6bc7cc9c/originals/_controller_pak/Shadow%20Man/shadow-man.1082.n64",
+    "format": "dexdrive",
+    "sha256": "7ffb0ac20ae5978391edb4bfabd917e44906cdc3f3793276d2990fa785c82cd0",
+    "size_bytes": 36928
+  },
+  "distribution": {
+    "mode": "external",
+    "permission": "not-established",
+    "evidence_url": null
+  },
+  "conversion": {
+    "repair_dex_checksums": true,
+    "pad_free_pages": false
+  },
+  "artifact": {
+    "path": "NTSC-U/7fd2d858/controller-pak/historical-nsde-pak/controller_pak.img",
+    "sha256": "ecf5814995249cd6a12eedc90893f953d92f8d17aa96c2ec8c1c27ebedd91541",
+    "size_bytes": 32768
+  },
+  "compatibility": {
+    "status": "structurally-validated",
+    "hardware_tested": false,
+    "three_dos_version": null,
+    "evidence_url": null,
+    "notes": "Format and source-archive output hashes checked; console restoration and progress have not been tested. Archive review: "
+  },
+  "installation": {
+    "category": "direct",
+    "method": "sd-card-controller-pak",
+    "requirements": []
+  },
+  "inspection": {
+    "notes": [
+      {
+        "slot": 0,
+        "game_code": "NSDE",
+        "company_code": "51",
+        "pages": 73,
+        "payload_sha256": "60440f701fea5c64b56c49215d437925aaf89ed232a22bf62fcc9a959eac76fd"
+      }
+    ],
+    "used_pages": 73,
+    "valid_id_copies": 1
+  }
+}

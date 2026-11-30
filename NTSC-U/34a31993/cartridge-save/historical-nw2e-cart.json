@@ -1,0 +1,48 @@
+{
+  "id": "historical-nw2e-cart",
+  "game": "WCW-nWo Revenge (USA)",
+  "cartridge_id": "34a31993",
+  "region": "NTSC-U",
+  "revision": "0",
+  "type": "cartridge-save",
+  "description": "A straight dump from my cart with all items unlocked. (Summercart64 versions marked tested.)",
+  "author": "N64AKISaves (uploader; own cart dump)",
+  "source": {
+    "page_url": "https://archive.org/details/n64-aki-game-saves",
+    "download_url": "https://raw.githubusercontent.com/heyjonanderson/N64GameSaves/5356501d464ca33016aede05386f153e6bc7cc9c/originals/WCW-nWo%20Revenge/aki%20-%20Summercart64%20-%20WCW%20nWo%20REVENGE.sav",
+    "format": "raw",
+    "sha256": "c271c986cf98497189ab8fd8c6cb72191c2463616c2aa6a993acec7a51cf48d2",
+    "size_bytes": 32768
+  },
+  "distribution": {
+    "mode": "external",
+    "permission": "not-established",
+    "evidence_url": null
+  },
+  "conversion": {
+    "repair_dex_checksums": false,
+    "pad_free_pages": false
+  },
+  "artifact": {
+    "path": "NTSC-U/34a31993/cartridge-save/historical-nw2e-cart/save.sra",
+    "sha256": "c271c986cf98497189ab8fd8c6cb72191c2463616c2aa6a993acec7a51cf48d2",
+    "size_bytes": 32768,
+    "byte_order": "big-endian"
+  },
+  "compatibility": {
+    "status": "format-validated",
+    "hardware_tested": false,
+    "three_dos_version": null,
+    "evidence_url": null,
+    "notes": "Format and source-archive output hashes checked; console restoration and progress have not been tested. Archive review: Round 2. Native order confirmed (wrestler names readable). Pack also has a GameShark variant with Wrath unlocked (kept in unused candidates)."
+  },
+  "installation": {
+    "category": "hardware-required",
+    "method": "programmer-or-flashcart",
+    "requirements": [
+      "Compatible flashcart or cartridge programmer",
+      "Matching USA game and a backup of the existing save"
+    ]
+  },
+  "memory_type": "sram"
+}

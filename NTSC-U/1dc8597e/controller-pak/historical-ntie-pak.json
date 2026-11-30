@@ -1,0 +1,56 @@
+{
+  "id": "historical-ntie-pak",
+  "game": "WWF Attitude (USA)",
+  "cartridge_id": "1dc8597e",
+  "region": "NTSC-U",
+  "revision": "0",
+  "type": "controller-pak",
+  "description": "All the hidden wrestlers and cheats unlocked.",
+  "author": "nyctenebruso",
+  "source": {
+    "page_url": "https://gamefaqs.gamespot.com/n64/199344-wwf-attitude/saves",
+    "download_url": "https://raw.githubusercontent.com/heyjonanderson/N64GameSaves/5356501d464ca33016aede05386f153e6bc7cc9c/originals/_controller_pak/WWF%20Attitude/wwf-attitude.1002.n64",
+    "format": "dexdrive",
+    "sha256": "5437c9e081d1a6d4c427f0d7727d07d394b400a13b2453519715b1bf2ceaddc3",
+    "size_bytes": 36928
+  },
+  "distribution": {
+    "mode": "external",
+    "permission": "not-established",
+    "evidence_url": null
+  },
+  "conversion": {
+    "repair_dex_checksums": true,
+    "pad_free_pages": false
+  },
+  "artifact": {
+    "path": "NTSC-U/1dc8597e/controller-pak/historical-ntie-pak/controller_pak.img",
+    "sha256": "f37d8b8ceff816f2d2dd4e1e762e1dcf37462cc6ac35c9fed60f2fb5f77ea961",
+    "size_bytes": 32768
+  },
+  "compatibility": {
+    "status": "structurally-validated",
+    "hardware_tested": false,
+    "three_dos_version": null,
+    "evidence_url": null,
+    "notes": "Format and source-archive output hashes checked; console restoration and progress have not been tested. Archive review: "
+  },
+  "installation": {
+    "category": "direct",
+    "method": "sd-card-controller-pak",
+    "requirements": []
+  },
+  "inspection": {
+    "notes": [
+      {
+        "slot": 0,
+        "game_code": "NTIE",
+        "company_code": "51",
+        "pages": 1,
+        "payload_sha256": "783040f01401de67e182e5d9f877ed70401c98d27990d5c3757d9f37184cff57"
+      }
+    ],
+    "used_pages": 1,
+    "valid_id_copies": 1
+  }
+}

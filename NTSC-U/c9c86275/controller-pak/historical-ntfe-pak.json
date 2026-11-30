@@ -1,0 +1,56 @@
+{
+  "id": "historical-ntfe-pak",
+  "game": "Tony Hawk's Pro Skater (USA) (Rev 1)",
+  "cartridge_id": "c9c86275",
+  "region": "NTSC-U",
+  "revision": "1",
+  "type": "controller-pak",
+  "description": "All the skaters have full stats, 30 tapes, and 3 gold medals. Just load it up and have fun.",
+  "author": "TheWholeFnShow",
+  "source": {
+    "page_url": "https://gamefaqs.gamespot.com/n64/199059-tony-hawks-pro-skater/saves",
+    "download_url": "https://raw.githubusercontent.com/heyjonanderson/N64GameSaves/5356501d464ca33016aede05386f153e6bc7cc9c/originals/_controller_pak/Tony%20Hawk%27s%20Pro%20Skater/tony-hawks-pro-skater.903.n64",
+    "format": "dexdrive",
+    "sha256": "bb3ad68776b13320db1f55f0f81b429c1d482d5a69f479c221b045e7bebca697",
+    "size_bytes": 36928
+  },
+  "distribution": {
+    "mode": "external",
+    "permission": "not-established",
+    "evidence_url": null
+  },
+  "conversion": {
+    "repair_dex_checksums": true,
+    "pad_free_pages": false
+  },
+  "artifact": {
+    "path": "NTSC-U/c9c86275/controller-pak/historical-ntfe-pak/controller_pak.img",
+    "sha256": "055fa6b39e8d103b476b760145a9079e0268877b1bf284811f1cd70890851653",
+    "size_bytes": 32768
+  },
+  "compatibility": {
+    "status": "structurally-validated",
+    "hardware_tested": false,
+    "three_dos_version": null,
+    "evidence_url": null,
+    "notes": "Format and source-archive output hashes checked; console restoration and progress have not been tested. Archive review: "
+  },
+  "installation": {
+    "category": "direct",
+    "method": "sd-card-controller-pak",
+    "requirements": []
+  },
+  "inspection": {
+    "notes": [
+      {
+        "slot": 0,
+        "game_code": "NTFE",
+        "company_code": "52",
+        "pages": 11,
+        "payload_sha256": "4ac7028c90ca02e1c452462b0ce6391478792100a4723874d7a4670604201eda"
+      }
+    ],
+    "used_pages": 11,
+    "valid_id_copies": 1
+  }
+}

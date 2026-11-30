@@ -1,0 +1,57 @@
+{
+  "id": "historical-nq2e-pak",
+  "game": "Quake II (USA)",
+  "cartridge_id": "37579204",
+  "region": "NTSC-U",
+  "revision": "0",
+  "type": "controller-pak",
+  "description": "This will take you to the last level.",
+  "author": "_HanuMachine",
+  "source": {
+    "page_url": "https://gamefaqs.gamespot.com/n64/198378-quake-ii/saves",
+    "download_url": "https://raw.githubusercontent.com/heyjonanderson/N64GameSaves/5356501d464ca33016aede05386f153e6bc7cc9c/originals/_controller_pak/Quake%20II/quake-ii.2805.n64",
+    "format": "dexdrive",
+    "sha256": "0557f3b43145a0593be6b2a98a0c7e9d192799164dcdea8324dd9a22b4fa3898",
+    "size_bytes": 36928
+  },
+  "distribution": {
+    "mode": "external",
+    "permission": "not-established",
+    "evidence_url": null
+  },
+  "conversion": {
+    "repair_dex_checksums": true,
+    "pad_free_pages": false
+  },
+  "artifact": {
+    "path": "NTSC-U/37579204/controller-pak/historical-nq2e-pak/controller_pak.img",
+    "sha256": "75eaec3738be39e33722f8b96ddb4aae7f81034f595f37918589f646064e6cbc",
+    "size_bytes": 32768
+  },
+  "compatibility": {
+    "status": "structurally-validated",
+    "hardware_tested": false,
+    "three_dos_version": null,
+    "evidence_url": null,
+    "notes": "Format and source-archive output hashes checked; console restoration and progress have not been tested. Archive review: Saved at the last level."
+  },
+  "installation": {
+    "category": "direct",
+    "method": "sd-card-controller-pak",
+    "requirements": []
+  },
+  "inspection": {
+    "notes": [
+      {
+        "slot": 0,
+        "game_code": "NQ2E",
+        "company_code": "52",
+        "pages": 3,
+        "payload_sha256": "ff4c28a55116cd25e8dc83d7ca699e353f9195f23dc0e6bcd0de45f3dc170e30"
+      }
+    ],
+    "used_pages": 3,
+    "valid_id_copies": 1
+  },
+  "progress_label": "Checkpoint"
+}

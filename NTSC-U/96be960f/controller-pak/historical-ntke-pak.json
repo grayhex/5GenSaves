@@ -1,0 +1,57 @@
+{
+  "id": "historical-ntke-pak",
+  "game": "Turok 3 - Shadow of Oblivion (USA)",
+  "cartridge_id": "96be960f",
+  "region": "NTSC-U",
+  "revision": null,
+  "type": "controller-pak",
+  "description": "Start at Final Boss with Joseph.",
+  "author": "AWing_Pilot",
+  "source": {
+    "page_url": "https://gamefaqs.gamespot.com/n64/199128-turok-3-shadow-of-oblivion/saves",
+    "download_url": "https://raw.githubusercontent.com/heyjonanderson/N64GameSaves/5356501d464ca33016aede05386f153e6bc7cc9c/originals/_controller_pak/Turok%203%20Shadow%20of%20Oblivion/turok-3-shadow-of-oblivion.11696.n64",
+    "format": "dexdrive",
+    "sha256": "fd19c7c5d9a4de7c1b506995897c3286a663cf9454af0ef65b64958de6fc6f19",
+    "size_bytes": 9536
+  },
+  "distribution": {
+    "mode": "external",
+    "permission": "not-established",
+    "evidence_url": null
+  },
+  "conversion": {
+    "repair_dex_checksums": true,
+    "pad_free_pages": true
+  },
+  "artifact": {
+    "path": "NTSC-U/96be960f/controller-pak/historical-ntke-pak/controller_pak.img",
+    "sha256": "b72ab211b396a5d5c93c568727fd2193ead2209e778304d3cdd2d1427b052e4d",
+    "size_bytes": 32768
+  },
+  "compatibility": {
+    "status": "structurally-validated",
+    "hardware_tested": false,
+    "three_dos_version": null,
+    "evidence_url": null,
+    "notes": "Format and source-archive output hashes checked; console restoration and progress have not been tested. Archive review: Saved at the final boss (Joseph)."
+  },
+  "installation": {
+    "category": "direct",
+    "method": "sd-card-controller-pak",
+    "requirements": []
+  },
+  "inspection": {
+    "notes": [
+      {
+        "slot": 0,
+        "game_code": "NTKE",
+        "company_code": "51",
+        "pages": 16,
+        "payload_sha256": "49bb03377859d9c070b4ea2a8b0ba5454fc33e032a13ecd50b80a1cf15ae4ff1"
+      }
+    ],
+    "used_pages": 16,
+    "valid_id_copies": 4
+  },
+  "progress_label": "Checkpoint"
+}

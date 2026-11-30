@@ -1,0 +1,57 @@
+{
+  "id": "historical-nsge-pak",
+  "game": "Shadowgate 64 - Trials of the Four Towers (USA) (En,Es)",
+  "cartridge_id": "8decd965",
+  "region": "NTSC-U",
+  "revision": "0",
+  "type": "controller-pak",
+  "description": "Just about to beat the game",
+  "author": "TerrisUS",
+  "source": {
+    "page_url": "https://gamefaqs.gamespot.com/n64/198608-shadowgate-64-trials-of-the-four-towers/saves",
+    "download_url": "https://raw.githubusercontent.com/heyjonanderson/N64GameSaves/5356501d464ca33016aede05386f153e6bc7cc9c/originals/_controller_pak/Shadowgate%2064%20Trials%20of%20the%20Four%20Towers/shadowgate-64-trials-of-the-four-towers.2962.n64",
+    "format": "dexdrive",
+    "sha256": "a197cd5c194ed97812435b53191ca5fd96ccdb1fce4e816d63f02049216f807c",
+    "size_bytes": 36928
+  },
+  "distribution": {
+    "mode": "external",
+    "permission": "not-established",
+    "evidence_url": null
+  },
+  "conversion": {
+    "repair_dex_checksums": true,
+    "pad_free_pages": false
+  },
+  "artifact": {
+    "path": "NTSC-U/8decd965/controller-pak/historical-nsge-pak/controller_pak.img",
+    "sha256": "b53f7cce5acedb4fb0eb3e63a39d501b660069fa3e1dec8ef20e7c9f308c10a2",
+    "size_bytes": 32768
+  },
+  "compatibility": {
+    "status": "structurally-validated",
+    "hardware_tested": false,
+    "three_dos_version": null,
+    "evidence_url": null,
+    "notes": "Format and source-archive output hashes checked; console restoration and progress have not been tested. Archive review: Saved just before the end."
+  },
+  "installation": {
+    "category": "direct",
+    "method": "sd-card-controller-pak",
+    "requirements": []
+  },
+  "inspection": {
+    "notes": [
+      {
+        "slot": 0,
+        "game_code": "NSGE",
+        "company_code": "7F",
+        "pages": 30,
+        "payload_sha256": "2e66a16e2bf945f12517b8f235bb624525084b4df557226de9a8e08b1ca1a181"
+      }
+    ],
+    "used_pages": 30,
+    "valid_id_copies": 1
+  },
+  "progress_label": "Shared Progress"
+}

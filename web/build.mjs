@@ -14,8 +14,8 @@ import { fileURLToPath } from "node:url";
 const root = resolve(dirname(fileURLToPath(import.meta.url)), "..");
 const output = join(root, "_site");
 const catalog = JSON.parse(readFileSync(join(root, "catalog.json"), "utf8"));
-if (catalog.schema_version !== 3)
-  throw new Error("The player archive requires catalog schema v3.");
+if (catalog.schema_version !== 4)
+  throw new Error("The player archive requires catalog schema v4.");
 rmSync(output, { recursive: true, force: true });
 mkdirSync(join(output, "data"), { recursive: true });
 for (const file of ["index.html", "styles.css", "guide.html", "credits.html"])
@@ -57,6 +57,7 @@ for (const game of catalog.games) {
 }
 for (const save of catalog.saves) {
   for (const download of save.downloads || []) {
+    if (download.delivery === "external") continue;
     if (
       save.distribution.mode !== "bundled" ||
       save.distribution.permission === "not-established" ||
@@ -146,7 +147,7 @@ if (process.argv.includes("--update-readme")) {
   const tested = catalog.saves.filter(
     (save) => save.compatibility.hardware_tested,
   ).length;
-  const statistics = `<!-- catalog-stats:start -->\n**${catalog.games.length} games researched · ${ready} ready ${ready === 1 ? "save" : "saves"} · ${catalog.historical_sources.length} historical sources · ${validated} strictly normalized**\n\nOnly approved, prepared files receive download buttons. ${tested ? `${tested} saves have documented console tests.` : "Console restoration tests are pending."} Historical files awaiting permission are listed only in the technical catalog.\n<!-- catalog-stats:end -->`;
+  const statistics = `<!-- catalog-stats:start -->\n**${catalog.games.length} games researched · ${ready} ready ${ready === 1 ? "save" : "saves"} · ${catalog.historical_sources.length} historical sources · ${validated} strictly normalized**\n\nPrepared downloads link to verified files at their source archive or to permission-approved project packages. ${tested ? `${tested} saves have documented console tests.` : "Console restoration tests are pending."} External links do not grant permission to mirror those files; unresolved sources remain in the technical catalog.\n<!-- catalog-stats:end -->`;
   if (
     !original.includes("<!-- catalog-stats:start -->") ||
     !original.includes("<!-- catalog-stats:end -->")

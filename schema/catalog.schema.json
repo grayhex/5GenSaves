@@ -1,6 +1,6 @@
 {
   "$schema": "https://json-schema.org/draft/2020-12/schema",
-  "title": "Analogue3DSaves catalog v3",
+  "title": "Analogue3DSaves catalog v4",
   "type": "object",
   "required": [
     "schema_version",
@@ -15,7 +15,7 @@
   "additionalProperties": false,
   "properties": {
     "schema_version": {
-      "const": 3
+      "const": 4
     },
     "catalog_version": {
       "type": "string",

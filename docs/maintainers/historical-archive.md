@@ -1,6 +1,6 @@
 # Historical archive and permission queue
 
-The player shelf offers **prepared, authorized downloads only**. Research coverage is a separate measure: 142 NTSC-U games have real original files audited at this revision, including shared Japan/USA releases. It is not a claim of 142 playable downloads.
+The player shelf offers **verified prepared files**, either linked directly from their existing source archive or hosted by this project with permission. Research coverage is a separate measure: 142 NTSC-U games have real originals audited, including shared Japan/USA releases; 106 have checked source-hosted downloads. A link does not grant permission to mirror a file.
 
 ## Pinned source and audit
 
@@ -22,7 +22,20 @@ The cache must be **outside the checkout**. It contains private originals and no
 
 Blocked originals stay blocked: missing EEPROM/Flash bytes are not invented, unsafe padding is not trimmed, mismatched regional notes are not relabelled, and conflicting PFS structures are not silently repaired. A complete alternative source is preferable.
 
-## Obtain permission
+## Prepared source-hosted files
+
+`scripts/index_prepared.py` verifies the existing prepared files in the pinned N64GameSaves archive and writes external download declarations plus standard save manifests. Originals and prepared binaries stay in the private cache. It does not upload or republish them. Their redistribution permission remains `not-established`, never changed to an author grant on the repository owner's behalf.
+
+```sh
+python scripts/index_prepared.py --cache /tmp/analogue3dsaves-audit
+python scripts/catalog.py
+```
+
+Every cartridge export must match the strict canonical output byte for byte. A rebuilt Controller Pak can change its ID blocks, allocation and directory slots; the audit independently validates PFS and compares every game-note payload, game/company code, page count, duplicate count, and all directory-entry bytes except the allocation pointer. Names and extensions must be preserved. `verification.method=controller-pak-notes` records the canonical hash, observed export inspection and comparison receipt, keeping original canonical hashes unchanged.
+
+106 sources pass: 77 Controller Paks with three device links each and 29 cartridge saves with SummerCart64/EverDrive links, for 289 device exports. 34 originals remain blocked; Ocarina of Time's revision mismatch and Resident Evil 2's assumed byte order are not promoted. “Needs review” notes about incomplete progress are preserved as checkpoints or shared progress, never relabelled 100%. The start-of-game owner Mario Party Memory is intentionally excluded.
+
+## Obtain permission to mirror
 
 Use the [permission record form](https://github.com/grayhex/Analogue3DSaves/issues/new?template=permission.yml) to track a request or supply an author's grant. A maintainer may draft the following message for the credited author; contact them only with authorization to send it.
 

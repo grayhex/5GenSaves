@@ -1,0 +1,49 @@
+{
+  "id": "historical-nfge-cart",
+  "game": "Fighter Destiny 2 (USA)",
+  "cartridge_id": "5218eb6c",
+  "region": "NTSC-U",
+  "revision": "0",
+  "type": "cartridge-save",
+  "description": "Not stated per file. Repo README: saves focused on multiplayer content and unlockables.",
+  "author": "madmodder123 (repo owner; original save author not credited)",
+  "source": {
+    "page_url": "https://github.com/madmodder123/retropie_saves",
+    "download_url": "https://raw.githubusercontent.com/heyjonanderson/N64GameSaves/5356501d464ca33016aede05386f153e6bc7cc9c/originals/Fighter%20Destiny%202/Fighter%27s%20Destiny%202%20%28U%29%20%5B%21%5D.eep",
+    "format": "project64",
+    "sha256": "b1fbe0ae5f05122aa8ed0716ed804ee7e3993fe0833454f80d2c74386a05dd2f",
+    "size_bytes": 512
+  },
+  "distribution": {
+    "mode": "external",
+    "permission": "not-established",
+    "evidence_url": null
+  },
+  "conversion": {
+    "repair_dex_checksums": false,
+    "pad_free_pages": false
+  },
+  "artifact": {
+    "path": "NTSC-U/5218eb6c/cartridge-save/historical-nfge-cart/save.eep",
+    "sha256": "b1fbe0ae5f05122aa8ed0716ed804ee7e3993fe0833454f80d2c74386a05dd2f",
+    "size_bytes": 512,
+    "byte_order": "big-endian"
+  },
+  "compatibility": {
+    "status": "format-validated",
+    "hardware_tested": false,
+    "three_dos_version": null,
+    "evidence_url": null,
+    "notes": "Format and source-archive output hashes checked; console restoration and progress have not been tested. Archive review: Round 2. Not on GameFAQs as a cart save. Completion not stated."
+  },
+  "installation": {
+    "category": "hardware-required",
+    "method": "programmer-or-flashcart",
+    "requirements": [
+      "Compatible flashcart or cartridge programmer",
+      "Matching USA game and a backup of the existing save"
+    ]
+  },
+  "memory_type": "eeprom-4k",
+  "progress_label": "Shared Progress"
+}

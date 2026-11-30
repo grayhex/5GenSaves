@@ -1,0 +1,49 @@
+{
+  "id": "historical-nmqe-cart",
+  "game": "Paper Mario (USA)",
+  "cartridge_id": "be5799f3",
+  "region": "NTSC-U",
+  "revision": "0",
+  "type": "cartridge-save",
+  "description": "The True 100% Save! Every Sidequest, Badge, Star Piece, Recipe, Quiz, Star Power, and other things collected! Set in the final showdown.",
+  "author": "WiiBestConsole",
+  "source": {
+    "page_url": "https://gamefaqs.gamespot.com/n64/198849-paper-mario/saves",
+    "download_url": "https://raw.githubusercontent.com/heyjonanderson/N64GameSaves/5356501d464ca33016aede05386f153e6bc7cc9c/originals/Paper%20Mario/paper-mario.31011.bin",
+    "format": "wii-vc-export",
+    "sha256": "3b1ad05d5a49fabb862f04923a11efe32201a7a14cfde0a2d69e6ec37a7fc311",
+    "size_bytes": 193792
+  },
+  "distribution": {
+    "mode": "external",
+    "permission": "not-established",
+    "evidence_url": null
+  },
+  "conversion": {
+    "repair_dex_checksums": false,
+    "pad_free_pages": false,
+    "wii_member": "EEP_NMQE"
+  },
+  "artifact": {
+    "path": "NTSC-U/be5799f3/cartridge-save/historical-nmqe-cart/save.fla",
+    "sha256": "546c735559674a35366340ecc15cf078960919f933f3f684a58845d28d7136fd",
+    "size_bytes": 131072,
+    "byte_order": "big-endian"
+  },
+  "compatibility": {
+    "status": "format-validated",
+    "hardware_tested": false,
+    "three_dos_version": null,
+    "evidence_url": null,
+    "notes": "Format and source-archive output hashes checked; console restoration and progress have not been tested. Archive review: \"Mario Story 006\" headers valid in native order."
+  },
+  "installation": {
+    "category": "hardware-required",
+    "method": "programmer-or-flashcart",
+    "requirements": [
+      "Compatible flashcart or cartridge programmer",
+      "Matching USA game and a backup of the existing save"
+    ]
+  },
+  "memory_type": "flashram"
+}

@@ -189,7 +189,11 @@ function cartridge(data, kind, format, options) {
       flashram: [0x28800, 0x48800],
     };
     output = data.subarray(...spans[kind]);
-  } else if (!["raw", "project64", "everdrive", "wii-vc"].includes(format))
+  } else if (
+    !["raw", "project64", "everdrive", "everdrive-native", "wii-vc"].includes(
+      format,
+    )
+  )
     fail("This cartridge save needs maintainer assistance.");
   const permitted = new Set([size]);
   if (

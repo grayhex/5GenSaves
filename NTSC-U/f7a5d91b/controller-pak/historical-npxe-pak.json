@@ -1,0 +1,56 @@
+{
+  "id": "historical-npxe-pak",
+  "game": "Polaris SnoCross (USA)",
+  "cartridge_id": "f7a5d91b",
+  "region": "NTSC-U",
+  "revision": "0",
+  "type": "controller-pak",
+  "description": "Every level and snow mobile are unlocked",
+  "author": "SonicStar337",
+  "source": {
+    "page_url": "https://gamefaqs.gamespot.com/n64/256695-polaris-snocross/saves",
+    "download_url": "https://raw.githubusercontent.com/heyjonanderson/N64GameSaves/5356501d464ca33016aede05386f153e6bc7cc9c/originals/_controller_pak/Polaris%20SnoCross/polaris-snocross.1511.n64",
+    "format": "dexdrive",
+    "sha256": "c778483ad64e2c8f58b443b65881b77134f48184dc7982d88521fa432f93da5d",
+    "size_bytes": 10816
+  },
+  "distribution": {
+    "mode": "external",
+    "permission": "not-established",
+    "evidence_url": null
+  },
+  "conversion": {
+    "repair_dex_checksums": true,
+    "pad_free_pages": true
+  },
+  "artifact": {
+    "path": "NTSC-U/f7a5d91b/controller-pak/historical-npxe-pak/controller_pak.img",
+    "sha256": "55965035a26866c7827d8154daa52877c536625dc3e6934f5a831461347f6817",
+    "size_bytes": 32768
+  },
+  "compatibility": {
+    "status": "structurally-validated",
+    "hardware_tested": false,
+    "three_dos_version": null,
+    "evidence_url": null,
+    "notes": "Format and source-archive output hashes checked; console restoration and progress have not been tested. Archive review: "
+  },
+  "installation": {
+    "category": "direct",
+    "method": "sd-card-controller-pak",
+    "requirements": []
+  },
+  "inspection": {
+    "notes": [
+      {
+        "slot": 0,
+        "game_code": "NPXE",
+        "company_code": "5P",
+        "pages": 21,
+        "payload_sha256": "77f059cbaf9cbf30dd48c3e8cab6f48e1b7b98948849ac58a7e74ef7653f43a2"
+      }
+    ],
+    "used_pages": 21,
+    "valid_id_copies": 4
+  }
+}

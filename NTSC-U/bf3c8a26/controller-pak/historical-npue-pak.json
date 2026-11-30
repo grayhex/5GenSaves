@@ -1,0 +1,56 @@
+{
+  "id": "historical-npue-pak",
+  "game": "Power Rangers - Lightspeed Rescue (USA)",
+  "cartridge_id": "bf3c8a26",
+  "region": "NTSC-U",
+  "revision": "0",
+  "type": "controller-pak",
+  "description": "All levels and multiplayer characters unlocked. Plus, if you press Z while you highlight a certain level, you'll be able to play an alternative version of that level.",
+  "author": "n64man",
+  "source": {
+    "page_url": "https://gamefaqs.gamespot.com/n64/562948-sabans-power-rangers-lightspeed-rescue/saves",
+    "download_url": "https://raw.githubusercontent.com/heyjonanderson/N64GameSaves/5356501d464ca33016aede05386f153e6bc7cc9c/originals/_controller_pak/Power%20Rangers%20Lightspeed%20Rescue/sabans-power-rangers-lightspeed-rescue.2010.n64",
+    "format": "dexdrive",
+    "sha256": "fc83682292dd311a9c271e0f510567fcc4cf11a7fff15d6a35f41b0a6c8d41be",
+    "size_bytes": 36928
+  },
+  "distribution": {
+    "mode": "external",
+    "permission": "not-established",
+    "evidence_url": null
+  },
+  "conversion": {
+    "repair_dex_checksums": true,
+    "pad_free_pages": false
+  },
+  "artifact": {
+    "path": "NTSC-U/bf3c8a26/controller-pak/historical-npue-pak/controller_pak.img",
+    "sha256": "51106f7540fb081e03fe8a90003762b39b39fed536b9a1f7465ecfd7e31a54e7",
+    "size_bytes": 32768
+  },
+  "compatibility": {
+    "status": "structurally-validated",
+    "hardware_tested": false,
+    "three_dos_version": null,
+    "evidence_url": null,
+    "notes": "Format and source-archive output hashes checked; console restoration and progress have not been tested. Archive review: "
+  },
+  "installation": {
+    "category": "direct",
+    "method": "sd-card-controller-pak",
+    "requirements": []
+  },
+  "inspection": {
+    "notes": [
+      {
+        "slot": 0,
+        "game_code": "NPUE",
+        "company_code": "78",
+        "pages": 1,
+        "payload_sha256": "cc095b056177cd3c2b90d6c695e508ad24ed93555c0dfdffc57045db49702c9c"
+      }
+    ],
+    "used_pages": 1,
+    "valid_id_copies": 1
+  }
+}

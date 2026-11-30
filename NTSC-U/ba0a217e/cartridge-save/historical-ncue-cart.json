@@ -1,0 +1,50 @@
+{
+  "id": "historical-ncue-cart",
+  "game": "Cruis'n USA (USA) (Rev 2)",
+  "cartridge_id": "ba0a217e",
+  "region": "NTSC-U",
+  "revision": "2",
+  "type": "cartridge-save",
+  "description": "NASE - All upgrades unlocked (including those for secret vehicles)",
+  "author": "xcinder360",
+  "source": {
+    "page_url": "https://gamefaqs.gamespot.com/n64/197003-cruisn-usa/saves",
+    "download_url": "https://raw.githubusercontent.com/heyjonanderson/N64GameSaves/5356501d464ca33016aede05386f153e6bc7cc9c/originals/Cruis%27n%20USA/cruisn-usa.20515.bin",
+    "format": "wii-vc-export",
+    "sha256": "79d861eb9ceb1d364fdb3ca5e752203e31702503aa6b6b1963a4a1c2a27043e3",
+    "size_bytes": 79104
+  },
+  "distribution": {
+    "mode": "external",
+    "permission": "not-established",
+    "evidence_url": null
+  },
+  "conversion": {
+    "repair_dex_checksums": false,
+    "pad_free_pages": false,
+    "wii_member": "EEP_NCUE",
+    "padding_byte": 170
+  },
+  "artifact": {
+    "path": "NTSC-U/ba0a217e/cartridge-save/historical-ncue-cart/save.eep",
+    "sha256": "4f7356d4ac4ab741609d81ca5a0153c2bff8bc425ba38a3236ce5169e1cee415",
+    "size_bytes": 512,
+    "byte_order": "big-endian"
+  },
+  "compatibility": {
+    "status": "format-validated",
+    "hardware_tested": false,
+    "three_dos_version": null,
+    "evidence_url": null,
+    "notes": "Format and source-archive output hashes checked; console restoration and progress have not been tested. Archive review: Round 2. ROM is Rev 2; VC base revision unknown."
+  },
+  "installation": {
+    "category": "hardware-required",
+    "method": "programmer-or-flashcart",
+    "requirements": [
+      "Compatible flashcart or cartridge programmer",
+      "Matching USA game and a backup of the existing save"
+    ]
+  },
+  "memory_type": "eeprom-4k"
+}

@@ -1,0 +1,91 @@
+{
+  "id": "historical-nrve-pak",
+  "game": "Re-Volt (USA)",
+  "cartridge_id": "c88d19da",
+  "region": "NTSC-U",
+  "revision": "0",
+  "type": "controller-pak",
+  "description": "Every car and track unlocked. Also includes a few custom track files.",
+  "author": "MetroidGuy",
+  "source": {
+    "page_url": "https://gamefaqs.gamespot.com/n64/198471-re-volt/saves",
+    "download_url": "https://raw.githubusercontent.com/heyjonanderson/N64GameSaves/5356501d464ca33016aede05386f153e6bc7cc9c/originals/_controller_pak/Re-Volt/re-volt.2320.n64",
+    "format": "dexdrive",
+    "sha256": "c133f518b8ca12a57a62224c8b23deb4e82fd0a877a6876a09424622bbbf8b7f",
+    "size_bytes": 36928
+  },
+  "distribution": {
+    "mode": "external",
+    "permission": "not-established",
+    "evidence_url": null
+  },
+  "conversion": {
+    "repair_dex_checksums": false,
+    "pad_free_pages": false
+  },
+  "artifact": {
+    "path": "NTSC-U/c88d19da/controller-pak/historical-nrve-pak/controller_pak.img",
+    "sha256": "dcb8a0454438b054969e7676a5770a6a5bc1016f6d64f63bec95f9d716f99260",
+    "size_bytes": 32768
+  },
+  "compatibility": {
+    "status": "structurally-validated",
+    "hardware_tested": false,
+    "three_dos_version": null,
+    "evidence_url": null,
+    "notes": "Format and source-archive output hashes checked; console restoration and progress have not been tested. Archive review: "
+  },
+  "installation": {
+    "category": "direct",
+    "method": "sd-card-controller-pak",
+    "requirements": []
+  },
+  "inspection": {
+    "notes": [
+      {
+        "slot": 0,
+        "game_code": "NRVE",
+        "company_code": "51",
+        "pages": 16,
+        "payload_sha256": "2cd850aa10253936426d00c506e0a397fcfe2f8c1703368ae17d50b0b2692f2f"
+      },
+      {
+        "slot": 1,
+        "game_code": "NRVE",
+        "company_code": "51",
+        "pages": 7,
+        "payload_sha256": "61c9acce86413cd8eac479218a930d4aa71ccf7226ee719bc50094e08ac4ce20"
+      },
+      {
+        "slot": 2,
+        "game_code": "NRVE",
+        "company_code": "51",
+        "pages": 7,
+        "payload_sha256": "42263942c37bcd6e6014649233911dda38a5d3fc3753741e7c426e534c754704"
+      },
+      {
+        "slot": 3,
+        "game_code": "NRVE",
+        "company_code": "51",
+        "pages": 7,
+        "payload_sha256": "b0122d2d55073ecf5117619296672cf88215e380c5eb64140320fffdeb743c5d"
+      },
+      {
+        "slot": 4,
+        "game_code": "NRVE",
+        "company_code": "51",
+        "pages": 7,
+        "payload_sha256": "0d3ffffeb5c40f9fb873922db9d43f2570eb53d71e9f1746e5fb3f4121ba63ab"
+      },
+      {
+        "slot": 5,
+        "game_code": "NRVE",
+        "company_code": "51",
+        "pages": 7,
+        "payload_sha256": "fa6d6e4dd2e5395060ee372ea6ca235ea4eda081a5600d17f18c92d3ce3a6840"
+      }
+    ],
+    "used_pages": 51,
+    "valid_id_copies": 4
+  }
+}

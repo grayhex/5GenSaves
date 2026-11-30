@@ -1,0 +1,49 @@
+{
+  "id": "historical-nbve-cart",
+  "game": "Bomberman 64 - The Second Attack! (USA)",
+  "cartridge_id": "3897882c",
+  "region": "NTSC-U",
+  "revision": "0",
+  "type": "cartridge-save",
+  "description": "Not stated per file. Repo README: saves focused on multiplayer content and unlockables.",
+  "author": "madmodder123 (repo owner; original save author not credited)",
+  "source": {
+    "page_url": "https://github.com/madmodder123/retropie_saves",
+    "download_url": "https://raw.githubusercontent.com/heyjonanderson/N64GameSaves/5356501d464ca33016aede05386f153e6bc7cc9c/originals/Bomberman%2064%20The%20Second%20Attack%21/Bomberman%2064%20-%20The%20Second%20Attack%21%20%28U%29%20%5B%21%5D.eep",
+    "format": "project64",
+    "sha256": "633746cfb30b0b5a524fb09ee89a756c3ff5cd0aa36f53892455ee1edcd6fdd4",
+    "size_bytes": 512
+  },
+  "distribution": {
+    "mode": "external",
+    "permission": "not-established",
+    "evidence_url": null
+  },
+  "conversion": {
+    "repair_dex_checksums": false,
+    "pad_free_pages": false
+  },
+  "artifact": {
+    "path": "NTSC-U/3897882c/cartridge-save/historical-nbve-cart/save.eep",
+    "sha256": "633746cfb30b0b5a524fb09ee89a756c3ff5cd0aa36f53892455ee1edcd6fdd4",
+    "size_bytes": 512,
+    "byte_order": "big-endian"
+  },
+  "compatibility": {
+    "status": "format-validated",
+    "hardware_tested": false,
+    "three_dos_version": null,
+    "evidence_url": null,
+    "notes": "Format and source-archive output hashes checked; console restoration and progress have not been tested. Archive review: Round 2. Not on GameFAQs as a cart save. Completion not stated."
+  },
+  "installation": {
+    "category": "hardware-required",
+    "method": "programmer-or-flashcart",
+    "requirements": [
+      "Compatible flashcart or cartridge programmer",
+      "Matching USA game and a backup of the existing save"
+    ]
+  },
+  "memory_type": "eeprom-4k",
+  "progress_label": "Shared Progress"
+}

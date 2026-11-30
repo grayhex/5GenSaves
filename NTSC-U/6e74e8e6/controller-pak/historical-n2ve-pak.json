@@ -1,0 +1,56 @@
+{
+  "id": "historical-n2ve-pak",
+  "game": "Chameleon Twist 2 (USA)",
+  "cartridge_id": "6e74e8e6",
+  "region": "NTSC-U",
+  "revision": "0",
+  "type": "controller-pak",
+  "description": "All four characters with everything unlocked, T64.",
+  "author": "ACA",
+  "source": {
+    "page_url": "https://gamefaqs.gamespot.com/n64/196897-chameleon-twist-2/saves",
+    "download_url": "https://raw.githubusercontent.com/heyjonanderson/N64GameSaves/5356501d464ca33016aede05386f153e6bc7cc9c/originals/_controller_pak/Chameleon%20Twist%202/chameleon-twist-2.1153.n64",
+    "format": "dexdrive",
+    "sha256": "ce3c3fddf2e84d2dc55dc09ece7e6b5be1a9ea017651ec45a1a12345b6600ce0",
+    "size_bytes": 36928
+  },
+  "distribution": {
+    "mode": "external",
+    "permission": "not-established",
+    "evidence_url": null
+  },
+  "conversion": {
+    "repair_dex_checksums": true,
+    "pad_free_pages": false
+  },
+  "artifact": {
+    "path": "NTSC-U/6e74e8e6/controller-pak/historical-n2ve-pak/controller_pak.img",
+    "sha256": "18e81db40c0fd865ab2f24b5fd9623eb0022d885be620b7a707633b04ac8dc94",
+    "size_bytes": 32768
+  },
+  "compatibility": {
+    "status": "structurally-validated",
+    "hardware_tested": false,
+    "three_dos_version": null,
+    "evidence_url": null,
+    "notes": "Format and source-archive output hashes checked; console restoration and progress have not been tested. Archive review: "
+  },
+  "installation": {
+    "category": "direct",
+    "method": "sd-card-controller-pak",
+    "requirements": []
+  },
+  "inspection": {
+    "notes": [
+      {
+        "slot": 0,
+        "game_code": "N2VE",
+        "company_code": "BB",
+        "pages": 5,
+        "payload_sha256": "3e56e80c3245937ee086b69d7ce3fff3bde197ce485200f07bf755faa8b1b77c"
+      }
+    ],
+    "used_pages": 5,
+    "valid_id_copies": 1
+  }
+}

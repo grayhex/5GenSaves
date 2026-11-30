@@ -12,7 +12,8 @@ EXTENSIONS = {"eeprom-4k": "eep", "eeprom-16k": "eep", "sram": "sra", "flashram"
 FORMATS = (
     "raw",
     "project64",
-    "everdrive",
+    "everdrive",  # Compatibility alias: historical 16-bit-swapped convention only.
+    "everdrive-native",
     "wii-vc",
     "wii-vc-export",
     "retroarch",

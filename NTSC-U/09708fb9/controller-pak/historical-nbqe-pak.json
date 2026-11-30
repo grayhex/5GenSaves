@@ -1,0 +1,57 @@
+{
+  "id": "historical-nbqe-pak",
+  "game": "BattleTanx - Global Assault (USA)",
+  "cartridge_id": "09708fb9",
+  "region": "NTSC-U",
+  "revision": "0",
+  "type": "controller-pak",
+  "description": "Starts you at final save point with a lot of tank bucks",
+  "author": "TenebrusoM",
+  "source": {
+    "page_url": "https://gamefaqs.gamespot.com/n64/196734-battletanx-global-assault/saves",
+    "download_url": "https://raw.githubusercontent.com/heyjonanderson/N64GameSaves/5356501d464ca33016aede05386f153e6bc7cc9c/originals/_controller_pak/BattleTanx%20Global%20Assault/battletanx-global-assault.1075.n64",
+    "format": "dexdrive",
+    "sha256": "ac2b10ef4e8c5a1cfeb634bcb54827411956d50c53df678ca6722a30e1e89db9",
+    "size_bytes": 36928
+  },
+  "distribution": {
+    "mode": "external",
+    "permission": "not-established",
+    "evidence_url": null
+  },
+  "conversion": {
+    "repair_dex_checksums": true,
+    "pad_free_pages": false
+  },
+  "artifact": {
+    "path": "NTSC-U/09708fb9/controller-pak/historical-nbqe-pak/controller_pak.img",
+    "sha256": "cb752a7eb486cbb69a0d6e2fbbc0d86f72aca0cfb92bb8ee8e12036dc5053e48",
+    "size_bytes": 32768
+  },
+  "compatibility": {
+    "status": "structurally-validated",
+    "hardware_tested": false,
+    "three_dos_version": null,
+    "evidence_url": null,
+    "notes": "Format and source-archive output hashes checked; console restoration and progress have not been tested. Archive review: Final save point, unlocks not stated."
+  },
+  "installation": {
+    "category": "direct",
+    "method": "sd-card-controller-pak",
+    "requirements": []
+  },
+  "inspection": {
+    "notes": [
+      {
+        "slot": 1,
+        "game_code": "NBQE",
+        "company_code": "5H",
+        "pages": 1,
+        "payload_sha256": "8126f27e5a171adf72eb3aae50464cfbda07274921dd2977a0b2844f70361506"
+      }
+    ],
+    "used_pages": 1,
+    "valid_id_copies": 1
+  },
+  "progress_label": "Checkpoint"
+}

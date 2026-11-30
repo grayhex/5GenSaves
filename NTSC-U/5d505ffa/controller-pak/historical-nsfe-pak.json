@@ -1,0 +1,56 @@
+{
+  "id": "historical-nsfe-pak",
+  "game": "San Francisco Rush - Extreme Racing (USA) (En,Fr,De) (Rev 1)",
+  "cartridge_id": "5d505ffa",
+  "region": "NTSC-U",
+  "revision": "1",
+  "type": "controller-pak",
+  "description": "100 % all done, everything unlocked",
+  "author": "TenebrusoM",
+  "source": {
+    "page_url": "https://gamefaqs.gamespot.com/n64/198546-san-francisco-rush-extreme-racing/saves",
+    "download_url": "https://raw.githubusercontent.com/heyjonanderson/N64GameSaves/5356501d464ca33016aede05386f153e6bc7cc9c/originals/_controller_pak/San%20Francisco%20Rush%20Extreme%20Racing/san-francisco-rush-extreme-racing.1103.n64",
+    "format": "dexdrive",
+    "sha256": "15530942a7dcd672624103157697f945b415e3a2b55f20e8cd02b22316afe67c",
+    "size_bytes": 36928
+  },
+  "distribution": {
+    "mode": "external",
+    "permission": "not-established",
+    "evidence_url": null
+  },
+  "conversion": {
+    "repair_dex_checksums": false,
+    "pad_free_pages": false
+  },
+  "artifact": {
+    "path": "NTSC-U/5d505ffa/controller-pak/historical-nsfe-pak/controller_pak.img",
+    "sha256": "1ced78e009f8325d1d9816be46c73ecffdec5d643f3b369092f64851cf697247",
+    "size_bytes": 32768
+  },
+  "compatibility": {
+    "status": "structurally-validated",
+    "hardware_tested": false,
+    "three_dos_version": null,
+    "evidence_url": null,
+    "notes": "Format and source-archive output hashes checked; console restoration and progress have not been tested. Archive review: "
+  },
+  "installation": {
+    "category": "direct",
+    "method": "sd-card-controller-pak",
+    "requirements": []
+  },
+  "inspection": {
+    "notes": [
+      {
+        "slot": 0,
+        "game_code": "NSFE",
+        "company_code": "5D",
+        "pages": 16,
+        "payload_sha256": "a097621e63cd282978d19648e89a07e60b0ba2306232c141fada52bf9ae36733"
+      }
+    ],
+    "used_pages": 16,
+    "valid_id_copies": 4
+  }
+}

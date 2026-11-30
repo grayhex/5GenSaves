@@ -1,0 +1,56 @@
+{
+  "id": "historical-nb3e-pak",
+  "game": "Bust-A-Move '99 (USA)",
+  "cartridge_id": "9677be48",
+  "region": "NTSC-U",
+  "revision": "0",
+  "type": "controller-pak",
+  "description": "T64Mike's completed Bust-A-Move '99 save. Puzzles unlocked.",
+  "author": "ACA",
+  "source": {
+    "page_url": "https://gamefaqs.gamespot.com/n64/196850-bust-a-move-99/saves",
+    "download_url": "https://raw.githubusercontent.com/heyjonanderson/N64GameSaves/5356501d464ca33016aede05386f153e6bc7cc9c/originals/_controller_pak/Bust-A-Move%20%2799/bust-a-move-99.1132.n64",
+    "format": "dexdrive",
+    "sha256": "c9683f979ceb75176852e9df3402fe43335cca6baa8c3b6f728b4ea1a096f473",
+    "size_bytes": 36928
+  },
+  "distribution": {
+    "mode": "external",
+    "permission": "not-established",
+    "evidence_url": null
+  },
+  "conversion": {
+    "repair_dex_checksums": false,
+    "pad_free_pages": false
+  },
+  "artifact": {
+    "path": "NTSC-U/9677be48/controller-pak/historical-nb3e-pak/controller_pak.img",
+    "sha256": "145530d3cf289f0c46b2823cb63756253ee822874acbc8874745944ba2b42371",
+    "size_bytes": 32768
+  },
+  "compatibility": {
+    "status": "structurally-validated",
+    "hardware_tested": false,
+    "three_dos_version": null,
+    "evidence_url": null,
+    "notes": "Format and source-archive output hashes checked; console restoration and progress have not been tested. Archive review: "
+  },
+  "installation": {
+    "category": "direct",
+    "method": "sd-card-controller-pak",
+    "requirements": []
+  },
+  "inspection": {
+    "notes": [
+      {
+        "slot": 0,
+        "game_code": "NB3E",
+        "company_code": "51",
+        "pages": 64,
+        "payload_sha256": "c0cd175f1e3153d70d5df782481589a6837c6ccb4841f1938d8df75f0877e37a"
+      }
+    ],
+    "used_pages": 64,
+    "valid_id_copies": 4
+  }
+}

@@ -17,6 +17,7 @@ def save_fixture(kind="cartridge-save"):
     return {
         "id": "artificial-test",
         "type": kind,
+        **({"memory_type": "eeprom-4k"} if kind == "cartridge-save" else {}),
         "cartridge_id": "01234567",
         "distribution": {
             "mode": "bundled",
@@ -42,14 +43,18 @@ class ReleaseTests(unittest.TestCase):
     def test_device_media_and_permission_gates(self):
         for kind, allowed in [
             ("memories", {"analogue3d-memory"}),
-            ("controller-pak", {"analogue3d-controller-pak", "summercart64"}),
-            ("cartridge-save", {"summercart64"}),
+            (
+                "controller-pak",
+                {"analogue3d-controller-pak", "summercart64", "everdrive64"},
+            ),
+            ("cartridge-save", {"summercart64", "everdrive64"}),
         ]:
             save = save_fixture(kind)
             for device in (
                 "analogue3d-memory",
                 "analogue3d-controller-pak",
                 "summercart64",
+                "everdrive64",
             ):
                 if device in allowed:
                     package_spec(
@@ -149,7 +154,7 @@ class ReleaseTests(unittest.TestCase):
                     safe_path,
                 )
 
-    def test_research_is_real_separate_and_never_ready(self):
+    def test_historical_research_remains_separate_from_prepared_exports(self):
         catalog = build()
         self.assertGreaterEqual(len(catalog["games"]), 100)
         self.assertGreaterEqual(len(catalog["historical_sources"]), 100)

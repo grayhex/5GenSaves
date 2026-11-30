@@ -1,0 +1,57 @@
+{
+  "id": "historical-nble-pak",
+  "game": "Buck Bumble (USA)",
+  "cartridge_id": "d827b5d2",
+  "region": "NTSC-U",
+  "revision": "0",
+  "type": "controller-pak",
+  "description": "Saves at levels 12-19, 9 lives for final level",
+  "author": "slodeth",
+  "source": {
+    "page_url": "https://gamefaqs.gamespot.com/n64/196835-buck-bumble/saves",
+    "download_url": "https://raw.githubusercontent.com/heyjonanderson/N64GameSaves/5356501d464ca33016aede05386f153e6bc7cc9c/originals/_controller_pak/Buck%20Bumble/buck-bumble.857.n64",
+    "format": "dexdrive",
+    "sha256": "782f2509d07e8d2d3215450b411934e176e10d8e9a657f8e61c1c8302eaa47a8",
+    "size_bytes": 36928
+  },
+  "distribution": {
+    "mode": "external",
+    "permission": "not-established",
+    "evidence_url": null
+  },
+  "conversion": {
+    "repair_dex_checksums": true,
+    "pad_free_pages": false
+  },
+  "artifact": {
+    "path": "NTSC-U/d827b5d2/controller-pak/historical-nble-pak/controller_pak.img",
+    "sha256": "1b0868cbb5448a0a513f9e81f08aa6aa439f9ded5fad63d1b916f93f1be6e322",
+    "size_bytes": 32768
+  },
+  "compatibility": {
+    "status": "structurally-validated",
+    "hardware_tested": false,
+    "three_dos_version": null,
+    "evidence_url": null,
+    "notes": "Format and source-archive output hashes checked; console restoration and progress have not been tested. Archive review: Level saves 12-19, not 100%."
+  },
+  "installation": {
+    "category": "direct",
+    "method": "sd-card-controller-pak",
+    "requirements": []
+  },
+  "inspection": {
+    "notes": [
+      {
+        "slot": 0,
+        "game_code": "NBLE",
+        "company_code": "41",
+        "pages": 3,
+        "payload_sha256": "e560bf3616b83e75e735c13b5242e5d62d977a9cd6f88712d4612c3d5148fb5d"
+      }
+    ],
+    "used_pages": 3,
+    "valid_id_copies": 1
+  },
+  "progress_label": "Checkpoint"
+}

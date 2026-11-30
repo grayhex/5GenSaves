@@ -2,18 +2,19 @@
 
 Players never select source files or run conversion tools. Maintainers normalize privately, establish permission, validate the canonical file, then commit device packages.
 
-A save must be `distribution.mode=bundled`, have permission evidence, and pass structural checks. Experimental, incompatible and unverified files cannot have ready packages. Download availability is independent of console testing: an original Memory can be offered with its restore test explicitly pending.
+A project-hosted package must be `distribution.mode=bundled`, have permission evidence, and pass structural checks. Existing source-hosted prepared RAW files use separate audited external-link declarations; [historical archive](historical-archive.md). Experimental, incompatible and unverified files cannot have ready packages. Download availability is independent of console testing: an original Memory can be offered with its restore test explicitly pending.
 
 ```sh
 python scripts/catalog.py
 python scripts/prepare_release.py --id SAVE_ID --device analogue3d-memory --game-folder 'Verified Title 01234567'
 python scripts/prepare_release.py --id SAVE_ID --device analogue3d-controller-pak --game-folder 'Verified Title 01234567'
 python scripts/prepare_release.py --id SAVE_ID --device summercart64 --rom-basename 'Matching Game (USA)'
+python scripts/prepare_release.py --id SAVE_ID --device everdrive64 --rom-basename 'Matching Game (USA)'
 python scripts/catalog.py
 npm run build -- --update-readme
 ```
 
-Use only applicable commands: Memories have a gold target; native Controller Paks can have blue and green targets; cartridge saves have a green target. A Memory is never treated as an extracted cartridge save. For a green Pak package the ROM basename is unnecessary.
+Use only applicable commands: Memories have a gold target; native Controller Paks can have blue, green and purple targets; cartridge saves have green SummerCart64 and purple EverDrive targets. A Memory is never treated as an extracted cartridge save. For a green Pak package the ROM basename is unnecessary.
 
 `data/downloads.json` records prepared exports for each stable save ID. The generator attaches them to `saves[].downloads`. Each ZIP has a fixed timestamp, a single prescribed member and SHA-256. Validation checks package hash, uncompressed size, exact member path and canonical payload hash; it rejects extra members and incorrect installation text. Prebuilt packages remain committed and checked in CI rather than being silently regenerated with a different compression library.
 
@@ -36,3 +37,7 @@ Reviewed against the latest release found on 2026-11-29, [V0.3.10](https://githu
 - Restoration writes to a **physical Controller Pak**. SummerCart64 does not emulate one, and this download is not an Analogue Virtual Pak installation.
 
 Do not assume every alternative SummerCart64 menu uses these paths. New menu profiles need separate reviewed installation instructions. The archive currently targets N64FlashcartMenu V0.3.10 only.
+
+## EverDrive 64
+
+See the [format and OS research](everdrive64.md). Bundled EverDrive ZIPs target `ED64/gamedata/<game basename>.<eep|srm|fla|mpk>`. The file remains in canonical native byte order; the legacy swap16 profile must not be applied to modern exports. External archive links deliver the same prepared RAW file directly and show copy instructions rather than ZIP extraction steps.

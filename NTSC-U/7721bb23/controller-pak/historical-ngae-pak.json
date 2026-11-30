@@ -1,0 +1,63 @@
+{
+  "id": "historical-ngae-pak",
+  "game": "Deadly Arts (USA)",
+  "cartridge_id": "7721bb23",
+  "region": "NTSC-U",
+  "revision": "0",
+  "type": "controller-pak",
+  "description": "All of the characters unlocked, T64.",
+  "author": "ACA",
+  "source": {
+    "page_url": "https://gamefaqs.gamespot.com/n64/197070-deadly-arts/saves",
+    "download_url": "https://raw.githubusercontent.com/heyjonanderson/N64GameSaves/5356501d464ca33016aede05386f153e6bc7cc9c/originals/_controller_pak/Deadly%20Arts/deadly-arts.1155.n64",
+    "format": "dexdrive",
+    "sha256": "7b7c950005f58e233b20cdbabd3cf970b596346286d3bfb0118c9f20da79152e",
+    "size_bytes": 36928
+  },
+  "distribution": {
+    "mode": "external",
+    "permission": "not-established",
+    "evidence_url": null
+  },
+  "conversion": {
+    "repair_dex_checksums": true,
+    "pad_free_pages": false
+  },
+  "artifact": {
+    "path": "NTSC-U/7721bb23/controller-pak/historical-ngae-pak/controller_pak.img",
+    "sha256": "90f1475538a1801d7b03a7098cabe187506d93341c2e042da18b5b5e1277afa6",
+    "size_bytes": 32768
+  },
+  "compatibility": {
+    "status": "structurally-validated",
+    "hardware_tested": false,
+    "three_dos_version": null,
+    "evidence_url": null,
+    "notes": "Format and source-archive output hashes checked; console restoration and progress have not been tested. Archive review: "
+  },
+  "installation": {
+    "category": "direct",
+    "method": "sd-card-controller-pak",
+    "requirements": []
+  },
+  "inspection": {
+    "notes": [
+      {
+        "slot": 0,
+        "game_code": "NGAE",
+        "company_code": "A4",
+        "pages": 2,
+        "payload_sha256": "663f3ef5fbee54280c21a0231fbca8d6cb6482a2a8c8fed48a849ff7c5536e46"
+      },
+      {
+        "slot": 1,
+        "game_code": "NGAE",
+        "company_code": "A4",
+        "pages": 9,
+        "payload_sha256": "ad4685efbb25b6fd1845212f682f50071d7ff502a1d134c1a26617e73650576f"
+      }
+    ],
+    "used_pages": 11,
+    "valid_id_copies": 1
+  }
+}

@@ -9,6 +9,7 @@ TARGETS = {
     "analogue3d-memory": {"memories"},
     "analogue3d-controller-pak": {"controller-pak"},
     "summercart64": {"controller-pak", "cartridge-save"},
+    "everdrive64": {"controller-pak", "cartridge-save"},
 }
 MENU_VERSION = "V0.3.10"
 MENU_SOURCE = "https://github.com/n64brew/N64FlashcartMenu/tree/V0.3.10"
@@ -58,6 +59,27 @@ def package_spec(save, device, *, game_folder=None, rom_basename=None):
                 "Extract this ZIP into the SD card’s System folder, keeping its Library folders.",
                 f"Check that the existing game folder ends in {save['cartridge_id']}; replace only its controller_pak.img. Enable the Virtual Controller Pak for this game.",
             ]
+    elif device == "everdrive64":
+        component(rom_basename)
+        extension = (
+            "mpk"
+            if kind == "controller-pak"
+            else {
+                "eeprom-4k": "eep",
+                "eeprom-16k": "eep",
+                "sram": "srm",
+                "flashram": "fla",
+            }[save["memory_type"]]
+        )
+        member = f"ED64/gamedata/{rom_basename}.{extension}"
+        steps = [
+            "Back up your existing save and Controller Pak. Return to the EverDrive menu before powering off.",
+            "Extract this ZIP to the SD card root. ED64/gamedata is used by X5/X7 OS 3.07–3.11; older menus may use ED64/save.",
+            "Open the MPK in the file browser and copy it to a physical Controller Pak; this replaces the whole Pak."
+            if kind == "controller-pak"
+            else "Match the save basename to your USA game filename. Start the game; on X5, reset back to the menu after playing before powering off.",
+        ]
+        menu = "EverDrive 64 X5/X7 OS 3.11"
     elif kind == "controller-pak":
         member = f"cpak_saves/{save['id']}.mpk"
         steps = [
@@ -81,7 +103,13 @@ def package_spec(save, device, *, game_folder=None, rom_basename=None):
         "member": member,
         "steps": steps,
         "menu_version": menu,
-        "menu_source": MENU_SOURCE if menu else None,
+        "menu_source": (
+            "https://krikzz.com/pub/support/everdrive-64/x-series/OS/changelist.txt"
+            if device == "everdrive64"
+            else MENU_SOURCE
+        )
+        if menu
+        else None,
     }
 
 

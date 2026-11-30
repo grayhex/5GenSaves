@@ -1,0 +1,57 @@
+{
+  "id": "historical-nx2e-pak",
+  "game": "Gex 64 - Enter the Gecko (USA)",
+  "cartridge_id": "bb2a1db7",
+  "region": "NTSC-U",
+  "revision": "0",
+  "type": "controller-pak",
+  "description": "All remotes, all levels available",
+  "author": "slodeth",
+  "source": {
+    "page_url": "https://gamefaqs.gamespot.com/n64/197442-gex-3-deep-cover-gecko/saves",
+    "download_url": "https://raw.githubusercontent.com/heyjonanderson/N64GameSaves/5356501d464ca33016aede05386f153e6bc7cc9c/originals/_controller_pak/Gex%2064%20Enter%20the%20Gecko/gex-3-deep-cover-gecko.861.n64",
+    "format": "dexdrive",
+    "sha256": "639916a86e0f92fd236b4724edcb7088689ba8b3e89a4c165fcb0dac64975fda",
+    "size_bytes": 36928
+  },
+  "distribution": {
+    "mode": "external",
+    "permission": "not-established",
+    "evidence_url": null
+  },
+  "conversion": {
+    "repair_dex_checksums": true,
+    "pad_free_pages": false
+  },
+  "artifact": {
+    "path": "NTSC-U/bb2a1db7/controller-pak/historical-nx2e-pak/controller_pak.img",
+    "sha256": "2e79660714ab673498a9a4f1d86949bb4b84e10da1def8d77f198ebc6e9a92c3",
+    "size_bytes": 32768
+  },
+  "compatibility": {
+    "status": "structurally-validated",
+    "hardware_tested": false,
+    "three_dos_version": null,
+    "evidence_url": null,
+    "notes": "Format and source-archive output hashes checked; console restoration and progress have not been tested. Archive review: Uploaded under Gex 3 on GameFAQs but holds a Gex 64 note. Uploader says \"All remotes, all levels available\", which reads like a Gex 3 description, so completion is unclear."
+  },
+  "installation": {
+    "category": "direct",
+    "method": "sd-card-controller-pak",
+    "requirements": []
+  },
+  "inspection": {
+    "notes": [
+      {
+        "slot": 0,
+        "game_code": "NX2E",
+        "company_code": "5D",
+        "pages": 1,
+        "payload_sha256": "23c6098fb1e67528aeb4539e05b0965a6d536311f34dcf05d9b690e29f9b2a24"
+      }
+    ],
+    "used_pages": 1,
+    "valid_id_copies": 1
+  },
+  "progress_label": "Shared Progress"
+}

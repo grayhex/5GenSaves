@@ -1,0 +1,57 @@
+{
+  "id": "historical-ndze-pak",
+  "game": "Duke Nukem - Zero Hour (USA)",
+  "cartridge_id": "4a45416e",
+  "region": "NTSC-U",
+  "revision": "0",
+  "type": "controller-pak",
+  "description": "First two parts for time machine collected",
+  "author": "HanuMachine",
+  "source": {
+    "page_url": "https://gamefaqs.gamespot.com/n64/188913-duke-nukem-zero-hour/saves",
+    "download_url": "https://raw.githubusercontent.com/heyjonanderson/N64GameSaves/5356501d464ca33016aede05386f153e6bc7cc9c/originals/_controller_pak/Duke%20Nukem%20Zero%20Hour/duke-nukem-zero-hour.2965.n64",
+    "format": "dexdrive",
+    "sha256": "b22bba9aaa3bcab27177f9209d7cf7693c06b8fe322e8a22d17ea8e3f1fb388e",
+    "size_bytes": 36928
+  },
+  "distribution": {
+    "mode": "external",
+    "permission": "not-established",
+    "evidence_url": null
+  },
+  "conversion": {
+    "repair_dex_checksums": true,
+    "pad_free_pages": false
+  },
+  "artifact": {
+    "path": "NTSC-U/4a45416e/controller-pak/historical-ndze-pak/controller_pak.img",
+    "sha256": "3dd100dd14da09b2a8222b59dc4fcc9663846fa0500dba03873ea151f2bd7677",
+    "size_bytes": 32768
+  },
+  "compatibility": {
+    "status": "structurally-validated",
+    "hardware_tested": false,
+    "three_dos_version": null,
+    "evidence_url": null,
+    "notes": "Format and source-archive output hashes checked; console restoration and progress have not been tested. Archive review: Early-game save only."
+  },
+  "installation": {
+    "category": "direct",
+    "method": "sd-card-controller-pak",
+    "requirements": []
+  },
+  "inspection": {
+    "notes": [
+      {
+        "slot": 0,
+        "game_code": "NDZE",
+        "company_code": "4X",
+        "pages": 17,
+        "payload_sha256": "ff54dbf6c68c8986795909026201f1d8fda866486e7c03216b41c9e8121d6c73"
+      }
+    ],
+    "used_pages": 17,
+    "valid_id_copies": 1
+  },
+  "progress_label": "Shared Progress"
+}

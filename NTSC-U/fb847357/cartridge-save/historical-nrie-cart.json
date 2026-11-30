@@ -1,0 +1,48 @@
+{
+  "id": "historical-nrie-cart",
+  "game": "New Tetris, The (USA)",
+  "cartridge_id": "fb847357",
+  "region": "NTSC-U",
+  "revision": "0",
+  "type": "cartridge-save",
+  "description": "400k lines completed, all wonders except last one unlocked",
+  "author": "deforres",
+  "source": {
+    "page_url": "https://gamefaqs.gamespot.com/n64/198976-the-new-tetris/saves",
+    "download_url": "https://raw.githubusercontent.com/heyjonanderson/N64GameSaves/5356501d464ca33016aede05386f153e6bc7cc9c/originals/The%20New%20Tetris/the-new-tetris.31122.bin",
+    "format": "project64",
+    "sha256": "069da354333830e2e6d34f4e27aba053e0cc249ed452730f0e6d0ca15ae90896",
+    "size_bytes": 32768
+  },
+  "distribution": {
+    "mode": "external",
+    "permission": "not-established",
+    "evidence_url": null
+  },
+  "conversion": {
+    "repair_dex_checksums": false,
+    "pad_free_pages": false
+  },
+  "artifact": {
+    "path": "NTSC-U/fb847357/cartridge-save/historical-nrie-cart/save.sra",
+    "sha256": "e8c59f06342ead7875ef87b9e3d70c02c1a6d47973e9fe2a689dfd21a8e0fe6b",
+    "size_bytes": 32768,
+    "byte_order": "big-endian"
+  },
+  "compatibility": {
+    "status": "format-validated",
+    "hardware_tested": false,
+    "three_dos_version": null,
+    "evidence_url": null,
+    "notes": "Format and source-archive output hashes checked; console restoration and progress have not been tested. Archive review: Labeled \"Wii VC\" on GameFAQs, but it is a Project64-order SRAM image (player names like \"WOPPY\", \"SCHMOOZY\" only read correctly after byteswap). Not 100%: last wonder still locked."
+  },
+  "installation": {
+    "category": "hardware-required",
+    "method": "programmer-or-flashcart",
+    "requirements": [
+      "Compatible flashcart or cartridge programmer",
+      "Matching USA game and a backup of the existing save"
+    ]
+  },
+  "memory_type": "sram"
+}
