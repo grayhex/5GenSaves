@@ -7,9 +7,9 @@ A community archive for **Analogue 3D** players. Find your game, choose your pro
 **[Browse the save shelf →](https://grayhex.github.io/Analogue3DSaves/)** · **[Share Your Memory →](https://github.com/grayhex/Analogue3DSaves/issues/new?template=submit-save.yml)**
 
 <!-- catalog-stats:start -->
-**142 games researched · 106 ready saves · 142 historical sources · 108 strictly normalized**
+**106 games with downloads · 0 A3D Memories · 77 C-Pack · 106 SC64 · 106 ED64**
 
-Prepared downloads link to verified files at their source archive or to permission-approved project packages. Console restoration tests are pending. External links do not grant permission to mirror those files; unresolved sources remain in the technical catalog.
+Counts show distinct available saves for each device. Console restoration tests are pending.
 <!-- catalog-stats:end -->
 
 ## Download a save
@@ -26,7 +26,9 @@ Prepared downloads link to verified files at their source archive or to permissi
 
 3. Open **How to install** beside that button. Back up your existing save, then follow the short instructions.
 
-Only formats actually available for that save have buttons. A game with **0 saves** is waiting for a community contribution. Downloads marked as archive-hosted come directly from N64GameSaves. Its files are not mirrored here, and a download link is not a redistribution license. Damaged or mismatched sources stay in the technical catalog without buttons. A format check does not mean a successful console restore; each save reports its testing status.
+Active buttons download an available file. A dimmed Memory button marked “Not available yet” has no download. Zero-count device labels are waiting for community contributions. Downloads marked as archive-hosted come directly from N64GameSaves. Its files are not mirrored here, and a download link is not a redistribution license. Damaged or mismatched sources stay in the technical catalog without buttons. A format check does not mean a successful console restore; each save reports its testing status.
+
+Use the small corner switch to choose a light or dark theme; your preference is remembered.
 
 ## Share your progress
 

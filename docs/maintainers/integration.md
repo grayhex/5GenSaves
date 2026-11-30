@@ -1,6 +1,6 @@
 # Integration contract v4
 
-Read `catalog.json` at a pinned Git commit or release together with its packages. `schema_version=4` is the API major; `catalog_version=0.4.0` is this content release. Reject unsupported majors. Previous schemas remain in `schema/v2/` and `schema/v3/`; existing save IDs, source hashes, canonical artifact hashes and region/cartridge/type paths are preserved.
+Read `catalog.json` at a pinned Git commit or release together with its packages. `schema_version=4` is the API major; `catalog_version=0.4.1` is this content release. Reject unsupported majors. The current schema is maintained under `schema/`; previous versions remain in Git history. Existing save IDs, source hashes, canonical artifact hashes and region/cartridge/type paths are preserved.
 
 ## Games, saves and ready downloads
 
@@ -45,10 +45,10 @@ Sources can duplicate originals already represented in `saves[]`; deduplicate by
 
 A native Memory's `three_dos_version` records the source firmware even when its restoration has not been tested. Firmware metadata is not a hardware-test claim. `installation.category` describes the canonical artifact's equipment needs, while each `downloads` export describes its own installation: a cartridge save may be ready for SummerCart64 while still requiring equipment to create an Analogue 3D Memory.
 
-The top-level `experiments[]` remains read-only research, never a downloadable generated Memory. Mario Party 1 retains `injection_validated=false` and `hardware_tested=false`.
+The reserved `experiments` field is an empty array for v4 compatibility. The retired game-specific research workflow is available only in Git history.
 
 ## Generation
 
 Source manifests are under `region/cartridge-id/type/`. Ready package declarations are in `data/downloads.json`; do not put downloads in individual manifests. `scripts/catalog.py` validates and joins all metadata, checks bundled binaries/packages, and sorts output without a volatile timestamp. The Pages build preserves the exact catalog bytes and copies only authorized declared packages.
 
-The player application has no conversion, source-upload or file-selection flow. Legacy conversion reference code remains for maintainer regression checks, excluded from the production bundle. Third-party clients should use prepared exports by default. A3D Manager and Analogue3DDesktop integrations remain future work in those applications.
+The player application has no conversion, source-upload or file-selection flow. Converter code remains under `scripts/`, with its own maintainer regression checks, excluded from the production bundle. Third-party clients should use prepared exports by default. A3D Manager and Analogue3DDesktop integrations remain future work in those applications.

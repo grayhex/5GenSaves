@@ -9,8 +9,9 @@
       content="Find a save. Play. Share your progress. A community archive of game saves for Analogue 3D."
     />
     <title>Analogue3DSaves — Find a save. Play.</title>
-    <link rel="icon" href="assets/favicon.png" type="image/png" />
+    <link rel="icon" href="assets/brand-mark.svg" type="image/svg+xml" />
 
+    <script src="theme.js"></script>
     <link rel="stylesheet" href="styles.css" />
     <script type="module" src="app.js"></script>
   </head>
@@ -18,8 +19,9 @@
     <a class="skip-link" href="#archive">Skip to the games</a>
     <header class="site-header wrap">
       <a class="brand" href="./" aria-label="Analogue3DSaves home"
-        ><span class="brand-mark" aria-hidden="true">a<span>3</span></span
-        ><span>Analogue3D<span class="brand-light">Saves</span></span></a
+        >__BRAND_MARK__<span
+          >Analogue3D<span class="brand-light">Saves</span></span
+        ></a
       >
       <nav aria-label="Main navigation">
         <a href="#archive">Browse games</a
@@ -30,6 +32,39 @@
           data-share
           >Share Your Memory <span aria-hidden="true" class="arrow-icon"></span
         ></a>
+        <button
+          class="theme-toggle"
+          data-theme-toggle
+          type="button"
+          aria-label="Switch to dark theme"
+          aria-pressed="false"
+        >
+          <svg
+            class="theme-moon"
+            viewBox="0 0 24 24"
+            fill="none"
+            stroke="currentColor"
+            stroke-width="1.6"
+            aria-hidden="true"
+          >
+            <path
+              d="M20 15.4A8.5 8.5 0 0 1 8.6 4a8.5 8.5 0 1 0 11.4 11.4Z"
+            /></svg
+          ><svg
+            class="theme-sun"
+            viewBox="0 0 24 24"
+            fill="none"
+            stroke="currentColor"
+            stroke-width="1.6"
+            stroke-linecap="round"
+            aria-hidden="true"
+          >
+            <circle cx="12" cy="12" r="3.8" />
+            <path
+              d="M12 2v2m0 16v2M2 12h2m16 0h2M5 5l1.5 1.5m11 11L19 19M5 19l1.5-1.5m11-11L19 5"
+            />
+          </svg>
+        </button>
       </nav>
     </header>
 
@@ -55,7 +90,12 @@
         </div>
         <div class="hero-bottom">
           <p>Good progress deserves to be shared.</p>
-          <span id="hero-stats" class="mono">Loading the archive…</span>
+          <span
+            id="hero-stats"
+            class="hero-type-counts"
+            aria-label="Available saves by device"
+            >Loading the archive…</span
+          >
         </div>
       </section>
 

@@ -31,7 +31,7 @@ When using an existing system Chromium locally, set `PLAYWRIGHT_CHROMIUM_EXECUTA
 - `catalog.json` supplies every save's identity, description, author, region, compatibility, permission, source, conversion recipe and installation method.
 - `web/game-art.json` contains only original-cover image references and source attribution, keyed by cartridge ID. It contains no duplicate save descriptions or compatibility data. Current images are remotely served from a pinned Libretro Thumbnails revision. Missing covers receive a title fallback.
 - `web/index.html`, `styles.css` and `app.mjs` provide the player interface. Search and filters work locally and can be shared through the URL.
-- `web/conversion.mjs` retains the old conversion implementation only for maintainer parity tests; the site does not import it.
+- `scripts/reference/conversion.mjs` retains the JavaScript converter for future tools and regression checks; it is not part of the website.
 - `web/guide.html` and `credits.html` are player-facing English pages.
 - `npm run build -- --update-readme` refreshes the delimited README statistics from the catalog. The main-branch update job commits changed statistics and the generated catalog.
 
@@ -41,13 +41,13 @@ Build output preserves the catalog bytes and copies only permission-approved bun
 
 The site groups by game, then progress, then device. Only validated prepared `saves[].downloads` receive buttons. `delivery=external` links directly to an already prepared source-archive file without mirroring it; bundled packages still require explicit redistribution permission. [Release preparation](releases.md) documents ZIP paths, permission gates and current SummerCart64 menu behavior. [Historical audit](historical-archive.md) covers real external sources that do not yet have public exports.
 
-`web/conversion.mjs` remains a maintainer regression reference, excluded from the production bundle. There is no player upload, source selection or browser conversion flow.
+Python converters and the JavaScript reference under `scripts/` remain available for maintainer use. There is no player upload, source selection or browser conversion flow.
 
 ## Submissions
 
-Players submit their original ZIP and plain-language details through GitHub. The issue template is in `.github/ISSUE_TEMPLATE/share-save.yml`. Game-specific links prefill the game title in the submission form. Maintainers verify attribution, redistribution permission, cartridge identity, firmware and claimed testing, then create the manifest and PR.
+Players submit their original ZIP and plain-language details through GitHub. The issue template is in `.github/ISSUE_TEMPLATE/submit-save.yml`. Game-specific links prefill the game title in the submission form. Maintainers verify attribution, redistribution permission, cartridge identity, firmware and claimed testing, then create the manifest and PR.
 
-[Prepared releases](releases.md) · [Historical permission queue](historical-archive.md) · [Detailed contribution workflow](contributions.md) · [CLI setup and installation reference](legacy-workflow.md) · [Save formats](formats.md) · [Cartridge normalization and hardware capture](cartridge-saves.md) · [Integration contract](integration.md) · [Source research](research.md) · [Memory research](memory-research.md).
+[Prepared releases](releases.md) · [Historical permission queue](historical-archive.md) · [Detailed contribution workflow](contributions.md) · [Save formats](formats.md) · [Cartridge normalization and hardware capture](cartridge-saves.md) · [Integration contract](integration.md).
 
 ## GitHub Pages
 
@@ -61,4 +61,10 @@ gh workflow run catalog.yml --ref main
 
 The site uses relative paths and works under `/Analogue3DSaves/`. Its public URL is `https://grayhex.github.io/Analogue3DSaves/`. Public links become available after a successful deployment. Keep the deployment URL and source branch visible in release reports.
 
-The production bundle retains legal notices. Complete dependency and metadata license notices are copied into the Pages `licenses/` directory. Cover art and the original generated banner are credited on the site.
+Project and source-metadata license notices are copied into the Pages `licenses/` directory. Converter dependencies are development-only and are not shipped with the storefront. Cover art and the original generated banner are credited on the site.
+
+## Themes and counts
+
+`web/theme.mjs` applies the saved light/dark preference before paint and otherwise follows the system theme. The same toggle is available on every page. The hero artwork is light in light mode and dark in dark mode; retail covers retain their colors and aspect ratios. The shared SVG mark supplies the header logo and favicon.
+
+Card and banner labels derive from `readyDownloads` and count distinct save IDs per device, never research-only sources or unavailable placeholders. One save offered on SC64 and ED64 is counted once in each device label. Missing native Memories use a disabled gold button with no download URL.

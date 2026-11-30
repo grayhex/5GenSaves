@@ -1,9 +1,5 @@
 #!/usr/bin/env python3
-"""Read-only Analogue Memory inspection and Mario Party EEPROM search.
-
-Search results are byte coincidences requiring game-specific investigation.
-No Memory writer or save injection is implemented here.
-"""
+"""Read-only validation and metadata inspection of original Analogue Memories."""
 
 import argparse
 import json
@@ -11,7 +7,6 @@ from pathlib import Path
 import struct
 import zlib
 
-from cartridge import swap_units, validate_raw
 from pak import sha256
 
 MAX_MEMORY_BYTES = 32 * 1024 * 1024
@@ -113,95 +108,9 @@ def inspect_memory(data):
     return report, payload
 
 
-def occurrences(haystack, needle):
-    result = []
-    offset = 0
-    while len(result) < 65:
-        found = haystack.find(needle, offset)
-        if found < 0:
-            break
-        result.append(found)
-        offset = found + 1
-    return result[:64], len(result) > 64
-
-
-def experiment(data, save, game):
-    if game not in ("mario-party-1", "mario-party-2"):
-        raise ValueError("unsupported experiment profile")
-    validate_raw(save, "eeprom-4k")
-    if not save.startswith(b"HUDSON"):
-        raise ValueError("Mario Party EEPROM candidate lacks HUDSON signature")
-    report, payload = inspect_memory(data)
-    if not report["state"]["recognized_rdram_layout"]:
-        raise ValueError(
-            "EEPROM search requires a recognized uncompressed RDRAM layout"
-        )
-    target_id = "025b1beb" if game == "mario-party-1" else "6bb03f80"
-    source_id = report["metadata"].get("Source")
-    if source_id is not None and source_id.lower().removeprefix("0x") != target_id:
-        raise ValueError(
-            "PNG source identity differs from the selected experiment profile"
-        )
-    candidates = []
-    for order, width in (("raw", 1), ("swap16", 2), ("swap32", 4)):
-        expected = save if width == 1 else swap_units(save, width)
-        for label, needle in (
-            ("full-eeprom", expected),
-            ("header-anchor-32", expected[:32]),
-            ("signature-anchor-6", expected[:6]),
-        ):
-            matches, truncated = occurrences(payload, needle)
-            candidates.append(
-                {
-                    "byte_order": order,
-                    "match_type": label,
-                    "matches": [
-                        {
-                            "state_offset": p,
-                            "comparison_bytes": len(payload[p : p + len(expected)]),
-                            "differing_bytes": sum(
-                                a != b
-                                for a, b in zip(
-                                    payload[p : p + len(expected)], expected
-                                )
-                            ),
-                            "candidate_window_sha256": sha256(
-                                payload[p : p + len(expected)]
-                            ),
-                            "png_offset": report["state"]["offset"] + p,
-                            "rdram_address": (
-                                hex(0x80000000 + p - 0x10000)
-                                if 0x10000 <= p < 0x810000
-                                else None
-                            ),
-                        }
-                        for p in matches
-                    ],
-                    "results_truncated": truncated,
-                }
-            )
-    report["experiment"] = {
-        "game": game,
-        "target_cartridge_id": "025b1beb" if game == "mario-party-1" else "6bb03f80",
-        "source_identity_check": (
-            "matches-png-metadata" if source_id else "metadata-unavailable"
-        ),
-        "eeprom_sha256": sha256(save),
-        "candidates": candidates,
-        "classification": "experimental",
-        "injection_validated": False,
-        "interpretation": "Matches do not identify the live game context or demonstrate restoration. No bytes were written.",
-    }
-    return report
-
-
 def main():
     parser = argparse.ArgumentParser(description=__doc__)
     parser.add_argument("memory", type=Path)
-    parser.add_argument("--save", type=Path)
-    parser.add_argument(
-        "--game", choices=("mario-party-1", "mario-party-2"), default="mario-party-1"
-    )
     parser.add_argument(
         "--reported-firmware",
         help="owner-reported version, separate from encoded format magic",
@@ -211,11 +120,7 @@ def main():
         if args.memory.stat().st_size > MAX_MEMORY_BYTES:
             raise ValueError("Memory exceeds 32 MiB")
         original = args.memory.read_bytes()
-        report = (
-            experiment(original, args.save.read_bytes(), args.game)
-            if args.save
-            else inspect_memory(original)[0]
-        )
+        report = inspect_memory(original)[0]
         if args.reported_firmware:
             report["owner_reported_firmware"] = args.reported_firmware
         if sha256(args.memory.read_bytes()) != sha256(original):

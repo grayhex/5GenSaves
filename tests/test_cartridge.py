@@ -9,7 +9,7 @@ import zlib
 
 sys.path.insert(0, str(Path(__file__).resolve().parents[1] / "scripts"))
 from cartridge import MEMORY_SIZES, normalize
-from inspect_memory import inspect_memory, experiment
+from inspect_memory import inspect_memory
 from wii import SD_KEY, SD_IV, MD5_BLANKER, extract_save
 
 
@@ -134,12 +134,6 @@ class MemoryTests(unittest.TestCase):
                 inspect_memory(bad)
         report, _ = inspect_memory(artificial_memory(payload=b"unknown"))
         self.assertFalse(report["state"]["recognized_rdram_layout"])
-        with self.assertRaises(ValueError):
-            experiment(
-                artificial_memory(payload=b"unknown"),
-                b"HUDSON" + bytes(506),
-                "mario-party-1",
-            )
 
     def test_encoded_identity_and_unverified_signature(self):
         original = artificial_memory()
@@ -148,23 +142,10 @@ class MemoryTests(unittest.TestCase):
         )
         data = original[:33] + metadata + original[33:]
         report, _ = inspect_memory(data)
+        self.assertEqual(report["metadata"]["Source"], "0x6bb03f80")
         self.assertTrue(report["a3d_signature"]["present"])
         self.assertFalse(report["a3d_signature"]["verified"])
-        with self.assertRaisesRegex(ValueError, "source identity"):
-            experiment(data, b"HUDSON" + bytes(range(253)) * 2, "mario-party-1")
 
-    def test_read_only_party_search_reports_candidates_only(self):
-        save = b"HUDSON" + bytes(range(253)) * 2
-        self.assertEqual(len(save), 512)
-        payload = bytearray(b"Ultra-FP64_R02".ljust(0x810000, b"\0"))
-        payload[0x12000:0x12200] = save
-        data = artificial_memory(bytes(payload))
-        digest = hashlib.sha256(data).digest()
-        report = experiment(data, save, "mario-party-1")
-        exact = report["experiment"]["candidates"][0]["matches"]
-        self.assertEqual(exact[0]["rdram_address"], "0x80002000")
-        self.assertFalse(report["experiment"]["injection_validated"])
-        self.assertEqual(hashlib.sha256(data).digest(), digest)
 
 
 class WiiTests(unittest.TestCase):

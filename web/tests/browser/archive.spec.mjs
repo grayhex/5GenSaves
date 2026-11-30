@@ -94,7 +94,7 @@ test("ready device download needs no source, file selection or conversion", asyn
     ).toBeVisible();
     await expect(page.locator("input[type=file]")).toHaveCount(0);
     await expect(page.locator(".device-summercart64")).toHaveCount(0);
-    await expect(page.locator(".device-analogue3d-memory")).toHaveCount(0);
+    await expect(page.locator("a.device-analogue3d-memory")).toHaveCount(0);
     await expect(page.locator(".progress-card")).toHaveCount(1);
     await page.getByRole("button", { name: "How to install" }).click();
     await expect(page.getByRole("dialog")).toContainText("System folder");
@@ -115,7 +115,7 @@ test("ready device download needs no source, file selection or conversion", asyn
   }
 });
 
-test("public packages download unchanged; empty games solicit original Memories", async ({
+test("public packages download unchanged; unavailable Memories have disabled buttons", async ({
   page,
 }) => {
   for (const save of catalog.saves.filter((s) =>
@@ -141,8 +141,15 @@ test("public packages download unchanged; empty games solicit original Memories"
   const empty = catalog.games.find((g) => g.ready_save_count === 0);
   await page.goto(`/games/${empty.id}/`);
   await expect(
-    page.getByText("No community Memories yet.", { exact: true }),
+    page.getByRole("button", { name: "Analogue 3D Memory" }),
   ).toBeVisible();
+  await expect(
+    page.getByRole("button", { name: "Analogue 3D Memory" }),
+  ).toBeDisabled();
+  await expect(
+    page.getByText("Not available yet", { exact: true }),
+  ).toBeVisible();
+  await expect(page.locator(".memory-invitation")).toHaveCount(0);
   await expect(page.locator("a[download]")).toHaveCount(0);
   await expect(page.locator("input[type=file]")).toHaveCount(0);
 });
@@ -203,7 +210,7 @@ test("one progress variant can offer blue and green Pak exports without offering
     1,
   );
   await expect(page.locator(".device-summercart64")).toHaveCount(1);
-  await expect(page.locator(".device-analogue3d-memory")).toHaveCount(0);
+  await expect(page.locator("a.device-analogue3d-memory")).toHaveCount(0);
   await expect(
     page.getByText("Requires a physical Controller Pak", { exact: true }),
   ).toBeVisible();
@@ -295,4 +302,165 @@ test("landscape box art is fully contained on desktop and mobile", async ({
         .evaluate((el) => getComputedStyle(el).objectFit),
     ).toBe("contain");
   }
+});
+
+test("cards and banner show device counts and NTSC-U, excluding unavailable offers", async ({
+  page,
+}) => {
+  await page.goto("/?q=Mario+Party");
+  for (const device of [
+    "analogue3d-memory",
+    "analogue3d-controller-pak",
+    "summercart64",
+    "everdrive64",
+  ]) {
+    const count = catalog.saves.filter((s) =>
+      s.downloads.some((d) => d.device === device),
+    ).length;
+    await expect(
+      page.locator(`#hero-stats [data-device-count="${device}"]`),
+    ).toHaveAttribute("data-count", String(count));
+  }
+  const party = page.locator('.game-card[data-game-id="ntsc-u-clbe"]');
+  await expect(party.locator(".region-tag")).toHaveText("NTSC-U");
+  await expect(
+    party.locator('[data-device-count="analogue3d-memory"]'),
+  ).toHaveText("0 A3D Mem");
+  await expect(party.locator('[data-device-count="summercart64"]')).toHaveText(
+    "1 SC64",
+  );
+  await expect(party.locator('[data-device-count="everdrive64"]')).toHaveText(
+    "1 ED64",
+  );
+  await expect(party).not.toContainText("1 save");
+  const numberStyle = await party
+    .locator(".type-count b")
+    .first()
+    .evaluate((el) => ({
+      weight: getComputedStyle(el).fontWeight,
+      background: getComputedStyle(el).backgroundColor,
+    }));
+  expect(Number(numberStyle.weight)).toBeGreaterThanOrEqual(700);
+  expect(numberStyle.background).not.toBe("rgba(0, 0, 0, 0)");
+  await party.click();
+  const button = page.getByRole("button", { name: "Analogue 3D Memory" });
+  await expect(button).toBeDisabled();
+  await expect(button).not.toHaveAttribute("href");
+});
+
+test("theme follows the system and a manual choice persists across every page", async ({
+  page,
+}) => {
+  await page.emulateMedia({ colorScheme: "dark" });
+  await page.goto("/");
+  await expect(page.locator("html")).toHaveAttribute("data-theme", "dark");
+  const toggle = page.getByRole("button", { name: "Switch to light theme" });
+  await expect(toggle).toHaveAttribute("aria-pressed", "true");
+  expect(
+    await page
+      .locator(".hero-image")
+      .evaluate((el) => getComputedStyle(el).filter),
+  ).toBe("none");
+  await toggle.click();
+  await expect(page.locator("html")).toHaveAttribute("data-theme", "light");
+  expect(
+    await page
+      .locator(".hero-image")
+      .evaluate((el) => getComputedStyle(el).filter),
+  ).toContain("invert(1)");
+  expect(await page.evaluate(() => localStorage.getItem("a3d-theme"))).toBe(
+    "light",
+  );
+  for (const path of ["/guide.html", "/credits.html", "/games/ntsc-u-clbe/"]) {
+    await page.goto(path);
+    await expect(page.locator("html")).toHaveAttribute("data-theme", "light");
+    await expect(
+      page.getByRole("button", { name: "Switch to dark theme" }),
+    ).toHaveAttribute("aria-pressed", "false");
+    await expect(page.locator(".site-header svg.brand-mark")).toBeVisible();
+    const logo = await page
+      .locator(".site-header svg.brand-mark")
+      .boundingBox();
+    expect(logo.width).toBeGreaterThanOrEqual(27);
+    expect(logo.width).toBe(logo.height);
+  }
+  await page.getByRole("button", { name: "Switch to dark theme" }).click();
+  await page.reload();
+  await expect(page.locator("html")).toHaveAttribute("data-theme", "dark");
+});
+
+test("theme and responsive controls work without browser storage", async ({
+  page,
+}) => {
+  await page.addInitScript(() => {
+    Storage.prototype.getItem = () => {
+      throw new DOMException("Storage blocked", "SecurityError");
+    };
+    Storage.prototype.setItem = () => {
+      throw new DOMException("Storage blocked", "SecurityError");
+    };
+  });
+  await page.emulateMedia({ colorScheme: "dark" });
+  for (const width of [1440, 390, 320]) {
+    await page.setViewportSize({ width, height: 900 });
+    await page.goto("/");
+    await page.locator(".game-card").first().waitFor();
+    await expect(page.locator("html")).toHaveAttribute("data-theme", "dark");
+    expect(
+      await page.evaluate(
+        () => document.documentElement.scrollWidth <= innerWidth,
+      ),
+    ).toBe(true);
+    const cta = await page.locator(".hero-copy .button").boundingBox();
+    const stats = await page.locator("#hero-stats").boundingBox();
+    expect(stats.y).toBeGreaterThanOrEqual(cta.y + cta.height);
+    await page.getByRole("button", { name: "Switch to light theme" }).click();
+    await expect(page.locator("html")).toHaveAttribute("data-theme", "light");
+  }
+});
+
+test("an available native Memory replaces the disabled placeholder and increments only its type", async ({
+  page,
+}) => {
+  const game = structuredClone(
+    catalog.games.find((g) => g.game_code === "CLBE"),
+  );
+  const save = structuredClone(catalog.saves[0]);
+  save.id = "artificial-memory-test";
+  save.type = "memories";
+  save.installation.category = "direct";
+  save.distribution = {
+    mode: "bundled",
+    permission: "author-grant",
+    evidence_url: "https://example.org/test",
+  };
+  save.downloads = [
+    {
+      device: "analogue3d-memory",
+      media: "memories",
+      path: "unused-test-memory.zip",
+    },
+  ];
+  game.save_ids = [save.id];
+  game.ready_save_count = 1;
+  await page.route("**/data/catalog.json", (route) =>
+    route.fulfill({ json: { ...catalog, games: [game], saves: [save] } }),
+  );
+  await page.goto("/");
+  await expect(
+    page.locator('.game-card [data-device-count="analogue3d-memory"]'),
+  ).toHaveText("1 A3D Mem");
+  await expect(
+    page.locator('.game-card [data-device-count="summercart64"]'),
+  ).toHaveText("0 SC64");
+  await page.locator(".game-card").click();
+  await expect(
+    page.getByRole("link", { name: "Analogue 3D Memory" }),
+  ).toHaveCount(1);
+  await expect(
+    page.getByRole("button", { name: "Analogue 3D Memory" }),
+  ).toHaveCount(0);
+  await expect(
+    page.getByText("Not available yet", { exact: true }),
+  ).toHaveCount(0);
 });

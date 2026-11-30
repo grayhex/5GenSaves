@@ -18,7 +18,7 @@ class LinkedTests(unittest.TestCase):
         self,
     ):
         c = build()
-        ready = [s for s in c["saves"] if s["downloads"]]
+        ready = [s for s in c["saves"] if s["downloads"] and s["distribution"]["mode"] == "external"]
         self.assertGreaterEqual(len(ready), 100)
         self.assertGreaterEqual(sum(g["ready_save_count"] > 0 for g in c["games"]), 100)
         for save in ready:
@@ -41,11 +41,6 @@ class LinkedTests(unittest.TestCase):
                 self.assertEqual(
                     d["verification"]["canonical_sha256"], save["artifact"]["sha256"]
                 )
-        self.assertEqual(
-            c["experiments"][0]["native_capture"]["sha256"],
-            "630ad88179b03e6245a9b34dacda3d4166990bfcbd700a57f505df898345e1dd",
-        )
-        self.assertFalse(any(s["type"] == "memories" for s in c["saves"]))
 
     def test_external_paths_hash_receipts_and_media_cannot_be_forged(self):
         c = build()
