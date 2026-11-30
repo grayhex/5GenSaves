@@ -1,12 +1,12 @@
 # Integration contract v4
 
-Read `catalog.json` at a pinned Git commit or release together with its packages. `schema_version=4` is the API major; `catalog_version=0.5.0` is this content release. Reject unsupported majors. The current schema is maintained under `schema/`; previous versions remain in Git history. Existing save IDs, source hashes, canonical artifact hashes and region/cartridge/type paths are preserved.
+Read `catalog.json` at a pinned Git commit or release together with its packages. `schema_version=4` is the API major; `catalog_version=0.5.1` is this content release. Reject unsupported majors. The current schema is maintained under `schema/`; previous versions remain in Git history. Existing save IDs, source hashes, canonical artifact hashes and region/cartridge/type paths are preserved.
 
 This release adds permission-approved community ZIPs and the additive `distribution.permission=contributor-grant` value, distinguished from an original author's grant or a license. Its evidence URL records the contributor's authorization and provenance; retain it with attribution. `progress_label=Untested` means progress is undocumented, even when structural validation passed. New submissions do not change existing save IDs or external URLs.
 
 ## Games, saves and ready downloads
 
-`games[]` groups entries by region and game code, **for browsing only**. It lists exact `cartridge_ids`, stable `save_ids`, `historical_source_ids` and `ready_save_count`. Revision variants remain separate identities. Never infer that a Memory works with every revision grouped under a game.
+`games[]` groups entries by region and game code, **for browsing only**. It lists exact `cartridge_ids`, stable `save_ids`, `historical_source_ids` and `ready_save_count` (distinct audited content identities with downloads, falling back to save IDs when no audit exists). Revision variants remain separate identities. Never infer that a Memory works with every revision grouped under a game.
 
 `saves[]` retains the v2 contract: identity, author, description, source, canonical artifact, conversion recipe, distribution, compatibility and installation. A canonical external `artifact.path` is a local materialization destination, not a public URL. External saves can now link to checked prepared files on their source archive. They do not acquire redistribution permission.
 
@@ -56,3 +56,9 @@ The reserved `experiments` field is an empty array for v4 compatibility. The ret
 Source manifests are under `region/cartridge-id/type/`. Ready package declarations are in `data/downloads.json`; do not put downloads in individual manifests. `scripts/catalog.py` validates and joins all metadata, checks bundled binaries/packages, and sorts output without a volatile timestamp. The Pages build preserves the exact catalog bytes and copies only authorized declared packages.
 
 The player application has no conversion, source-upload or file-selection flow. Converter code remains under `scripts/`, with its own maintainer regression checks, excluded from the production bundle. Third-party clients should use prepared exports by default. A3D Manager and Analogue3DDesktop integrations remain future work in those applications.
+
+## Content identity and progress reports
+
+Optional `saves[].content_id` identifies audited game content independently of container, target filename or Pak filesystem allocation. The same game/region/medium and all game data must match. Different media always have different identities. Native Memories additionally retain exact cartridge and firmware scope. Clients can group equal identities for browsing while preserving every source record and export. Source IDs, file hashes, permissions and paths are unchanged. The current 239 ready source records represent 220 distinct content variants.
+
+The storefront prefers project-hosted bytes within an equivalent group and may display a source description from another record with the same identity. It never infers equal progress from game title, filename, shared wording or differing media. Optional `progress_evidence_url` records a reviewed player's description report, independently of Analogue hardware verification. [Audit details and report workflow](content-audit.md).

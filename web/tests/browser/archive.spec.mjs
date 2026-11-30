@@ -1,3 +1,4 @@
+import { deviceCounts, progressVariants, progressTitle } from "../../model.mjs";
 import { test, expect } from "@playwright/test";
 import { readFileSync, writeFileSync, unlinkSync } from "node:fs";
 import { createHash } from "node:crypto";
@@ -150,8 +151,11 @@ test("public packages download unchanged; unavailable Memories have disabled but
       expect(
         await icon.evaluate((el) => el.complete && el.naturalWidth > 0),
       ).toBe(true);
+      const variant = progressVariants(catalog, game).find(
+        (v) => v.id === save.id,
+      );
       await expect(page.locator(`[data-save-id="${save.id}"] h3`)).toHaveText(
-        "Untested",
+        progressTitle(variant),
       );
       const downloading = page.waitForEvent("download");
       await page
@@ -179,7 +183,7 @@ test("public packages download unchanged; unavailable Memories have disabled but
   ).toBeDisabled();
   await expect(
     page.getByText("Not available yet", { exact: true }),
-  ).toBeVisible();
+  ).toHaveCount(3);
   await expect(page.locator(".memory-invitation")).toHaveCount(0);
   await expect(page.locator("a[download]")).toHaveCount(0);
   await expect(page.locator("input[type=file]")).toHaveCount(0);
@@ -376,9 +380,7 @@ test("cards and banner show device counts and NTSC-U, excluding unavailable offe
     "summercart64",
     "everdrive64",
   ]) {
-    const count = catalog.saves.filter((s) =>
-      s.downloads.some((d) => d.device === device),
-    ).length;
+    const count = deviceCounts(catalog.saves)[device];
     await expect(
       page.locator(`#hero-stats [data-device-count="${device}"]`),
     ).toHaveAttribute("data-count", String(count));
@@ -410,10 +412,10 @@ test("cards and banner show device counts and NTSC-U, excluding unavailable offe
   await expect(button).not.toHaveAttribute("href");
 });
 
-test("theme follows the system and a manual choice persists across every page", async ({
+test("dark is the default even on a light system and a manual choice persists across every page", async ({
   page,
 }) => {
-  await page.emulateMedia({ colorScheme: "dark" });
+  await page.emulateMedia({ colorScheme: "light" });
   await page.goto("/");
   await expect(page.locator("html")).toHaveAttribute("data-theme", "dark");
   const toggle = page.getByRole("button", { name: "Switch to light theme" });
@@ -462,7 +464,7 @@ test("theme and responsive controls work without browser storage", async ({
       throw new DOMException("Storage blocked", "SecurityError");
     };
   });
-  await page.emulateMedia({ colorScheme: "dark" });
+  await page.emulateMedia({ colorScheme: "light" });
   for (const width of [1440, 390, 320]) {
     await page.setViewportSize({ width, height: 900 });
     await page.goto("/");
@@ -524,5 +526,64 @@ test("an available native Memory replaces the disabled placeholder and increment
   ).toHaveCount(0);
   await expect(
     page.getByText("Not available yet", { exact: true }),
-  ).toHaveCount(0);
+  ).toHaveCount(2);
+});
+
+test("fixed download slots, progress scope and prefilled player reports", async ({
+  page,
+}) => {
+  for (const width of [1440, 390, 320]) {
+    await page.setViewportSize({ width, height: 1000 });
+    await page.goto("/games/ntsc-u-ncwe/");
+    const row = page.locator(".progress-card").first();
+    const buttons = row.locator(
+      ".device-downloads > .device-option > .device-button",
+    );
+    await expect(buttons).toHaveCount(3);
+    await expect(buttons.nth(0)).toHaveAccessibleName("Analogue 3D Memory");
+    await expect(buttons.nth(1)).toHaveAccessibleName(
+      "Analogue 3D Controller Pak",
+    );
+    await expect(buttons.nth(2)).toHaveAccessibleName(
+      "SummerCart64 / EverDrive 64",
+    );
+    await expect(buttons.nth(0)).toBeDisabled();
+    await expect(buttons.nth(1)).toBeDisabled();
+    await expect(buttons.nth(1)).not.toHaveAttribute("href");
+    await expect(buttons.nth(2)).toHaveAttribute("href", /flashcarts\.zip$/);
+    await expect(row.locator(".save-medium")).toHaveText("Cartridge save");
+    const report = new URL(
+      await row
+        .getByRole("link", { name: /Tested this save/ })
+        .getAttribute("href"),
+    );
+    expect(report.searchParams.get("save_id")).toBe(
+      await row.getAttribute("data-save-id"),
+    );
+    expect(report.searchParams.get("game")).toBe("Cruis'n World");
+    expect(report.searchParams.get("template")).toBe("report-save.yml");
+    expect(
+      await page.evaluate(
+        () => document.documentElement.scrollWidth <= innerWidth,
+      ),
+    ).toBe(true);
+  }
+  await page.goto("/games/ntsc-u-nq2e/");
+  await expect(page.locator(".progress-card")).toHaveCount(1);
+  await expect(page.locator(".progress-card")).toContainText(
+    "This will take you to the last level.",
+  );
+  await expect(page.locator(".save-medium")).toHaveText("Controller Pak save");
+  await expect(page.locator(".content-scope")).toContainText(
+    "same game progress",
+  );
+  await page.goto("/games/ntsc-u-npde/");
+  await expect(page.locator(".progress-card")).toHaveCount(2);
+  await expect(page.locator(".save-medium")).toHaveText([
+    "Cartridge save",
+    "Controller Pak save",
+  ]);
+  const share = page.locator(".game-intro [data-share]");
+  await expect(share.locator(".arrow-icon")).toBeVisible();
+  await expect(share.locator("img")).toHaveCount(0);
 });

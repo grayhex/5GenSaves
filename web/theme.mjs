@@ -1,5 +1,4 @@
 // Set the theme before paint; all pages work even if storage is unavailable.
-const media = window.matchMedia("(prefers-color-scheme: dark)");
 let preference;
 try {
   preference = localStorage.getItem("a3d-theme");
@@ -19,10 +18,7 @@ function apply(theme) {
     button.title = `Switch to ${dark ? "light" : "dark"} theme`;
   });
 }
-apply(preference || (media.matches ? "dark" : "light"));
-media.addEventListener("change", (event) => {
-  if (!preference) apply(event.matches ? "dark" : "light");
-});
+apply(preference || "dark");
 document.addEventListener("DOMContentLoaded", () => {
   apply(document.documentElement.dataset.theme);
   document.querySelectorAll("[data-theme-toggle]").forEach((button) =>

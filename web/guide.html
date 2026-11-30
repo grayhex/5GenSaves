@@ -1,5 +1,5 @@
 <!doctype html>
-<html lang="en">
+<html lang="en" data-theme="dark">
   <head>
     <meta charset="utf-8" />
     <meta name="viewport" content="width=device-width,initial-scale=1" />
@@ -22,21 +22,14 @@
         ><a
           class="button button-dark small"
           href="https://github.com/grayhex/Analogue3DSaves/issues/new?template=submit-save.yml"
-          ><img
-            class="button-icon share-icon"
-            src="assets/icons/share.png"
-            alt=""
-            aria-hidden="true"
-            width="40"
-            height="40"
-          />Share Your Memory</a
-        >
+          >Share Your Memory <span aria-hidden="true" class="arrow-icon"></span
+        ></a>
         <button
           class="theme-toggle"
           data-theme-toggle
           type="button"
-          aria-label="Switch to dark theme"
-          aria-pressed="false"
+          aria-label="Switch to light theme"
+          aria-pressed="true"
         >
           <svg
             class="theme-moon"
@@ -130,6 +123,22 @@
         checks alone do not confirm progress or successful play. Original
         captures also show the firmware on which they were made.
       </p>
+      <h2>Same progress, different devices</h2>
+      <p>
+        Each save row names its storage type. All active downloads in that row
+        contain the same game progress. A flashcart button on a Controller Pak
+        row restores the same save to a physical Pak; it does not turn it into a
+        cartridge save. Different cartridge and Pak contents appear in separate
+        rows. Identical contributions from more than one source appear once.
+      </p>
+      <h2>Help describe a save</h2>
+      <p>
+        After playing, select
+        <strong>Tested this save? Add progress details</strong> under its
+        downloads. Tell us your device and what you observed. The game and save
+        are filled in for you. A maintainer reviews the report and updates that
+        description. No new file upload is needed.
+      </p>
       <h2>Share your save</h2>
       <p>
         Open your game's page and select <strong>Share Your Memory</strong>.
@@ -148,15 +157,8 @@
       <a
         class="button button-dark"
         href="https://github.com/grayhex/Analogue3DSaves/issues/new?template=submit-save.yml"
-        ><img
-          class="button-icon share-icon"
-          src="assets/icons/share.png"
-          alt=""
-          aria-hidden="true"
-          width="40"
-          height="40"
-        />Share Your Memory</a
-      >
+        >Share Your Memory <span aria-hidden="true" class="arrow-icon"></span
+      ></a>
     </main>
     <footer class="site-footer wrap">
       <a class="brand footer-brand" href="./">Analogue3DSaves</a>

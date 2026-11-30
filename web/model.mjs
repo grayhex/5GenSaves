@@ -16,7 +16,7 @@ export function deviceCounts(saves) {
   );
   for (const save of saves) {
     for (const download of readyDownloads(save))
-      ids[download.device].add(save.id);
+      ids[download.device].add(save.content_id || save.id);
   }
   return Object.fromEntries(
     Object.entries(ids).map(([device, values]) => [device, values.size]),
@@ -117,6 +117,55 @@ export function savesForGame(catalog, game, device = "") {
         Number(a.progress_label === "Untested") -
         Number(b.progress_label === "Untested"),
     );
+}
+export function progressVariants(catalog, game) {
+  const groups = new Map();
+  for (const save of savesForGame(catalog, game)) {
+    const key = `${save.type}/${save.content_id || save.id}`;
+    if (!groups.has(key)) groups.set(key, []);
+    groups.get(key).push(save);
+  }
+  return [...groups.values()]
+    .map((sources) => {
+      const primary =
+        sources.find((s) => s.distribution.mode === "bundled") || sources[0];
+      const description =
+        sources.find((s) => s.progress_evidence_url) ||
+        sources.find((s) => s.progress_label !== "Untested") ||
+        primary;
+      return {
+        ...primary,
+        description: description.description,
+        progress_label: description.progress_label,
+        progress_evidence_url: description.progress_evidence_url,
+        description_source: description.source.page_url,
+        equivalent_sources: sources.map((s) => ({
+          id: s.id,
+          url: s.source.page_url,
+        })),
+      };
+    })
+    .sort(
+      (a, b) =>
+        Number(a.progress_label === "Untested") -
+        Number(b.progress_label === "Untested"),
+    );
+}
+export function mediumLabel(save) {
+  return save.type === "controller-pak"
+    ? "Controller Pak save"
+    : save.type === "cartridge-save"
+      ? "Cartridge save"
+      : "Analogue 3D Memory";
+}
+export function testReportUrl(save) {
+  const params = new URLSearchParams({
+    template: "report-save.yml",
+    title: `[Test report] ${gameTitle(save)}`,
+    save_id: save.id,
+    game: gameTitle(save),
+  });
+  return `https://github.com/grayhex/Analogue3DSaves/issues/new?${params}`;
 }
 export function matchesGame(catalog, game, filters = {}) {
   const q = (filters.q || "").toLowerCase().trim().split(/\s+/).filter(Boolean);

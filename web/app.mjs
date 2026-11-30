@@ -4,13 +4,15 @@ import {
   deviceCounts,
   gameTitle,
   readyDownloads,
-  savesForGame,
   matchesGame,
   progressTitle,
   compatibilityLabel,
   shareUrl,
   downloadUrl,
   flashcartOffer,
+  progressVariants,
+  mediumLabel,
+  testReportUrl,
 } from "./model.mjs";
 const $ = (s) => document.querySelector(s);
 const escape = (value) =>
@@ -50,8 +52,12 @@ function menuLabel(download) {
 function buttonIcon(device) {
   return `<img class="button-icon" src="${asset(`assets/icons/${device}.png`)}" alt="" aria-hidden="true" width="64" height="64">`;
 }
-function unavailableMemory() {
-  return `<div class="device-option"><button class="button device-button device-analogue3d-memory" type="button" disabled>${buttonIcon("analogue3d-memory")}<span>Analogue 3D Memory</span></button><small>Not available yet</small></div>`;
+function unavailableDevice(device) {
+  const content =
+    device === "flashcarts"
+      ? `<span class="flashcart-icons">${buttonIcon("summercart64")}${buttonIcon("everdrive64")}</span><span>SC64 / ED64</span>`
+      : `${buttonIcon(device)}<span>${DEVICE_NAMES[device]}</span>`;
+  return `<div class="device-option"><button class="button device-button device-${device}" type="button" disabled aria-label="${device === "flashcarts" ? "SummerCart64 / EverDrive 64" : DEVICE_NAMES[device]}">${content}</button><small>Not available yet</small></div>`;
 }
 function deviceOption(save, d) {
   return `<div class="device-option"><a class="button device-button device-${escape(d.device)}" href="${escape(downloadUrl(d, base))}" download="${escape(d.filename || "")}">${buttonIcon(d.device)}<span>${DEVICE_NAMES[d.device]}</span></a>${["summercart64", "everdrive64"].includes(d.device) ? `<small>${save.type === "controller-pak" ? "Requires a physical Controller Pak" : d.device === "everdrive64" ? "X5 / X7 · OS 3.07–3.11" : "Cartridge save · SummerCart64"}</small>` : ""}<button type="button" class="text-button install-button" data-save="${escape(save.id)}" data-device="${escape(d.device)}">How to install</button></div>`;
@@ -64,22 +70,23 @@ function flashcartButton(save, offer) {
     : `<a ${classes} href="${escape(downloadUrl(offer.download, base))}" download="${escape(offer.kind === "bundle" ? save.id + "-SC64-ED64.zip" : offer.download.filename)}" aria-label="SummerCart64 / EverDrive 64">${content}</a>`;
 }
 function downloadOptions(save) {
-  const downloads = readyDownloads(save),
-    offer = flashcartOffer(save);
-  return (
-    (downloads.some((d) => d.device === "analogue3d-memory")
-      ? ""
-      : unavailableMemory()) +
-    downloads
-      .filter(
-        (d) => !offer || !["summercart64", "everdrive64"].includes(d.device),
-      )
-      .map((d) => deviceOption(save, d))
-      .join("") +
-    (offer
-      ? `<div class="device-option">${flashcartButton(save, offer)}<small>${save.type === "controller-pak" ? "Requires a physical Controller Pak" : offer.kind === "choose" ? "Choose your device for the correct filename" : "One save · both flashcarts"}</small><button class="text-button install-button" type="button" data-save="${escape(save.id)}" data-device="flashcarts">How to install</button></div>`
-      : "")
+  const downloads = save ? readyDownloads(save) : [];
+  const native = ["analogue3d-memory", "analogue3d-controller-pak"]
+    .map((device) => {
+      const d = downloads.find((d) => d.device === device);
+      return d ? deviceOption(save, d) : unavailableDevice(device);
+    })
+    .join("");
+  const targets = downloads.filter((d) =>
+    ["summercart64", "everdrive64"].includes(d.device),
   );
+  const offer = save && flashcartOffer(save);
+  const flash = offer
+    ? `<div class="device-option">${flashcartButton(save, offer)}<small>${save.type === "controller-pak" ? "Controller Pak · requires a physical Pak" : offer.kind === "choose" ? "Cartridge save · choose your device" : "Cartridge save · both flashcarts"}</small><button class="text-button install-button" type="button" data-save="${escape(save.id)}" data-device="flashcarts">How to install</button></div>`
+    : targets.length
+      ? `<div class="flashcart-alternatives">${targets.map((d) => deviceOption(save, d)).join("")}</div>`
+      : unavailableDevice("flashcarts");
+  return native + flash;
 }
 let catalog, art;
 function cover(game, loading = "lazy") {
@@ -163,16 +170,16 @@ function browse() {
 function gamePage(id) {
   const game = catalog.games.find((g) => g.id === id);
   if (!game) throw new Error("Unknown game");
-  const saves = savesForGame(catalog, game);
+  const saves = progressVariants(catalog, game);
   $("#game-content").innerHTML =
-    `<a class="text-link back-link" href="./#archive">← All games</a><section class="game-intro"><div class="game-page-art">${cover(game, "eager")}</div><div><p class="eyebrow">${escape(game.region)}</p><h1>${escape(gameTitle(game))}</h1><p>${saves.length ? "Choose your progress. Download for your device." : "Be the first to share your progress."}</p><a class="button button-dark" data-share href="${escape(shareUrl(game))}">${buttonIcon("share")} Share Your Memory</a></div></section><section aria-labelledby="progress-title"><div class="section-heading progress-heading"><h2 id="progress-title">${saves.length ? "Choose your save." : "A new shelf, waiting for a save."}</h2>${saves.length ? `<span>${saves.length} ${saves.length === 1 ? "save" : "saves"} available</span>` : ""}</div><div class="progress-list">${saves
+    `<a class="text-link back-link" href="./#archive">← All games</a><section class="game-intro"><div class="game-page-art">${cover(game, "eager")}</div><div><p class="eyebrow">${escape(game.region)}</p><h1>${escape(gameTitle(game))}</h1><p>${saves.length ? "Choose your progress. Download for your device." : "Be the first to share your progress."}</p><a class="button button-dark" data-share href="${escape(shareUrl(game))}">Share Your Memory <span aria-hidden="true" class="arrow-icon"></span></a></div></section><section aria-labelledby="progress-title"><div class="section-heading progress-heading"><h2 id="progress-title">${saves.length ? "Choose your save." : "A new shelf, waiting for a save."}</h2>${saves.length ? `<span>${saves.length} ${saves.length === 1 ? "save" : "saves"} available</span>` : ""}</div><div class="progress-list">${saves
       .map(
         (save) =>
-          `<article class="progress-card" data-save-id="${escape(save.id)}"><div class="progress-copy"><h3>${escape(progressTitle(save))}</h3><p>${escape(save.description)}</p><p class="save-credit">Shared by ${escape(save.author)} · ${escape(compatibilityLabel(save))}${save.type === "memories" && save.compatibility.three_dos_version ? ` · Captured on 3DOS ${escape(save.compatibility.three_dos_version)}` : ""}</p></div>${readyDownloads(save).some((d) => d.delivery === "external") ? `<p class="archive-host-note">Prepared files hosted by N64GameSaves. Downloaded directly from the archive.</p>` : ""}<div class="device-downloads">${downloadOptions(save)}</div><details class="save-advanced"><summary>About this save</summary><p>Cartridge ID ${escape(save.cartridge_id)}${save.revision !== null ? ` · revision ${escape(save.revision)}` : ""}. ${escape(save.compatibility.notes)}</p><a href="${escape(save.source.page_url)}" target="_blank" rel="noopener noreferrer">Source &amp; author</a> · <a href="https://github.com/grayhex/Analogue3DSaves/blob/main/${escape(save.region + "/" + save.cartridge_id + "/" + save.type + "/" + save.id + ".json")}">Technical record</a></details></article>`,
+          `<article class="progress-card" data-save-id="${escape(save.id)}"><div class="progress-copy"><p class="save-medium">${mediumLabel(save)}</p><h3>${escape(progressTitle(save))}</h3><p>${escape(save.description)}</p><p class="content-scope">All available downloads in this row contain the same game progress.</p><p class="save-credit">Shared by ${escape(save.author)} · ${escape(compatibilityLabel(save))}${save.type === "memories" && save.compatibility.three_dos_version ? ` · Captured on 3DOS ${escape(save.compatibility.three_dos_version)}` : ""}</p></div>${readyDownloads(save).some((d) => d.delivery === "external") ? `<p class="archive-host-note">Prepared files hosted by N64GameSaves. Downloaded directly from the archive.</p>` : ""}<div class="device-downloads">${downloadOptions(save)}</div><a class="report-save-link text-link" href="${escape(testReportUrl(save))}">Tested this save? Add progress details <span aria-hidden="true" class="arrow-icon"></span></a><details class="save-advanced"><summary>About this save</summary><p>Cartridge ID ${escape(save.cartridge_id)}${save.revision !== null ? ` · revision ${escape(save.revision)}` : ""}. ${escape(save.compatibility.notes)}</p><a href="${escape(save.source.page_url)}" target="_blank" rel="noopener noreferrer">Source &amp; author</a> · <a href="https://github.com/grayhex/Analogue3DSaves/blob/main/${escape(save.region + "/" + save.cartridge_id + "/" + save.type + "/" + save.id + ".json")}">Technical record</a>${save.description_source !== save.source.page_url ? ` · <a href="${escape(save.description_source)}" target="_blank" rel="noopener noreferrer">Progress description source</a>` : ""}${save.progress_evidence_url ? ` · <a href="${escape(save.progress_evidence_url)}" target="_blank" rel="noopener noreferrer">Player progress report</a>` : ""}${save.equivalent_sources.length > 1 ? `<p>Identical game content from ${save.equivalent_sources.length} sources, shown once. Filesystem headers may differ.</p>` : ""}</details></article>`,
       )
       .join(
         "",
-      )}</div>${!saves.length ? `<div class="device-downloads">${unavailableMemory()}</div>` : ""}${!saves.length ? '<p class="availability-note">No verified downloads are available for this game yet. Historical sources with unresolved format or compatibility issues stay in the maintainer archive.</p>' : ""}</section>`;
+      )}</div>${!saves.length ? `<div class="device-downloads">${downloadOptions(null)}</div>` : ""}${!saves.length ? '<p class="availability-note">No verified downloads are available for this game yet. Historical sources with unresolved format or compatibility issues stay in the maintainer archive.</p>' : ""}</section>`;
   $("#game-content").setAttribute("aria-busy", "false");
   shareLinks(game);
   const dialog = $("#install-dialog");

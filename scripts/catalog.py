@@ -259,7 +259,7 @@ def validate_item(item, manifest, root, cartridges, artifact_root=None):
         )
 
 
-def build(root=ROOT, artifact_root=None):
+def build(root=ROOT, artifact_root=None, *, skip_content_audit=False):
     validator = Draft202012Validator(load(root / "schema/save.schema.json"))
     entries = load(root / "data/cartridges.json")["cartridges"]
     cartridges = {(c["region"], c["cartridge_id"]): c for c in entries}
@@ -284,7 +284,9 @@ def build(root=ROOT, artifact_root=None):
         ids.add(item["id"])
         validate_item(item, manifest, root, cartridges, artifact_root)
         saves.append(item)
-    library = enrich(root, saves, cartridges, load, safe_path)
+    library = enrich(
+        root, saves, cartridges, load, safe_path, check_content=not skip_content_audit
+    )
     bundled = {
         s["artifact"]["path"] for s in saves if s["distribution"]["mode"] == "bundled"
     }
@@ -310,7 +312,7 @@ def build(root=ROOT, artifact_root=None):
         "experiments": [],  # Reserved v4 field; retired research is in Git history.
         **library,
         "schema_version": 4,
-        "catalog_version": "0.5.0",
+        "catalog_version": "0.5.1",
         "regions": sorted(REGIONS),
         "saves": sorted(
             saves, key=lambda s: (s["region"], s["cartridge_id"], s["type"], s["id"])
