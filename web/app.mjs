@@ -1,5 +1,7 @@
 import {
   DEVICE_NAMES,
+  DEVICE_SHORT_NAMES,
+  deviceCounts,
   gameTitle,
   readyDownloads,
   savesForGame,
@@ -56,23 +58,30 @@ function shareLinks(game) {
     .querySelectorAll("[data-share]")
     .forEach((a) => (a.href = shareUrl(game)));
 }
+function countLabels(saves) {
+  const counts = deviceCounts(saves);
+  return Object.entries(DEVICE_SHORT_NAMES)
+    .map(
+      ([device, label]) =>
+        `<span class="type-count type-${device}${counts[device] ? "" : " is-empty"}" data-device-count="${device}" data-count="${counts[device]}" title="${DEVICE_NAMES[device]}"><b>${counts[device]}</b> ${label}</span>`,
+    )
+    .join("");
+}
 function browse() {
   const params = new URLSearchParams(location.search);
   $("#search").value = params.get("q") || "";
   $("#device-filter").value = params.get("device") || "";
   for (const region of catalog.regions)
     $("#region-filter").add(
-      new Option(region === "NTSC-U" ? "USA (NTSC-U)" : region, region),
+      new Option(region === "NTSC-U" ? "NTSC-U (USA)" : region, region),
     );
   $("#region-filter").value = params.get("region") || "";
   $("#ready-filter").checked = params.get("ready") === "1";
-  const ready = catalog.saves.filter((s) => readyDownloads(s).length).length;
-  $("#hero-stats").textContent =
-    `${catalog.games.length} games · ${ready} ready ${ready === 1 ? "save" : "saves"} · USA`;
+  $("#hero-stats").innerHTML = countLabels(catalog.saves);
   const shelfNote = document.createElement("p");
   shelfNote.className = "availability-note";
   shelfNote.textContent =
-    "The shelf is growing. Games with 0 saves are waiting for a community contribution.";
+    "Each label counts available saves for that device. A zero means there is no download yet.";
   $("#game-grid").before(shelfNote);
   function render() {
     const filters = {
@@ -91,7 +100,7 @@ function browse() {
     $("#game-grid").innerHTML = games
       .map(
         (game) =>
-          `<a class="game-card" href="${gameLink(game)}" data-game-id="${escape(game.id)}"><div class="game-art">${cover(game)}</div><div class="game-card-copy"><h3>${escape(gameTitle(game))}</h3><div class="game-card-meta"><span>${escape(game.region === "NTSC-U" ? "USA" : game.region)}</span><span>${game.ready_save_count} ${game.ready_save_count === 1 ? "save" : "saves"}</span></div></div></a>`,
+          `<a class="game-card" href="${gameLink(game)}" data-game-id="${escape(game.id)}"><div class="game-art">${cover(game)}</div><div class="game-card-copy"><h3>${escape(gameTitle(game))}</h3><div class="game-card-meta"><span class="region-tag">${escape(game.region)}</span></div><div class="save-type-counts" aria-label="Available saves by device">${countLabels(catalog.saves.filter((s) => game.save_ids.includes(s.id)))}</div></div></a>`,
       )
       .join("");
     $("#game-grid").setAttribute("aria-busy", "false");
@@ -122,7 +131,7 @@ function gamePage(id) {
   const saves = savesForGame(catalog, game);
   const hasMemory = saves.some((s) => s.type === "memories");
   $("#game-content").innerHTML =
-    `<a class="text-link back-link" href="./#archive">← All games</a><section class="game-intro"><div class="game-page-art">${cover(game, "eager")}</div><div><p class="eyebrow">${escape(game.region === "NTSC-U" ? "USA · NTSC-U" : game.region)}</p><h1>${escape(gameTitle(game))}</h1><p>${saves.length ? "Choose your progress. Download for your device." : "Be the first to share your progress."}</p><a class="button button-dark" data-share href="${escape(shareUrl(game))}">Share Your Memory <span aria-hidden="true" class="arrow-icon"></span></a></div></section><section aria-labelledby="progress-title"><div class="section-heading progress-heading"><h2 id="progress-title">${saves.length ? "Choose your save." : "A new shelf, waiting for a save."}</h2>${saves.length ? `<span>${saves.length} ${saves.length === 1 ? "save" : "saves"} available</span>` : ""}</div><div class="progress-list">${saves
+    `<a class="text-link back-link" href="./#archive">← All games</a><section class="game-intro"><div class="game-page-art">${cover(game, "eager")}</div><div><p class="eyebrow">${escape(game.region)}</p><h1>${escape(gameTitle(game))}</h1><p>${saves.length ? "Choose your progress. Download for your device." : "Be the first to share your progress."}</p><a class="button button-dark" data-share href="${escape(shareUrl(game))}">Share Your Memory <span aria-hidden="true" class="arrow-icon"></span></a></div></section><section aria-labelledby="progress-title"><div class="section-heading progress-heading"><h2 id="progress-title">${saves.length ? "Choose your save." : "A new shelf, waiting for a save."}</h2>${saves.length ? `<span>${saves.length} ${saves.length === 1 ? "save" : "saves"} available</span>` : ""}</div><div class="progress-list">${saves
       .map(
         (save) =>
           `<article class="progress-card" data-save-id="${escape(save.id)}"><div class="progress-copy"><h3>${escape(progressTitle(save))}</h3><p>${escape(save.description)}</p><p class="save-credit">Shared by ${escape(save.author)} · ${escape(compatibilityLabel(save))}${save.type === "memories" && save.compatibility.three_dos_version ? ` · Captured on 3DOS ${escape(save.compatibility.three_dos_version)}` : ""}</p></div>${readyDownloads(save).some((d) => d.delivery === "external") ? `<p class="archive-host-note">Prepared files hosted by N64GameSaves. Downloaded directly from the archive.</p>` : ""}<div class="device-downloads">${readyDownloads(
@@ -138,7 +147,7 @@ function gamePage(id) {
       )
       .join(
         "",
-      )}</div>${!hasMemory ? `<div class="memory-invitation"><span class="guide-symbol" aria-hidden="true"><span class="arrow-icon"></span></span><div><h3>No community Memories yet.</h3><p>Your checkpoint, unlocked characters or finished adventure could be the first.</p><a class="text-link" data-share href="${escape(shareUrl(game))}">Share Your Memory →</a></div></div>` : ""}${!saves.length ? '<p class="availability-note">No verified downloads are available for this game yet. Historical sources with unresolved format or compatibility issues stay in the maintainer archive.</p>' : ""}</section>`;
+      )}</div>${!hasMemory ? `<div class="device-downloads unavailable-download"><div class="device-option"><button class="button device-button device-analogue3d-memory" type="button" disabled aria-describedby="memory-unavailable">Analogue 3D Memory <span aria-hidden="true">↓</span></button><small id="memory-unavailable">Not available yet</small></div></div>` : ""}${!saves.length ? '<p class="availability-note">No verified downloads are available for this game yet. Historical sources with unresolved format or compatibility issues stay in the maintainer archive.</p>' : ""}</section>`;
   $("#game-content").setAttribute("aria-busy", "false");
   shareLinks(game);
   const dialog = $("#install-dialog");

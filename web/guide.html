@@ -5,15 +5,17 @@
     <meta name="viewport" content="width=device-width,initial-scale=1" />
     <meta name="theme-color" content="#171b19" />
     <title>Install & share a save — Analogue3DSaves</title>
-    <link rel="icon" href="assets/favicon.png" />
+    <link rel="icon" href="assets/brand-mark.svg" type="image/svg+xml" />
+    <script src="theme.js"></script>
     <link rel="stylesheet" href="styles.css" />
   </head>
   <body>
     <a class="skip-link" href="#guide">Skip to the guide</a>
     <header class="site-header wrap">
-      <a class="brand" href="./"
-        ><span class="brand-mark" aria-hidden="true">a<span>3</span></span
-        ><span>Analogue3D<span class="brand-light">Saves</span></span></a
+      <a class="brand" href="./" aria-label="Analogue3DSaves home"
+        >__BRAND_MARK__<span
+          >Analogue3D<span class="brand-light">Saves</span></span
+        ></a
       >
       <nav aria-label="Main navigation">
         <a href="./#archive">Browse saves</a
@@ -22,6 +24,39 @@
           href="https://github.com/grayhex/Analogue3DSaves/issues/new?template=submit-save.yml"
           >Share Your Memory</a
         >
+        <button
+          class="theme-toggle"
+          data-theme-toggle
+          type="button"
+          aria-label="Switch to dark theme"
+          aria-pressed="false"
+        >
+          <svg
+            class="theme-moon"
+            viewBox="0 0 24 24"
+            fill="none"
+            stroke="currentColor"
+            stroke-width="1.6"
+            aria-hidden="true"
+          >
+            <path
+              d="M20 15.4A8.5 8.5 0 0 1 8.6 4a8.5 8.5 0 1 0 11.4 11.4Z"
+            /></svg
+          ><svg
+            class="theme-sun"
+            viewBox="0 0 24 24"
+            fill="none"
+            stroke="currentColor"
+            stroke-width="1.6"
+            stroke-linecap="round"
+            aria-hidden="true"
+          >
+            <circle cx="12" cy="12" r="3.8" />
+            <path
+              d="M12 2v2m0 16v2M2 12h2m16 0h2M5 5l1.5 1.5m11 11L19 19M5 19l1.5-1.5m11-11L19 5"
+            />
+          </svg>
+        </button>
       </nav>
     </header>
     <main class="guide-page wrap">
@@ -31,7 +66,8 @@
       <h2>Download a save</h2>
       <p>
         Choose a game, then the progress you want. Use the colored download
-        button for your device. Only available files have buttons.
+        button for your device. Active buttons download files; a disabled Memory
+        button marked “Not available yet” has no download.
       </p>
       <p>
         Open <strong>How to install</strong> beside the button. Back up your
@@ -71,7 +107,7 @@
       <p>
         Some formats cannot be converted into each other. Native Memories must
         come from an Analogue 3D console. Files with unresolved format or
-        revision problems stay in the maintainer archive. A game with 0 saves is
+        revision problems stay in the maintainer archive. A zero-count label is
         an invitation to contribute.
       </p>
       <h2>Has it been tested?</h2>

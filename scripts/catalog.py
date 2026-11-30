@@ -298,30 +298,11 @@ def build(root=ROOT, artifact_root=None):
                 and path.relative_to(root).as_posix() not in bundled
             ):
                 raise ValueError(f"unmanifested payload {path}")
-    experiments = [
-        load(path) for path in sorted((root / "data/experiments").glob("*.json"))
-    ]
-    experiment_schema = load(root / "schema/catalog.schema.json")["properties"][
-        "experiments"
-    ]["items"]
-    experiment_validator = Draft202012Validator(experiment_schema)
-    by_id = {item["id"]: item for item in saves}
-    for record in experiments:
-        experiment_validator.validate(record)
-        historical = by_id.get(record["historical_save_id"])
-        if (
-            historical is None
-            or historical["type"] != "cartridge-save"
-            or (historical["region"], historical["cartridge_id"])
-            != (record["region"], record["cartridge_id"])
-            or historical["artifact"]["sha256"] != record["historical_eeprom_sha256"]
-        ):
-            raise ValueError("experiment historical save identity or hash mismatch")
     return {
-        "experiments": experiments,
+        "experiments": [],  # Reserved v4 field; retired research is in Git history.
         **library,
         "schema_version": 4,
-        "catalog_version": "0.4.0",
+        "catalog_version": "0.4.1",
         "regions": sorted(REGIONS),
         "saves": sorted(
             saves, key=lambda s: (s["region"], s["cartridge_id"], s["type"], s["id"])

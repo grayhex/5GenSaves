@@ -1,4 +1,6 @@
 import { build } from "esbuild";
+import { createHash } from "node:crypto";
+import { deviceCounts } from "./model.mjs";
 import {
   cpSync,
   existsSync,
@@ -8,7 +10,6 @@ import {
   rmSync,
 } from "node:fs";
 import { dirname, join, resolve } from "node:path";
-import { deflateSync } from "node:zlib";
 import { fileURLToPath } from "node:url";
 
 const root = resolve(dirname(fileURLToPath(import.meta.url)), "..");
@@ -18,17 +19,25 @@ if (catalog.schema_version !== 4)
   throw new Error("The player archive requires catalog schema v4.");
 rmSync(output, { recursive: true, force: true });
 mkdirSync(join(output, "data"), { recursive: true });
-for (const file of ["index.html", "styles.css", "guide.html", "credits.html"])
-  cpSync(join(root, "web", file), join(output, file));
+const brand = readFileSync(
+  join(root, "web/assets/brand-mark.svg"),
+  "utf8",
+).replace("<svg ", '<svg class="brand-mark" aria-hidden="true" ');
+for (const file of ["index.html", "guide.html", "credits.html"])
+  writeFileSync(
+    join(output, file),
+    readFileSync(join(root, "web", file), "utf8").replaceAll(
+      "__BRAND_MARK__",
+      brand,
+    ),
+  );
+cpSync(join(root, "web/styles.css"), join(output, "styles.css"));
 cpSync(join(root, "web/assets"), join(output, "assets"), { recursive: true });
 cpSync(join(root, "catalog.json"), join(output, "data/catalog.json"));
 cpSync(join(root, "web/game-art.json"), join(output, "data/game-art.json"));
 writeFileSync(join(output, ".nojekyll"), "");
 mkdirSync(join(output, "licenses"), { recursive: true });
 for (const [source, name] of [
-  ["node_modules/@noble/ciphers/LICENSE", "noble-ciphers.txt"],
-  ["node_modules/@noble/hashes/LICENSE", "noble-hashes.txt"],
-  ["node_modules/fflate/LICENSE", "fflate.txt"],
   ["LICENSE", "analogue3dsaves.txt"],
   ["LICENSES/A3D-Manager.txt", "A3D-Manager.txt"],
   ["LICENSES/N64GameSaves-metadata.txt", "N64GameSaves-metadata.txt"],
@@ -51,6 +60,7 @@ for (const game of catalog.games) {
   writeFileSync(
     join(folder, "index.html"),
     template
+      .replaceAll("__BRAND_MARK__", brand)
       .replaceAll("__GAME_TITLE__", escapeHtml(game.title))
       .replaceAll("__GAME_ID__", game.id),
   );
@@ -82,72 +92,51 @@ await build({
   legalComments: "eof",
 });
 
-// A small original raster monogram for browser tabs.
-const crc32 = (data) => {
-  let crc = 0xffffffff;
-  for (const value of data) {
-    crc ^= value;
-    for (let i = 0; i < 8; i += 1)
-      crc = (crc >>> 1) ^ (crc & 1 ? 0xedb88320 : 0);
-  }
-  return (crc ^ 0xffffffff) >>> 0;
-};
-const chunk = (type, data) => {
-  const body = Buffer.concat([Buffer.from(type), data]);
-  const length = Buffer.alloc(4);
-  length.writeUInt32BE(data.length);
-  const crc = Buffer.alloc(4);
-  crc.writeUInt32BE(crc32(body));
-  return Buffer.concat([length, body, crc]);
-};
-const rows = [
-  "011001110",
-  "100100001",
-  "100100001",
-  "111100110",
-  "100100001",
-  "100100001",
-  "100101110",
-];
-const pixels = Buffer.alloc(32 * (32 * 4 + 1));
-for (let y = 0; y < 32; y += 1) {
-  for (let x = 0; x < 32; x += 1) {
-    const sx = Math.floor((x - 7) / 2);
-    const sy = Math.floor((y - 9) / 2);
-    const active =
-      sx >= 0 && sx < 9 && sy >= 0 && sy < 7 && rows[sy][sx] === "1";
-    pixels.set(
-      active ? [213, 231, 187, 255] : [32, 37, 34, 255],
-      y * 129 + 1 + x * 4,
-    );
-  }
+await build({
+  entryPoints: [join(root, "web/theme.mjs")],
+  outfile: join(output, "theme.js"),
+  bundle: true,
+  format: "iife",
+  target: "es2022",
+  minify: true,
+});
+
+// A new theme or application build should not reuse an older cached asset.
+const revision = createHash("sha256")
+  .update(
+    ["app.js", "theme.js", "styles.css"]
+      .map((file) => readFileSync(join(output, file)))
+      .join(""),
+  )
+  .digest("hex")
+  .slice(0, 12);
+for (const file of [
+  "index.html",
+  "guide.html",
+  "credits.html",
+  ...catalog.games.map((game) => `games/${game.id}/index.html`),
+]) {
+  const path = join(output, file);
+  writeFileSync(
+    path,
+    readFileSync(path, "utf8").replace(
+      /(src|href)="(app\.js|theme\.js|styles\.css)"/g,
+      `$1="$2?v=${revision}"`,
+    ),
+  );
 }
-const ihdr = Buffer.alloc(13);
-ihdr.writeUInt32BE(32);
-ihdr.writeUInt32BE(32, 4);
-ihdr[8] = 8;
-ihdr[9] = 6;
-writeFileSync(
-  join(output, "assets/favicon.png"),
-  Buffer.concat([
-    Buffer.from("89504e470d0a1a0a", "hex"),
-    chunk("IHDR", ihdr),
-    chunk("IDAT", deflateSync(pixels)),
-    chunk("IEND", Buffer.alloc(0)),
-  ]),
-);
 
 if (process.argv.includes("--update-readme")) {
   const path = join(root, "README.md");
   const original = readFileSync(path, "utf8");
-  const ready = catalog.saves.filter((save) => save.downloads?.length).length;
-  const validated = catalog.historical_sources.filter(
-    (source) => source.normalization.status === "validated",
+  const counts = deviceCounts(catalog.saves);
+  const readyGames = catalog.games.filter(
+    (game) => game.ready_save_count > 0,
   ).length;
   const tested = catalog.saves.filter(
     (save) => save.compatibility.hardware_tested,
   ).length;
-  const statistics = `<!-- catalog-stats:start -->\n**${catalog.games.length} games researched · ${ready} ready ${ready === 1 ? "save" : "saves"} · ${catalog.historical_sources.length} historical sources · ${validated} strictly normalized**\n\nPrepared downloads link to verified files at their source archive or to permission-approved project packages. ${tested ? `${tested} saves have documented console tests.` : "Console restoration tests are pending."} External links do not grant permission to mirror those files; unresolved sources remain in the technical catalog.\n<!-- catalog-stats:end -->`;
+  const statistics = `<!-- catalog-stats:start -->\n**${readyGames} games with downloads · ${counts["analogue3d-memory"]} A3D Memories · ${counts["analogue3d-controller-pak"]} C-Pack · ${counts.summercart64} SC64 · ${counts.everdrive64} ED64**\n\nCounts show distinct available saves for each device. ${tested ? `${tested} saves have documented console tests.` : "Console restoration tests are pending."}\n<!-- catalog-stats:end -->`;
   if (
     !original.includes("<!-- catalog-stats:start -->") ||
     !original.includes("<!-- catalog-stats:end -->")

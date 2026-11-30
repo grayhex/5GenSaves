@@ -4,6 +4,24 @@ export const DEVICE_NAMES = {
   summercart64: "SummerCart64",
   everdrive64: "EverDrive 64",
 };
+export const DEVICE_SHORT_NAMES = {
+  "analogue3d-memory": "A3D Mem",
+  "analogue3d-controller-pak": "C-Pack",
+  summercart64: "SC64",
+  everdrive64: "ED64",
+};
+export function deviceCounts(saves) {
+  const ids = Object.fromEntries(
+    Object.keys(DEVICE_NAMES).map((device) => [device, new Set()]),
+  );
+  for (const save of saves) {
+    for (const download of readyDownloads(save))
+      ids[download.device].add(save.id);
+  }
+  return Object.fromEntries(
+    Object.entries(ids).map(([device, values]) => [device, values.size]),
+  );
+}
 export function gameTitle(save) {
   return (save.title || save.game)
     .replace(/\s*\([^)]*\)/g, "")
