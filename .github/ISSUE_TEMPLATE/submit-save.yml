@@ -6,7 +6,7 @@ body:
     attributes:
       value: |
         Thank you for contributing! No Git or JSON knowledge is needed.
-        This is a public submission. Read the [quick guide](https://github.com/grayhex/Analogue3DSaves/blob/main/docs/submit-save.md) before uploading. The current catalog focuses on NTSC-U (USA).
+        This is a public submission. Read the [quick guide](https://github.com/grayhex/5GenSaves/blob/main/docs/submit-save.md) before uploading. The current catalog focuses on NTSC-U (USA).
   - type: dropdown
     id: save_type
     attributes:

@@ -37,7 +37,7 @@ Every cartridge export must match the strict canonical output byte for byte. A r
 
 ## Obtain permission to mirror
 
-Use the [permission record form](https://github.com/grayhex/Analogue3DSaves/issues/new?template=permission.yml) to track a request or supply an author's grant. A maintainer may draft the following message for the credited author; contact them only with authorization to send it.
+Use the [permission record form](https://github.com/grayhex/5GenSaves/issues/new?template=permission.yml) to track a request or supply an author's grant. A maintainer may draft the following message for the credited author; contact them only with authorization to send it.
 
 > May 5GenSaves host your save “[title / description]”, originally published at [source URL], SHA-256 [hash]? We would credit you as [name], retain the source link, normalize compatible formats and distribute prepared files through our public GitHub archive, GitHub Pages and compatible catalog clients. May we make these conversions and redistribute them? Please state any attribution, commercial-use or other conditions. We cannot assume permission from the original download page.
 

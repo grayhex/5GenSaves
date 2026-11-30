@@ -63,7 +63,7 @@ Enable **Settings → Pages → Build and deployment → Source → GitHub Actio
 gh workflow run catalog.yml --ref main
 ```
 
-The site uses relative paths under either repository name. The current public URL remains `https://grayhex.github.io/Analogue3DSaves/` until the owner renames the repository; the renamed site uses `https://grayhex.github.io/5GenSaves/`. Public links become available after a successful deployment. Keep the deployment URL and source branch visible in release reports.
+The site uses relative paths under either repository name. The public URL is `https://grayhex.github.io/5GenSaves/`. Public links become available after a successful deployment. Keep the deployment URL and source branch visible in release reports.
 
 Project and source-metadata license notices are copied into the Pages `licenses/` directory. Converter dependencies are development-only. The storefront ships fflate for packaging unchanged PS1 cards into ZIPs. Cover art and the original generated banner are credited on the site.
 
@@ -79,7 +79,7 @@ Card and banner labels derive from `readyDownloads` and count distinct audited g
 
 ## 5GenSaves branding and repository rename
 
-The application and documentation use 5GenSaves. The owner renames the GitHub repository separately. Public links currently use the existing repository so they remain usable; the Pages build reads `GITHUB_REPOSITORY` and rewrites storefront GitHub links and generated README Pages links on the first run after renaming. `web/site.mjs` centralizes dynamic form/record URLs. Relative assets and game links work under either Pages prefix. Historical source URLs, permission evidence and schema `$id` values retain their original identity; both old and new owned PS1 repository identities are accepted. Legacy theme/PS1 preferences are read during migration; new preferences use the 5GenSaves keys. Existing backup folders are never renamed.
+The application and documentation use 5GenSaves. The owner renamed the GitHub repository to `grayhex/5GenSaves`. Public source/documentation links use that name. The Pages build also reads `GITHUB_REPOSITORY` and rewrites storefront GitHub links and generated README Pages links for the actual deployment repository. `web/site.mjs` centralizes dynamic form/record URLs. Relative assets and game links work under either Pages prefix. Historical source URLs, permission evidence and schema `$id` values retain their original identity; both old and new owned PS1 repository identities are accepted. Legacy theme/PS1 preferences are read during migration; new preferences use the 5GenSaves keys. Existing backup folders are never renamed.
 
 After renaming, rerun **Archive checks and GitHub Pages** on main if the rename itself did not trigger a deployment. Confirm Pages remains configured for GitHub Actions. No catalog IDs, save hashes or source manifests change for the rename.
 

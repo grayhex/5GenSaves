@@ -14,12 +14,12 @@ import { fileURLToPath } from "node:url";
 
 const root = resolve(dirname(fileURLToPath(import.meta.url)), "..");
 const output = join(root, "_site");
-const repository = process.env.GITHUB_REPOSITORY || "grayhex/Analogue3DSaves";
+const repository = process.env.GITHUB_REPOSITORY || "grayhex/5GenSaves";
 if (!/^[A-Za-z0-9_.-]+\/[A-Za-z0-9_.-]+$/.test(repository))
   throw new Error("Invalid repository identity");
 const brandLinks = (text) =>
-  text.replaceAll(
-    "https://github.com/grayhex/Analogue3DSaves",
+  text.replace(
+    /https:\/\/github\.com\/grayhex\/(?:Analogue3DSaves|5GenSaves)/g,
     `https://github.com/${repository}`,
   );
 const catalog = JSON.parse(readFileSync(join(root, "catalog.json"), "utf8"));
@@ -170,8 +170,8 @@ for (const file of [
 
 if (process.argv.includes("--update-readme")) {
   const path = join(root, "README.md");
-  let original = brandLinks(readFileSync(path, "utf8")).replaceAll(
-    "https://grayhex.github.io/Analogue3DSaves/",
+  let original = brandLinks(readFileSync(path, "utf8")).replace(
+    /https:\/\/grayhex\.github\.io\/(?:Analogue3DSaves|5GenSaves)\//g,
     `https://${repository.split("/")[0]}.github.io/${repository.split("/")[1]}/`,
   );
   original = original.replace(

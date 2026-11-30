@@ -1,6 +1,6 @@
 # Share a save with 5GenSaves
 
-**[Submit a save](https://github.com/grayhex/Analogue3DSaves/issues/new?template=submit-save.yml)**
+**[Submit a save](https://github.com/grayhex/5GenSaves/issues/new?template=submit-save.yml)**
 
 You don't need to install software, write JSON, fork the repository or know Git. A free GitHub account is enough. We welcome all-unlocked saves, completed games and useful checkpoints. The N64 catalog targets USA (NTSC-U); PlayStation accepts regional releases identified by their GameID.
 
@@ -27,12 +27,12 @@ Copy the game's existing save file from your SD card or emulator's save folder. 
 
 **PlayStation / MemCard PRO**
 
-Copy the original `.mcd` card (128 KiB) and put it in a ZIP. Use the [PlayStation submission form](https://github.com/grayhex/Analogue3DSaves/issues/new?template=submit-ps1-save.yml), also linked from each PS1 game. Tell us the game, region, GameID if known, progress and what you actually tested. A whole card may contain multiple saves: check it for unrelated or personal data. No PS2 cards or emulator states.
+Copy the original `.mcd` card (128 KiB) and put it in a ZIP. Use the [PlayStation submission form](https://github.com/grayhex/5GenSaves/issues/new?template=submit-ps1-save.yml), also linked from each PS1 game. Tell us the game, region, GameID if known, progress and what you actually tested. A whole card may contain multiple saves: check it for unrelated or personal data. No PS2 cards or emulator states.
 
 ## 2. Submit it
 
 1. Put the original save into a ZIP archive, under 32 MiB. Do not include ROMs, firmware, emulator states, unrelated saves or your entire SD card.
-2. Open the [submission form](https://github.com/grayhex/Analogue3DSaves/issues/new?template=submit-save.yml).
+2. Open the [submission form](https://github.com/grayhex/5GenSaves/issues/new?template=submit-save.yml).
 3. Fill in the game name, region, source device and a short description of the progress (or say **Untested** if unknown). For a Memory, include the SD folder/cartridge ID and 3DOS version. Tell us what you actually tested.
 4. Drag the ZIP into the attachment field. A ZIP protects the original bytes and filename. If GitHub rejects the size, supply a public download link to the original ZIP that you control instead. Do not publish private files.
 5. Confirm that you have the right to share the file and give the project permission to redistribute your contribution with attribution. Submit the issue.
