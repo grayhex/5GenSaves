@@ -64,6 +64,14 @@ class PlayStationTests(unittest.TestCase):
                 sum(s["compatibility"]["status"] == "empty" for s in ps1["saves"]), 14
             )
         self.assertEqual(catalog["schema_version"], 4)
+        for platform in catalog["platforms"]:
+            target = catalog
+            pointer = platform["catalog_pointer"]
+            if pointer:
+                for token in pointer[1:].split("/"):
+                    target = target[token.replace("~1", "/").replace("~0", "~")]
+            self.assertEqual(len(target["games"]), platform["game_count"])
+            self.assertEqual(len(target["saves"]), platform["save_count"])
         self.assertTrue(
             all(
                 len(s["cartridge_id"]) == 8 and s["region"] == "NTSC-U"
