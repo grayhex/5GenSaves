@@ -184,7 +184,7 @@ def audit(pair, cache):
         "compatibility": {
             "hardware_tested": False,
             "status": "unverified",
-            "notes": "Source progress claims have not been tested. No public download is authorized.",
+            "notes": "Source progress claims have not been tested. Redistribution permission has not been established.",
         },
         "normalization": {"status": "blocked"},
     }
