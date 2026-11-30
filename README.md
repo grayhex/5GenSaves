@@ -1,4 +1,4 @@
-<p align="center"><a href="https://grayhex.github.io/Analogue3DSaves/"><img src="web/assets/archive-hero.png?v=89c5ff1d77d1" alt="5GenSaves — a community archive of shared progress" width="100%"></a></p>
+<p align="center"><a href="https://grayhex.github.io/5GenSaves/"><img src="web/assets/archive-hero.png?v=89c5ff1d77d1" alt="5GenSaves — a community archive of shared progress" width="100%"></a></p>
 
 # 5GenSaves
 
@@ -6,7 +6,7 @@
 
 A community save archive for **Nintendo 64 and PlayStation** players. Choose your platform, find your game and download your progress for Analogue 3D, SummerCart64, EverDrive 64 or MemCard PRO / PRO2. No converters needed. The N64 collection focuses on NTSC-U; PlayStation includes USA, European and Japanese releases.
 
-**[Browse the save shelf →](https://grayhex.github.io/Analogue3DSaves/)** · **[Share Your Memory →](https://github.com/grayhex/Analogue3DSaves/issues/new?template=submit-save.yml)**
+**[Browse the save shelf →](https://grayhex.github.io/5GenSaves/)** · **[Share Your Memory →](https://github.com/grayhex/5GenSaves/issues/new?template=submit-save.yml)**
 
 <!-- catalog-stats:start -->
 **139 games with downloads · 0 A3D Memories · 158 C-Pack · 220 SC64 · 220 ED64**
@@ -18,7 +18,7 @@ N64 counts show distinct progress variants for each device. Console restoration 
 
 ## Download a save
 
-1. Open the [archive](https://grayhex.github.io/Analogue3DSaves/), choose **Nintendo 64** or **PlayStation**, then your game.
+1. Open the [archive](https://grayhex.github.io/5GenSaves/), choose **Nintendo 64** or **PlayStation**, then your game.
 2. Choose the progress you want. Download using the button for your device:
 
    | Button | What you receive |
@@ -49,7 +49,7 @@ Game pages show one save at a time in tabs. Unidentified N64 variants are number
 
 ## PlayStation and MemCard PRO
 
-[Browse 404 PlayStation games →](https://grayhex.github.io/Analogue3DSaves/?platform=playstation)
+[Browse 404 PlayStation games →](https://grayhex.github.io/5GenSaves/?platform=playstation)
 
 Choose **MemCard PRO** or **MemCard PRO2** and your first channel (default **8**). Multiple cards for one GameID use separate channels, wrapping from 8 to 1, so they never overwrite one another inside a download. Each card shows its assigned channel. Download one card, all cards for a game, or the whole collection.
 
@@ -61,7 +61,7 @@ The imported collection contains **521 original cards** from [Pezz82/MemCard-Pro
 
 ## Share your progress
 
-Choose **Share Your Memory** on a game's page. Sign in to GitHub, describe your progress and attach a ZIP of your original Memory, Controller Pak, flashcart or emulator save. Confirm that you have the right to share it. A maintainer handles format checks, supported conversions and publication with your credit. Unknown progress is labeled **Untested**. For PlayStation, the game page opens a dedicated form: attach your original **MCD** in a ZIP, with its game, region and progress. The [PS1 submission form](https://github.com/grayhex/Analogue3DSaves/issues/new?template=submit-ps1-save.yml) is also available directly.
+Choose **Share Your Memory** on a game's page. Sign in to GitHub, describe your progress and attach a ZIP of your original Memory, Controller Pak, flashcart or emulator save. Confirm that you have the right to share it. A maintainer handles format checks, supported conversions and publication with your credit. Unknown progress is labeled **Untested**. For PlayStation, the game page opens a dedicated form: attach your original **MCD** in a ZIP, with its game, region and progress. The [PS1 submission form](https://github.com/grayhex/5GenSaves/issues/new?template=submit-ps1-save.yml) is also available directly.
 
 You do not need Git, Python or a converter. See the [submission guide](docs/submit-save.md) for help finding your file.
 
@@ -73,4 +73,4 @@ Original authors and source archives are credited. No ROMs are included. Save pe
 
 The machine-readable [catalog.json](catalog.json) supports future integration with [A3D Manager](https://github.com/TheLeggett/A3D-Manager) and [Analogue3DDesktop](https://github.com/auntiepickle/Analogue3DDesktop). These integrations are not shipped in those applications by this project.
 
-[Contribute](CONTRIBUTING.md) · [Player help](https://grayhex.github.io/Analogue3DSaves/guide.html) · [Maintainer documentation](docs/maintainers/README.md) · [Historical research and permissions](docs/maintainers/historical-archive.md)
+[Contribute](CONTRIBUTING.md) · [Player help](https://grayhex.github.io/5GenSaves/guide.html) · [Maintainer documentation](docs/maintainers/README.md) · [Historical research and permissions](docs/maintainers/historical-archive.md)

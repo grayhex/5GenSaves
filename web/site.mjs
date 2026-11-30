@@ -2,5 +2,5 @@
 export const REPOSITORY =
   typeof __FIVEGEN_REPOSITORY__ === "string"
     ? __FIVEGEN_REPOSITORY__
-    : "grayhex/Analogue3DSaves";
+    : "grayhex/5GenSaves";
 export const repositoryUrl = `https://github.com/${REPOSITORY}`;

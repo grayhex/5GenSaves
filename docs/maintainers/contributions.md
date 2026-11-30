@@ -1,6 +1,6 @@
 # Contributing saves
 
-The easiest route is to [submit a save through an issue](https://github.com/grayhex/Analogue3DSaves/issues/new?template=submit-save.yml). A maintainer can prepare the manifest and import your file for you. See the [quick submission guide](../submit-save.md) for the steps and maintainer intake checklist.
+The easiest route is to [submit a save through an issue](https://github.com/grayhex/5GenSaves/issues/new?template=submit-save.yml). A maintainer can prepare the manifest and import your file for you. See the [quick submission guide](../submit-save.md) for the steps and maintainer intake checklist.
 
 Experienced contributors can use the pull request workflow below. The initial supported region is NTSC-U (USA). Supply your own game progress and give credit for any work by others.
 
