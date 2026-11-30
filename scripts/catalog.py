@@ -13,6 +13,7 @@ from pak import inspect_pak, sha256
 from cartridge import MEMORY_SIZES, EXTENSIONS, FORMATS, validate_raw
 from inspect_memory import inspect_memory
 from library import enrich
+from playstation import collection as playstation_collection
 
 ROOT = Path(__file__).resolve().parents[1]
 REGIONS = {"NTSC-U"}
@@ -308,11 +309,29 @@ def build(root=ROOT, artifact_root=None, *, skip_content_audit=False):
                 and path.relative_to(root).as_posix() not in bundled
             ):
                 raise ValueError(f"unmanifested payload {path}")
+    playstation = playstation_collection(root, load)
     return {
+        "playstation": playstation,
+        "platforms": [
+            {
+                "id": "nintendo-64",
+                "title": "Nintendo 64",
+                "catalog_pointer": "/",
+                "game_count": len(library["games"]),
+                "save_count": len(saves),
+            },
+            {
+                "id": "playstation",
+                "title": "PlayStation",
+                "catalog_pointer": "/playstation",
+                "game_count": len(playstation["games"]),
+                "save_count": len(playstation["saves"]),
+            },
+        ],
         "experiments": [],  # Reserved v4 field; retired research is in Git history.
         **library,
         "schema_version": 4,
-        "catalog_version": "0.5.1",
+        "catalog_version": "0.6.0",
         "regions": sorted(REGIONS),
         "saves": sorted(
             saves, key=lambda s: (s["region"], s["cartridge_id"], s["type"], s["id"])
@@ -340,7 +359,9 @@ def main():
             temporary = target.with_suffix(".json.tmp")
             temporary.write_text(serialized, encoding="utf-8")
             temporary.replace(target)
-        print(f"Validated {len(catalog['saves'])} saves")
+        print(
+            f"Validated {len(catalog['saves'])} N64 saves and {len(catalog['playstation']['saves'])} PlayStation cards"
+        )
     except Exception as error:
         parser.exit(1, f"catalog validation failed: {error}\n")
 

@@ -1,0 +1,3244 @@
+{
+  "'70s Robot Anime Geppy-X/SLPS-01995": {
+    "game_id": "SLPS-01995",
+    "region": "NTSC-J",
+    "title": "70's Robot Anime - Geppy-X - The Super Boosted Armor",
+    "cover_name": "70's Robot Anime - Geppy-X - The Super Boosted Armor (Japan) (Disc 1)",
+    "status": "metadata-cross-checked",
+    "evidence_url": "https://github.com/stenzek/duckstation/blob/bb34ef3dac7611c7ba206c0eba28e27086819af2/data/resources/gamedb.yaml"
+  },
+  "007 Racing (Europe)/SLES-03355": {
+    "game_id": "SLES-03355",
+    "region": "PAL",
+    "title": "007 Racing",
+    "cover_name": "007 Racing (Europe)",
+    "status": "metadata-cross-checked",
+    "evidence_url": "https://github.com/stenzek/duckstation/blob/bb34ef3dac7611c7ba206c0eba28e27086819af2/data/resources/gamedb.yaml"
+  },
+  "007 Racing/SLUS-01300": {
+    "game_id": "SLUS-01300",
+    "region": "NTSC-U",
+    "title": "007 Racing",
+    "cover_name": "007 Racing (USA)",
+    "status": "metadata-cross-checked",
+    "evidence_url": "https://github.com/stenzek/duckstation/blob/bb34ef3dac7611c7ba206c0eba28e27086819af2/data/resources/gamedb.yaml"
+  },
+  "007 The World is not Enough/SLUS-01272": {
+    "game_id": "SLUS-01272",
+    "region": "NTSC-U",
+    "title": "007 - The World Is Not Enough",
+    "cover_name": "007 - The World Is Not Enough (USA)",
+    "status": "metadata-cross-checked",
+    "evidence_url": "https://github.com/stenzek/duckstation/blob/bb34ef3dac7611c7ba206c0eba28e27086819af2/data/resources/gamedb.yaml"
+  },
+  "007 Tomorrow Never Dies/SLUS-00975": {
+    "game_id": "SLUS-00975",
+    "region": "NTSC-U",
+    "title": "007 - Tomorrow Never Dies",
+    "cover_name": "007 - Tomorrow Never Dies (USA)",
+    "status": "metadata-cross-checked",
+    "evidence_url": "https://github.com/stenzek/duckstation/blob/bb34ef3dac7611c7ba206c0eba28e27086819af2/data/resources/gamedb.yaml"
+  },
+  "102 Dalmatians/SLUS-01152": {
+    "game_id": "SLUS-01152",
+    "region": "NTSC-U",
+    "title": "Disney's 102 Dalmatians - Puppies to the Rescue",
+    "cover_name": "Disney's 102 Dalmatians - Puppies to the Rescue (USA)",
+    "status": "metadata-cross-checked",
+    "evidence_url": "https://github.com/stenzek/duckstation/blob/bb34ef3dac7611c7ba206c0eba28e27086819af2/data/resources/gamedb.yaml"
+  },
+  "2 Xtreme/SCUS-94508": {
+    "game_id": "SCUS-94508",
+    "region": "NTSC-U",
+    "title": "2Xtreme",
+    "cover_name": "2Xtreme (USA)",
+    "status": "metadata-cross-checked",
+    "evidence_url": "https://github.com/stenzek/duckstation/blob/bb34ef3dac7611c7ba206c0eba28e27086819af2/data/resources/gamedb.yaml"
+  },
+  "3, 2, 1, Smurf! My First Racing Game (Europe)/SLES-03120": {
+    "game_id": "SLES-03120",
+    "region": "PAL",
+    "title": "3, 2, 1, Smurf! My First Racing Game",
+    "cover_name": "3, 2, 1, Smurf! My First Racing Game (Europe) (En,Fr,De,Es,It,Nl)",
+    "status": "metadata-cross-checked",
+    "evidence_url": "https://github.com/stenzek/duckstation/blob/bb34ef3dac7611c7ba206c0eba28e27086819af2/data/resources/gamedb.yaml"
+  },
+  "4x4 World Trophy (Europe)/SLES-02017": {
+    "game_id": "SLES-02017",
+    "region": "PAL",
+    "title": "4x4 World Trophy",
+    "cover_name": "4x4 World Trophy (Europe) (En,Fr,De,Es,It)",
+    "status": "metadata-cross-checked",
+    "evidence_url": "https://github.com/stenzek/duckstation/blob/bb34ef3dac7611c7ba206c0eba28e27086819af2/data/resources/gamedb.yaml"
+  },
+  "A Bugs Life/SCUS-94288": {
+    "game_id": "SCUS-94288",
+    "region": "NTSC-U",
+    "title": "Disney-Pixar A Bug's Life",
+    "cover_name": "Disney-Pixar A Bug's Life (USA)",
+    "status": "metadata-cross-checked",
+    "evidence_url": "https://github.com/stenzek/duckstation/blob/bb34ef3dac7611c7ba206c0eba28e27086819af2/data/resources/gamedb.yaml"
+  },
+  "Ace Combat 2/SLUS-00404": {
+    "game_id": "SLUS-00404",
+    "region": "NTSC-U",
+    "title": "Ace Combat 2",
+    "cover_name": "Ace Combat 2 (USA)",
+    "status": "metadata-cross-checked",
+    "evidence_url": "https://github.com/stenzek/duckstation/blob/bb34ef3dac7611c7ba206c0eba28e27086819af2/data/resources/gamedb.yaml"
+  },
+  "Ace Combat 3/SLUS-00972": {
+    "game_id": "SLUS-00972",
+    "region": "NTSC-U",
+    "title": "Ace Combat 3 - Electrosphere",
+    "cover_name": "Ace Combat 3 - Electrosphere (USA)",
+    "status": "metadata-cross-checked",
+    "evidence_url": "https://github.com/stenzek/duckstation/blob/bb34ef3dac7611c7ba206c0eba28e27086819af2/data/resources/gamedb.yaml"
+  },
+  "Advanced V.G. (Japan)/SLPS-00208": {
+    "game_id": "SLPS-00208",
+    "region": "NTSC-J",
+    "title": "Advanced V.G.",
+    "cover_name": "Advanced V.G. (Japan)",
+    "status": "metadata-cross-checked",
+    "evidence_url": "https://github.com/stenzek/duckstation/blob/bb34ef3dac7611c7ba206c0eba28e27086819af2/data/resources/gamedb.yaml"
+  },
+  "Advanced V.G. 2 (Japan)/SLPS-01318": {
+    "game_id": "SLPS-01318",
+    "region": "NTSC-J",
+    "title": "Advanced V.G. 2",
+    "cover_name": "Advanced V.G. 2 (Japan)",
+    "status": "metadata-cross-checked",
+    "evidence_url": "https://github.com/stenzek/duckstation/blob/bb34ef3dac7611c7ba206c0eba28e27086819af2/data/resources/gamedb.yaml"
+  },
+  "Air Combat/SLUS-00001": {
+    "game_id": "SLUS-00001",
+    "region": "NTSC-U",
+    "title": "Air Combat",
+    "cover_name": "Air Combat (USA)",
+    "status": "metadata-cross-checked",
+    "evidence_url": "https://github.com/stenzek/duckstation/blob/bb34ef3dac7611c7ba206c0eba28e27086819af2/data/resources/gamedb.yaml"
+  },
+  "Aladdin in Nasira's Revenge/SCUS-94569": {
+    "game_id": "SCUS-94569",
+    "region": "NTSC-U",
+    "title": "Disney's Aladdin in Nasira's Revenge",
+    "cover_name": "Disney's Aladdin in Nasira's Revenge (USA)",
+    "status": "metadata-cross-checked",
+    "evidence_url": "https://github.com/stenzek/duckstation/blob/bb34ef3dac7611c7ba206c0eba28e27086819af2/data/resources/gamedb.yaml"
+  },
+  "Alien Resurrection/SLUS-00633": {
+    "game_id": "SLUS-00633",
+    "region": "NTSC-U",
+    "title": "Alien Resurrection",
+    "cover_name": "Alien Resurrection (USA)",
+    "status": "metadata-cross-checked",
+    "evidence_url": "https://github.com/stenzek/duckstation/blob/bb34ef3dac7611c7ba206c0eba28e27086819af2/data/resources/gamedb.yaml"
+  },
+  "Ape Escape/SCUS-94423": {
+    "game_id": "SCUS-94423",
+    "region": "NTSC-U",
+    "title": "Ape Escape",
+    "cover_name": "Ape Escape (USA)",
+    "status": "metadata-cross-checked",
+    "evidence_url": "https://github.com/stenzek/duckstation/blob/bb34ef3dac7611c7ba206c0eba28e27086819af2/data/resources/gamedb.yaml"
+  },
+  "Aqua GT (Europe)/SLES-03390": {
+    "game_id": "SLES-03390",
+    "region": "PAL",
+    "title": "Aqua GT",
+    "cover_name": "Aqua GT (Europe) (En,Fr,De,Es,It,Nl)",
+    "status": "metadata-cross-checked",
+    "evidence_url": "https://github.com/stenzek/duckstation/blob/bb34ef3dac7611c7ba206c0eba28e27086819af2/data/resources/gamedb.yaml"
+  },
+  "Arc The Lad 1/SLUS-01224": {
+    "game_id": "SLUS-01224",
+    "region": "NTSC-U",
+    "title": "Arc the Lad Collection - Arc the Lad",
+    "cover_name": "Arc the Lad Collection - Arc the Lad (USA)",
+    "status": "metadata-cross-checked",
+    "evidence_url": "https://github.com/stenzek/duckstation/blob/bb34ef3dac7611c7ba206c0eba28e27086819af2/data/resources/gamedb.yaml"
+  },
+  "Armored Core/SCUS-94182": {
+    "game_id": "SCUS-94182",
+    "region": "NTSC-U",
+    "title": "Armored Core",
+    "cover_name": "Armored Core (USA)",
+    "status": "metadata-cross-checked",
+    "evidence_url": "https://github.com/stenzek/duckstation/blob/bb34ef3dac7611c7ba206c0eba28e27086819af2/data/resources/gamedb.yaml"
+  },
+  "Auto Destuct (Europe)/SLES-00909": {
+    "game_id": "SLES-00909",
+    "region": "PAL",
+    "title": "Auto Destruct",
+    "cover_name": "Auto Destruct (Europe) (En,Fr,De,Es,Sv)",
+    "status": "metadata-cross-checked",
+    "evidence_url": "https://github.com/stenzek/duckstation/blob/bb34ef3dac7611c7ba206c0eba28e27086819af2/data/resources/gamedb.yaml"
+  },
+  "Azure Dreams/SLUS-00614": {
+    "game_id": "SLUS-00614",
+    "region": "NTSC-U",
+    "title": "Azure Dreams",
+    "cover_name": "Azure Dreams (USA)",
+    "status": "metadata-cross-checked",
+    "evidence_url": "https://github.com/stenzek/duckstation/blob/bb34ef3dac7611c7ba206c0eba28e27086819af2/data/resources/gamedb.yaml"
+  },
+  "Battle Arena Toshinden 3/SLUS-00483": {
+    "game_id": "SLUS-00483",
+    "region": "NTSC-U",
+    "title": "Battle Arena Toshinden 3",
+    "cover_name": "Battle Arena Toshinden 3 (USA) (En,Ja)",
+    "status": "metadata-cross-checked",
+    "evidence_url": "https://github.com/stenzek/duckstation/blob/bb34ef3dac7611c7ba206c0eba28e27086819af2/data/resources/gamedb.yaml"
+  },
+  "Battle Hunter/SLUS-01335": {
+    "game_id": "SLUS-01335",
+    "region": "NTSC-U",
+    "title": "Battle Hunter",
+    "cover_name": "Battle Hunter (USA)",
+    "status": "metadata-cross-checked",
+    "evidence_url": "https://github.com/stenzek/duckstation/blob/bb34ef3dac7611c7ba206c0eba28e27086819af2/data/resources/gamedb.yaml"
+  },
+  "Battle Tanx - Global Assault/SLUS-01044": {
+    "game_id": "SLUS-01044",
+    "region": "NTSC-U",
+    "title": "BattleTanx - Global Assault",
+    "cover_name": "BattleTanx - Global Assault (USA)",
+    "status": "metadata-cross-checked",
+    "evidence_url": "https://github.com/stenzek/duckstation/blob/bb34ef3dac7611c7ba206c0eba28e27086819af2/data/resources/gamedb.yaml"
+  },
+  "Beast Wars - Transformers/SLUS-00508": {
+    "game_id": "SLUS-00508",
+    "region": "NTSC-U",
+    "title": "Beast Wars - Transformers",
+    "cover_name": "Beast Wars - Transformers (USA)",
+    "status": "metadata-cross-checked",
+    "evidence_url": "https://github.com/stenzek/duckstation/blob/bb34ef3dac7611c7ba206c0eba28e27086819af2/data/resources/gamedb.yaml"
+  },
+  "Blood Omen Legacy of Kain/SLUS-00027": {
+    "game_id": "SLUS-00027",
+    "region": "NTSC-U",
+    "title": "Blood Omen - Legacy of Kain",
+    "cover_name": "Blood Omen - Legacy of Kain (USA)",
+    "status": "metadata-cross-checked",
+    "evidence_url": "https://github.com/stenzek/duckstation/blob/bb34ef3dac7611c7ba206c0eba28e27086819af2/data/resources/gamedb.yaml"
+  },
+  "Bloody Roar 2/SCUS-94424": {
+    "game_id": "SCUS-94424",
+    "region": "NTSC-U",
+    "title": "Bloody Roar II",
+    "cover_name": "Bloody Roar II (USA)",
+    "status": "metadata-cross-checked",
+    "evidence_url": "https://github.com/stenzek/duckstation/blob/bb34ef3dac7611c7ba206c0eba28e27086819af2/data/resources/gamedb.yaml"
+  },
+  "Bloody Roar/SCUS-94199": {
+    "game_id": "SCUS-94199",
+    "region": "NTSC-U",
+    "title": "Bloody Roar",
+    "cover_name": "Bloody Roar (USA)",
+    "status": "metadata-cross-checked",
+    "evidence_url": "https://github.com/stenzek/duckstation/blob/bb34ef3dac7611c7ba206c0eba28e27086819af2/data/resources/gamedb.yaml"
+  },
+  "Bogey Dead 6/SCUS-94307": {
+    "game_id": "SCUS-94307",
+    "region": "NTSC-U",
+    "title": "Bogey - Dead 6",
+    "cover_name": "Bogey - Dead 6 (USA)",
+    "status": "metadata-cross-checked",
+    "evidence_url": "https://github.com/stenzek/duckstation/blob/bb34ef3dac7611c7ba206c0eba28e27086819af2/data/resources/gamedb.yaml"
+  },
+  "Bomberman Fantasy Race/SLUS-00823": {
+    "game_id": "SLUS-00823",
+    "region": "NTSC-U",
+    "title": "Bomberman Fantasy Race",
+    "cover_name": "Bomberman Fantasy Race (USA)",
+    "status": "metadata-cross-checked",
+    "evidence_url": "https://github.com/stenzek/duckstation/blob/bb34ef3dac7611c7ba206c0eba28e27086819af2/data/resources/gamedb.yaml"
+  },
+  "Bugs Bunny and Taz - Time Busters/SLUS-01144": {
+    "game_id": "SLUS-01144",
+    "region": "NTSC-U",
+    "title": "Bugs Bunny & Taz - Time Busters",
+    "cover_name": "Bugs Bunny & Taz - Time Busters (USA) (En,Fr,Es)",
+    "status": "metadata-cross-checked",
+    "evidence_url": "https://github.com/stenzek/duckstation/blob/bb34ef3dac7611c7ba206c0eba28e27086819af2/data/resources/gamedb.yaml"
+  },
+  "Bushido Blade 2/SLUS-00663": {
+    "game_id": "SLUS-00663",
+    "region": "NTSC-U",
+    "title": "Bushido Blade 2",
+    "cover_name": "Bushido Blade 2 (USA)",
+    "status": "metadata-cross-checked",
+    "evidence_url": "https://github.com/stenzek/duckstation/blob/bb34ef3dac7611c7ba206c0eba28e27086819af2/data/resources/gamedb.yaml"
+  },
+  "Bushido Blade/SCUS-94180": {
+    "game_id": "SCUS-94180",
+    "region": "NTSC-U",
+    "title": "Bushido Blade",
+    "cover_name": "Bushido Blade (USA)",
+    "status": "metadata-cross-checked",
+    "evidence_url": "https://github.com/stenzek/duckstation/blob/bb34ef3dac7611c7ba206c0eba28e27086819af2/data/resources/gamedb.yaml"
+  },
+  "Bust A Groove 2/SLUS-01159": {
+    "game_id": "SLUS-01159",
+    "region": "NTSC-U",
+    "title": "Bust A Groove 2",
+    "cover_name": "Bust A Groove 2 (USA)",
+    "status": "metadata-cross-checked",
+    "evidence_url": "https://github.com/stenzek/duckstation/blob/bb34ef3dac7611c7ba206c0eba28e27086819af2/data/resources/gamedb.yaml"
+  },
+  "Bust A Groove/SCUS-94263": {
+    "game_id": "SCUS-94263",
+    "region": "NTSC-U",
+    "title": "Bust A Groove",
+    "cover_name": "Bust A Groove (USA)",
+    "status": "metadata-cross-checked",
+    "evidence_url": "https://github.com/stenzek/duckstation/blob/bb34ef3dac7611c7ba206c0eba28e27086819af2/data/resources/gamedb.yaml"
+  },
+  "Bust A Move 4/SLUS-00754": {
+    "game_id": "SLUS-00754",
+    "region": "NTSC-U",
+    "title": "Bust-A-Move 4",
+    "cover_name": "Bust-A-Move 4 (USA)",
+    "status": "metadata-cross-checked",
+    "evidence_url": "https://github.com/stenzek/duckstation/blob/bb34ef3dac7611c7ba206c0eba28e27086819af2/data/resources/gamedb.yaml"
+  },
+  "C3 Racing Car Constructors Championship (Europe)/SLES-01363": {
+    "game_id": "SLES-01363",
+    "region": "PAL",
+    "title": "C3 Racing - Car Constructors Championship",
+    "cover_name": "C3 Racing - Car Constructors Championship (Europe) (En,Fr,De,Es,It)",
+    "status": "metadata-cross-checked",
+    "evidence_url": "https://github.com/stenzek/duckstation/blob/bb34ef3dac7611c7ba206c0eba28e27086819af2/data/resources/gamedb.yaml"
+  },
+  "Capcom vs SNK Pro/SLUS-01476": {
+    "game_id": "SLUS-01476",
+    "region": "NTSC-U",
+    "title": "Capcom vs. SNK Pro",
+    "cover_name": "Capcom vs. SNK Pro (USA)",
+    "status": "metadata-cross-checked",
+    "evidence_url": "https://github.com/stenzek/duckstation/blob/bb34ef3dac7611c7ba206c0eba28e27086819af2/data/resources/gamedb.yaml"
+  },
+  "Car and Driver Presents Grand Tour Racing '98/SLUS-00494": {
+    "game_id": "SLUS-00494",
+    "region": "NTSC-U",
+    "title": "Car and Driver Presents - Grand Tour Racing '98",
+    "cover_name": "Car and Driver Presents - Grand Tour Racing '98 (USA)",
+    "status": "metadata-cross-checked",
+    "evidence_url": "https://github.com/stenzek/duckstation/blob/bb34ef3dac7611c7ba206c0eba28e27086819af2/data/resources/gamedb.yaml"
+  },
+  "Casper/SLUS-00162": {
+    "game_id": "SLUS-00162",
+    "region": "NTSC-U",
+    "title": "Casper",
+    "cover_name": "Casper (USA)",
+    "status": "metadata-cross-checked",
+    "evidence_url": "https://github.com/stenzek/duckstation/blob/bb34ef3dac7611c7ba206c0eba28e27086819af2/data/resources/gamedb.yaml"
+  },
+  "Castlevania Chronicles/SLUS-01384": {
+    "game_id": "SLUS-01384",
+    "region": "NTSC-U",
+    "title": "Castlevania Chronicles",
+    "cover_name": "Castlevania Chronicles (USA)",
+    "status": "metadata-cross-checked",
+    "evidence_url": "https://github.com/stenzek/duckstation/blob/bb34ef3dac7611c7ba206c0eba28e27086819af2/data/resources/gamedb.yaml"
+  },
+  "Castlevania SOTN/SLUS-00067": {
+    "game_id": "SLUS-00067",
+    "region": "NTSC-U",
+    "title": "Castlevania - Symphony of the Night",
+    "cover_name": "Castlevania - Symphony of the Night (USA)",
+    "status": "metadata-cross-checked",
+    "evidence_url": "https://github.com/stenzek/duckstation/blob/bb34ef3dac7611c7ba206c0eba28e27086819af2/data/resources/gamedb.yaml"
+  },
+  "Centipede/SLUS-00807": {
+    "game_id": "SLUS-00807",
+    "region": "NTSC-U",
+    "title": "Centipede",
+    "cover_name": "Centipede (USA)",
+    "status": "metadata-cross-checked",
+    "evidence_url": "https://github.com/stenzek/duckstation/blob/bb34ef3dac7611c7ba206c0eba28e27086819af2/data/resources/gamedb.yaml"
+  },
+  "Chocobo Racing/SLUS-00844": {
+    "game_id": "SLUS-00844",
+    "region": "NTSC-U",
+    "title": "Chocobo Racing",
+    "cover_name": "Chocobo Racing (USA)",
+    "status": "metadata-cross-checked",
+    "evidence_url": "https://github.com/stenzek/duckstation/blob/bb34ef3dac7611c7ba206c0eba28e27086819af2/data/resources/gamedb.yaml"
+  },
+  "Chrono Cross/SLUS-01041": {
+    "game_id": "SLUS-01041",
+    "region": "NTSC-U",
+    "title": "Chrono Cross",
+    "cover_name": "Chrono Cross (USA) (Disc 1)",
+    "status": "metadata-cross-checked",
+    "evidence_url": "https://github.com/stenzek/duckstation/blob/bb34ef3dac7611c7ba206c0eba28e27086819af2/data/resources/gamedb.yaml"
+  },
+  "Chrono Trigger/SLUS-01363": {
+    "game_id": "SLUS-01363",
+    "region": "NTSC-U",
+    "title": "Final Fantasy Chronicles - Chrono Trigger",
+    "cover_name": "Final Fantasy Chronicles - Chrono Trigger (USA)",
+    "status": "metadata-cross-checked",
+    "evidence_url": "https://github.com/stenzek/duckstation/blob/bb34ef3dac7611c7ba206c0eba28e27086819af2/data/resources/gamedb.yaml"
+  },
+  "Clock Tower II/SLUS-00695": {
+    "game_id": "SLUS-00695",
+    "region": "NTSC-U",
+    "title": "Clock Tower II - The Struggle Within",
+    "cover_name": "Clock Tower II - The Struggle Within (USA)",
+    "status": "metadata-cross-checked",
+    "evidence_url": "https://github.com/stenzek/duckstation/blob/bb34ef3dac7611c7ba206c0eba28e27086819af2/data/resources/gamedb.yaml"
+  },
+  "Clock Tower/SLUS-00539": {
+    "game_id": "SLUS-00539",
+    "region": "NTSC-U",
+    "title": "Clock Tower",
+    "cover_name": "Clock Tower (USA)",
+    "status": "metadata-cross-checked",
+    "evidence_url": "https://github.com/stenzek/duckstation/blob/bb34ef3dac7611c7ba206c0eba28e27086819af2/data/resources/gamedb.yaml"
+  },
+  "Colin McRae Rally 2.0/SLUS-01222": {
+    "game_id": "SLUS-01222",
+    "region": "NTSC-U",
+    "title": "Colin McRae Rally 2.0",
+    "cover_name": "Colin McRae Rally 2.0 (USA) (En,Fr,Es)",
+    "status": "metadata-cross-checked",
+    "evidence_url": "https://github.com/stenzek/duckstation/blob/bb34ef3dac7611c7ba206c0eba28e27086819af2/data/resources/gamedb.yaml"
+  },
+  "Colin McRae Rally/SCUS-94474": {
+    "game_id": "SCUS-94474",
+    "region": "NTSC-U",
+    "title": "Colin McRae Rally",
+    "cover_name": "Colin McRae Rally (USA)",
+    "status": "metadata-cross-checked",
+    "evidence_url": "https://github.com/stenzek/duckstation/blob/bb34ef3dac7611c7ba206c0eba28e27086819af2/data/resources/gamedb.yaml"
+  },
+  "Colony Wars III Red Sun/SLUS-00866": {
+    "game_id": "SLUS-00866",
+    "region": "NTSC-U",
+    "title": "Colony Wars - Red Sun",
+    "cover_name": "Colony Wars - Red Sun (USA)",
+    "status": "metadata-cross-checked",
+    "evidence_url": "https://github.com/stenzek/duckstation/blob/bb34ef3dac7611c7ba206c0eba28e27086819af2/data/resources/gamedb.yaml"
+  },
+  "Colony Wars Vengeance/SLUS-00722": {
+    "game_id": "SLUS-00722",
+    "region": "NTSC-U",
+    "title": "Colony Wars - Vengeance",
+    "cover_name": "Colony Wars - Vengeance (USA)",
+    "status": "metadata-cross-checked",
+    "evidence_url": "https://github.com/stenzek/duckstation/blob/bb34ef3dac7611c7ba206c0eba28e27086819af2/data/resources/gamedb.yaml"
+  },
+  "Colony Wars/SLUS-00543": {
+    "game_id": "SLUS-00543",
+    "region": "NTSC-U",
+    "title": "Colony Wars",
+    "cover_name": "Colony Wars (USA) (Disc 1)",
+    "status": "metadata-cross-checked",
+    "evidence_url": "https://github.com/stenzek/duckstation/blob/bb34ef3dac7611c7ba206c0eba28e27086819af2/data/resources/gamedb.yaml"
+  },
+  "Command & Conquer Red Alert - Retaliation/SLUS-00665": {
+    "game_id": "SLUS-00665",
+    "region": "NTSC-U",
+    "title": "Command & Conquer - Red Alert - Retaliation",
+    "cover_name": "Command & Conquer - Red Alert - Retaliation (USA) (Disc 1) (Allies)",
+    "status": "metadata-cross-checked",
+    "evidence_url": "https://github.com/stenzek/duckstation/blob/bb34ef3dac7611c7ba206c0eba28e27086819af2/data/resources/gamedb.yaml"
+  },
+  "Contender 2/SLUS-01305": {
+    "game_id": "SLUS-01305",
+    "region": "NTSC-U",
+    "title": "Contender 2",
+    "cover_name": "Contender 2 (USA)",
+    "status": "metadata-cross-checked",
+    "evidence_url": "https://github.com/stenzek/duckstation/blob/bb34ef3dac7611c7ba206c0eba28e27086819af2/data/resources/gamedb.yaml"
+  },
+  "Contender/SCUS-94294": {
+    "game_id": "SCUS-94294",
+    "region": "NTSC-U",
+    "title": "Contender",
+    "cover_name": "Contender (USA)",
+    "status": "metadata-cross-checked",
+    "evidence_url": "https://github.com/stenzek/duckstation/blob/bb34ef3dac7611c7ba206c0eba28e27086819af2/data/resources/gamedb.yaml"
+  },
+  "Cool Boarders 2/SCUS-94358": {
+    "game_id": "SCUS-94358",
+    "region": "NTSC-U",
+    "title": "Cool Boarders 2",
+    "cover_name": "Cool Boarders 2 (USA)",
+    "status": "metadata-cross-checked",
+    "evidence_url": "https://github.com/stenzek/duckstation/blob/bb34ef3dac7611c7ba206c0eba28e27086819af2/data/resources/gamedb.yaml"
+  },
+  "Cool Boarders 2001/SCUS-94597": {
+    "game_id": "SCUS-94597",
+    "region": "NTSC-U",
+    "title": "Cool Boarders 2001",
+    "cover_name": "Cool Boarders 2001 (USA)",
+    "status": "metadata-cross-checked",
+    "evidence_url": "https://github.com/stenzek/duckstation/blob/bb34ef3dac7611c7ba206c0eba28e27086819af2/data/resources/gamedb.yaml"
+  },
+  "Cool Boarders 3/SCUS-94251": {
+    "game_id": "SCUS-94251",
+    "region": "NTSC-U",
+    "title": "Cool Boarders 3",
+    "cover_name": "Cool Boarders 3 (USA)",
+    "status": "metadata-cross-checked",
+    "evidence_url": "https://github.com/stenzek/duckstation/blob/bb34ef3dac7611c7ba206c0eba28e27086819af2/data/resources/gamedb.yaml"
+  },
+  "Cool Boarders 4/SCUS-94559": {
+    "game_id": "SCUS-94559",
+    "region": "NTSC-U",
+    "title": "Cool Boarders 4",
+    "cover_name": "Cool Boarders 4 (USA)",
+    "status": "metadata-cross-checked",
+    "evidence_url": "https://github.com/stenzek/duckstation/blob/bb34ef3dac7611c7ba206c0eba28e27086819af2/data/resources/gamedb.yaml"
+  },
+  "Countdown Vampires/SLUS-00898": {
+    "game_id": "SLUS-00898",
+    "region": "NTSC-U",
+    "title": "Countdown Vampires",
+    "cover_name": "Countdown Vampires (USA) (Disc 1)",
+    "status": "metadata-cross-checked",
+    "evidence_url": "https://github.com/stenzek/duckstation/blob/bb34ef3dac7611c7ba206c0eba28e27086819af2/data/resources/gamedb.yaml"
+  },
+  "Covert Ops Nuclear Dawn/SLUS-01151": {
+    "game_id": "SLUS-01151",
+    "region": "NTSC-U",
+    "title": "Covert Ops - Nuclear Dawn",
+    "cover_name": "Covert Ops - Nuclear Dawn (USA) (Disc 1)",
+    "status": "metadata-cross-checked",
+    "evidence_url": "https://github.com/stenzek/duckstation/blob/bb34ef3dac7611c7ba206c0eba28e27086819af2/data/resources/gamedb.yaml"
+  },
+  "Crash Bandicoot 2/SCUS-94154": {
+    "game_id": "SCUS-94154",
+    "region": "NTSC-U",
+    "title": "Crash Bandicoot 2 - Cortex Strikes Back",
+    "cover_name": "Crash Bandicoot 2 - Cortex Strikes Back (USA)",
+    "status": "metadata-cross-checked",
+    "evidence_url": "https://github.com/stenzek/duckstation/blob/bb34ef3dac7611c7ba206c0eba28e27086819af2/data/resources/gamedb.yaml"
+  },
+  "Crash Bandicoot 3/SCUS-94244": {
+    "game_id": "SCUS-94244",
+    "region": "NTSC-U",
+    "title": "Crash Bandicoot - Warped",
+    "cover_name": "Crash Bandicoot - Warped (USA)",
+    "status": "metadata-cross-checked",
+    "evidence_url": "https://github.com/stenzek/duckstation/blob/bb34ef3dac7611c7ba206c0eba28e27086819af2/data/resources/gamedb.yaml"
+  },
+  "Crash Bandicoot/SCUS-94900": {
+    "game_id": "SCUS-94900",
+    "region": "NTSC-U",
+    "title": "Crash Bandicoot",
+    "cover_name": "Crash Bandicoot (USA)",
+    "status": "metadata-cross-checked",
+    "evidence_url": "https://github.com/stenzek/duckstation/blob/bb34ef3dac7611c7ba206c0eba28e27086819af2/data/resources/gamedb.yaml"
+  },
+  "Crash Bash/SCUS-94570": {
+    "game_id": "SCUS-94570",
+    "region": "NTSC-U",
+    "title": "Crash Bash",
+    "cover_name": "Crash Bash (USA)",
+    "status": "metadata-cross-checked",
+    "evidence_url": "https://github.com/stenzek/duckstation/blob/bb34ef3dac7611c7ba206c0eba28e27086819af2/data/resources/gamedb.yaml"
+  },
+  "Crash Team Racing/SCUS-94426": {
+    "game_id": "SCUS-94426",
+    "region": "NTSC-U",
+    "title": "CTR - Crash Team Racing",
+    "cover_name": "CTR - Crash Team Racing (USA)",
+    "status": "metadata-cross-checked",
+    "evidence_url": "https://github.com/stenzek/duckstation/blob/bb34ef3dac7611c7ba206c0eba28e27086819af2/data/resources/gamedb.yaml"
+  },
+  "Crisis Beat (Europe)/SLES-02793": {
+    "game_id": "SLES-02793",
+    "region": "PAL",
+    "title": "Crisis Beat",
+    "cover_name": "Crisis Beat (Europe)",
+    "status": "metadata-cross-checked",
+    "evidence_url": "https://github.com/stenzek/duckstation/blob/bb34ef3dac7611c7ba206c0eba28e27086819af2/data/resources/gamedb.yaml"
+  },
+  "Critical Blow (Japan)/SLPS-01044": {
+    "game_id": "SLPS-01044",
+    "region": "NTSC-J",
+    "title": "Critical Blow",
+    "cover_name": "Critical Blow (Japan)",
+    "status": "metadata-cross-checked",
+    "evidence_url": "https://github.com/stenzek/duckstation/blob/bb34ef3dac7611c7ba206c0eba28e27086819af2/data/resources/gamedb.yaml"
+  },
+  "CyberTiger/SLUS-01004": {
+    "game_id": "SLUS-01004",
+    "region": "NTSC-U",
+    "title": "CyberTiger",
+    "cover_name": "CyberTiger (USA)",
+    "status": "metadata-cross-checked",
+    "evidence_url": "https://github.com/stenzek/duckstation/blob/bb34ef3dac7611c7ba206c0eba28e27086819af2/data/resources/gamedb.yaml"
+  },
+  "Dance Dance Revolution 3rd Mix (Japan)/SLPM-86503": {
+    "game_id": "SLPM-86503",
+    "region": "NTSC-J",
+    "title": "Dance Dance Revolution 3rd Mix",
+    "cover_name": "Dance Dance Revolution 3rd Mix (Japan)",
+    "status": "metadata-cross-checked",
+    "evidence_url": "https://github.com/stenzek/duckstation/blob/bb34ef3dac7611c7ba206c0eba28e27086819af2/data/resources/gamedb.yaml"
+  },
+  "Dance Dance Revolution 4th Mix (Japan)/SLPM-86752": {
+    "game_id": "SLPM-86752",
+    "region": "NTSC-J",
+    "title": "Dance Dance Revolution 4th Mix",
+    "cover_name": "Dance Dance Revolution 4th Mix (Japan)",
+    "status": "metadata-cross-checked",
+    "evidence_url": "https://github.com/stenzek/duckstation/blob/bb34ef3dac7611c7ba206c0eba28e27086819af2/data/resources/gamedb.yaml"
+  },
+  "Dance Dance Revolution 5th Mix (Japan)/SLPM-86897": {
+    "game_id": "SLPM-86897",
+    "region": "NTSC-J",
+    "title": "Dance Dance Revolution 5th Mix",
+    "cover_name": "Dance Dance Revolution 5th Mix (Japan)",
+    "status": "metadata-cross-checked",
+    "evidence_url": "https://github.com/stenzek/duckstation/blob/bb34ef3dac7611c7ba206c0eba28e27086819af2/data/resources/gamedb.yaml"
+  },
+  "Dance Dance Revolution Disney Mix/SLUS-01281": {
+    "game_id": "SLUS-01281",
+    "region": "NTSC-U",
+    "title": "Dance Dance Revolution - Disney Mix",
+    "cover_name": "Dance Dance Revolution - Disney Mix (USA)",
+    "status": "metadata-cross-checked",
+    "evidence_url": "https://github.com/stenzek/duckstation/blob/bb34ef3dac7611c7ba206c0eba28e27086819af2/data/resources/gamedb.yaml"
+  },
+  "Dance Dance Revolution Extra Mix (Japan)/SLPM-86831": {
+    "game_id": "SLPM-86831",
+    "region": "NTSC-J",
+    "title": "Dance Dance Revolution - Extra Mix",
+    "cover_name": "Dance Dance Revolution - Extra Mix (Japan)",
+    "status": "metadata-cross-checked",
+    "evidence_url": "https://github.com/stenzek/duckstation/blob/bb34ef3dac7611c7ba206c0eba28e27086819af2/data/resources/gamedb.yaml"
+  },
+  "Dance Dance Revolution Konamix/SLUS-01446": {
+    "game_id": "SLUS-01446",
+    "region": "NTSC-U",
+    "title": "Dance Dance Revolution Konamix",
+    "cover_name": "Dance Dance Revolution Konamix (USA)",
+    "status": "metadata-cross-checked",
+    "evidence_url": "https://github.com/stenzek/duckstation/blob/bb34ef3dac7611c7ba206c0eba28e27086819af2/data/resources/gamedb.yaml"
+  },
+  "Danger Girl/SLUS-00881": {
+    "game_id": "SLUS-00881",
+    "region": "NTSC-U",
+    "title": "Danger Girl",
+    "cover_name": "Danger Girl (USA)",
+    "status": "metadata-cross-checked",
+    "evidence_url": "https://github.com/stenzek/duckstation/blob/bb34ef3dac7611c7ba206c0eba28e27086819af2/data/resources/gamedb.yaml"
+  },
+  "Darkstalkers 3/SLUS-00745": {
+    "game_id": "SLUS-00745",
+    "region": "NTSC-U",
+    "title": "Darkstalkers 3",
+    "cover_name": "Darkstalkers 3 (USA)",
+    "status": "metadata-cross-checked",
+    "evidence_url": "https://github.com/stenzek/duckstation/blob/bb34ef3dac7611c7ba206c0eba28e27086819af2/data/resources/gamedb.yaml"
+  },
+  "Dave Mirra Freestyle BMX/SLUS-01026": {
+    "game_id": "SLUS-01026",
+    "region": "NTSC-U",
+    "title": "Dave Mirra Freestyle BMX",
+    "cover_name": "Dave Mirra Freestyle BMX (USA)",
+    "status": "metadata-cross-checked",
+    "evidence_url": "https://github.com/stenzek/duckstation/blob/bb34ef3dac7611c7ba206c0eba28e27086819af2/data/resources/gamedb.yaml"
+  },
+  "Dead or Alive/SLUS-00606": {
+    "game_id": "SLUS-00606",
+    "region": "NTSC-U",
+    "title": "Dead or Alive",
+    "cover_name": "Dead or Alive (USA)",
+    "status": "metadata-cross-checked",
+    "evidence_url": "https://github.com/stenzek/duckstation/blob/bb34ef3dac7611c7ba206c0eba28e27086819af2/data/resources/gamedb.yaml"
+  },
+  "Demolition Racer/SLUS-00969": {
+    "game_id": "SLUS-00969",
+    "region": "NTSC-U",
+    "title": "Demolition Racer",
+    "cover_name": "Demolition Racer (USA)",
+    "status": "metadata-cross-checked",
+    "evidence_url": "https://github.com/stenzek/duckstation/blob/bb34ef3dac7611c7ba206c0eba28e27086819af2/data/resources/gamedb.yaml"
+  },
+  "Digimon Digital Card Battle/SLUS-01328": {
+    "game_id": "SLUS-01328",
+    "region": "NTSC-U",
+    "title": "Digimon Digital Card Battle",
+    "cover_name": "Digimon Digital Card Battle (USA)",
+    "status": "metadata-cross-checked",
+    "evidence_url": "https://github.com/stenzek/duckstation/blob/bb34ef3dac7611c7ba206c0eba28e27086819af2/data/resources/gamedb.yaml"
+  },
+  "Dino Crisis 2/SLUS-01279": {
+    "game_id": "SLUS-01279",
+    "region": "NTSC-U",
+    "title": "Dino Crisis 2",
+    "cover_name": "Dino Crisis 2 (USA)",
+    "status": "metadata-cross-checked",
+    "evidence_url": "https://github.com/stenzek/duckstation/blob/bb34ef3dac7611c7ba206c0eba28e27086819af2/data/resources/gamedb.yaml"
+  },
+  "Dino Crisis/SLUS-00922": {
+    "game_id": "SLUS-00922",
+    "region": "NTSC-U",
+    "title": "Dino Crisis",
+    "cover_name": "Dino Crisis (USA)",
+    "status": "metadata-cross-checked",
+    "evidence_url": "https://github.com/stenzek/duckstation/blob/bb34ef3dac7611c7ba206c0eba28e27086819af2/data/resources/gamedb.yaml"
+  },
+  "Disney's Atlantis The Lost Empire/SCUS-94636": {
+    "game_id": "SCUS-94636",
+    "region": "NTSC-U",
+    "title": "Disney's Atlantis - The Lost Empire",
+    "cover_name": "Disney's Atlantis - The Lost Empire (USA)",
+    "status": "metadata-cross-checked",
+    "evidence_url": "https://github.com/stenzek/duckstation/blob/bb34ef3dac7611c7ba206c0eba28e27086819af2/data/resources/gamedb.yaml"
+  },
+  "Disney's Lilo & Stitch/SCUS-94646": {
+    "game_id": "SCUS-94646",
+    "region": "NTSC-U",
+    "title": "Disney's Lilo & Stitch",
+    "cover_name": "Disney's Lilo & Stitch (USA)",
+    "status": "metadata-cross-checked",
+    "evidence_url": "https://github.com/stenzek/duckstation/blob/bb34ef3dac7611c7ba206c0eba28e27086819af2/data/resources/gamedb.yaml"
+  },
+  "Donald Duck Goin' Quackers/SLUS-01242": {
+    "game_id": "SLUS-01242",
+    "region": "NTSC-U",
+    "title": "Disney's Donald Duck - Goin' Quackers",
+    "cover_name": "Disney's Donald Duck - Goin' Quackers (USA)",
+    "status": "metadata-cross-checked",
+    "evidence_url": "https://github.com/stenzek/duckstation/blob/bb34ef3dac7611c7ba206c0eba28e27086819af2/data/resources/gamedb.yaml"
+  },
+  "Dragon Ball GT Final Bout/SLUS-00493": {
+    "game_id": "SLUS-00493",
+    "region": "NTSC-U",
+    "title": "Dragon Ball GT - Final Bout",
+    "cover_name": "Dragon Ball GT - Final Bout (USA)",
+    "status": "metadata-cross-checked",
+    "evidence_url": "https://github.com/stenzek/duckstation/blob/bb34ef3dac7611c7ba206c0eba28e27086819af2/data/resources/gamedb.yaml"
+  },
+  "Dragon Valor/SLUS-01092": {
+    "game_id": "SLUS-01092",
+    "region": "NTSC-U",
+    "title": "Dragon Valor",
+    "cover_name": "Dragon Valor (USA) (Disc 1)",
+    "status": "metadata-cross-checked",
+    "evidence_url": "https://github.com/stenzek/duckstation/blob/bb34ef3dac7611c7ba206c0eba28e27086819af2/data/resources/gamedb.yaml"
+  },
+  "Dragon Warrior VII/SLUS-01206": {
+    "game_id": "SLUS-01206",
+    "region": "NTSC-U",
+    "title": "Dragon Warrior VII",
+    "cover_name": "Dragon Warrior VII (USA) (Disc 1)",
+    "status": "metadata-cross-checked",
+    "evidence_url": "https://github.com/stenzek/duckstation/blob/bb34ef3dac7611c7ba206c0eba28e27086819af2/data/resources/gamedb.yaml"
+  },
+  "Driver 2/SLUS-01161": {
+    "game_id": "SLUS-01161",
+    "region": "NTSC-U",
+    "title": "Driver 2",
+    "cover_name": "Driver 2 (USA) (Disc 1)",
+    "status": "metadata-cross-checked",
+    "evidence_url": "https://github.com/stenzek/duckstation/blob/bb34ef3dac7611c7ba206c0eba28e27086819af2/data/resources/gamedb.yaml"
+  },
+  "Driver/SLUS-00842": {
+    "game_id": "SLUS-00842",
+    "region": "NTSC-U",
+    "title": "Driver - You Are the Wheelman",
+    "cover_name": "Driver - You Are the Wheelman (USA)",
+    "status": "metadata-cross-checked",
+    "evidence_url": "https://github.com/stenzek/duckstation/blob/bb34ef3dac7611c7ba206c0eba28e27086819af2/data/resources/gamedb.yaml"
+  },
+  "Dynasty Warriors/SLUS-00438": {
+    "game_id": "SLUS-00438",
+    "region": "NTSC-U",
+    "title": "Dynasty Warriors",
+    "cover_name": "Dynasty Warriors (USA)",
+    "status": "metadata-cross-checked",
+    "evidence_url": "https://github.com/stenzek/duckstation/blob/bb34ef3dac7611c7ba206c0eba28e27086819af2/data/resources/gamedb.yaml"
+  },
+  "ECW Anarchy Rulz/SLUS-01169": {
+    "game_id": "SLUS-01169",
+    "region": "NTSC-U",
+    "title": "ECW Anarchy Rulz",
+    "cover_name": "ECW Anarchy Rulz (USA)",
+    "status": "metadata-cross-checked",
+    "evidence_url": "https://github.com/stenzek/duckstation/blob/bb34ef3dac7611c7ba206c0eba28e27086819af2/data/resources/gamedb.yaml"
+  },
+  "Echo Night/SLUS-00820": {
+    "game_id": "SLUS-00820",
+    "region": "NTSC-U",
+    "title": "Echo Night",
+    "cover_name": "Echo Night (USA)",
+    "status": "metadata-cross-checked",
+    "evidence_url": "https://github.com/stenzek/duckstation/blob/bb34ef3dac7611c7ba206c0eba28e27086819af2/data/resources/gamedb.yaml"
+  },
+  "Ehrgeiz/SLUS-00809": {
+    "game_id": "SLUS-00809",
+    "region": "NTSC-U",
+    "title": "Ehrgeiz - God Bless the Ring",
+    "cover_name": "Ehrgeiz - God Bless the Ring (USA)",
+    "status": "metadata-cross-checked",
+    "evidence_url": "https://github.com/stenzek/duckstation/blob/bb34ef3dac7611c7ba206c0eba28e27086819af2/data/resources/gamedb.yaml"
+  },
+  "Einhander/SCUS-94243": {
+    "game_id": "SCUS-94243",
+    "region": "NTSC-U",
+    "title": "Einhänder",
+    "cover_name": "Einhaender (USA)",
+    "status": "metadata-cross-checked",
+    "evidence_url": "https://github.com/stenzek/duckstation/blob/bb34ef3dac7611c7ba206c0eba28e27086819af2/data/resources/gamedb.yaml"
+  },
+  "Elemental Gearbolt/SLUS-00654": {
+    "game_id": "SLUS-00654",
+    "region": "NTSC-U",
+    "title": "Elemental Gearbolt",
+    "cover_name": "Elemental Gearbolt (USA)",
+    "status": "metadata-cross-checked",
+    "evidence_url": "https://github.com/stenzek/duckstation/blob/bb34ef3dac7611c7ba206c0eba28e27086819af2/data/resources/gamedb.yaml"
+  },
+  "Eternal Eyes/SLUS-01034": {
+    "game_id": "SLUS-01034",
+    "region": "NTSC-U",
+    "title": "Eternal Eyes",
+    "cover_name": "Eternal Eyes (USA)",
+    "status": "metadata-cross-checked",
+    "evidence_url": "https://github.com/stenzek/duckstation/blob/bb34ef3dac7611c7ba206c0eba28e27086819af2/data/resources/gamedb.yaml"
+  },
+  "Evil Zone/SLUS-00855": {
+    "game_id": "SLUS-00855",
+    "region": "NTSC-U",
+    "title": "Evil Zone",
+    "cover_name": "Evil Zone (USA)",
+    "status": "metadata-cross-checked",
+    "evidence_url": "https://github.com/stenzek/duckstation/blob/bb34ef3dac7611c7ba206c0eba28e27086819af2/data/resources/gamedb.yaml"
+  },
+  "Expendable/SLUS-01075": {
+    "game_id": "SLUS-01075",
+    "region": "NTSC-U",
+    "title": "Expendable",
+    "cover_name": "Expendable (USA)",
+    "status": "metadata-cross-checked",
+    "evidence_url": "https://github.com/stenzek/duckstation/blob/bb34ef3dac7611c7ba206c0eba28e27086819af2/data/resources/gamedb.yaml"
+  },
+  "Fatal Fury Wild Ambition/SLUS-01001": {
+    "game_id": "SLUS-01001",
+    "region": "NTSC-U",
+    "title": "Fatal Fury - Wild Ambition",
+    "cover_name": "Fatal Fury - Wild Ambition (USA)",
+    "status": "metadata-cross-checked",
+    "evidence_url": "https://github.com/stenzek/duckstation/blob/bb34ef3dac7611c7ba206c0eba28e27086819af2/data/resources/gamedb.yaml"
+  },
+  "Fighting Force 2/SLUS-00934": {
+    "game_id": "SLUS-00934",
+    "region": "NTSC-U",
+    "title": "Fighting Force 2",
+    "cover_name": "Fighting Force 2 (USA)",
+    "status": "metadata-cross-checked",
+    "evidence_url": "https://github.com/stenzek/duckstation/blob/bb34ef3dac7611c7ba206c0eba28e27086819af2/data/resources/gamedb.yaml"
+  },
+  "Final Fantasy IX/SLUS-01251": {
+    "game_id": "SLUS-01251",
+    "region": "NTSC-U",
+    "title": "Final Fantasy IX",
+    "cover_name": "Final Fantasy IX (USA) (Disc 1)",
+    "status": "metadata-cross-checked",
+    "evidence_url": "https://github.com/stenzek/duckstation/blob/bb34ef3dac7611c7ba206c0eba28e27086819af2/data/resources/gamedb.yaml"
+  },
+  "Final Fantasy Tactics/SCUS-94221": {
+    "game_id": "SCUS-94221",
+    "region": "NTSC-U",
+    "title": "Final Fantasy Tactics",
+    "cover_name": "Final Fantasy Tactics (USA)",
+    "status": "metadata-cross-checked",
+    "evidence_url": "https://github.com/stenzek/duckstation/blob/bb34ef3dac7611c7ba206c0eba28e27086819af2/data/resources/gamedb.yaml"
+  },
+  "Final Fantasy V(Anthology)/SLUS-00879": {
+    "game_id": "SLUS-00879",
+    "region": "NTSC-U",
+    "title": "Final Fantasy Anthology - Final Fantasy V",
+    "cover_name": "Final Fantasy Anthology - Final Fantasy V (USA)",
+    "status": "metadata-cross-checked",
+    "evidence_url": "https://github.com/stenzek/duckstation/blob/bb34ef3dac7611c7ba206c0eba28e27086819af2/data/resources/gamedb.yaml"
+  },
+  "Final Fantasy VI (Anthology)/SLUS-00900": {
+    "game_id": "SLUS-00900",
+    "region": "NTSC-U",
+    "title": "Final Fantasy Anthology - Final Fantasy VI",
+    "cover_name": "Final Fantasy Anthology - Final Fantasy VI (USA)",
+    "status": "metadata-cross-checked",
+    "evidence_url": "https://github.com/stenzek/duckstation/blob/bb34ef3dac7611c7ba206c0eba28e27086819af2/data/resources/gamedb.yaml"
+  },
+  "Final Fantasy VII/SCUS-94163": {
+    "game_id": "SCUS-94163",
+    "region": "NTSC-U",
+    "title": "Final Fantasy VII",
+    "cover_name": "Final Fantasy VII (USA) (Disc 1)",
+    "status": "metadata-cross-checked",
+    "evidence_url": "https://github.com/stenzek/duckstation/blob/bb34ef3dac7611c7ba206c0eba28e27086819af2/data/resources/gamedb.yaml"
+  },
+  "Final Fantasy VIII/SLUS-00892": {
+    "game_id": "SLUS-00892",
+    "region": "NTSC-U",
+    "title": "Final Fantasy VIII",
+    "cover_name": "Final Fantasy VIII (USA) (Disc 1)",
+    "status": "metadata-cross-checked",
+    "evidence_url": "https://github.com/stenzek/duckstation/blob/bb34ef3dac7611c7ba206c0eba28e27086819af2/data/resources/gamedb.yaml"
+  },
+  "Fire Prowrestling G (Japan)/SLPS-02065": {
+    "game_id": "SLPS-02065",
+    "region": "NTSC-J",
+    "title": "Fire Pro Wrestling G",
+    "cover_name": "Fire Pro Wrestling G (Japan)",
+    "status": "metadata-cross-checked",
+    "evidence_url": "https://github.com/stenzek/duckstation/blob/bb34ef3dac7611c7ba206c0eba28e27086819af2/data/resources/gamedb.yaml"
+  },
+  "Firebugs (Europe)/SCES-03884": {
+    "game_id": "SCES-03884",
+    "region": "PAL",
+    "title": "Firebugs",
+    "cover_name": "Firebugs (Europe) (En,Fr,De,Es,It,Nl,Pt,Sv,No,Da,Fi)",
+    "status": "metadata-cross-checked",
+    "evidence_url": "https://github.com/stenzek/duckstation/blob/bb34ef3dac7611c7ba206c0eba28e27086819af2/data/resources/gamedb.yaml"
+  },
+  "Ford Truck Mania (Europe)/SLES-04109": {
+    "game_id": "SLES-04109",
+    "region": "PAL",
+    "title": "Ford Truck Mania",
+    "cover_name": "Ford Truck Mania (Europe) (En,Fr,De,Es)",
+    "status": "metadata-cross-checked",
+    "evidence_url": "https://github.com/stenzek/duckstation/blob/bb34ef3dac7611c7ba206c0eba28e27086819af2/data/resources/gamedb.yaml"
+  },
+  "Frogger 2/SLUS-01172": {
+    "game_id": "SLUS-01172",
+    "region": "NTSC-U",
+    "title": "Frogger 2 - Swampy's Revenge",
+    "cover_name": "Frogger 2 - Swampy's Revenge (USA)",
+    "status": "metadata-cross-checked",
+    "evidence_url": "https://github.com/stenzek/duckstation/blob/bb34ef3dac7611c7ba206c0eba28e27086819af2/data/resources/gamedb.yaml"
+  },
+  "Frogger/SLUS-00506": {
+    "game_id": "SLUS-00506",
+    "region": "NTSC-U",
+    "title": "Frogger",
+    "cover_name": "Frogger (USA)",
+    "status": "metadata-cross-checked",
+    "evidence_url": "https://github.com/stenzek/duckstation/blob/bb34ef3dac7611c7ba206c0eba28e27086819af2/data/resources/gamedb.yaml"
+  },
+  "Front Mission Second (Japan)/SLPS-01000": {
+    "game_id": "SLPS-01000",
+    "region": "NTSC-J",
+    "title": "Front Mission 2",
+    "cover_name": "Front Mission 2 (Japan, Asia)",
+    "status": "metadata-cross-checked",
+    "evidence_url": "https://github.com/stenzek/duckstation/blob/bb34ef3dac7611c7ba206c0eba28e27086819af2/data/resources/gamedb.yaml"
+  },
+  "Future Cop L.A.P.D/SLUS-00739": {
+    "game_id": "SLUS-00739",
+    "region": "NTSC-U",
+    "title": "Future Cop - L.A.P.D.",
+    "cover_name": "Future Cop - L.A.P.D. (USA)",
+    "status": "metadata-cross-checked",
+    "evidence_url": "https://github.com/stenzek/duckstation/blob/bb34ef3dac7611c7ba206c0eba28e27086819af2/data/resources/gamedb.yaml"
+  },
+  "G-Police/SLUS-00544": {
+    "game_id": "SLUS-00544",
+    "region": "NTSC-U",
+    "title": "G-Police",
+    "cover_name": "G-Police (USA) (Disc 1)",
+    "status": "metadata-cross-checked",
+    "evidence_url": "https://github.com/stenzek/duckstation/blob/bb34ef3dac7611c7ba206c0eba28e27086819af2/data/resources/gamedb.yaml"
+  },
+  "Galerians/SLUS-00986": {
+    "game_id": "SLUS-00986",
+    "region": "NTSC-U",
+    "title": "Galerians",
+    "cover_name": "Galerians (USA) (Disc 1)",
+    "status": "metadata-cross-checked",
+    "evidence_url": "https://github.com/stenzek/duckstation/blob/bb34ef3dac7611c7ba206c0eba28e27086819af2/data/resources/gamedb.yaml"
+  },
+  "Gauntlet Legends/SLUS-00624": {
+    "game_id": "SLUS-00624",
+    "region": "NTSC-U",
+    "title": "Gauntlet Legends",
+    "cover_name": "Gauntlet Legends (USA)",
+    "status": "metadata-cross-checked",
+    "evidence_url": "https://github.com/stenzek/duckstation/blob/bb34ef3dac7611c7ba206c0eba28e27086819af2/data/resources/gamedb.yaml"
+  },
+  "Gekido/SLUS-00970": {
+    "game_id": "SLUS-00970",
+    "region": "NTSC-U",
+    "title": "Gekido - Urban Fighters",
+    "cover_name": "Gekido - Urban Fighters (USA)",
+    "status": "metadata-cross-checked",
+    "evidence_url": "https://github.com/stenzek/duckstation/blob/bb34ef3dac7611c7ba206c0eba28e27086819af2/data/resources/gamedb.yaml"
+  },
+  "Gex 3 Deep Cover Gecko/SLUS-00806": {
+    "game_id": "SLUS-00806",
+    "region": "NTSC-U",
+    "title": "Gex 3 - Deep Cover Gecko",
+    "cover_name": "Gex 3 - Deep Cover Gecko (USA)",
+    "status": "metadata-cross-checked",
+    "evidence_url": "https://github.com/stenzek/duckstation/blob/bb34ef3dac7611c7ba206c0eba28e27086819af2/data/resources/gamedb.yaml"
+  },
+  "Gex Enter the Gecko/SLUS-00598": {
+    "game_id": "SLUS-00598",
+    "region": "NTSC-U",
+    "title": "Gex - Enter the Gecko",
+    "cover_name": "Gex - Enter the Gecko (USA)",
+    "status": "metadata-cross-checked",
+    "evidence_url": "https://github.com/stenzek/duckstation/blob/bb34ef3dac7611c7ba206c0eba28e27086819af2/data/resources/gamedb.yaml"
+  },
+  "Gradius Gaiden/SLPM-86042": {
+    "game_id": "SLPM-86042",
+    "region": "NTSC-J",
+    "title": "Gradius Gaiden",
+    "cover_name": "Gradius Gaiden (Japan)",
+    "status": "metadata-cross-checked",
+    "evidence_url": "https://github.com/stenzek/duckstation/blob/bb34ef3dac7611c7ba206c0eba28e27086819af2/data/resources/gamedb.yaml"
+  },
+  "Gran Turismo 2/SCUS-94455": {
+    "game_id": "SCUS-94455",
+    "region": "NTSC-U",
+    "title": "Gran Turismo 2 (Arcade Mode)",
+    "cover_name": "Gran Turismo 2 (USA) (Arcade Mode)",
+    "status": "metadata-cross-checked",
+    "evidence_url": "https://github.com/stenzek/duckstation/blob/bb34ef3dac7611c7ba206c0eba28e27086819af2/data/resources/gamedb.yaml"
+  },
+  "Gran Turismo/SCUS-94194": {
+    "game_id": "SCUS-94194",
+    "region": "NTSC-U",
+    "title": "Gran Turismo",
+    "cover_name": "Gran Turismo (USA)",
+    "status": "metadata-cross-checked",
+    "evidence_url": "https://github.com/stenzek/duckstation/blob/bb34ef3dac7611c7ba206c0eba28e27086819af2/data/resources/gamedb.yaml"
+  },
+  "Grandia/SCUS-94457": {
+    "game_id": "SCUS-94457",
+    "region": "NTSC-U",
+    "title": "Grandia",
+    "cover_name": "Grandia (USA) (Disc 1)",
+    "status": "metadata-cross-checked",
+    "evidence_url": "https://github.com/stenzek/duckstation/blob/bb34ef3dac7611c7ba206c0eba28e27086819af2/data/resources/gamedb.yaml"
+  },
+  "Guardian's Crusade/SLUS-00811": {
+    "game_id": "SLUS-00811",
+    "region": "NTSC-U",
+    "title": "Guardian's Crusade",
+    "cover_name": "Guardian's Crusade (USA)",
+    "status": "metadata-cross-checked",
+    "evidence_url": "https://github.com/stenzek/duckstation/blob/bb34ef3dac7611c7ba206c0eba28e27086819af2/data/resources/gamedb.yaml"
+  },
+  "Guilty Gear/SLUS-00772": {
+    "game_id": "SLUS-00772",
+    "region": "NTSC-U",
+    "title": "Guilty Gear",
+    "cover_name": "Guilty Gear (USA)",
+    "status": "metadata-cross-checked",
+    "evidence_url": "https://github.com/stenzek/duckstation/blob/bb34ef3dac7611c7ba206c0eba28e27086819af2/data/resources/gamedb.yaml"
+  },
+  "Harry Potter and the Chamber of Secrets/SLUS-01503": {
+    "game_id": "SLUS-01503",
+    "region": "NTSC-U",
+    "title": "Harry Potter and the Chamber of Secrets",
+    "cover_name": "Harry Potter and the Chamber of Secrets (USA) (En,Fr,Es)",
+    "status": "metadata-cross-checked",
+    "evidence_url": "https://github.com/stenzek/duckstation/blob/bb34ef3dac7611c7ba206c0eba28e27086819af2/data/resources/gamedb.yaml"
+  },
+  "Harry Potter and the Sorcerer's Stone/SLUS-01415": {
+    "game_id": "SLUS-01415",
+    "region": "NTSC-U",
+    "title": "Harry Potter and the Sorcerer's Stone",
+    "cover_name": "Harry Potter and the Sorcerer's Stone (USA) (En,Fr,Es)",
+    "status": "metadata-cross-checked",
+    "evidence_url": "https://github.com/stenzek/duckstation/blob/bb34ef3dac7611c7ba206c0eba28e27086819af2/data/resources/gamedb.yaml"
+  },
+  "Harvest Moon Back To Nature/SLUS-01115": {
+    "game_id": "SLUS-01115",
+    "region": "NTSC-U",
+    "title": "Harvest Moon - Back to Nature",
+    "cover_name": "Harvest Moon - Back to Nature (USA)",
+    "status": "metadata-cross-checked",
+    "evidence_url": "https://github.com/stenzek/duckstation/blob/bb34ef3dac7611c7ba206c0eba28e27086819af2/data/resources/gamedb.yaml"
+  },
+  "Heart Of Darkness/SLUS-00696": {
+    "game_id": "SLUS-00696",
+    "region": "NTSC-U",
+    "title": "Heart of Darkness",
+    "cover_name": "Heart of Darkness (USA) (Disc 1)",
+    "status": "metadata-cross-checked",
+    "evidence_url": "https://github.com/stenzek/duckstation/blob/bb34ef3dac7611c7ba206c0eba28e27086819af2/data/resources/gamedb.yaml"
+  },
+  "Hello Kittys Cube Frenzy/SLUS-00778": {
+    "game_id": "SLUS-00778",
+    "region": "NTSC-U",
+    "title": "Hello Kitty - Cube Frenzy",
+    "cover_name": "Hello Kitty - Cube Frenzy (USA)",
+    "status": "metadata-cross-checked",
+    "evidence_url": "https://github.com/stenzek/duckstation/blob/bb34ef3dac7611c7ba206c0eba28e27086819af2/data/resources/gamedb.yaml"
+  },
+  "Hercules Action Game/SLUS-00529": {
+    "game_id": "SLUS-00529",
+    "region": "NTSC-U",
+    "title": "Disney's Hercules Action Game",
+    "cover_name": "Disney's Hercules Action Game (USA)",
+    "status": "metadata-cross-checked",
+    "evidence_url": "https://github.com/stenzek/duckstation/blob/bb34ef3dac7611c7ba206c0eba28e27086819af2/data/resources/gamedb.yaml"
+  },
+  "Hermie Hopperhead Scrap Panic (Japan)/SCPS-10012": {
+    "game_id": "SCPS-10012",
+    "region": "NTSC-J",
+    "title": "Hermie Hopperhead - Scrap Panic",
+    "cover_name": "Hermie Hopperhead - Scrap Panic (Japan)",
+    "status": "metadata-cross-checked",
+    "evidence_url": "https://github.com/stenzek/duckstation/blob/bb34ef3dac7611c7ba206c0eba28e27086819af2/data/resources/gamedb.yaml"
+  },
+  "Hooters Road Trip/SLUS-01394": {
+    "game_id": "SLUS-01394",
+    "region": "NTSC-U",
+    "title": "Hooters - Road Trip",
+    "cover_name": "Hooters - Road Trip (USA)",
+    "status": "metadata-cross-checked",
+    "evidence_url": "https://github.com/stenzek/duckstation/blob/bb34ef3dac7611c7ba206c0eba28e27086819af2/data/resources/gamedb.yaml"
+  },
+  "Hot Shots Golf 2/SCUS-94476": {
+    "game_id": "SCUS-94476",
+    "region": "NTSC-U",
+    "title": "Hot Shots Golf 2",
+    "cover_name": "Hot Shots Golf 2 (USA)",
+    "status": "metadata-cross-checked",
+    "evidence_url": "https://github.com/stenzek/duckstation/blob/bb34ef3dac7611c7ba206c0eba28e27086819af2/data/resources/gamedb.yaml"
+  },
+  "Hydro Thunder/SLUS-00847": {
+    "game_id": "SLUS-00847",
+    "region": "NTSC-U",
+    "title": "Hydro Thunder",
+    "cover_name": "Hydro Thunder (USA)",
+    "status": "metadata-cross-checked",
+    "evidence_url": "https://github.com/stenzek/duckstation/blob/bb34ef3dac7611c7ba206c0eba28e27086819af2/data/resources/gamedb.yaml"
+  },
+  "ISS Pro Evolution/SLES-02095": {
+    "game_id": "SLES-02095",
+    "region": "PAL",
+    "title": "ISS Pro Evolution",
+    "cover_name": "ISS Pro Evolution (Europe) (En,Fr,De)",
+    "status": "metadata-cross-checked",
+    "evidence_url": "https://github.com/stenzek/duckstation/blob/bb34ef3dac7611c7ba206c0eba28e27086819af2/data/resources/gamedb.yaml"
+  },
+  "Incredible Crisis/SLUS-01225": {
+    "game_id": "SLUS-01225",
+    "region": "NTSC-U",
+    "title": "Incredible Crisis",
+    "cover_name": "Incredible Crisis (USA)",
+    "status": "metadata-cross-checked",
+    "evidence_url": "https://github.com/stenzek/duckstation/blob/bb34ef3dac7611c7ba206c0eba28e27086819af2/data/resources/gamedb.yaml"
+  },
+  "Initial D (Japan)/SLPS-01793": {
+    "game_id": "SLPS-01793",
+    "region": "NTSC-J",
+    "title": "Initial D",
+    "cover_name": "Initial D (Japan)",
+    "status": "metadata-cross-checked",
+    "evidence_url": "https://github.com/stenzek/duckstation/blob/bb34ef3dac7611c7ba206c0eba28e27086819af2/data/resources/gamedb.yaml"
+  },
+  "Inuyasha - Feudal Fairy Tale/SLUS-01534": {
+    "game_id": "SLUS-01534",
+    "region": "NTSC-U",
+    "title": "Inuyasha - A Feudal Fairy Tale",
+    "cover_name": "Inuyasha - A Feudal Fairy Tale (USA)",
+    "status": "metadata-cross-checked",
+    "evidence_url": "https://github.com/stenzek/duckstation/blob/bb34ef3dac7611c7ba206c0eba28e27086819af2/data/resources/gamedb.yaml"
+  },
+  "J's Racin' (Europe)/SLPS-01007": {
+    "game_id": "SLPS-01007",
+    "region": "NTSC-J",
+    "title": "J's Racin'",
+    "cover_name": "J's Racin' (Japan)",
+    "status": "metadata-cross-checked",
+    "evidence_url": "https://github.com/stenzek/duckstation/blob/bb34ef3dac7611c7ba206c0eba28e27086819af2/data/resources/gamedb.yaml"
+  },
+  "Jackie Chan Stuntmaster/SLUS-00684": {
+    "game_id": "SLUS-00684",
+    "region": "NTSC-U",
+    "title": "Jackie Chan Stuntmaster",
+    "cover_name": "Jackie Chan Stuntmaster (USA)",
+    "status": "metadata-cross-checked",
+    "evidence_url": "https://github.com/stenzek/duckstation/blob/bb34ef3dac7611c7ba206c0eba28e27086819af2/data/resources/gamedb.yaml"
+  },
+  "Jade Cocoon Story of the Tamamayu/SLUS-00854": {
+    "game_id": "SLUS-00854",
+    "region": "NTSC-U",
+    "title": "Jade Cocoon - Story of the Tamamayu",
+    "cover_name": "Jade Cocoon - Story of the Tamamayu (USA)",
+    "status": "metadata-cross-checked",
+    "evidence_url": "https://github.com/stenzek/duckstation/blob/bb34ef3dac7611c7ba206c0eba28e27086819af2/data/resources/gamedb.yaml"
+  },
+  "Jersey Devil/SCUS-94907": {
+    "game_id": "SCUS-94907",
+    "region": "NTSC-U",
+    "title": "Jersey Devil",
+    "cover_name": "Jersey Devil (USA)",
+    "status": "metadata-cross-checked",
+    "evidence_url": "https://github.com/stenzek/duckstation/blob/bb34ef3dac7611c7ba206c0eba28e27086819af2/data/resources/gamedb.yaml"
+  },
+  "Jet Moto 2/SCUS-94167": {
+    "game_id": "SCUS-94167",
+    "region": "NTSC-U",
+    "title": "Jet Moto 2",
+    "cover_name": "Jet Moto 2 (USA)",
+    "status": "metadata-cross-checked",
+    "evidence_url": "https://github.com/stenzek/duckstation/blob/bb34ef3dac7611c7ba206c0eba28e27086819af2/data/resources/gamedb.yaml"
+  },
+  "Jet Moto 3/SCUS-94555": {
+    "game_id": "SCUS-94555",
+    "region": "NTSC-U",
+    "title": "Jet Moto 3",
+    "cover_name": "Jet Moto 3 (USA)",
+    "status": "metadata-cross-checked",
+    "evidence_url": "https://github.com/stenzek/duckstation/blob/bb34ef3dac7611c7ba206c0eba28e27086819af2/data/resources/gamedb.yaml"
+  },
+  "Jojo's Bizarre Adventure/SLUS-01060": {
+    "game_id": "SLUS-01060",
+    "region": "NTSC-U",
+    "title": "JoJo's Bizarre Adventure",
+    "cover_name": "JoJo's Bizarre Adventure (USA)",
+    "status": "metadata-cross-checked",
+    "evidence_url": "https://github.com/stenzek/duckstation/blob/bb34ef3dac7611c7ba206c0eba28e27086819af2/data/resources/gamedb.yaml"
+  },
+  "Jumping Flash!/SCUS-94103": {
+    "game_id": "SCUS-94103",
+    "region": "NTSC-U",
+    "title": "Jumping Flash!",
+    "cover_name": "Jumping Flash! (USA)",
+    "status": "metadata-cross-checked",
+    "evidence_url": "https://github.com/stenzek/duckstation/blob/bb34ef3dac7611c7ba206c0eba28e27086819af2/data/resources/gamedb.yaml"
+  },
+  "K-1 Revenge/SLUS-00766": {
+    "game_id": "SLUS-00766",
+    "region": "NTSC-U",
+    "title": "K-1 Revenge",
+    "cover_name": "K-1 Revenge (USA)",
+    "status": "metadata-cross-checked",
+    "evidence_url": "https://github.com/stenzek/duckstation/blob/bb34ef3dac7611c7ba206c0eba28e27086819af2/data/resources/gamedb.yaml"
+  },
+  "Kagero Deception II/SLUS-00677": {
+    "game_id": "SLUS-00677",
+    "region": "NTSC-U",
+    "title": "Kagero - Deception II",
+    "cover_name": "Kagero - Deception II (USA)",
+    "status": "metadata-cross-checked",
+    "evidence_url": "https://github.com/stenzek/duckstation/blob/bb34ef3dac7611c7ba206c0eba28e27086819af2/data/resources/gamedb.yaml"
+  },
+  "Kensei Sacred Fist/SLUS-00600": {
+    "game_id": "SLUS-00600",
+    "region": "NTSC-U",
+    "title": "Kensei - Sacred Fist",
+    "cover_name": "Kensei - Sacred Fist (USA)",
+    "status": "metadata-cross-checked",
+    "evidence_url": "https://github.com/stenzek/duckstation/blob/bb34ef3dac7611c7ba206c0eba28e27086819af2/data/resources/gamedb.yaml"
+  },
+  "King's Field II/SLUS-00255": {
+    "game_id": "SLUS-00255",
+    "region": "NTSC-U",
+    "title": "King's Field II",
+    "cover_name": "King's Field II (USA)",
+    "status": "metadata-cross-checked",
+    "evidence_url": "https://github.com/stenzek/duckstation/blob/bb34ef3dac7611c7ba206c0eba28e27086819af2/data/resources/gamedb.yaml"
+  },
+  "King's Field/SLUS-00158": {
+    "game_id": "SLUS-00158",
+    "region": "NTSC-U",
+    "title": "King's Field",
+    "cover_name": "King's Field (USA)",
+    "status": "metadata-cross-checked",
+    "evidence_url": "https://github.com/stenzek/duckstation/blob/bb34ef3dac7611c7ba206c0eba28e27086819af2/data/resources/gamedb.yaml"
+  },
+  "Klonoa Door to Phantomile/SLUS-00585": {
+    "game_id": "SLUS-00585",
+    "region": "NTSC-U",
+    "title": "Klonoa - Door to Phantomile",
+    "cover_name": "Klonoa - Door to Phantomile (USA)",
+    "status": "metadata-cross-checked",
+    "evidence_url": "https://github.com/stenzek/duckstation/blob/bb34ef3dac7611c7ba206c0eba28e27086819af2/data/resources/gamedb.yaml"
+  },
+  "Legacy of Kain Soul Reaver/SLUS-00708": {
+    "game_id": "SLUS-00708",
+    "region": "NTSC-U",
+    "title": "Legacy of Kain - Soul Reaver",
+    "cover_name": "Legacy of Kain - Soul Reaver (USA)",
+    "status": "metadata-cross-checked",
+    "evidence_url": "https://github.com/stenzek/duckstation/blob/bb34ef3dac7611c7ba206c0eba28e27086819af2/data/resources/gamedb.yaml"
+  },
+  "Legend of Legaia/SCUS-94254": {
+    "game_id": "SCUS-94254",
+    "region": "NTSC-U",
+    "title": "Legend of Legaia",
+    "cover_name": "Legend of Legaia (USA)",
+    "status": "metadata-cross-checked",
+    "evidence_url": "https://github.com/stenzek/duckstation/blob/bb34ef3dac7611c7ba206c0eba28e27086819af2/data/resources/gamedb.yaml"
+  },
+  "Legend of Mana/SLUS-01013": {
+    "game_id": "SLUS-01013",
+    "region": "NTSC-U",
+    "title": "Legend of Mana",
+    "cover_name": "Legend of Mana (USA)",
+    "status": "metadata-cross-checked",
+    "evidence_url": "https://github.com/stenzek/duckstation/blob/bb34ef3dac7611c7ba206c0eba28e27086819af2/data/resources/gamedb.yaml"
+  },
+  "Loaded/SLUS-00076": {
+    "game_id": "SLUS-00076",
+    "region": "NTSC-U",
+    "title": "Loaded",
+    "cover_name": "Loaded (USA) (En,Fr)",
+    "status": "metadata-cross-checked",
+    "evidence_url": "https://github.com/stenzek/duckstation/blob/bb34ef3dac7611c7ba206c0eba28e27086819af2/data/resources/gamedb.yaml"
+  },
+  "Looney Tunes Racing/SLUS-01145": {
+    "game_id": "SLUS-01145",
+    "region": "NTSC-U",
+    "title": "Looney Tunes Racing",
+    "cover_name": "Looney Tunes Racing (USA) (En,Fr,Es)",
+    "status": "metadata-cross-checked",
+    "evidence_url": "https://github.com/stenzek/duckstation/blob/bb34ef3dac7611c7ba206c0eba28e27086819af2/data/resources/gamedb.yaml"
+  },
+  "Looney Tunes Sheep Raider/SLUS-01369": {
+    "game_id": "SLUS-01369",
+    "region": "NTSC-U",
+    "title": "Looney Tunes - Sheep Raider",
+    "cover_name": "Looney Tunes - Sheep Raider (USA) (En,Fr,Es,Pt)",
+    "status": "metadata-cross-checked",
+    "evidence_url": "https://github.com/stenzek/duckstation/blob/bb34ef3dac7611c7ba206c0eba28e27086819af2/data/resources/gamedb.yaml"
+  },
+  "Lunar 2 Eternal Blue/SLUS-01071": {
+    "game_id": "SLUS-01071",
+    "region": "NTSC-U",
+    "title": "Lunar 2 - Eternal Blue Complete",
+    "cover_name": "Lunar 2 - Eternal Blue Complete (USA) (Disc 1)",
+    "status": "metadata-cross-checked",
+    "evidence_url": "https://github.com/stenzek/duckstation/blob/bb34ef3dac7611c7ba206c0eba28e27086819af2/data/resources/gamedb.yaml"
+  },
+  "Lunar Silver Star Story Complete/SLUS-00628": {
+    "game_id": "SLUS-00628",
+    "region": "NTSC-U",
+    "title": "Lunar - Silver Star Story Complete",
+    "cover_name": "Lunar - Silver Star Story Complete (USA) (Disc 1)",
+    "status": "metadata-cross-checked",
+    "evidence_url": "https://github.com/stenzek/duckstation/blob/bb34ef3dac7611c7ba206c0eba28e27086819af2/data/resources/gamedb.yaml"
+  },
+  "M&M's Shell Shocked/SLUS-01306": {
+    "game_id": "SLUS-01306",
+    "region": "NTSC-U",
+    "title": "M&M's - Shell Shocked",
+    "cover_name": "M&M's - Shell Shocked (USA)",
+    "status": "metadata-cross-checked",
+    "evidence_url": "https://github.com/stenzek/duckstation/blob/bb34ef3dac7611c7ba206c0eba28e27086819af2/data/resources/gamedb.yaml"
+  },
+  "MTV Sports Skateboarding/SLUS-01232": {
+    "game_id": "SLUS-01232",
+    "region": "NTSC-U",
+    "title": "MTV Sports - Skateboarding featuring Andy Macdonald",
+    "cover_name": "MTV Sports - Skateboarding featuring Andy Macdonald (USA)",
+    "status": "metadata-cross-checked",
+    "evidence_url": "https://github.com/stenzek/duckstation/blob/bb34ef3dac7611c7ba206c0eba28e27086819af2/data/resources/gamedb.yaml"
+  },
+  "Macross Do You Remember Love (Japan)/SLPS-02005": {
+    "game_id": "SLPS-02005",
+    "region": "NTSC-J",
+    "title": "Chou Jikuu Yousai Macross - Ai Oboete Imasu ka",
+    "cover_name": "Chou Jikuu Yousai Macross - Ai Oboete Imasu ka (Japan) (Disc 1)",
+    "status": "metadata-cross-checked",
+    "evidence_url": "https://github.com/stenzek/duckstation/blob/bb34ef3dac7611c7ba206c0eba28e27086819af2/data/resources/gamedb.yaml"
+  },
+  "Macross VF-X 2(Japan)/SLPS-02237": {
+    "game_id": "SLPS-02237",
+    "region": "NTSC-J",
+    "title": "Macross VF-X2",
+    "cover_name": "Macross VF-X2 (Japan)",
+    "status": "metadata-cross-checked",
+    "evidence_url": "https://github.com/stenzek/duckstation/blob/bb34ef3dac7611c7ba206c0eba28e27086819af2/data/resources/gamedb.yaml"
+  },
+  "Madden NFL 2001/SLUS-01241": {
+    "game_id": "SLUS-01241",
+    "region": "NTSC-U",
+    "title": "Madden NFL 2001",
+    "cover_name": "Madden NFL 2001 (USA)",
+    "status": "metadata-cross-checked",
+    "evidence_url": "https://github.com/stenzek/duckstation/blob/bb34ef3dac7611c7ba206c0eba28e27086819af2/data/resources/gamedb.yaml"
+  },
+  "Madden NFL 2002/SLUS-01402": {
+    "game_id": "SLUS-01402",
+    "region": "NTSC-U",
+    "title": "Madden NFL 2002",
+    "cover_name": "Madden NFL 2002 (USA)",
+    "status": "metadata-cross-checked",
+    "evidence_url": "https://github.com/stenzek/duckstation/blob/bb34ef3dac7611c7ba206c0eba28e27086819af2/data/resources/gamedb.yaml"
+  },
+  "Madden NFL 2003/SLUS-01482": {
+    "game_id": "SLUS-01482",
+    "region": "NTSC-U",
+    "title": "Madden NFL 2003",
+    "cover_name": "Madden NFL 2003 (USA)",
+    "status": "metadata-cross-checked",
+    "evidence_url": "https://github.com/stenzek/duckstation/blob/bb34ef3dac7611c7ba206c0eba28e27086819af2/data/resources/gamedb.yaml"
+  },
+  "Marvel Super Heroes vs. Street Fighter/SLUS-00793": {
+    "game_id": "SLUS-00793",
+    "region": "NTSC-U",
+    "title": "Marvel Super Heroes vs. Street Fighter",
+    "cover_name": "Marvel Super Heroes vs. Street Fighter (USA)",
+    "status": "metadata-cross-checked",
+    "evidence_url": "https://github.com/stenzek/duckstation/blob/bb34ef3dac7611c7ba206c0eba28e27086819af2/data/resources/gamedb.yaml"
+  },
+  "Marvel Super Heroes/SLUS-00257": {
+    "game_id": "SLUS-00257",
+    "region": "NTSC-U",
+    "title": "Marvel Super Heroes",
+    "cover_name": "Marvel Super Heroes (USA)",
+    "status": "metadata-cross-checked",
+    "evidence_url": "https://github.com/stenzek/duckstation/blob/bb34ef3dac7611c7ba206c0eba28e27086819af2/data/resources/gamedb.yaml"
+  },
+  "Marvel vs Capcom/SLUS-01059": {
+    "game_id": "SLUS-01059",
+    "region": "NTSC-U",
+    "title": "Marvel vs. Capcom - Clash of Super Heroes",
+    "cover_name": "Marvel vs. Capcom - Clash of Super Heroes (USA)",
+    "status": "metadata-cross-checked",
+    "evidence_url": "https://github.com/stenzek/duckstation/blob/bb34ef3dac7611c7ba206c0eba28e27086819af2/data/resources/gamedb.yaml"
+  },
+  "Mat Hoffman's Pro BMX/SLUS-01113": {
+    "game_id": "SLUS-01113",
+    "region": "NTSC-U",
+    "title": "Mat Hoffman's Pro BMX",
+    "cover_name": "Mat Hoffman's Pro BMX (USA)",
+    "status": "metadata-cross-checked",
+    "evidence_url": "https://github.com/stenzek/duckstation/blob/bb34ef3dac7611c7ba206c0eba28e27086819af2/data/resources/gamedb.yaml"
+  },
+  "Medal of Honor Underground/SLUS-01270": {
+    "game_id": "SLUS-01270",
+    "region": "NTSC-U",
+    "title": "Medal of Honor - Underground",
+    "cover_name": "Medal of Honor - Underground (USA)",
+    "status": "metadata-cross-checked",
+    "evidence_url": "https://github.com/stenzek/duckstation/blob/bb34ef3dac7611c7ba206c0eba28e27086819af2/data/resources/gamedb.yaml"
+  },
+  "Medal of Honor/SLUS-00974": {
+    "game_id": "SLUS-00974",
+    "region": "NTSC-U",
+    "title": "Medal of Honor",
+    "cover_name": "Medal of Honor (USA)",
+    "status": "metadata-cross-checked",
+    "evidence_url": "https://github.com/stenzek/duckstation/blob/bb34ef3dac7611c7ba206c0eba28e27086819af2/data/resources/gamedb.yaml"
+  },
+  "MediEvil II (Europe)/SCES-02544": {
+    "game_id": "SCES-02544",
+    "region": "PAL",
+    "title": "MediEvil 2",
+    "cover_name": "MediEvil 2 (Europe) (En,Fr,De)",
+    "status": "metadata-cross-checked",
+    "evidence_url": "https://github.com/stenzek/duckstation/blob/bb34ef3dac7611c7ba206c0eba28e27086819af2/data/resources/gamedb.yaml"
+  },
+  "MediEvil II/SCUS-94564": {
+    "game_id": "SCUS-94564",
+    "region": "NTSC-U",
+    "title": "MediEvil II",
+    "cover_name": "MediEvil II (USA)",
+    "status": "metadata-cross-checked",
+    "evidence_url": "https://github.com/stenzek/duckstation/blob/bb34ef3dac7611c7ba206c0eba28e27086819af2/data/resources/gamedb.yaml"
+  },
+  "MediEvil/SCUS-94227": {
+    "game_id": "SCUS-94227",
+    "region": "NTSC-U",
+    "title": "MediEvil",
+    "cover_name": "MediEvil (USA)",
+    "status": "metadata-cross-checked",
+    "evidence_url": "https://github.com/stenzek/duckstation/blob/bb34ef3dac7611c7ba206c0eba28e27086819af2/data/resources/gamedb.yaml"
+  },
+  "Mega Man 8/SLUS-00453": {
+    "game_id": "SLUS-00453",
+    "region": "NTSC-U",
+    "title": "Mega Man 8",
+    "cover_name": "Mega Man 8 (USA)",
+    "status": "metadata-cross-checked",
+    "evidence_url": "https://github.com/stenzek/duckstation/blob/bb34ef3dac7611c7ba206c0eba28e27086819af2/data/resources/gamedb.yaml"
+  },
+  "Mega Man Legends 2/SLUS-01140": {
+    "game_id": "SLUS-01140",
+    "region": "NTSC-U",
+    "title": "Mega Man Legends 2",
+    "cover_name": "Mega Man Legends 2 (USA)",
+    "status": "metadata-cross-checked",
+    "evidence_url": "https://github.com/stenzek/duckstation/blob/bb34ef3dac7611c7ba206c0eba28e27086819af2/data/resources/gamedb.yaml"
+  },
+  "Mega Man Legends/SLUS-00603": {
+    "game_id": "SLUS-00603",
+    "region": "NTSC-U",
+    "title": "Mega Man Legends",
+    "cover_name": "Mega Man Legends (USA)",
+    "status": "metadata-cross-checked",
+    "evidence_url": "https://github.com/stenzek/duckstation/blob/bb34ef3dac7611c7ba206c0eba28e27086819af2/data/resources/gamedb.yaml"
+  },
+  "Mega Man X4/SLUS-00561": {
+    "game_id": "SLUS-00561",
+    "region": "NTSC-U",
+    "title": "Mega Man X4",
+    "cover_name": "Mega Man X4 (USA)",
+    "status": "metadata-cross-checked",
+    "evidence_url": "https://github.com/stenzek/duckstation/blob/bb34ef3dac7611c7ba206c0eba28e27086819af2/data/resources/gamedb.yaml"
+  },
+  "Mega Man X5/SLUS-01334": {
+    "game_id": "SLUS-01334",
+    "region": "NTSC-U",
+    "title": "Mega Man X5",
+    "cover_name": "Mega Man X5 (USA)",
+    "status": "metadata-cross-checked",
+    "evidence_url": "https://github.com/stenzek/duckstation/blob/bb34ef3dac7611c7ba206c0eba28e27086819af2/data/resources/gamedb.yaml"
+  },
+  "Mega Man X6/SLUS-01395": {
+    "game_id": "SLUS-01395",
+    "region": "NTSC-U",
+    "title": "Mega Man X6",
+    "cover_name": "Mega Man X6 (USA)",
+    "status": "metadata-cross-checked",
+    "evidence_url": "https://github.com/stenzek/duckstation/blob/bb34ef3dac7611c7ba206c0eba28e27086819af2/data/resources/gamedb.yaml"
+  },
+  "Metal Gear Solid VR Missions/SLUS-00957": {
+    "game_id": "SLUS-00957",
+    "region": "NTSC-U",
+    "title": "Metal Gear Solid - VR Missions",
+    "cover_name": "Metal Gear Solid - VR Missions (USA)",
+    "status": "metadata-cross-checked",
+    "evidence_url": "https://github.com/stenzek/duckstation/blob/bb34ef3dac7611c7ba206c0eba28e27086819af2/data/resources/gamedb.yaml"
+  },
+  "Metal Gear Solid/SLUS-00594": {
+    "game_id": "SLUS-00594",
+    "region": "NTSC-U",
+    "title": "Metal Gear Solid",
+    "cover_name": "Metal Gear Solid (USA) (Disc 1)",
+    "status": "metadata-cross-checked",
+    "evidence_url": "https://github.com/stenzek/duckstation/blob/bb34ef3dac7611c7ba206c0eba28e27086819af2/data/resources/gamedb.yaml"
+  },
+  "Metal Slug X/SLUS-01212": {
+    "game_id": "SLUS-01212",
+    "region": "NTSC-U",
+    "title": "Metal Slug X",
+    "cover_name": "Metal Slug X (USA)",
+    "status": "metadata-cross-checked",
+    "evidence_url": "https://github.com/stenzek/duckstation/blob/bb34ef3dac7611c7ba206c0eba28e27086819af2/data/resources/gamedb.yaml"
+  },
+  "Metal Slug/SLPM-86456": {
+    "game_id": "SLPM-86456",
+    "region": "NTSC-J",
+    "title": "Metal Slug X - Super Vehicle-001",
+    "cover_name": "Metal Slug X - Super Vehicle-001 (Japan)",
+    "status": "metadata-cross-checked",
+    "evidence_url": "https://github.com/stenzek/duckstation/blob/bb34ef3dac7611c7ba206c0eba28e27086819af2/data/resources/gamedb.yaml"
+  },
+  "Micro Maniacs Racing/SLUS-01129": {
+    "game_id": "SLUS-01129",
+    "region": "NTSC-U",
+    "title": "FoxKids.com - Micro Maniacs Racing",
+    "cover_name": "FoxKids.com - Micro Maniacs Racing (USA)",
+    "status": "metadata-cross-checked",
+    "evidence_url": "https://github.com/stenzek/duckstation/blob/bb34ef3dac7611c7ba206c0eba28e27086819af2/data/resources/gamedb.yaml"
+  },
+  "Missile Command/SLUS-00992": {
+    "game_id": "SLUS-00992",
+    "region": "NTSC-U",
+    "title": "Missile Command",
+    "cover_name": "Missile Command (USA)",
+    "status": "metadata-cross-checked",
+    "evidence_url": "https://github.com/stenzek/duckstation/blob/bb34ef3dac7611c7ba206c0eba28e27086819af2/data/resources/gamedb.yaml"
+  },
+  "Mobile Suit Z-Gundam(Japan)/SLPS-01142": {
+    "game_id": "SLPS-01142",
+    "region": "NTSC-J",
+    "title": "Mobile Suit Z-Gundam",
+    "cover_name": "Mobile Suit Z-Gundam (Japan) (Disc 1)",
+    "status": "metadata-cross-checked",
+    "evidence_url": "https://github.com/stenzek/duckstation/blob/bb34ef3dac7611c7ba206c0eba28e27086819af2/data/resources/gamedb.yaml"
+  },
+  "Monkey Magic/SLUS-00930": {
+    "game_id": "SLUS-00930",
+    "region": "NTSC-U",
+    "title": "Monkey Magic",
+    "cover_name": "Monkey Magic (USA)",
+    "status": "metadata-cross-checked",
+    "evidence_url": "https://github.com/stenzek/duckstation/blob/bb34ef3dac7611c7ba206c0eba28e27086819af2/data/resources/gamedb.yaml"
+  },
+  "Monster Rancher 2/SLUS-00917": {
+    "game_id": "SLUS-00917",
+    "region": "NTSC-U",
+    "title": "Monster Rancher 2",
+    "cover_name": "Monster Rancher 2 (USA)",
+    "status": "metadata-cross-checked",
+    "evidence_url": "https://github.com/stenzek/duckstation/blob/bb34ef3dac7611c7ba206c0eba28e27086819af2/data/resources/gamedb.yaml"
+  },
+  "Monster Rancher/SLUS-00568": {
+    "game_id": "SLUS-00568",
+    "region": "NTSC-U",
+    "title": "Monster Rancher",
+    "cover_name": "Monster Rancher (USA)",
+    "status": "metadata-cross-checked",
+    "evidence_url": "https://github.com/stenzek/duckstation/blob/bb34ef3dac7611c7ba206c0eba28e27086819af2/data/resources/gamedb.yaml"
+  },
+  "Monsters, Inc. Scream Team/SCUS-94635": {
+    "game_id": "SCUS-94635",
+    "region": "NTSC-U",
+    "title": "Disney-Pixar Monsters, Inc. - Scream Team",
+    "cover_name": "Disney-Pixar Monsters, Inc. - Scream Team (USA)",
+    "status": "metadata-cross-checked",
+    "evidence_url": "https://github.com/stenzek/duckstation/blob/bb34ef3dac7611c7ba206c0eba28e27086819af2/data/resources/gamedb.yaml"
+  },
+  "Mortal Kombat 4/SLUS-00605": {
+    "game_id": "SLUS-00605",
+    "region": "NTSC-U",
+    "title": "Mortal Kombat 4",
+    "cover_name": "Mortal Kombat 4 (USA)",
+    "status": "metadata-cross-checked",
+    "evidence_url": "https://github.com/stenzek/duckstation/blob/bb34ef3dac7611c7ba206c0eba28e27086819af2/data/resources/gamedb.yaml"
+  },
+  "Mortal Kombat Special Forces/SLUS-00824": {
+    "game_id": "SLUS-00824",
+    "region": "NTSC-U",
+    "title": "Mortal Kombat - Special Forces",
+    "cover_name": "Mortal Kombat - Special Forces (USA)",
+    "status": "metadata-cross-checked",
+    "evidence_url": "https://github.com/stenzek/duckstation/blob/bb34ef3dac7611c7ba206c0eba28e27086819af2/data/resources/gamedb.yaml"
+  },
+  "Ms. Pac-Man Maze Madness/SLUS-01018": {
+    "game_id": "SLUS-01018",
+    "region": "NTSC-U",
+    "title": "Ms. Pac-Man Maze Madness",
+    "cover_name": "Ms. Pac-Man Maze Madness (USA)",
+    "status": "metadata-cross-checked",
+    "evidence_url": "https://github.com/stenzek/duckstation/blob/bb34ef3dac7611c7ba206c0eba28e27086819af2/data/resources/gamedb.yaml"
+  },
+  "NASCAR 99/SLUS-00740": {
+    "game_id": "SLUS-00740",
+    "region": "NTSC-U",
+    "title": "NASCAR 99",
+    "cover_name": "NASCAR 99 (USA)",
+    "status": "metadata-cross-checked",
+    "evidence_url": "https://github.com/stenzek/duckstation/blob/bb34ef3dac7611c7ba206c0eba28e27086819af2/data/resources/gamedb.yaml"
+  },
+  "NASCAR Heat (Europe)/SLUS-01166": {
+    "game_id": "SLUS-01166",
+    "region": "NTSC-U",
+    "title": "NASCAR Heat",
+    "cover_name": "NASCAR Heat (USA)",
+    "status": "metadata-cross-checked",
+    "evidence_url": "https://github.com/stenzek/duckstation/blob/bb34ef3dac7611c7ba206c0eba28e27086819af2/data/resources/gamedb.yaml"
+  },
+  "NASCAR Rumble/SLUS-01068": {
+    "game_id": "SLUS-01068",
+    "region": "NTSC-U",
+    "title": "NASCAR Rumble",
+    "cover_name": "NASCAR Rumble (USA)",
+    "status": "metadata-cross-checked",
+    "evidence_url": "https://github.com/stenzek/duckstation/blob/bb34ef3dac7611c7ba206c0eba28e27086819af2/data/resources/gamedb.yaml"
+  },
+  "NBA Live 2001/SLUS-01271": {
+    "game_id": "SLUS-01271",
+    "region": "NTSC-U",
+    "title": "NBA Live 2001",
+    "cover_name": "NBA Live 2001 (USA)",
+    "status": "metadata-cross-checked",
+    "evidence_url": "https://github.com/stenzek/duckstation/blob/bb34ef3dac7611c7ba206c0eba28e27086819af2/data/resources/gamedb.yaml"
+  },
+  "Nectaris Military Madness/SLUS-00764": {
+    "game_id": "SLUS-00764",
+    "region": "NTSC-U",
+    "title": "Nectaris - Military Madness",
+    "cover_name": "Nectaris - Military Madness (USA)",
+    "status": "metadata-cross-checked",
+    "evidence_url": "https://github.com/stenzek/duckstation/blob/bb34ef3dac7611c7ba206c0eba28e27086819af2/data/resources/gamedb.yaml"
+  },
+  "Need for Speed High Stakes/SLUS-00826": {
+    "game_id": "SLUS-00826",
+    "region": "NTSC-U",
+    "title": "Need for Speed - High Stakes",
+    "cover_name": "Need for Speed - High Stakes (USA)",
+    "status": "metadata-cross-checked",
+    "evidence_url": "https://github.com/stenzek/duckstation/blob/bb34ef3dac7611c7ba206c0eba28e27086819af2/data/resources/gamedb.yaml"
+  },
+  "Need for Speed III Hot Pursuit/SLUS-00620": {
+    "game_id": "SLUS-00620",
+    "region": "NTSC-U",
+    "title": "Need for Speed III - Hot Pursuit",
+    "cover_name": "Need for Speed III - Hot Pursuit (USA)",
+    "status": "metadata-cross-checked",
+    "evidence_url": "https://github.com/stenzek/duckstation/blob/bb34ef3dac7611c7ba206c0eba28e27086819af2/data/resources/gamedb.yaml"
+  },
+  "Need for Speed Porsche Unleashed/SLUS-01104": {
+    "game_id": "SLUS-01104",
+    "region": "NTSC-U",
+    "title": "Need for Speed - Porsche Unleashed",
+    "cover_name": "Need for Speed - Porsche Unleashed (USA)",
+    "status": "metadata-cross-checked",
+    "evidence_url": "https://github.com/stenzek/duckstation/blob/bb34ef3dac7611c7ba206c0eba28e27086819af2/data/resources/gamedb.yaml"
+  },
+  "Neon Genesis Evangelion Koutetsu no Girlfriend (Japan)/SLPS-01377": {
+    "game_id": "SLPS-01377",
+    "region": "NTSC-J",
+    "title": "Shin Seiki Evangelion - Koutetsu no Girlfriend",
+    "cover_name": "Shin Seiki Evangelion - Koutetsu no Girlfriend (Japan) (Disc 1)",
+    "status": "metadata-cross-checked",
+    "evidence_url": "https://github.com/stenzek/duckstation/blob/bb34ef3dac7611c7ba206c0eba28e27086819af2/data/resources/gamedb.yaml"
+  },
+  "Nightmare Creatures II/SLUS-01112": {
+    "game_id": "SLUS-01112",
+    "region": "NTSC-U",
+    "title": "Nightmare Creatures II",
+    "cover_name": "Nightmare Creatures II (USA)",
+    "status": "metadata-cross-checked",
+    "evidence_url": "https://github.com/stenzek/duckstation/blob/bb34ef3dac7611c7ba206c0eba28e27086819af2/data/resources/gamedb.yaml"
+  },
+  "Nightmare Creatures/SLUS-00582": {
+    "game_id": "SLUS-00582",
+    "region": "NTSC-U",
+    "title": "Nightmare Creatures",
+    "cover_name": "Nightmare Creatures (USA)",
+    "status": "metadata-cross-checked",
+    "evidence_url": "https://github.com/stenzek/duckstation/blob/bb34ef3dac7611c7ba206c0eba28e27086819af2/data/resources/gamedb.yaml"
+  },
+  "Ninpu Sentai Harikenjaa (Japan)/SLPS-03493": {
+    "game_id": "SLPS-03493",
+    "region": "NTSC-J",
+    "title": "Ninpuu Sentai Hurricanger",
+    "cover_name": "Ninpuu Sentai Hurricanger (Japan)",
+    "status": "metadata-cross-checked",
+    "evidence_url": "https://github.com/stenzek/duckstation/blob/bb34ef3dac7611c7ba206c0eba28e27086819af2/data/resources/gamedb.yaml"
+  },
+  "No Fear Downhill Mountain Bike Racing/SLUS-01000": {
+    "game_id": "SLUS-01000",
+    "region": "NTSC-U",
+    "title": "No Fear Downhill Mountain Bike Racing",
+    "cover_name": "No Fear Downhill Mountain Bike Racing (USA)",
+    "status": "metadata-cross-checked",
+    "evidence_url": "https://github.com/stenzek/duckstation/blob/bb34ef3dac7611c7ba206c0eba28e27086819af2/data/resources/gamedb.yaml"
+  },
+  "NuPa Numeric Paint Puzzle (Japan)/SLPS-00294": {
+    "game_id": "SLPS-00294",
+    "region": "NTSC-J",
+    "title": "NuPa - Numeric Paint Puzzle",
+    "cover_name": "NuPa - Numeric Paint Puzzle (Japan)",
+    "status": "metadata-cross-checked",
+    "evidence_url": "https://github.com/stenzek/duckstation/blob/bb34ef3dac7611c7ba206c0eba28e27086819af2/data/resources/gamedb.yaml"
+  },
+  "Nuclear Strike/SLUS-00518": {
+    "game_id": "SLUS-00518",
+    "region": "NTSC-U",
+    "title": "Nuclear Strike",
+    "cover_name": "Nuclear Strike (USA)",
+    "status": "metadata-cross-checked",
+    "evidence_url": "https://github.com/stenzek/duckstation/blob/bb34ef3dac7611c7ba206c0eba28e27086819af2/data/resources/gamedb.yaml"
+  },
+  "Oddworld Abe's Exoddus/SLUS-00710": {
+    "game_id": "SLUS-00710",
+    "region": "NTSC-U",
+    "title": "Oddworld - Abe's Exoddus",
+    "cover_name": "Oddworld - Abe's Exoddus (USA) (Disc 1)",
+    "status": "metadata-cross-checked",
+    "evidence_url": "https://github.com/stenzek/duckstation/blob/bb34ef3dac7611c7ba206c0eba28e27086819af2/data/resources/gamedb.yaml"
+  },
+  "Oddworld Abe's Oddysee/SLUS-00190": {
+    "game_id": "SLUS-00190",
+    "region": "NTSC-U",
+    "title": "Oddworld - Abe's Oddysee",
+    "cover_name": "Oddworld - Abe's Oddysee (USA)",
+    "status": "metadata-cross-checked",
+    "evidence_url": "https://github.com/stenzek/duckstation/blob/bb34ef3dac7611c7ba206c0eba28e27086819af2/data/resources/gamedb.yaml"
+  },
+  "Ogre Battle The March of the Black Queen/SLUS-00467": {
+    "game_id": "SLUS-00467",
+    "region": "NTSC-U",
+    "title": "Ogre Battle - Limited Edition",
+    "cover_name": "Ogre Battle - Limited Edition (USA)",
+    "status": "metadata-cross-checked",
+    "evidence_url": "https://github.com/stenzek/duckstation/blob/bb34ef3dac7611c7ba206c0eba28e27086819af2/data/resources/gamedb.yaml"
+  },
+  "Omega Boost/SCUS-94449": {
+    "game_id": "SCUS-94449",
+    "region": "NTSC-U",
+    "title": "Omega Boost",
+    "cover_name": "Omega Boost (USA)",
+    "status": "metadata-cross-checked",
+    "evidence_url": "https://github.com/stenzek/duckstation/blob/bb34ef3dac7611c7ba206c0eba28e27086819af2/data/resources/gamedb.yaml"
+  },
+  "One Piece Grand Battle! (Europe)/SLES-03807": {
+    "game_id": "SLES-03807",
+    "region": "PAL",
+    "title": "Shonen Jump's One Piece - Grand Battle",
+    "cover_name": "Shonen Jump's One Piece - Grand Battle (Europe) (En,Fr,De,Es,It)",
+    "status": "metadata-cross-checked",
+    "evidence_url": "https://github.com/stenzek/duckstation/blob/bb34ef3dac7611c7ba206c0eba28e27086819af2/data/resources/gamedb.yaml"
+  },
+  "Option Tuning Car Battle Spec R (Japan)/SLPS-02587": {
+    "game_id": "SLPS-02587",
+    "region": "NTSC-J",
+    "title": "Option - Tuning Car Battle Spec R",
+    "cover_name": "Option - Tuning Car Battle Spec R (Japan)",
+    "status": "metadata-cross-checked",
+    "evidence_url": "https://github.com/stenzek/duckstation/blob/bb34ef3dac7611c7ba206c0eba28e27086819af2/data/resources/gamedb.yaml"
+  },
+  "OverBlood/SLUS-00464": {
+    "game_id": "SLUS-00464",
+    "region": "NTSC-U",
+    "title": "OverBlood",
+    "cover_name": "OverBlood (USA)",
+    "status": "metadata-cross-checked",
+    "evidence_url": "https://github.com/stenzek/duckstation/blob/bb34ef3dac7611c7ba206c0eba28e27086819af2/data/resources/gamedb.yaml"
+  },
+  "Pac-Man World/SLUS-00439": {
+    "game_id": "SLUS-00439",
+    "region": "NTSC-U",
+    "title": "Pac-Man World - 20th Anniversary",
+    "cover_name": "Pac-Man World - 20th Anniversary (USA)",
+    "status": "metadata-cross-checked",
+    "evidence_url": "https://github.com/stenzek/duckstation/blob/bb34ef3dac7611c7ba206c0eba28e27086819af2/data/resources/gamedb.yaml"
+  },
+  "Panzer Bandit/SLPS-00899": {
+    "game_id": "SLPS-00899",
+    "region": "NTSC-J",
+    "title": "Panzer Bandit",
+    "cover_name": "Panzer Bandit (Japan)",
+    "status": "metadata-cross-checked",
+    "evidence_url": "https://github.com/stenzek/duckstation/blob/bb34ef3dac7611c7ba206c0eba28e27086819af2/data/resources/gamedb.yaml"
+  },
+  "Paradise Casino (Europe)/SLES-04048": {
+    "game_id": "SLES-04048",
+    "region": "PAL",
+    "title": "Paradise Casino",
+    "cover_name": "Paradise Casino (Europe)",
+    "status": "metadata-cross-checked",
+    "evidence_url": "https://github.com/stenzek/duckstation/blob/bb34ef3dac7611c7ba206c0eba28e27086819af2/data/resources/gamedb.yaml"
+  },
+  "Parappa The Rapper/SCUS-94183": {
+    "game_id": "SCUS-94183",
+    "region": "NTSC-U",
+    "title": "PaRappa the Rapper",
+    "cover_name": "PaRappa the Rapper (USA) (En,Fr,De,Es,It)",
+    "status": "metadata-cross-checked",
+    "evidence_url": "https://github.com/stenzek/duckstation/blob/bb34ef3dac7611c7ba206c0eba28e27086819af2/data/resources/gamedb.yaml"
+  },
+  "Parasite Eve II/SLUS-01042": {
+    "game_id": "SLUS-01042",
+    "region": "NTSC-U",
+    "title": "Parasite Eve II",
+    "cover_name": "Parasite Eve II (USA) (Disc 1)",
+    "status": "metadata-cross-checked",
+    "evidence_url": "https://github.com/stenzek/duckstation/blob/bb34ef3dac7611c7ba206c0eba28e27086819af2/data/resources/gamedb.yaml"
+  },
+  "Parasite Eve/SLUS-00662": {
+    "game_id": "SLUS-00662",
+    "region": "NTSC-U",
+    "title": "Parasite Eve",
+    "cover_name": "Parasite Eve (USA) (Disc 1)",
+    "status": "metadata-cross-checked",
+    "evidence_url": "https://github.com/stenzek/duckstation/blob/bb34ef3dac7611c7ba206c0eba28e27086819af2/data/resources/gamedb.yaml"
+  },
+  "Pepsiman/SLPS-01762": {
+    "game_id": "SLPS-01762",
+    "region": "NTSC-J",
+    "title": "Pepsiman",
+    "cover_name": "Pepsiman (Japan)",
+    "status": "metadata-cross-checked",
+    "evidence_url": "https://github.com/stenzek/duckstation/blob/bb34ef3dac7611c7ba206c0eba28e27086819af2/data/resources/gamedb.yaml"
+  },
+  "Persona 2 Eternal Punishment/SLUS-01158": {
+    "game_id": "SLUS-01158",
+    "region": "NTSC-U",
+    "title": "Persona 2 - Eternal Punishment",
+    "cover_name": "Persona 2 - Eternal Punishment (USA)",
+    "status": "metadata-cross-checked",
+    "evidence_url": "https://github.com/stenzek/duckstation/blob/bb34ef3dac7611c7ba206c0eba28e27086819af2/data/resources/gamedb.yaml"
+  },
+  "Persona/SLUS-00339": {
+    "game_id": "SLUS-00339",
+    "region": "NTSC-U",
+    "title": "Persona",
+    "cover_name": "Persona (USA)",
+    "status": "metadata-cross-checked",
+    "evidence_url": "https://github.com/stenzek/duckstation/blob/bb34ef3dac7611c7ba206c0eba28e27086819af2/data/resources/gamedb.yaml"
+  },
+  "Pink Panther Pinkadelic Pursuit/SLUS-01451": {
+    "game_id": "SLUS-01451",
+    "region": "NTSC-U",
+    "title": "Pink Panther - Pinkadelic Pursuit",
+    "cover_name": "Pink Panther - Pinkadelic Pursuit (USA)",
+    "status": "metadata-cross-checked",
+    "evidence_url": "https://github.com/stenzek/duckstation/blob/bb34ef3dac7611c7ba206c0eba28e27086819af2/data/resources/gamedb.yaml"
+  },
+  "Pipe Dream 3D/SLUS-01409": {
+    "game_id": "SLUS-01409",
+    "region": "NTSC-U",
+    "title": "Pipe Dreams 3D",
+    "cover_name": "Pipe Dreams 3D (USA)",
+    "status": "metadata-cross-checked",
+    "evidence_url": "https://github.com/stenzek/duckstation/blob/bb34ef3dac7611c7ba206c0eba28e27086819af2/data/resources/gamedb.yaml"
+  },
+  "Pitfall 3D Beyond the Jungle/SLUS-00254": {
+    "game_id": "SLUS-00254",
+    "region": "NTSC-U",
+    "title": "Pitfall 3D - Beyond the Jungle",
+    "cover_name": "Pitfall 3D - Beyond the Jungle (USA)",
+    "status": "metadata-cross-checked",
+    "evidence_url": "https://github.com/stenzek/duckstation/blob/bb34ef3dac7611c7ba206c0eba28e27086819af2/data/resources/gamedb.yaml"
+  },
+  "Point Blank/SLUS-00481": {
+    "game_id": "SLUS-00481",
+    "region": "NTSC-U",
+    "title": "Point Blank",
+    "cover_name": "Point Blank (USA)",
+    "status": "metadata-cross-checked",
+    "evidence_url": "https://github.com/stenzek/duckstation/blob/bb34ef3dac7611c7ba206c0eba28e27086819af2/data/resources/gamedb.yaml"
+  },
+  "Polaris SnoCross/SLUS-01093": {
+    "game_id": "SLUS-01093",
+    "region": "NTSC-U",
+    "title": "SnoCross Championship Racing",
+    "cover_name": "SnoCross Championship Racing (USA)",
+    "status": "metadata-cross-checked",
+    "evidence_url": "https://github.com/stenzek/duckstation/blob/bb34ef3dac7611c7ba206c0eba28e27086819af2/data/resources/gamedb.yaml"
+  },
+  "Pong The Next Level/SLUS-80889": {
+    "game_id": "SLUS-00889",
+    "region": "NTSC-U",
+    "title": "Pong - The Next Level",
+    "cover_name": "Pong - The Next Level (USA)",
+    "status": "metadata-cross-checked",
+    "evidence_url": "https://github.com/stenzek/duckstation/blob/bb34ef3dac7611c7ba206c0eba28e27086819af2/data/resources/gamedb.yaml",
+    "notes": "Reviewed correction of upstream directory/filename GameID. Only the install destination changes; all original MCD bytes and internal save filenames are preserved."
+  },
+  "Populous The Beginning/SLUS-00277": {
+    "game_id": "SLUS-00277",
+    "region": "NTSC-U",
+    "title": "Populous - The Beginning",
+    "cover_name": "Populous - The Beginning (USA)",
+    "status": "metadata-cross-checked",
+    "evidence_url": "https://github.com/stenzek/duckstation/blob/bb34ef3dac7611c7ba206c0eba28e27086819af2/data/resources/gamedb.yaml"
+  },
+  "Porsche Challenge/SCUS-94187": {
+    "game_id": "SCUS-94187",
+    "region": "NTSC-U",
+    "title": "Porsche Challenge",
+    "cover_name": "Porsche Challenge (USA) (En,Fr,Es)",
+    "status": "metadata-cross-checked",
+    "evidence_url": "https://github.com/stenzek/duckstation/blob/bb34ef3dac7611c7ba206c0eba28e27086819af2/data/resources/gamedb.yaml"
+  },
+  "Psychic Force/SLUS-00419": {
+    "game_id": "SLUS-00419",
+    "region": "NTSC-U",
+    "title": "Psychic Force",
+    "cover_name": "Psychic Force (USA)",
+    "status": "metadata-cross-checked",
+    "evidence_url": "https://github.com/stenzek/duckstation/blob/bb34ef3dac7611c7ba206c0eba28e27086819af2/data/resources/gamedb.yaml"
+  },
+  "Qbert/SLUS-00904": {
+    "game_id": "SLUS-00904",
+    "region": "NTSC-U",
+    "title": "Q-bert",
+    "cover_name": "Q-bert (USA)",
+    "status": "metadata-cross-checked",
+    "evidence_url": "https://github.com/stenzek/duckstation/blob/bb34ef3dac7611c7ba206c0eba28e27086819af2/data/resources/gamedb.yaml"
+  },
+  "Quake II/SLUS-00757": {
+    "game_id": "SLUS-00757",
+    "region": "NTSC-U",
+    "title": "Quake II",
+    "cover_name": "Quake II (USA)",
+    "status": "metadata-cross-checked",
+    "evidence_url": "https://github.com/stenzek/duckstation/blob/bb34ef3dac7611c7ba206c0eba28e27086819af2/data/resources/gamedb.yaml"
+  },
+  "R-Type Delta/SLUS-00877": {
+    "game_id": "SLUS-00877",
+    "region": "NTSC-U",
+    "title": "R-Type Delta",
+    "cover_name": "R-Type Delta (USA)",
+    "status": "metadata-cross-checked",
+    "evidence_url": "https://github.com/stenzek/duckstation/blob/bb34ef3dac7611c7ba206c0eba28e27086819af2/data/resources/gamedb.yaml"
+  },
+  "Rage Racer/SLUS-00403": {
+    "game_id": "SLUS-00403",
+    "region": "NTSC-U",
+    "title": "Rage Racer",
+    "cover_name": "Rage Racer (USA)",
+    "status": "metadata-cross-checked",
+    "evidence_url": "https://github.com/stenzek/duckstation/blob/bb34ef3dac7611c7ba206c0eba28e27086819af2/data/resources/gamedb.yaml"
+  },
+  "Rat Attack!/SLUS-00656": {
+    "game_id": "SLUS-00656",
+    "region": "NTSC-U",
+    "title": "Rat Attack!",
+    "cover_name": "Rat Attack! (USA)",
+    "status": "metadata-cross-checked",
+    "evidence_url": "https://github.com/stenzek/duckstation/blob/bb34ef3dac7611c7ba206c0eba28e27086819af2/data/resources/gamedb.yaml"
+  },
+  "Rayman 2 The Great Escape/SLUS-01235": {
+    "game_id": "SLUS-01235",
+    "region": "NTSC-U",
+    "title": "Rayman 2 - The Great Escape",
+    "cover_name": "Rayman 2 - The Great Escape (USA) (En,Fr,Es)",
+    "status": "metadata-cross-checked",
+    "evidence_url": "https://github.com/stenzek/duckstation/blob/bb34ef3dac7611c7ba206c0eba28e27086819af2/data/resources/gamedb.yaml"
+  },
+  "Rayman Rush/SLUS-01458": {
+    "game_id": "SLUS-01458",
+    "region": "NTSC-U",
+    "title": "Rayman Rush",
+    "cover_name": "Rayman Rush (USA)",
+    "status": "metadata-cross-checked",
+    "evidence_url": "https://github.com/stenzek/duckstation/blob/bb34ef3dac7611c7ba206c0eba28e27086819af2/data/resources/gamedb.yaml"
+  },
+  "Rayman/SLUS-00005": {
+    "game_id": "SLUS-00005",
+    "region": "NTSC-U",
+    "title": "Rayman",
+    "cover_name": "Rayman (USA)",
+    "status": "metadata-cross-checked",
+    "evidence_url": "https://github.com/stenzek/duckstation/blob/bb34ef3dac7611c7ba206c0eba28e27086819af2/data/resources/gamedb.yaml"
+  },
+  "Razor Racing/SLUS-01410": {
+    "game_id": "SLUS-01410",
+    "region": "NTSC-U",
+    "title": "Razor Racing",
+    "cover_name": "Razor Racing (USA)",
+    "status": "metadata-cross-checked",
+    "evidence_url": "https://github.com/stenzek/duckstation/blob/bb34ef3dac7611c7ba206c0eba28e27086819af2/data/resources/gamedb.yaml"
+  },
+  "Ready 2 Rumble Boxing Round 2/SLUS-01147": {
+    "game_id": "SLUS-01147",
+    "region": "NTSC-U",
+    "title": "Ready 2 Rumble Boxing - Round 2",
+    "cover_name": "Ready 2 Rumble Boxing - Round 2 (USA)",
+    "status": "metadata-cross-checked",
+    "evidence_url": "https://github.com/stenzek/duckstation/blob/bb34ef3dac7611c7ba206c0eba28e27086819af2/data/resources/gamedb.yaml"
+  },
+  "Reloaded/SLUS-00382": {
+    "game_id": "SLUS-00382",
+    "region": "NTSC-U",
+    "title": "Re-Loaded - The Hardcore Sequel",
+    "cover_name": "Re-Loaded - The Hardcore Sequel (USA)",
+    "status": "metadata-cross-checked",
+    "evidence_url": "https://github.com/stenzek/duckstation/blob/bb34ef3dac7611c7ba206c0eba28e27086819af2/data/resources/gamedb.yaml"
+  },
+  "Resident Evil 2 Dual Shock ED/SLUS-00421": {
+    "game_id": "SLUS-00421",
+    "region": "NTSC-U",
+    "title": "Resident Evil 2",
+    "cover_name": "Resident Evil 2 (USA) (Disc 1)",
+    "status": "metadata-cross-checked",
+    "evidence_url": "https://github.com/stenzek/duckstation/blob/bb34ef3dac7611c7ba206c0eba28e27086819af2/data/resources/gamedb.yaml"
+  },
+  "Resident Evil 3 Nemesis/SLUS-00923": {
+    "game_id": "SLUS-00923",
+    "region": "NTSC-U",
+    "title": "Resident Evil 3 - Nemesis",
+    "cover_name": "Resident Evil 3 - Nemesis (USA)",
+    "status": "metadata-cross-checked",
+    "evidence_url": "https://github.com/stenzek/duckstation/blob/bb34ef3dac7611c7ba206c0eba28e27086819af2/data/resources/gamedb.yaml"
+  },
+  "Resident Evil Survivor/SLUS-01087": {
+    "game_id": "SLUS-01087",
+    "region": "NTSC-U",
+    "title": "Resident Evil - Survivor",
+    "cover_name": "Resident Evil - Survivor (USA)",
+    "status": "metadata-cross-checked",
+    "evidence_url": "https://github.com/stenzek/duckstation/blob/bb34ef3dac7611c7ba206c0eba28e27086819af2/data/resources/gamedb.yaml"
+  },
+  "Resident Evil/SLUS-00170": {
+    "game_id": "SLUS-00170",
+    "region": "NTSC-U",
+    "title": "Resident Evil",
+    "cover_name": "Resident Evil (USA)",
+    "status": "metadata-cross-checked",
+    "evidence_url": "https://github.com/stenzek/duckstation/blob/bb34ef3dac7611c7ba206c0eba28e27086819af2/data/resources/gamedb.yaml"
+  },
+  "Rhapsody A Musical Adventure/SLUS-01073": {
+    "game_id": "SLUS-01073",
+    "region": "NTSC-U",
+    "title": "Rhapsody - A Musical Adventure",
+    "cover_name": "Rhapsody - A Musical Adventure (USA)",
+    "status": "metadata-cross-checked",
+    "evidence_url": "https://github.com/stenzek/duckstation/blob/bb34ef3dac7611c7ba206c0eba28e27086819af2/data/resources/gamedb.yaml"
+  },
+  "Ridge Racer Revolution/SLUS-00214": {
+    "game_id": "SLUS-00214",
+    "region": "NTSC-U",
+    "title": "Ridge Racer Revolution",
+    "cover_name": "Ridge Racer Revolution (USA)",
+    "status": "metadata-cross-checked",
+    "evidence_url": "https://github.com/stenzek/duckstation/blob/bb34ef3dac7611c7ba206c0eba28e27086819af2/data/resources/gamedb.yaml"
+  },
+  "Ridge Racer Type 4/SLUS-00797": {
+    "game_id": "SLUS-00797",
+    "region": "NTSC-U",
+    "title": "R4 - Ridge Racer Type 4",
+    "cover_name": "R4 - Ridge Racer Type 4 (USA)",
+    "status": "metadata-cross-checked",
+    "evidence_url": "https://github.com/stenzek/duckstation/blob/bb34ef3dac7611c7ba206c0eba28e27086819af2/data/resources/gamedb.yaml"
+  },
+  "Ridge Racer/SCUS-94300": {
+    "game_id": "SCUS-94300",
+    "region": "NTSC-U",
+    "title": "Ridge Racer",
+    "cover_name": "Ridge Racer (USA)",
+    "status": "metadata-cross-checked",
+    "evidence_url": "https://github.com/stenzek/duckstation/blob/bb34ef3dac7611c7ba206c0eba28e27086819af2/data/resources/gamedb.yaml"
+  },
+  "Rival Schools/SLUS-00681": {
+    "game_id": "SLUS-00681",
+    "region": "NTSC-U",
+    "title": "Rival Schools - United by Fate",
+    "cover_name": "Rival Schools - United by Fate (USA) (Disc 1) (Arcade Disc)",
+    "status": "metadata-cross-checked",
+    "evidence_url": "https://github.com/stenzek/duckstation/blob/bb34ef3dac7611c7ba206c0eba28e27086819af2/data/resources/gamedb.yaml"
+  },
+  "Rival Schools/SLUS-00771": {
+    "game_id": "SLUS-00771",
+    "region": "NTSC-U",
+    "title": "Rival Schools - United by Fate",
+    "cover_name": "Rival Schools - United by Fate (USA) (Disc 2) (Evolution Disc)",
+    "status": "metadata-cross-checked",
+    "evidence_url": "https://github.com/stenzek/duckstation/blob/bb34ef3dac7611c7ba206c0eba28e27086819af2/data/resources/gamedb.yaml"
+  },
+  "Road Rash 3D/SLUS-00524": {
+    "game_id": "SLUS-00524",
+    "region": "NTSC-U",
+    "title": "Road Rash 3D",
+    "cover_name": "Road Rash 3D (USA)",
+    "status": "metadata-cross-checked",
+    "evidence_url": "https://github.com/stenzek/duckstation/blob/bb34ef3dac7611c7ba206c0eba28e27086819af2/data/resources/gamedb.yaml"
+  },
+  "Road Rash Jailbreak/SLUS-01053": {
+    "game_id": "SLUS-01053",
+    "region": "NTSC-U",
+    "title": "Road Rash - Jailbreak",
+    "cover_name": "Road Rash - Jailbreak (USA)",
+    "status": "metadata-cross-checked",
+    "evidence_url": "https://github.com/stenzek/duckstation/blob/bb34ef3dac7611c7ba206c0eba28e27086819af2/data/resources/gamedb.yaml"
+  },
+  "Robo Pit/SLUS-00316": {
+    "game_id": "SLUS-00316",
+    "region": "NTSC-U",
+    "title": "Robo Pit",
+    "cover_name": "Robo Pit (USA)",
+    "status": "metadata-cross-checked",
+    "evidence_url": "https://github.com/stenzek/duckstation/blob/bb34ef3dac7611c7ba206c0eba28e27086819af2/data/resources/gamedb.yaml"
+  },
+  "Rock 'Em Sock 'Em Robots Arena/SLUS-01124": {
+    "game_id": "SLUS-01124",
+    "region": "NTSC-U",
+    "title": "Rock 'Em Sock 'Em Robots Arena",
+    "cover_name": "Rock 'Em Sock 'Em Robots Arena (USA)",
+    "status": "metadata-cross-checked",
+    "evidence_url": "https://github.com/stenzek/duckstation/blob/bb34ef3dac7611c7ba206c0eba28e27086819af2/data/resources/gamedb.yaml"
+  },
+  "RockMan 1 (Japan)/SLPS-02220": {
+    "game_id": "SLPS-02220",
+    "region": "NTSC-J",
+    "title": "RockMan 1 (Japan)",
+    "cover_name": "RockMan 1 (Japan)",
+    "status": "source-mapped",
+    "evidence_url": "https://github.com/Pezz82/MemCard-Pro-Packs/tree/87f07b48ae0a1ec9835595d219daa44023eadb94/Individual%20Games"
+  },
+  "RockMan X3 (Japan)/SLPS-00283": {
+    "game_id": "SLPS-00283",
+    "region": "NTSC-J",
+    "title": "Rockman X3",
+    "cover_name": "Rockman X3 (Japan)",
+    "status": "metadata-cross-checked",
+    "evidence_url": "https://github.com/stenzek/duckstation/blob/bb34ef3dac7611c7ba206c0eba28e27086819af2/data/resources/gamedb.yaml"
+  },
+  "Rockman 4 (Japan)/SLPS-02324": {
+    "game_id": "SLPS-02324",
+    "region": "NTSC-J",
+    "title": "Rockman 4 (Japan)",
+    "cover_name": "Rockman 4 (Japan)",
+    "status": "source-mapped",
+    "evidence_url": "https://github.com/Pezz82/MemCard-Pro-Packs/tree/87f07b48ae0a1ec9835595d219daa44023eadb94/Individual%20Games"
+  },
+  "Rollcage Stage 2/SLUS-00867": {
+    "game_id": "SLUS-00867",
+    "region": "NTSC-U",
+    "title": "Rollcage Stage II",
+    "cover_name": "Rollcage Stage II (USA)",
+    "status": "metadata-cross-checked",
+    "evidence_url": "https://github.com/stenzek/duckstation/blob/bb34ef3dac7611c7ba206c0eba28e27086819af2/data/resources/gamedb.yaml"
+  },
+  "SaGa Frontier 2/SLUS-00933": {
+    "game_id": "SLUS-00933",
+    "region": "NTSC-U",
+    "title": "SaGa Frontier 2",
+    "cover_name": "SaGa Frontier 2 (USA)",
+    "status": "metadata-cross-checked",
+    "evidence_url": "https://github.com/stenzek/duckstation/blob/bb34ef3dac7611c7ba206c0eba28e27086819af2/data/resources/gamedb.yaml"
+  },
+  "Saga Frontier/SCUS-94230": {
+    "game_id": "SCUS-94230",
+    "region": "NTSC-U",
+    "title": "SaGa Frontier",
+    "cover_name": "SaGa Frontier (USA)",
+    "status": "metadata-cross-checked",
+    "evidence_url": "https://github.com/stenzek/duckstation/blob/bb34ef3dac7611c7ba206c0eba28e27086819af2/data/resources/gamedb.yaml"
+  },
+  "Samurai Shodown Warriors Rage/SLUS-01039": {
+    "game_id": "SLUS-01039",
+    "region": "NTSC-U",
+    "title": "Samurai Shodown - Warriors Rage",
+    "cover_name": "Samurai Shodown - Warriors Rage (USA)",
+    "status": "metadata-cross-checked",
+    "evidence_url": "https://github.com/stenzek/duckstation/blob/bb34ef3dac7611c7ba206c0eba28e27086819af2/data/resources/gamedb.yaml"
+  },
+  "Scooby-Doo and the Cyber Chase/SLUS-01396": {
+    "game_id": "SLUS-01396",
+    "region": "NTSC-U",
+    "title": "Scooby-Doo and the Cyber Chase",
+    "cover_name": "Scooby-Doo and the Cyber Chase (USA)",
+    "status": "metadata-cross-checked",
+    "evidence_url": "https://github.com/stenzek/duckstation/blob/bb34ef3dac7611c7ba206c0eba28e27086819af2/data/resources/gamedb.yaml"
+  },
+  "Shadow Madness/SLUS-00468": {
+    "game_id": "SLUS-00468",
+    "region": "NTSC-U",
+    "title": "Shadow Madness",
+    "cover_name": "Shadow Madness (USA) (Disc 1)",
+    "status": "metadata-cross-checked",
+    "evidence_url": "https://github.com/stenzek/duckstation/blob/bb34ef3dac7611c7ba206c0eba28e27086819af2/data/resources/gamedb.yaml"
+  },
+  "Shooter Space Shot/SLUS-01308": {
+    "game_id": "SLUS-01308",
+    "region": "NTSC-U",
+    "title": "Space Shot",
+    "cover_name": "Space Shot (USA)",
+    "status": "metadata-cross-checked",
+    "evidence_url": "https://github.com/stenzek/duckstation/blob/bb34ef3dac7611c7ba206c0eba28e27086819af2/data/resources/gamedb.yaml"
+  },
+  "Silent Bomber/SLUS-00902": {
+    "game_id": "SLUS-00902",
+    "region": "NTSC-U",
+    "title": "Silent Bomber",
+    "cover_name": "Silent Bomber (USA)",
+    "status": "metadata-cross-checked",
+    "evidence_url": "https://github.com/stenzek/duckstation/blob/bb34ef3dac7611c7ba206c0eba28e27086819af2/data/resources/gamedb.yaml"
+  },
+  "Silent Hill/SLUS-00707": {
+    "game_id": "SLUS-00707",
+    "region": "NTSC-U",
+    "title": "Silent Hill",
+    "cover_name": "Silent Hill (USA)",
+    "status": "metadata-cross-checked",
+    "evidence_url": "https://github.com/stenzek/duckstation/blob/bb34ef3dac7611c7ba206c0eba28e27086819af2/data/resources/gamedb.yaml"
+  },
+  "Silhouette Mirage/SLUS-00728": {
+    "game_id": "SLUS-00728",
+    "region": "NTSC-U",
+    "title": "Silhouette Mirage",
+    "cover_name": "Silhouette Mirage (USA)",
+    "status": "metadata-cross-checked",
+    "evidence_url": "https://github.com/stenzek/duckstation/blob/bb34ef3dac7611c7ba206c0eba28e27086819af2/data/resources/gamedb.yaml"
+  },
+  "Silverload/SLUS-00050": {
+    "game_id": "SLUS-00050",
+    "region": "NTSC-U",
+    "title": "Silverload",
+    "cover_name": "Silverload (USA)",
+    "status": "metadata-cross-checked",
+    "evidence_url": "https://github.com/stenzek/duckstation/blob/bb34ef3dac7611c7ba206c0eba28e27086819af2/data/resources/gamedb.yaml"
+  },
+  "Smurf Racer!/SLUS-01359": {
+    "game_id": "SLUS-01359",
+    "region": "NTSC-U",
+    "title": "Smurf Racer!",
+    "cover_name": "Smurf Racer! (USA) (En,Fr,Es)",
+    "status": "metadata-cross-checked",
+    "evidence_url": "https://github.com/stenzek/duckstation/blob/bb34ef3dac7611c7ba206c0eba28e27086819af2/data/resources/gamedb.yaml"
+  },
+  "Soul Blade/SLUS-00240": {
+    "game_id": "SLUS-00240",
+    "region": "NTSC-U",
+    "title": "Soul Blade",
+    "cover_name": "Soul Blade (USA)",
+    "status": "metadata-cross-checked",
+    "evidence_url": "https://github.com/stenzek/duckstation/blob/bb34ef3dac7611c7ba206c0eba28e27086819af2/data/resources/gamedb.yaml"
+  },
+  "Soul Edge (Japan)/SLPS-00555": {
+    "game_id": "SLPS-00555",
+    "region": "NTSC-J",
+    "title": "Soul Edge",
+    "cover_name": "Soul Edge (Japan)",
+    "status": "metadata-cross-checked",
+    "evidence_url": "https://github.com/stenzek/duckstation/blob/bb34ef3dac7611c7ba206c0eba28e27086819af2/data/resources/gamedb.yaml"
+  },
+  "Soul of the Samurai/SLUS-00822": {
+    "game_id": "SLUS-00822",
+    "region": "NTSC-U",
+    "title": "Soul of the Samurai",
+    "cover_name": "Soul of the Samurai (USA)",
+    "status": "metadata-cross-checked",
+    "evidence_url": "https://github.com/stenzek/duckstation/blob/bb34ef3dac7611c7ba206c0eba28e27086819af2/data/resources/gamedb.yaml"
+  },
+  "South Park Rally/SLUS-00984": {
+    "game_id": "SLUS-00984",
+    "region": "NTSC-U",
+    "title": "South Park Rally",
+    "cover_name": "South Park Rally (USA)",
+    "status": "metadata-cross-checked",
+    "evidence_url": "https://github.com/stenzek/duckstation/blob/bb34ef3dac7611c7ba206c0eba28e27086819af2/data/resources/gamedb.yaml"
+  },
+  "South Park/SLUS-00936": {
+    "game_id": "SLUS-00936",
+    "region": "NTSC-U",
+    "title": "South Park",
+    "cover_name": "South Park (USA)",
+    "status": "metadata-cross-checked",
+    "evidence_url": "https://github.com/stenzek/duckstation/blob/bb34ef3dac7611c7ba206c0eba28e27086819af2/data/resources/gamedb.yaml"
+  },
+  "Soviet Strike/SLUS-00061": {
+    "game_id": "SLUS-00061",
+    "region": "NTSC-U",
+    "title": "Soviet Strike",
+    "cover_name": "Soviet Strike (USA)",
+    "status": "metadata-cross-checked",
+    "evidence_url": "https://github.com/stenzek/duckstation/blob/bb34ef3dac7611c7ba206c0eba28e27086819af2/data/resources/gamedb.yaml"
+  },
+  "Space Invaders/SLUS-00928": {
+    "game_id": "SLUS-00928",
+    "region": "NTSC-U",
+    "title": "Space Invaders",
+    "cover_name": "Space Invaders (USA)",
+    "status": "metadata-cross-checked",
+    "evidence_url": "https://github.com/stenzek/duckstation/blob/bb34ef3dac7611c7ba206c0eba28e27086819af2/data/resources/gamedb.yaml"
+  },
+  "Spawn The Eternal/SCUS-94204": {
+    "game_id": "SCUS-94204",
+    "region": "NTSC-U",
+    "title": "Spawn - The Eternal",
+    "cover_name": "Spawn - The Eternal (USA)",
+    "status": "metadata-cross-checked",
+    "evidence_url": "https://github.com/stenzek/duckstation/blob/bb34ef3dac7611c7ba206c0eba28e27086819af2/data/resources/gamedb.yaml"
+  },
+  "Spider-Man 2/SLUS-01378": {
+    "game_id": "SLUS-01378",
+    "region": "NTSC-U",
+    "title": "Spider-Man 2 - Enter - Electro",
+    "cover_name": "Spider-Man 2 - Enter - Electro (USA)",
+    "status": "metadata-cross-checked",
+    "evidence_url": "https://github.com/stenzek/duckstation/blob/bb34ef3dac7611c7ba206c0eba28e27086819af2/data/resources/gamedb.yaml"
+  },
+  "Spider-Man/SLUS-00875": {
+    "game_id": "SLUS-00875",
+    "region": "NTSC-U",
+    "title": "Spider-Man",
+    "cover_name": "Spider-Man (USA)",
+    "status": "metadata-cross-checked",
+    "evidence_url": "https://github.com/stenzek/duckstation/blob/bb34ef3dac7611c7ba206c0eba28e27086819af2/data/resources/gamedb.yaml"
+  },
+  "Spyro 2/SCUS-94425": {
+    "game_id": "SCUS-94425",
+    "region": "NTSC-U",
+    "title": "Spyro 2 - Ripto's Rage!",
+    "cover_name": "Spyro 2 - Ripto's Rage! (USA)",
+    "status": "metadata-cross-checked",
+    "evidence_url": "https://github.com/stenzek/duckstation/blob/bb34ef3dac7611c7ba206c0eba28e27086819af2/data/resources/gamedb.yaml"
+  },
+  "Spyro 3/SCUS-94467": {
+    "game_id": "SCUS-94467",
+    "region": "NTSC-U",
+    "title": "Spyro - Year of the Dragon",
+    "cover_name": "Spyro - Year of the Dragon (USA)",
+    "status": "metadata-cross-checked",
+    "evidence_url": "https://github.com/stenzek/duckstation/blob/bb34ef3dac7611c7ba206c0eba28e27086819af2/data/resources/gamedb.yaml"
+  },
+  "Spyro the Dragon/SCUS-94228": {
+    "game_id": "SCUS-94228",
+    "region": "NTSC-U",
+    "title": "Spyro the Dragon",
+    "cover_name": "Spyro the Dragon (USA)",
+    "status": "metadata-cross-checked",
+    "evidence_url": "https://github.com/stenzek/duckstation/blob/bb34ef3dac7611c7ba206c0eba28e27086819af2/data/resources/gamedb.yaml"
+  },
+  "Star Gladiator Episode I/SLUS-00372": {
+    "game_id": "SLUS-00372",
+    "region": "NTSC-U",
+    "title": "Star Gladiator - Episode I - Final Crusade",
+    "cover_name": "Star Gladiator - Episode I - Final Crusade (USA)",
+    "status": "metadata-cross-checked",
+    "evidence_url": "https://github.com/stenzek/duckstation/blob/bb34ef3dac7611c7ba206c0eba28e27086819af2/data/resources/gamedb.yaml"
+  },
+  "Star Ocean The Second Story/SCUS-94421": {
+    "game_id": "SCUS-94421",
+    "region": "NTSC-U",
+    "title": "Star Ocean - The Second Story",
+    "cover_name": "Star Ocean - The Second Story (USA) (Disc 1)",
+    "status": "metadata-cross-checked",
+    "evidence_url": "https://github.com/stenzek/duckstation/blob/bb34ef3dac7611c7ba206c0eba28e27086819af2/data/resources/gamedb.yaml"
+  },
+  "Star Sweep/SLUS-01307": {
+    "game_id": "SLUS-01307",
+    "region": "NTSC-U",
+    "title": "Puzzle Star Sweep",
+    "cover_name": "Puzzle Star Sweep (USA)",
+    "status": "metadata-cross-checked",
+    "evidence_url": "https://github.com/stenzek/duckstation/blob/bb34ef3dac7611c7ba206c0eba28e27086819af2/data/resources/gamedb.yaml"
+  },
+  "Star Trek Invasion/SLUS-00924": {
+    "game_id": "SLUS-00924",
+    "region": "NTSC-U",
+    "title": "Star Trek - Invasion",
+    "cover_name": "Star Trek - Invasion (USA)",
+    "status": "metadata-cross-checked",
+    "evidence_url": "https://github.com/stenzek/duckstation/blob/bb34ef3dac7611c7ba206c0eba28e27086819af2/data/resources/gamedb.yaml"
+  },
+  "Star Wars - Dark Forces/SLUS-00297": {
+    "game_id": "SLUS-00297",
+    "region": "NTSC-U",
+    "title": "Star Wars - Dark Forces",
+    "cover_name": "Star Wars - Dark Forces (USA)",
+    "status": "metadata-cross-checked",
+    "evidence_url": "https://github.com/stenzek/duckstation/blob/bb34ef3dac7611c7ba206c0eba28e27086819af2/data/resources/gamedb.yaml"
+  },
+  "Star Wars Demolition/SLUS-01183": {
+    "game_id": "SLUS-01183",
+    "region": "NTSC-U",
+    "title": "Star Wars - Demolition",
+    "cover_name": "Star Wars - Demolition (USA)",
+    "status": "metadata-cross-checked",
+    "evidence_url": "https://github.com/stenzek/duckstation/blob/bb34ef3dac7611c7ba206c0eba28e27086819af2/data/resources/gamedb.yaml"
+  },
+  "Star Wars Episode I Jedi Power Battles/SLUS-01046": {
+    "game_id": "SLUS-01046",
+    "region": "NTSC-U",
+    "title": "Star Wars - Episode I - Jedi Power Battles",
+    "cover_name": "Star Wars - Episode I - Jedi Power Battles (USA)",
+    "status": "metadata-cross-checked",
+    "evidence_url": "https://github.com/stenzek/duckstation/blob/bb34ef3dac7611c7ba206c0eba28e27086819af2/data/resources/gamedb.yaml"
+  },
+  "Star Wars Masters of Teras Kasi/SLUS-00562": {
+    "game_id": "SLUS-00562",
+    "region": "NTSC-U",
+    "title": "Star Wars - Masters of Teras Kasi",
+    "cover_name": "Star Wars - Masters of Teras Kasi (USA)",
+    "status": "metadata-cross-checked",
+    "evidence_url": "https://github.com/stenzek/duckstation/blob/bb34ef3dac7611c7ba206c0eba28e27086819af2/data/resources/gamedb.yaml"
+  },
+  "Star Wars Rebel Assault II/SLUS-00381": {
+    "game_id": "SLUS-00381",
+    "region": "NTSC-U",
+    "title": "Star Wars - Rebel Assault II - The Hidden Empire",
+    "cover_name": "Star Wars - Rebel Assault II - The Hidden Empire (USA) (Disc 1)",
+    "status": "metadata-cross-checked",
+    "evidence_url": "https://github.com/stenzek/duckstation/blob/bb34ef3dac7611c7ba206c0eba28e27086819af2/data/resources/gamedb.yaml"
+  },
+  "Street Fighter Alpha 2/SLUS-00258": {
+    "game_id": "SLUS-00258",
+    "region": "NTSC-U",
+    "title": "Street Fighter Alpha 2",
+    "cover_name": "Street Fighter Alpha 2 (USA)",
+    "status": "metadata-cross-checked",
+    "evidence_url": "https://github.com/stenzek/duckstation/blob/bb34ef3dac7611c7ba206c0eba28e27086819af2/data/resources/gamedb.yaml"
+  },
+  "Street Fighter Alpha 3/SLUS-00821": {
+    "game_id": "SLUS-00821",
+    "region": "NTSC-U",
+    "title": "Street Fighter Alpha 3",
+    "cover_name": "Street Fighter Alpha 3 (USA)",
+    "status": "metadata-cross-checked",
+    "evidence_url": "https://github.com/stenzek/duckstation/blob/bb34ef3dac7611c7ba206c0eba28e27086819af2/data/resources/gamedb.yaml"
+  },
+  "Street Fighter Alpha/SLUS-00197": {
+    "game_id": "SLUS-00197",
+    "region": "NTSC-U",
+    "title": "Street Fighter Alpha - Warriors' Dreams",
+    "cover_name": "Street Fighter Alpha - Warriors' Dreams (USA)",
+    "status": "metadata-cross-checked",
+    "evidence_url": "https://github.com/stenzek/duckstation/blob/bb34ef3dac7611c7ba206c0eba28e27086819af2/data/resources/gamedb.yaml"
+  },
+  "Street Fighter Collection 2/SLUS-00746": {
+    "game_id": "SLUS-00746",
+    "region": "NTSC-U",
+    "title": "Street Fighter Collection 2",
+    "cover_name": "Street Fighter Collection 2 (USA)",
+    "status": "metadata-cross-checked",
+    "evidence_url": "https://github.com/stenzek/duckstation/blob/bb34ef3dac7611c7ba206c0eba28e27086819af2/data/resources/gamedb.yaml"
+  },
+  "Street Fighter EX Plus Alpha/SLUS-00548": {
+    "game_id": "SLUS-00548",
+    "region": "NTSC-U",
+    "title": "Street Fighter EX Plus Alpha",
+    "cover_name": "Street Fighter EX Plus Alpha (USA)",
+    "status": "metadata-cross-checked",
+    "evidence_url": "https://github.com/stenzek/duckstation/blob/bb34ef3dac7611c7ba206c0eba28e27086819af2/data/resources/gamedb.yaml"
+  },
+  "Street Fighter EX2 Plus/SLUS-01105": {
+    "game_id": "SLUS-01105",
+    "region": "NTSC-U",
+    "title": "Street Fighter EX2 Plus",
+    "cover_name": "Street Fighter EX2 Plus (USA)",
+    "status": "metadata-cross-checked",
+    "evidence_url": "https://github.com/stenzek/duckstation/blob/bb34ef3dac7611c7ba206c0eba28e27086819af2/data/resources/gamedb.yaml"
+  },
+  "Street Sk8er/SLUS-00818": {
+    "game_id": "SLUS-00818",
+    "region": "NTSC-U",
+    "title": "Street Sk8er",
+    "cover_name": "Street Sk8er (USA)",
+    "status": "metadata-cross-checked",
+    "evidence_url": "https://github.com/stenzek/duckstation/blob/bb34ef3dac7611c7ba206c0eba28e27086819af2/data/resources/gamedb.yaml"
+  },
+  "Strider 2/SLUS-01163": {
+    "game_id": "SLUS-01163",
+    "region": "NTSC-U",
+    "title": "Strider 2",
+    "cover_name": "Strider 2 (USA)",
+    "status": "metadata-cross-checked",
+    "evidence_url": "https://github.com/stenzek/duckstation/blob/bb34ef3dac7611c7ba206c0eba28e27086819af2/data/resources/gamedb.yaml"
+  },
+  "Suikoden 2/SLUS-00958": {
+    "game_id": "SLUS-00958",
+    "region": "NTSC-U",
+    "title": "Suikoden II",
+    "cover_name": "Suikoden II (USA)",
+    "status": "metadata-cross-checked",
+    "evidence_url": "https://github.com/stenzek/duckstation/blob/bb34ef3dac7611c7ba206c0eba28e27086819af2/data/resources/gamedb.yaml"
+  },
+  "Suikoden/SLUS-00292": {
+    "game_id": "SLUS-00292",
+    "region": "NTSC-U",
+    "title": "Suikoden",
+    "cover_name": "Suikoden (USA)",
+    "status": "metadata-cross-checked",
+    "evidence_url": "https://github.com/stenzek/duckstation/blob/bb34ef3dac7611c7ba206c0eba28e27086819af2/data/resources/gamedb.yaml"
+  },
+  "Super Puzzle Fighter II Turbo/SLUS-00418": {
+    "game_id": "SLUS-00418",
+    "region": "NTSC-U",
+    "title": "Super Puzzle Fighter II Turbo",
+    "cover_name": "Super Puzzle Fighter II Turbo (USA)",
+    "status": "metadata-cross-checked",
+    "evidence_url": "https://github.com/stenzek/duckstation/blob/bb34ef3dac7611c7ba206c0eba28e27086819af2/data/resources/gamedb.yaml"
+  },
+  "Superstar Dance Club #1 Hits!!!/SLUS-01493": {
+    "game_id": "SLUS-01493",
+    "region": "NTSC-U",
+    "title": "Superstar Dance Club - 1 Hits!!!",
+    "cover_name": "Superstar Dance Club - 1 Hits!!! (USA)",
+    "status": "metadata-cross-checked",
+    "evidence_url": "https://github.com/stenzek/duckstation/blob/bb34ef3dac7611c7ba206c0eba28e27086819af2/data/resources/gamedb.yaml"
+  },
+  "Syphon Filter 2/SCUS-94451": {
+    "game_id": "SCUS-94451",
+    "region": "NTSC-U",
+    "title": "Syphon Filter 2",
+    "cover_name": "Syphon Filter 2 (USA) (Disc 1)",
+    "status": "metadata-cross-checked",
+    "evidence_url": "https://github.com/stenzek/duckstation/blob/bb34ef3dac7611c7ba206c0eba28e27086819af2/data/resources/gamedb.yaml"
+  },
+  "Syphon Filter 3/SCUS-94640": {
+    "game_id": "SCUS-94640",
+    "region": "NTSC-U",
+    "title": "Syphon Filter 3",
+    "cover_name": "Syphon Filter 3 (USA)",
+    "status": "metadata-cross-checked",
+    "evidence_url": "https://github.com/stenzek/duckstation/blob/bb34ef3dac7611c7ba206c0eba28e27086819af2/data/resources/gamedb.yaml"
+  },
+  "Syphon Filter/SCUS-94240": {
+    "game_id": "SCUS-94240",
+    "region": "NTSC-U",
+    "title": "Syphon Filter",
+    "cover_name": "Syphon Filter (USA)",
+    "status": "metadata-cross-checked",
+    "evidence_url": "https://github.com/stenzek/duckstation/blob/bb34ef3dac7611c7ba206c0eba28e27086819af2/data/resources/gamedb.yaml"
+  },
+  "T'ai Fu Wrath of the Tiger/SLUS-00787": {
+    "game_id": "SLUS-00787",
+    "region": "NTSC-U",
+    "title": "T'ai Fu - Wrath of the Tiger",
+    "cover_name": "T'ai Fu - Wrath of the Tiger (USA)",
+    "status": "metadata-cross-checked",
+    "evidence_url": "https://github.com/stenzek/duckstation/blob/bb34ef3dac7611c7ba206c0eba28e27086819af2/data/resources/gamedb.yaml"
+  },
+  "Tactics Ogre/SLUS-00560": {
+    "game_id": "SLUS-00560",
+    "region": "NTSC-U",
+    "title": "Tactics Ogre",
+    "cover_name": "Tactics Ogre (USA)",
+    "status": "metadata-cross-checked",
+    "evidence_url": "https://github.com/stenzek/duckstation/blob/bb34ef3dac7611c7ba206c0eba28e27086819af2/data/resources/gamedb.yaml"
+  },
+  "Tail Concerto/SLUS-00660": {
+    "game_id": "SLUS-00660",
+    "region": "NTSC-U",
+    "title": "Tail Concerto",
+    "cover_name": "Tail Concerto (USA)",
+    "status": "metadata-cross-checked",
+    "evidence_url": "https://github.com/stenzek/duckstation/blob/bb34ef3dac7611c7ba206c0eba28e27086819af2/data/resources/gamedb.yaml"
+  },
+  "Tail of the Sun/SCUS-94607": {
+    "game_id": "SCUS-94607",
+    "region": "NTSC-U",
+    "title": "Tail of the Sun",
+    "cover_name": "Tail of the Sun (USA)",
+    "status": "metadata-cross-checked",
+    "evidence_url": "https://github.com/stenzek/duckstation/blob/bb34ef3dac7611c7ba206c0eba28e27086819af2/data/resources/gamedb.yaml"
+  },
+  "Tales of Destiny II/SLUS-01355": {
+    "game_id": "SLUS-01355",
+    "region": "NTSC-U",
+    "title": "Tales of Destiny II",
+    "cover_name": "Tales of Destiny II (USA) (Disc 1)",
+    "status": "metadata-cross-checked",
+    "evidence_url": "https://github.com/stenzek/duckstation/blob/bb34ef3dac7611c7ba206c0eba28e27086819af2/data/resources/gamedb.yaml"
+  },
+  "Tales of Destiny/SLUS-00626": {
+    "game_id": "SLUS-00626",
+    "region": "NTSC-U",
+    "title": "Tales of Destiny",
+    "cover_name": "Tales of Destiny (USA)",
+    "status": "metadata-cross-checked",
+    "evidence_url": "https://github.com/stenzek/duckstation/blob/bb34ef3dac7611c7ba206c0eba28e27086819af2/data/resources/gamedb.yaml"
+  },
+  "Tarzan/SLUS-01537": {
+    "game_id": "SLUS-01537",
+    "region": "NTSC-U",
+    "title": "Disney's Tarzan (Rerelease)",
+    "cover_name": "Disney's Tarzan (USA) (Rerelease)",
+    "status": "metadata-cross-checked",
+    "evidence_url": "https://github.com/stenzek/duckstation/blob/bb34ef3dac7611c7ba206c0eba28e27086819af2/data/resources/gamedb.yaml"
+  },
+  "Team Buddies (Europe)/SCES-01923": {
+    "game_id": "SCES-01923",
+    "region": "PAL",
+    "title": "Team Buddies",
+    "cover_name": "Team Buddies (Europe) (En,Fr,De)",
+    "status": "metadata-cross-checked",
+    "evidence_url": "https://github.com/stenzek/duckstation/blob/bb34ef3dac7611c7ba206c0eba28e27086819af2/data/resources/gamedb.yaml"
+  },
+  "Tecmo's Deception Invitation to Darkness/SLUS-00340": {
+    "game_id": "SLUS-00340",
+    "region": "NTSC-U",
+    "title": "Tecmo's Deception - Invitation to Darkness",
+    "cover_name": "Tecmo's Deception - Invitation to Darkness (USA)",
+    "status": "metadata-cross-checked",
+    "evidence_url": "https://github.com/stenzek/duckstation/blob/bb34ef3dac7611c7ba206c0eba28e27086819af2/data/resources/gamedb.yaml"
+  },
+  "Tekken/SLUS-00006": {
+    "game_id": "SLUS-00006",
+    "region": "NTSC-U",
+    "title": "Tekken",
+    "cover_name": "Tekken (USA)",
+    "status": "metadata-cross-checked",
+    "evidence_url": "https://github.com/stenzek/duckstation/blob/bb34ef3dac7611c7ba206c0eba28e27086819af2/data/resources/gamedb.yaml"
+  },
+  "Tekken2/SLUS-00213": {
+    "game_id": "SLUS-00213",
+    "region": "NTSC-U",
+    "title": "Tekken 2",
+    "cover_name": "Tekken 2 (USA)",
+    "status": "metadata-cross-checked",
+    "evidence_url": "https://github.com/stenzek/duckstation/blob/bb34ef3dac7611c7ba206c0eba28e27086819af2/data/resources/gamedb.yaml"
+  },
+  "Tekken3/SLUS-00402": {
+    "game_id": "SLUS-00402",
+    "region": "NTSC-U",
+    "title": "Tekken 3",
+    "cover_name": "Tekken 3 (USA)",
+    "status": "metadata-cross-checked",
+    "evidence_url": "https://github.com/stenzek/duckstation/blob/bb34ef3dac7611c7ba206c0eba28e27086819af2/data/resources/gamedb.yaml"
+  },
+  "Tempest X3/SLUS-00283": {
+    "game_id": "SLUS-00283",
+    "region": "NTSC-U",
+    "title": "Tempest X3",
+    "cover_name": "Tempest X3 (USA)",
+    "status": "metadata-cross-checked",
+    "evidence_url": "https://github.com/stenzek/duckstation/blob/bb34ef3dac7611c7ba206c0eba28e27086819af2/data/resources/gamedb.yaml"
+  },
+  "Tenchu 2 Birth of the Stealth Assassins/SLUS-00939": {
+    "game_id": "SLUS-00939",
+    "region": "NTSC-U",
+    "title": "Tenchu 2 - Birth of the Stealth Assassins",
+    "cover_name": "Tenchu 2 - Birth of the Stealth Assassins (USA)",
+    "status": "metadata-cross-checked",
+    "evidence_url": "https://github.com/stenzek/duckstation/blob/bb34ef3dac7611c7ba206c0eba28e27086819af2/data/resources/gamedb.yaml"
+  },
+  "Tenchu Stealth Assassins/SLUS-00706": {
+    "game_id": "SLUS-00706",
+    "region": "NTSC-U",
+    "title": "Tenchu - Stealth Assassins",
+    "cover_name": "Tenchu - Stealth Assassins (USA)",
+    "status": "metadata-cross-checked",
+    "evidence_url": "https://github.com/stenzek/duckstation/blob/bb34ef3dac7611c7ba206c0eba28e27086819af2/data/resources/gamedb.yaml"
+  },
+  "Test Drive 5/SLUS-00610": {
+    "game_id": "SLUS-00610",
+    "region": "NTSC-U",
+    "title": "Test Drive 5",
+    "cover_name": "Test Drive 5 (USA)",
+    "status": "metadata-cross-checked",
+    "evidence_url": "https://github.com/stenzek/duckstation/blob/bb34ef3dac7611c7ba206c0eba28e27086819af2/data/resources/gamedb.yaml"
+  },
+  "Test Drive 6/SLUS-00839": {
+    "game_id": "SLUS-00839",
+    "region": "NTSC-U",
+    "title": "Test Drive 6",
+    "cover_name": "Test Drive 6 (USA)",
+    "status": "metadata-cross-checked",
+    "evidence_url": "https://github.com/stenzek/duckstation/blob/bb34ef3dac7611c7ba206c0eba28e27086819af2/data/resources/gamedb.yaml"
+  },
+  "Tetris Plus/SLUS-00338": {
+    "game_id": "SLUS-00338",
+    "region": "NTSC-U",
+    "title": "Tetris Plus",
+    "cover_name": "Tetris Plus (USA)",
+    "status": "metadata-cross-checked",
+    "evidence_url": "https://github.com/stenzek/duckstation/blob/bb34ef3dac7611c7ba206c0eba28e27086819af2/data/resources/gamedb.yaml"
+  },
+  "The Granstream Saga/SLUS-00597": {
+    "game_id": "SLUS-00597",
+    "region": "NTSC-U",
+    "title": "The Granstream Saga",
+    "cover_name": "Granstream Saga, The (USA)",
+    "status": "metadata-cross-checked",
+    "evidence_url": "https://github.com/stenzek/duckstation/blob/bb34ef3dac7611c7ba206c0eba28e27086819af2/data/resources/gamedb.yaml"
+  },
+  "The Italian Job/SLUS-01457": {
+    "game_id": "SLUS-01457",
+    "region": "NTSC-U",
+    "title": "The Italian Job",
+    "cover_name": "Italian Job, The (USA)",
+    "status": "metadata-cross-checked",
+    "evidence_url": "https://github.com/stenzek/duckstation/blob/bb34ef3dac7611c7ba206c0eba28e27086819af2/data/resources/gamedb.yaml"
+  },
+  "The King of Fighters '95 (Japan)/SLPS-00351": {
+    "game_id": "SLPS-00351",
+    "region": "NTSC-J",
+    "title": "The King of Fighters '95",
+    "cover_name": "King of Fighters '95, The (Japan)",
+    "status": "metadata-cross-checked",
+    "evidence_url": "https://github.com/stenzek/duckstation/blob/bb34ef3dac7611c7ba206c0eba28e27086819af2/data/resources/gamedb.yaml"
+  },
+  "The King of Fighters '97 (Japan)/SLPM-86084": {
+    "game_id": "SLPM-86084",
+    "region": "NTSC-J",
+    "title": "The King of Fighters '97",
+    "cover_name": "King of Fighters '97, The (Japan)",
+    "status": "metadata-cross-checked",
+    "evidence_url": "https://github.com/stenzek/duckstation/blob/bb34ef3dac7611c7ba206c0eba28e27086819af2/data/resources/gamedb.yaml"
+  },
+  "The King of Fighters '98 (Japan)/SLPM-86201": {
+    "game_id": "SLPM-86201",
+    "region": "NTSC-J",
+    "title": "The King of Fighters '98 - Dream Match Never Ends",
+    "cover_name": "King of Fighters '98, The - Dream Match Never Ends (Japan)",
+    "status": "metadata-cross-checked",
+    "evidence_url": "https://github.com/stenzek/duckstation/blob/bb34ef3dac7611c7ba206c0eba28e27086819af2/data/resources/gamedb.yaml"
+  },
+  "The King of Fighters '99 (Japan)/SLPM-86462": {
+    "game_id": "SLPM-86462",
+    "region": "NTSC-J",
+    "title": "The King of Fighters '99",
+    "cover_name": "King of Fighters '99, The (Japan)",
+    "status": "metadata-cross-checked",
+    "evidence_url": "https://github.com/stenzek/duckstation/blob/bb34ef3dac7611c7ba206c0eba28e27086819af2/data/resources/gamedb.yaml"
+  },
+  "The King of Fighters Kyo/SLPM-86095": {
+    "game_id": "SLPM-86095",
+    "region": "NTSC-J",
+    "title": "The King of Fighters Kyo",
+    "cover_name": "King of Fighters Kyo, The (Japan)",
+    "status": "metadata-cross-checked",
+    "evidence_url": "https://github.com/stenzek/duckstation/blob/bb34ef3dac7611c7ba206c0eba28e27086819af2/data/resources/gamedb.yaml"
+  },
+  "The Legend of Dragoon/SCUS-94491": {
+    "game_id": "SCUS-94491",
+    "region": "NTSC-U",
+    "title": "The Legend of Dragoon",
+    "cover_name": "Legend of Dragoon, The (USA) (Disc 1)",
+    "status": "metadata-cross-checked",
+    "evidence_url": "https://github.com/stenzek/duckstation/blob/bb34ef3dac7611c7ba206c0eba28e27086819af2/data/resources/gamedb.yaml"
+  },
+  "The Misadventures of Tron Bonne/SLUS-00896": {
+    "game_id": "SLUS-00896",
+    "region": "NTSC-U",
+    "title": "The Misadventures of Tron Bonne",
+    "cover_name": "Misadventures of Tron Bonne, The (USA)",
+    "status": "metadata-cross-checked",
+    "evidence_url": "https://github.com/stenzek/duckstation/blob/bb34ef3dac7611c7ba206c0eba28e27086819af2/data/resources/gamedb.yaml"
+  },
+  "The Simpsons Wrestling/SLUS-01227": {
+    "game_id": "SLUS-01227",
+    "region": "NTSC-U",
+    "title": "The Simpsons Wrestling",
+    "cover_name": "Simpsons Wrestling, The (USA)",
+    "status": "metadata-cross-checked",
+    "evidence_url": "https://github.com/stenzek/duckstation/blob/bb34ef3dac7611c7ba206c0eba28e27086819af2/data/resources/gamedb.yaml"
+  },
+  "The Wild Thornberrys Animal Adventures/SLUS-01128": {
+    "game_id": "SLUS-01128",
+    "region": "NTSC-U",
+    "title": "The Wild Thornberrys - Animal Adventures",
+    "cover_name": "Wild Thornberrys, The - Animal Adventures (USA)",
+    "status": "metadata-cross-checked",
+    "evidence_url": "https://github.com/stenzek/duckstation/blob/bb34ef3dac7611c7ba206c0eba28e27086819af2/data/resources/gamedb.yaml"
+  },
+  "This Is Football 2 (Europe)/SCES-03070": {
+    "game_id": "SCES-03070",
+    "region": "PAL",
+    "title": "This Is Football 2",
+    "cover_name": "This Is Football 2 (Europe)",
+    "status": "metadata-cross-checked",
+    "evidence_url": "https://github.com/stenzek/duckstation/blob/bb34ef3dac7611c7ba206c0eba28e27086819af2/data/resources/gamedb.yaml"
+  },
+  "Thousand Arms/SLUS-00845": {
+    "game_id": "SLUS-00845",
+    "region": "NTSC-U",
+    "title": "Thousand Arms",
+    "cover_name": "Thousand Arms (USA) (Disc 1)",
+    "status": "metadata-cross-checked",
+    "evidence_url": "https://github.com/stenzek/duckstation/blob/bb34ef3dac7611c7ba206c0eba28e27086819af2/data/resources/gamedb.yaml"
+  },
+  "Thrasher Presents Skate and Destroy/SLUS-00935": {
+    "game_id": "SLUS-00935",
+    "region": "NTSC-U",
+    "title": "Thrasher - Skate and Destroy",
+    "cover_name": "Thrasher - Skate and Destroy (USA)",
+    "status": "metadata-cross-checked",
+    "evidence_url": "https://github.com/stenzek/duckstation/blob/bb34ef3dac7611c7ba206c0eba28e27086819af2/data/resources/gamedb.yaml"
+  },
+  "Threads of Fate/SLUS-01019": {
+    "game_id": "SLUS-01019",
+    "region": "NTSC-U",
+    "title": "Threads of Fate",
+    "cover_name": "Threads of Fate (USA)",
+    "status": "metadata-cross-checked",
+    "evidence_url": "https://github.com/stenzek/duckstation/blob/bb34ef3dac7611c7ba206c0eba28e27086819af2/data/resources/gamedb.yaml"
+  },
+  "Thrill Kill/SLUS-00752": {
+    "game_id": "SLUS-00752",
+    "region": "NTSC-U",
+    "title": "Thrill Kill (Beta)",
+    "cover_name": "Thrill Kill (USA) (Beta)",
+    "status": "metadata-cross-checked",
+    "evidence_url": "https://github.com/stenzek/duckstation/blob/bb34ef3dac7611c7ba206c0eba28e27086819af2/data/resources/gamedb.yaml"
+  },
+  "Tintin Destination Adventure (Europe)/SLES-03459": {
+    "game_id": "SLES-03459",
+    "region": "PAL",
+    "title": "Tintin - Destination Adventure",
+    "cover_name": "Tintin - Destination Adventure (Europe) (En,Fr,De,Es,It,Nl,Pt)",
+    "status": "metadata-cross-checked",
+    "evidence_url": "https://github.com/stenzek/duckstation/blob/bb34ef3dac7611c7ba206c0eba28e27086819af2/data/resources/gamedb.yaml"
+  },
+  "Tobal 2 (Japan)/SLPM-86033": {
+    "game_id": "SLPM-86033",
+    "region": "NTSC-J",
+    "title": "Tobal 2 (Japan)",
+    "cover_name": "Tobal 2 (Japan)",
+    "status": "source-mapped",
+    "evidence_url": "https://github.com/Pezz82/MemCard-Pro-Packs/tree/87f07b48ae0a1ec9835595d219daa44023eadb94/Individual%20Games"
+  },
+  "Tobal No. 1/SCUS-94208": {
+    "game_id": "SCUS-94208",
+    "region": "NTSC-U",
+    "title": "Tobal No. 1",
+    "cover_name": "Tobal No. 1 (USA)",
+    "status": "metadata-cross-checked",
+    "evidence_url": "https://github.com/stenzek/duckstation/blob/bb34ef3dac7611c7ba206c0eba28e27086819af2/data/resources/gamedb.yaml"
+  },
+  "Tomb Raider II/SLUS-00437": {
+    "game_id": "SLUS-00437",
+    "region": "NTSC-U",
+    "title": "Tomb Raider II - Starring Lara Croft",
+    "cover_name": "Tomb Raider II - Starring Lara Croft (USA)",
+    "status": "metadata-cross-checked",
+    "evidence_url": "https://github.com/stenzek/duckstation/blob/bb34ef3dac7611c7ba206c0eba28e27086819af2/data/resources/gamedb.yaml"
+  },
+  "Tomb Raider III/SLUS-00691": {
+    "game_id": "SLUS-00691",
+    "region": "NTSC-U",
+    "title": "Tomb Raider III - Adventures of Lara Croft",
+    "cover_name": "Tomb Raider III - Adventures of Lara Croft (USA)",
+    "status": "metadata-cross-checked",
+    "evidence_url": "https://github.com/stenzek/duckstation/blob/bb34ef3dac7611c7ba206c0eba28e27086819af2/data/resources/gamedb.yaml"
+  },
+  "Tomb Raider/SLUS-00152": {
+    "game_id": "SLUS-00152",
+    "region": "NTSC-U",
+    "title": "Tomb Raider",
+    "cover_name": "Tomb Raider (USA)",
+    "status": "metadata-cross-checked",
+    "evidence_url": "https://github.com/stenzek/duckstation/blob/bb34ef3dac7611c7ba206c0eba28e27086819af2/data/resources/gamedb.yaml"
+  },
+  "Tomba! 2 The Evil Swine Return/SCUS-94454": {
+    "game_id": "SCUS-94454",
+    "region": "NTSC-U",
+    "title": "Tomba! 2 - The Evil Swine Return",
+    "cover_name": "Tomba! 2 - The Evil Swine Return (USA)",
+    "status": "metadata-cross-checked",
+    "evidence_url": "https://github.com/stenzek/duckstation/blob/bb34ef3dac7611c7ba206c0eba28e27086819af2/data/resources/gamedb.yaml"
+  },
+  "Tomba!/SCUS-94236": {
+    "game_id": "SCUS-94236",
+    "region": "NTSC-U",
+    "title": "Tomba!",
+    "cover_name": "Tomba! (USA)",
+    "status": "metadata-cross-checked",
+    "evidence_url": "https://github.com/stenzek/duckstation/blob/bb34ef3dac7611c7ba206c0eba28e27086819af2/data/resources/gamedb.yaml"
+  },
+  "Tony Hawk Pro 2/SLUS-01066": {
+    "game_id": "SLUS-01066",
+    "region": "NTSC-U",
+    "title": "Tony Hawk's Pro Skater 2",
+    "cover_name": "Tony Hawk's Pro Skater 2 (USA)",
+    "status": "metadata-cross-checked",
+    "evidence_url": "https://github.com/stenzek/duckstation/blob/bb34ef3dac7611c7ba206c0eba28e27086819af2/data/resources/gamedb.yaml"
+  },
+  "Tony Hawk Pro 3/SLUS-01419": {
+    "game_id": "SLUS-01419",
+    "region": "NTSC-U",
+    "title": "Tony Hawk's Pro Skater 3",
+    "cover_name": "Tony Hawk's Pro Skater 3 (USA)",
+    "status": "metadata-cross-checked",
+    "evidence_url": "https://github.com/stenzek/duckstation/blob/bb34ef3dac7611c7ba206c0eba28e27086819af2/data/resources/gamedb.yaml"
+  },
+  "Tony Hawk Pro 4/SLUS-01485": {
+    "game_id": "SLUS-01485",
+    "region": "NTSC-U",
+    "title": "Tony Hawk's Pro Skater 4",
+    "cover_name": "Tony Hawk's Pro Skater 4 (USA)",
+    "status": "metadata-cross-checked",
+    "evidence_url": "https://github.com/stenzek/duckstation/blob/bb34ef3dac7611c7ba206c0eba28e27086819af2/data/resources/gamedb.yaml"
+  },
+  "Tony Hawk's Pro Skater/SLUS-00860": {
+    "game_id": "SLUS-00860",
+    "region": "NTSC-U",
+    "title": "Tony Hawk's Pro Skater",
+    "cover_name": "Tony Hawk's Pro Skater (USA)",
+    "status": "metadata-cross-checked",
+    "evidence_url": "https://github.com/stenzek/duckstation/blob/bb34ef3dac7611c7ba206c0eba28e27086819af2/data/resources/gamedb.yaml"
+  },
+  "Torneko The Last Hope/SLUS-01181": {
+    "game_id": "SLUS-01181",
+    "region": "NTSC-U",
+    "title": "World of Dragon Warrior - Torneko - The Last Hope",
+    "cover_name": "World of Dragon Warrior - Torneko - The Last Hope (USA)",
+    "status": "metadata-cross-checked",
+    "evidence_url": "https://github.com/stenzek/duckstation/blob/bb34ef3dac7611c7ba206c0eba28e27086819af2/data/resources/gamedb.yaml"
+  },
+  "Toy Story 2 Buzz Lightyear to the Rescue!/SLUS-00893": {
+    "game_id": "SLUS-00893",
+    "region": "NTSC-U",
+    "title": "Disney-Pixar Toy Story 2 - Buzz Lightyear to the Rescue!",
+    "cover_name": "Disney-Pixar Toy Story 2 - Buzz Lightyear to the Rescue! (USA)",
+    "status": "metadata-cross-checked",
+    "evidence_url": "https://github.com/stenzek/duckstation/blob/bb34ef3dac7611c7ba206c0eba28e27086819af2/data/resources/gamedb.yaml"
+  },
+  "Trap Gunner Countdown to Oblivion/SLUS-00679": {
+    "game_id": "SLUS-00679",
+    "region": "NTSC-U",
+    "title": "Trap Gunner",
+    "cover_name": "Trap Gunner (USA)",
+    "status": "metadata-cross-checked",
+    "evidence_url": "https://github.com/stenzek/duckstation/blob/bb34ef3dac7611c7ba206c0eba28e27086819af2/data/resources/gamedb.yaml"
+  },
+  "Triple Play 2001/SLUS-01082": {
+    "game_id": "SLUS-01082",
+    "region": "NTSC-U",
+    "title": "Triple Play 2001",
+    "cover_name": "Triple Play 2001 (USA)",
+    "status": "metadata-cross-checked",
+    "evidence_url": "https://github.com/stenzek/duckstation/blob/bb34ef3dac7611c7ba206c0eba28e27086819af2/data/resources/gamedb.yaml"
+  },
+  "Twisted Metal 4/SCUS-94560": {
+    "game_id": "SCUS-94560",
+    "region": "NTSC-U",
+    "title": "Twisted Metal 4",
+    "cover_name": "Twisted Metal 4 (USA)",
+    "status": "metadata-cross-checked",
+    "evidence_url": "https://github.com/stenzek/duckstation/blob/bb34ef3dac7611c7ba206c0eba28e27086819af2/data/resources/gamedb.yaml"
+  },
+  "Twisted Metal Small Brawl/SCUS-94642": {
+    "game_id": "SCUS-94642",
+    "region": "NTSC-U",
+    "title": "Twisted Metal - Small Brawl",
+    "cover_name": "Twisted Metal - Small Brawl (USA)",
+    "status": "metadata-cross-checked",
+    "evidence_url": "https://github.com/stenzek/duckstation/blob/bb34ef3dac7611c7ba206c0eba28e27086819af2/data/resources/gamedb.yaml"
+  },
+  "Um Jammer Lammy/SCUS-94448": {
+    "game_id": "SCUS-94448",
+    "region": "NTSC-U",
+    "title": "Um Jammer Lammy",
+    "cover_name": "Um Jammer Lammy (USA)",
+    "status": "metadata-cross-checked",
+    "evidence_url": "https://github.com/stenzek/duckstation/blob/bb34ef3dac7611c7ba206c0eba28e27086819af2/data/resources/gamedb.yaml"
+  },
+  "Urban Chaos/SLUS-01019": {
+    "game_id": "SLUS-01091",
+    "region": "NTSC-U",
+    "title": "Urban Chaos",
+    "cover_name": "Urban Chaos (USA)",
+    "status": "metadata-cross-checked",
+    "evidence_url": "https://github.com/stenzek/duckstation/blob/bb34ef3dac7611c7ba206c0eba28e27086819af2/data/resources/gamedb.yaml",
+    "notes": "Reviewed correction of upstream directory/filename GameID. Only the install destination changes; all original MCD bytes and internal save filenames are preserved."
+  },
+  "V-Rally 2 (Japan)/SLPS-02516": {
+    "game_id": "SLPS-02516",
+    "region": "NTSC-J",
+    "title": "V-Rally - Championship Edition 2",
+    "cover_name": "V-Rally - Championship Edition 2 (Japan)",
+    "status": "metadata-cross-checked",
+    "evidence_url": "https://github.com/stenzek/duckstation/blob/bb34ef3dac7611c7ba206c0eba28e27086819af2/data/resources/gamedb.yaml"
+  },
+  "V.I.P/SLUS-01228": {
+    "game_id": "SLUS-01228",
+    "region": "NTSC-U",
+    "title": "V.I.P.",
+    "cover_name": "V.I.P. (USA)",
+    "status": "metadata-cross-checked",
+    "evidence_url": "https://github.com/stenzek/duckstation/blob/bb34ef3dac7611c7ba206c0eba28e27086819af2/data/resources/gamedb.yaml"
+  },
+  "Vagrant Story/SLUS-01040": {
+    "game_id": "SLUS-01040",
+    "region": "NTSC-U",
+    "title": "Vagrant Story",
+    "cover_name": "Vagrant Story (USA)",
+    "status": "metadata-cross-checked",
+    "evidence_url": "https://github.com/stenzek/duckstation/blob/bb34ef3dac7611c7ba206c0eba28e27086819af2/data/resources/gamedb.yaml"
+  },
+  "Valkyrie Profile/SLUS-01156": {
+    "game_id": "SLUS-01156",
+    "region": "NTSC-U",
+    "title": "Valkyrie Profile",
+    "cover_name": "Valkyrie Profile (USA) (Disc 1)",
+    "status": "metadata-cross-checked",
+    "evidence_url": "https://github.com/stenzek/duckstation/blob/bb34ef3dac7611c7ba206c0eba28e27086819af2/data/resources/gamedb.yaml"
+  },
+  "Vandal Hearts II/SLUS-00940": {
+    "game_id": "SLUS-00940",
+    "region": "NTSC-U",
+    "title": "Vandal Hearts II",
+    "cover_name": "Vandal Hearts II (USA)",
+    "status": "metadata-cross-checked",
+    "evidence_url": "https://github.com/stenzek/duckstation/blob/bb34ef3dac7611c7ba206c0eba28e27086819af2/data/resources/gamedb.yaml"
+  },
+  "Vandal Hearts/SLUS-00447": {
+    "game_id": "SLUS-00447",
+    "region": "NTSC-U",
+    "title": "Vandal Hearts",
+    "cover_name": "Vandal Hearts (USA)",
+    "status": "metadata-cross-checked",
+    "evidence_url": "https://github.com/stenzek/duckstation/blob/bb34ef3dac7611c7ba206c0eba28e27086819af2/data/resources/gamedb.yaml"
+  },
+  "Vanguard Bandits/SLUS-01070": {
+    "game_id": "SLUS-01070",
+    "region": "NTSC-U",
+    "title": "Vanguard Bandits",
+    "cover_name": "Vanguard Bandits (USA)",
+    "status": "metadata-cross-checked",
+    "evidence_url": "https://github.com/stenzek/duckstation/blob/bb34ef3dac7611c7ba206c0eba28e27086819af2/data/resources/gamedb.yaml"
+  },
+  "Vigilante 8 - 2nd Offense/SLUS-00868": {
+    "game_id": "SLUS-00868",
+    "region": "NTSC-U",
+    "title": "Vigilante 8 - 2nd Offense",
+    "cover_name": "Vigilante 8 - 2nd Offense (USA)",
+    "status": "metadata-cross-checked",
+    "evidence_url": "https://github.com/stenzek/duckstation/blob/bb34ef3dac7611c7ba206c0eba28e27086819af2/data/resources/gamedb.yaml"
+  },
+  "Vigilante 8/SLUS-00510": {
+    "game_id": "SLUS-00510",
+    "region": "NTSC-U",
+    "title": "Vigilante 8",
+    "cover_name": "Vigilante 8 (USA)",
+    "status": "metadata-cross-checked",
+    "evidence_url": "https://github.com/stenzek/duckstation/blob/bb34ef3dac7611c7ba206c0eba28e27086819af2/data/resources/gamedb.yaml"
+  },
+  "WCW Backstage Assault/SLUS-01274": {
+    "game_id": "SLUS-01274",
+    "region": "NTSC-U",
+    "title": "WCW Backstage Assault",
+    "cover_name": "WCW Backstage Assault (USA)",
+    "status": "metadata-cross-checked",
+    "evidence_url": "https://github.com/stenzek/duckstation/blob/bb34ef3dac7611c7ba206c0eba28e27086819af2/data/resources/gamedb.yaml"
+  },
+  "WCW vs The World/SLUS-00455": {
+    "game_id": "SLUS-00455",
+    "region": "NTSC-U",
+    "title": "WCW vs. the World",
+    "cover_name": "WCW vs. the World (USA)",
+    "status": "metadata-cross-checked",
+    "evidence_url": "https://github.com/stenzek/duckstation/blob/bb34ef3dac7611c7ba206c0eba28e27086819af2/data/resources/gamedb.yaml"
+  },
+  "WWF SmackDown! 2 Know Your Role/SLUS-01234": {
+    "game_id": "SLUS-01234",
+    "region": "NTSC-U",
+    "title": "WWF SmackDown! 2 - Know Your Role",
+    "cover_name": "WWF SmackDown! 2 - Know Your Role (USA)",
+    "status": "metadata-cross-checked",
+    "evidence_url": "https://github.com/stenzek/duckstation/blob/bb34ef3dac7611c7ba206c0eba28e27086819af2/data/resources/gamedb.yaml"
+  },
+  "WWF SmackDown!/SLUS-00927": {
+    "game_id": "SLUS-00927",
+    "region": "NTSC-U",
+    "title": "WWF SmackDown!",
+    "cover_name": "WWF SmackDown! (USA)",
+    "status": "metadata-cross-checked",
+    "evidence_url": "https://github.com/stenzek/duckstation/blob/bb34ef3dac7611c7ba206c0eba28e27086819af2/data/resources/gamedb.yaml"
+  },
+  "Wacky Races (Europe)/SLES-02468": {
+    "game_id": "SLES-02468",
+    "region": "PAL",
+    "title": "Wacky Races",
+    "cover_name": "Wacky Races (Europe) (En,Fr,De,Es,It,Nl)",
+    "status": "metadata-cross-checked",
+    "evidence_url": "https://github.com/stenzek/duckstation/blob/bb34ef3dac7611c7ba206c0eba28e27086819af2/data/resources/gamedb.yaml"
+  },
+  "Warhammer Shadow of the Horned Rat/SLUS-00117": {
+    "game_id": "SLUS-00117",
+    "region": "NTSC-U",
+    "title": "Warhammer - Shadow of the Horned Rat",
+    "cover_name": "Warhammer - Shadow of the Horned Rat (USA)",
+    "status": "metadata-cross-checked",
+    "evidence_url": "https://github.com/stenzek/duckstation/blob/bb34ef3dac7611c7ba206c0eba28e27086819af2/data/resources/gamedb.yaml"
+  },
+  "Warpath Jurassic Park/SLUS-00976": {
+    "game_id": "SLUS-00976",
+    "region": "NTSC-U",
+    "title": "Warpath - Jurassic Park",
+    "cover_name": "Warpath - Jurassic Park (USA)",
+    "status": "metadata-cross-checked",
+    "evidence_url": "https://github.com/stenzek/duckstation/blob/bb34ef3dac7611c7ba206c0eba28e27086819af2/data/resources/gamedb.yaml"
+  },
+  "Wild 9/SLUS-00425": {
+    "game_id": "SLUS-00425",
+    "region": "NTSC-U",
+    "title": "Wild 9",
+    "cover_name": "Wild 9 (USA)",
+    "status": "metadata-cross-checked",
+    "evidence_url": "https://github.com/stenzek/duckstation/blob/bb34ef3dac7611c7ba206c0eba28e27086819af2/data/resources/gamedb.yaml"
+  },
+  "Wild ARMs 2/SCUS-94484": {
+    "game_id": "SCUS-94484",
+    "region": "NTSC-U",
+    "title": "Wild Arms 2",
+    "cover_name": "Wild Arms 2 (USA) (Disc 1)",
+    "status": "metadata-cross-checked",
+    "evidence_url": "https://github.com/stenzek/duckstation/blob/bb34ef3dac7611c7ba206c0eba28e27086819af2/data/resources/gamedb.yaml"
+  },
+  "Wild Arms/SCUS-94608": {
+    "game_id": "SCUS-94608",
+    "region": "NTSC-U",
+    "title": "Wild Arms",
+    "cover_name": "Wild Arms (USA)",
+    "status": "metadata-cross-checked",
+    "evidence_url": "https://github.com/stenzek/duckstation/blob/bb34ef3dac7611c7ba206c0eba28e27086819af2/data/resources/gamedb.yaml"
+  },
+  "Wipeout 3/SLUS-00865": {
+    "game_id": "SLUS-00865",
+    "region": "NTSC-U",
+    "title": "WipEout 3",
+    "cover_name": "WipEout 3 (USA)",
+    "status": "metadata-cross-checked",
+    "evidence_url": "https://github.com/stenzek/duckstation/blob/bb34ef3dac7611c7ba206c0eba28e27086819af2/data/resources/gamedb.yaml"
+  },
+  "Woody Woodpecker Racing/SLUS-01188": {
+    "game_id": "SLUS-01188",
+    "region": "NTSC-U",
+    "title": "Woody Woodpecker Racing",
+    "cover_name": "Woody Woodpecker Racing (USA)",
+    "status": "metadata-cross-checked",
+    "evidence_url": "https://github.com/stenzek/duckstation/blob/bb34ef3dac7611c7ba206c0eba28e27086819af2/data/resources/gamedb.yaml"
+  },
+  "World Destruction League Thunder Tanks/SLUS-01175": {
+    "game_id": "SLUS-01175",
+    "region": "NTSC-U",
+    "title": "World Destruction League - Thunder Tanks",
+    "cover_name": "World Destruction League - Thunder Tanks (USA)",
+    "status": "metadata-cross-checked",
+    "evidence_url": "https://github.com/stenzek/duckstation/blob/bb34ef3dac7611c7ba206c0eba28e27086819af2/data/resources/gamedb.yaml"
+  },
+  "Wu-Tang Shaolin Style/SLUS-00929": {
+    "game_id": "SLUS-00929",
+    "region": "NTSC-U",
+    "title": "Wu-Tang - Shaolin Style",
+    "cover_name": "Wu-Tang - Shaolin Style (USA)",
+    "status": "metadata-cross-checked",
+    "evidence_url": "https://github.com/stenzek/duckstation/blob/bb34ef3dac7611c7ba206c0eba28e27086819af2/data/resources/gamedb.yaml"
+  },
+  "X-COM UFO Defense/SLUS-00141": {
+    "game_id": "SLUS-00141",
+    "region": "NTSC-U",
+    "title": "X-COM - UFO Defense",
+    "cover_name": "X-COM - UFO Defense (USA)",
+    "status": "metadata-cross-checked",
+    "evidence_url": "https://github.com/stenzek/duckstation/blob/bb34ef3dac7611c7ba206c0eba28e27086819af2/data/resources/gamedb.yaml"
+  },
+  "X-Men Mutant Academy 2/SLUS-01382": {
+    "game_id": "SLUS-01382",
+    "region": "NTSC-U",
+    "title": "X-Men - Mutant Academy 2",
+    "cover_name": "X-Men - Mutant Academy 2 (USA)",
+    "status": "metadata-cross-checked",
+    "evidence_url": "https://github.com/stenzek/duckstation/blob/bb34ef3dac7611c7ba206c0eba28e27086819af2/data/resources/gamedb.yaml"
+  },
+  "X-Men Mutant Academy/SLUS-00774": {
+    "game_id": "SLUS-00774",
+    "region": "NTSC-U",
+    "title": "X-Men - Mutant Academy",
+    "cover_name": "X-Men - Mutant Academy (USA)",
+    "status": "metadata-cross-checked",
+    "evidence_url": "https://github.com/stenzek/duckstation/blob/bb34ef3dac7611c7ba206c0eba28e27086819af2/data/resources/gamedb.yaml"
+  },
+  "X-Men vs. Street Fighter/SLUS-00627": {
+    "game_id": "SLUS-00627",
+    "region": "NTSC-U",
+    "title": "X-Men vs. Street Fighter",
+    "cover_name": "X-Men vs. Street Fighter (USA)",
+    "status": "metadata-cross-checked",
+    "evidence_url": "https://github.com/stenzek/duckstation/blob/bb34ef3dac7611c7ba206c0eba28e27086819af2/data/resources/gamedb.yaml"
+  },
+  "Xenogears/SLUS-00664": {
+    "game_id": "SLUS-00664",
+    "region": "NTSC-U",
+    "title": "Xenogears",
+    "cover_name": "Xenogears (USA) (Disc 1)",
+    "status": "metadata-cross-checked",
+    "evidence_url": "https://github.com/stenzek/duckstation/blob/bb34ef3dac7611c7ba206c0eba28e27086819af2/data/resources/gamedb.yaml"
+  },
+  "Yu-Gi-Oh! Forbidden Memories/SLUS-01411": {
+    "game_id": "SLUS-01411",
+    "region": "NTSC-U",
+    "title": "Yu-Gi-Oh! Forbidden Memories",
+    "cover_name": "Yu-Gi-Oh! Forbidden Memories (USA)",
+    "status": "metadata-cross-checked",
+    "evidence_url": "https://github.com/stenzek/duckstation/blob/bb34ef3dac7611c7ba206c0eba28e27086819af2/data/resources/gamedb.yaml"
+  },
+  "Yuusha-Ou GaoGaiGar Blockaded Numbers (Japan)/SLPS-01980": {
+    "game_id": "SLPS-01980",
+    "region": "NTSC-J",
+    "title": "Yuusha-ou GaoGaiGar - Blockaded Numbers",
+    "cover_name": "Yuusha-ou GaoGaiGar - Blockaded Numbers (Japan)",
+    "status": "metadata-cross-checked",
+    "evidence_url": "https://github.com/stenzek/duckstation/blob/bb34ef3dac7611c7ba206c0eba28e27086819af2/data/resources/gamedb.yaml"
+  },
+  "Zen-Nippon Pro Wrestling Ouja no Tamashii (Japan)/SLPS-01849": {
+    "game_id": "SLPS-01849",
+    "region": "NTSC-J",
+    "title": "Zen Nihon Pro Wres - Ouja no Tamashii",
+    "cover_name": "Zen Nihon Pro Wres - Ouja no Tamashii (Japan)",
+    "status": "metadata-cross-checked",
+    "evidence_url": "https://github.com/stenzek/duckstation/blob/bb34ef3dac7611c7ba206c0eba28e27086819af2/data/resources/gamedb.yaml"
+  },
+  "Zero Divide 2 The Secret Wish/SLPS-00891": {
+    "game_id": "SLPS-00891",
+    "region": "NTSC-J",
+    "title": "Zero Divide 2 - The Secret Wish",
+    "cover_name": "Zero Divide 2 - The Secret Wish (Japan)",
+    "status": "metadata-cross-checked",
+    "evidence_url": "https://github.com/stenzek/duckstation/blob/bb34ef3dac7611c7ba206c0eba28e27086819af2/data/resources/gamedb.yaml"
+  }
+}

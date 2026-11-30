@@ -139,6 +139,9 @@ class CatalogTests(unittest.TestCase):
         registry = Registry().with_resource(
             save_schema["$id"], Resource.from_contents(save_schema)
         )
+        ps1_schema = load(ROOT / "schema/playstation.schema.json")
+        Draft202012Validator.check_schema(ps1_schema)
+        registry = registry.with_resource(ps1_schema["$id"], Resource.from_contents(ps1_schema))
         Draft202012Validator(catalog_schema, registry=registry).validate(build())
 
     def test_memory_png_crc_and_byte_preservation(self):

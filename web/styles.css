@@ -1993,3 +1993,264 @@ button:disabled {
     grid-template-columns: 1fr;
   }
 }
+
+/* Platforms share the archive's surfaces; PlayStation uses compact pages. */
+.platform-switch {
+  display: flex;
+  gap: 6px;
+  padding-block: 0 20px;
+}
+.platform-switch a {
+  padding: 9px 17px;
+  border: 1px solid var(--line);
+  border-radius: 30px;
+  color: var(--muted);
+  font-size: 12px;
+  text-decoration: none;
+}
+.platform-switch a[aria-current="page"] {
+  color: var(--paper);
+  background: var(--ink);
+  border-color: var(--ink);
+}
+.device-memcard-pro,
+.type-memcard-pro {
+  background: #315e63;
+  color: #fff;
+}
+.device-memcard-pro:hover {
+  background: #274d52;
+}
+.memcard-pro-icon {
+  width: 32px;
+  height: 36px;
+  flex: 0 0 32px;
+}
+.device-memcard-pro {
+  gap: 12px;
+}
+.device-memcard-pro > span {
+  font-size: 12px;
+  line-height: 1.35;
+}
+.ps1-settings {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 14px;
+  align-items: flex-end;
+  padding: 18px 0;
+}
+.ps1-settings label {
+  display: grid;
+  gap: 7px;
+  font-size: 11px;
+  color: var(--muted);
+}
+.ps1-settings select {
+  min-width: 150px;
+  padding: 10px 30px 10px 12px;
+  border: 1px solid var(--line);
+  border-radius: 5px;
+  background: var(--surface);
+  color: var(--ink);
+}
+.ps1-settings p {
+  margin: 0 0 6px;
+  max-width: 340px;
+  font-size: 11px;
+  color: var(--muted);
+  line-height: 1.5;
+}
+.ps1-collection-tools {
+  border-top: 1px solid var(--line);
+  border-bottom: 1px solid var(--line);
+  padding-bottom: 18px;
+  margin-bottom: 20px;
+}
+.ps1-collection-actions {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 16px;
+  align-items: center;
+}
+.ps1-collection-actions small {
+  font-size: 11px;
+  color: var(--muted);
+  max-width: 350px;
+}
+.game-grid.ps1-list {
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  gap: 10px;
+}
+.ps1-game-row {
+  display: grid;
+  grid-template-columns: 70px minmax(0, 1fr) 14px;
+  gap: 14px;
+  align-items: center;
+  padding: 10px;
+}
+.ps1-game-row .game-art {
+  width: 70px;
+  height: 70px;
+  aspect-ratio: 1;
+  padding: 0;
+  border-radius: 4px;
+}
+.ps1-game-row .game-card-copy {
+  padding: 0;
+  display: flex;
+  flex-flow: row wrap;
+  align-items: center;
+  gap: 5px 10px;
+}
+.ps1-game-row h3 {
+  flex: 1 0 100%;
+  font-size: 14px;
+  margin: 0;
+  min-height: 0;
+  line-height: 1.35;
+}
+.ps1-game-row .type-count {
+  font-size: 10px;
+  padding: 1px 5px;
+}
+.ps1-game-row .cover-placeholder {
+  min-height: 0;
+  width: 100%;
+  height: 100%;
+  font-size: 14px;
+}
+.row-arrow {
+  color: var(--muted);
+}
+.ps1-pagination {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  gap: 24px;
+  font-size: 12px;
+  margin-top: 24px;
+}
+.ps1-pagination button {
+  min-width: 75px;
+}
+.ps1-page-art {
+  aspect-ratio: 1;
+  max-width: 260px;
+}
+.ps1-downloads {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 12px;
+  align-items: center;
+  margin-top: 24px;
+}
+.ps1-description,
+.ps1-source-notes {
+  white-space: pre-line;
+}
+.button-outline {
+  border-color: var(--line);
+  background: transparent;
+  color: var(--ink);
+  font-size: 12px;
+}
+.source-warning {
+  display: inline-block;
+  margin-left: 12px;
+  font-size: 10px;
+  font-weight: 500;
+  vertical-align: middle;
+  border-radius: 4px;
+  padding: 4px 8px;
+  color: var(--mem-ink);
+  background: var(--mem-bg);
+}
+#ps1-dialog {
+  width: min(680px, calc(100vw - 32px));
+}
+#ps1-dialog h2 {
+  margin: 0;
+  font-size: 22px;
+}
+#ps1-dialog p,
+#ps1-dialog li {
+  font-size: 13px;
+  line-height: 1.7;
+}
+#ps1-dialog code {
+  overflow-wrap: anywhere;
+}
+.dialog-actions {
+  display: flex;
+  gap: 12px;
+  flex-wrap: wrap;
+  align-items: center;
+  margin-top: 20px;
+}
+.conflict-list {
+  max-height: 220px;
+  overflow: auto;
+  padding: 12px 12px 12px 28px;
+  background: var(--surface-muted);
+  border-radius: 4px;
+}
+@media (max-width: 780px) {
+  .game-grid.ps1-list {
+    grid-template-columns: 1fr;
+  }
+  .ps1-settings p {
+    flex-basis: 100%;
+    max-width: none;
+  }
+  .ps1-downloads .button {
+    width: 100%;
+  }
+  .ps1-game-row h3 {
+    min-height: 0;
+  }
+}
+@media (max-width: 430px) {
+  .platform-switch {
+    padding-bottom: 12px;
+  }
+  .ps1-game-row {
+    grid-template-columns: 56px minmax(0, 1fr) 10px;
+    gap: 10px;
+    padding: 9px;
+  }
+  .ps1-game-row .game-art {
+    width: 56px;
+    height: 56px;
+  }
+  .ps1-game-row h3 {
+    font-size: 12px;
+  }
+  .ps1-settings {
+    gap: 12px;
+  }
+  .ps1-settings label {
+    flex: 1;
+    min-width: 0;
+  }
+  .ps1-settings select {
+    min-width: 0;
+    width: 100%;
+    max-width: 100%;
+    padding-right: 14px;
+  }
+  .ps1-pagination {
+    gap: 12px;
+  }
+}
+
+.hero-type-counts .type-memcard-pro {
+  color: #315e63;
+}
+[data-theme="dark"] .hero-type-counts .type-memcard-pro {
+  color: #b8e2dd;
+}
+
+.ps1-source-notes {
+  overflow-wrap: anywhere;
+}

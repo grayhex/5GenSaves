@@ -1,0 +1,73 @@
+name: Update PlayStation source catalog
+on:
+  workflow_dispatch:
+    inputs:
+      revision:
+        description: Optional full source commit SHA (blank resolves latest once)
+        type: string
+        required: false
+  schedule:
+    - cron: "20 5 * * 1"
+permissions:
+  contents: read
+jobs:
+  update:
+    runs-on: ubuntu-24.04
+    permissions:
+      contents: write
+      pull-requests: write
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+      - uses: actions/setup-node@v4
+        with:
+          node-version: "24"
+          cache: npm
+      - run: python -m pip install -r requirements.txt
+      - run: npm ci
+      - name: Resolve immutable upstream revision
+        env:
+          REQUESTED_REVISION: ${{ inputs.revision }}
+          GH_TOKEN: ${{ github.token }}
+        shell: bash
+        run: |
+          PS1_REVISION="$REQUESTED_REVISION"
+          if [ -z "$PS1_REVISION" ]; then
+            PS1_REVISION=$(gh api repos/Pezz82/MemCard-Pro-Packs/commits/HEAD --jq .sha)
+          fi
+          export PS1_REVISION
+          python -c 'import os,re; assert re.fullmatch("[0-9a-f]{40}",os.environ["PS1_REVISION"]), "Use a full commit SHA"'
+          printf 'PS1_REVISION=%s\n' "$PS1_REVISION" >> "$GITHUB_ENV"
+      - name: Import and inspect original MCD files
+        run: python scripts/sources/pezz82.py --revision "$PS1_REVISION" --cache "$RUNNER_TEMP/ps1-source" --allow-new-source-ids
+      - run: python scripts/catalog.py
+      - run: python -m unittest discover -s tests -v
+      - run: npm test
+      - run: npm run build -- --update-readme
+      - run: npx playwright install --with-deps chromium
+      - run: npm run test:browser
+      - name: Preserve the reviewable source proposal
+        uses: actions/upload-artifact@v4
+        with:
+          name: playstation-source-proposal
+          path: |
+            data/playstation/pezz82.json
+            catalog.json
+            README.md
+      - name: Propose the verified catalog update
+        uses: peter-evans/create-pull-request@v7
+        with:
+          branch: automation/playstation-source
+          commit-message: Update pinned PlayStation source catalog
+          title: Update pinned PlayStation source catalog
+          body: |
+            Refresh Individual Games from one immutable upstream revision. MCD bytes remain hosted by their original source; hashes, directory checksums, card chains, descriptions and attribution were rechecked.
+
+            Review new GameIDs, source warnings and author mappings before publishing. New unreviewed identities cannot be installed automatically. N64 source records and exports are retained.
+          draft: true
+          add-paths: |
+            data/playstation/pezz82.json
+            catalog.json
+            README.md

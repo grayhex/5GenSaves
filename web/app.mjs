@@ -1,4 +1,9 @@
 import {
+  initPlayStation,
+  browsePlayStation,
+  playStationGame,
+} from "./ps1-ui.mjs";
+import {
   DEVICE_NAMES,
   DEVICE_SHORT_NAMES,
   deviceCounts,
@@ -36,7 +41,7 @@ document.addEventListener(
       const fallback = document.createElement("div");
       fallback.className = "cover-placeholder";
       fallback.setAttribute("aria-label", "Box art unavailable");
-      fallback.textContent = "N64";
+      fallback.textContent = event.target.dataset.coverLabel || "N64";
       event.target.replaceWith(fallback);
     }
   },
@@ -225,13 +230,29 @@ function gamePage(id) {
 try {
   const responses = await Promise.all(
     ["data/catalog.json", "data/game-art.json"].map((path) =>
-      fetch(asset(path)),
+      fetch(asset(path), { cache: "no-cache" }),
     ),
   );
   if (responses.some((r) => !r.ok)) throw new Error("Catalog unavailable");
   [catalog, art] = await Promise.all(responses.map((r) => r.json()));
   if (catalog.schema_version !== 4) throw new Error("Unsupported catalog");
-  if (document.body.dataset.gameId) gamePage(document.body.dataset.gameId);
+  const gameId = document.body.dataset.gameId;
+  const platform =
+    gameId?.startsWith("ps1-") ||
+    (!gameId &&
+      new URLSearchParams(location.search).get("platform") === "playstation")
+      ? "playstation"
+      : "nintendo-64";
+  document.querySelectorAll("[data-platform]").forEach((link) => {
+    if (link.dataset.platform === platform)
+      link.setAttribute("aria-current", "page");
+    else link.removeAttribute("aria-current");
+  });
+  if (platform === "playstation") {
+    await initPlayStation(catalog.playstation);
+    if (gameId) playStationGame(gameId);
+    else browsePlayStation();
+  } else if (gameId) gamePage(gameId);
   else browse();
 } catch (error) {
   if ($("#load-error")) $("#load-error").hidden = false;
