@@ -316,7 +316,7 @@ def build(root=ROOT, artifact_root=None, *, skip_content_audit=False):
             {
                 "id": "nintendo-64",
                 "title": "Nintendo 64",
-                "catalog_pointer": "/",
+                "catalog_pointer": "",
                 "game_count": len(library["games"]),
                 "save_count": len(saves),
             },
