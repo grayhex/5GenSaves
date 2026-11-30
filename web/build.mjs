@@ -14,8 +14,8 @@ import { fileURLToPath } from "node:url";
 const root = resolve(dirname(fileURLToPath(import.meta.url)), "..");
 const output = join(root, "_site");
 const catalog = JSON.parse(readFileSync(join(root, "catalog.json"), "utf8"));
-if (catalog.schema_version !== 2)
-  throw new Error("The player archive requires catalog schema v2.");
+if (catalog.schema_version !== 3)
+  throw new Error("The player archive requires catalog schema v3.");
 rmSync(output, { recursive: true, force: true });
 mkdirSync(join(output, "data"), { recursive: true });
 for (const file of ["index.html", "styles.css", "guide.html", "credits.html"])
@@ -31,18 +31,45 @@ for (const [source, name] of [
   ["node_modules/fflate/LICENSE", "fflate.txt"],
   ["LICENSE", "analogue3dsaves.txt"],
   ["LICENSES/A3D-Manager.txt", "A3D-Manager.txt"],
+  ["LICENSES/N64GameSaves-metadata.txt", "N64GameSaves-metadata.txt"],
 ])
   cpSync(join(root, source), join(output, "licenses", name));
 
-for (const save of catalog.saves.filter(
-  (item) => item.distribution.mode === "bundled",
-)) {
-  const source = resolve(root, save.artifact.path);
-  if (!source.startsWith(root + "/") || !existsSync(source))
-    throw new Error("A bundled save path is missing or unsafe.");
-  const destination = join(output, "data", save.artifact.path);
-  mkdirSync(dirname(destination), { recursive: true });
-  cpSync(source, destination);
+const escapeHtml = (value) =>
+  String(value).replace(
+    /[&<>"']/g,
+    (c) =>
+      ({ "&": "&amp;", "<": "&lt;", ">": "&gt;", '"': "&quot;", "'": "&#39;" })[
+        c
+      ],
+  );
+const template = readFileSync(join(root, "web/game.html"), "utf8");
+for (const game of catalog.games) {
+  if (!/^[a-z0-9-]+$/.test(game.id)) throw new Error("Unsafe game page ID");
+  const folder = join(output, "games", game.id);
+  mkdirSync(folder, { recursive: true });
+  writeFileSync(
+    join(folder, "index.html"),
+    template
+      .replaceAll("__GAME_TITLE__", escapeHtml(game.title))
+      .replaceAll("__GAME_ID__", game.id),
+  );
+}
+for (const save of catalog.saves) {
+  for (const download of save.downloads || []) {
+    if (
+      save.distribution.mode !== "bundled" ||
+      save.distribution.permission === "not-established" ||
+      !save.distribution.evidence_url
+    )
+      throw new Error("Unauthorized download");
+    const source = resolve(root, download.path);
+    if (!source.startsWith(root + "/") || !existsSync(source))
+      throw new Error("A ready package is missing or unsafe.");
+    const destination = join(output, "data", download.path);
+    mkdirSync(dirname(destination), { recursive: true });
+    cpSync(source, destination);
+  }
 }
 await build({
   entryPoints: [join(root, "web/app.mjs")],
@@ -112,19 +139,14 @@ writeFileSync(
 if (process.argv.includes("--update-readme")) {
   const path = join(root, "README.md");
   const original = readFileSync(path, "utf8");
-  const sd = catalog.saves.filter(
-    (save) => save.type !== "cartridge-save",
-  ).length;
-  const hardware = catalog.saves.filter(
-    (save) => save.type === "cartridge-save",
+  const ready = catalog.saves.filter((save) => save.downloads?.length).length;
+  const validated = catalog.historical_sources.filter(
+    (source) => source.normalization.status === "validated",
   ).length;
   const tested = catalog.saves.filter(
-    (save) =>
-      save.compatibility.status === "hardware-verified" &&
-      save.compatibility.hardware_tested,
+    (save) => save.compatibility.hardware_tested,
   ).length;
-  const games = new Set(catalog.saves.map((save) => save.game)).size;
-  const statistics = `<!-- catalog-stats:start -->\n**${games} games · ${catalog.saves.length} saves · ${sd} SD-card saves · ${hardware} hardware-assisted saves**\n\n${tested ? `${tested} saves have documented Analogue 3D hardware tests.` : "Console testing is pending for all current saves. Progress descriptions come from their source authors."}\n<!-- catalog-stats:end -->`;
+  const statistics = `<!-- catalog-stats:start -->\n**${catalog.games.length} games researched · ${ready} ready ${ready === 1 ? "save" : "saves"} · ${catalog.historical_sources.length} historical sources · ${validated} strictly normalized**\n\nOnly approved, prepared files receive download buttons. ${tested ? `${tested} saves have documented console tests.` : "Console restoration tests are pending."} Historical files awaiting permission are listed only in the technical catalog.\n<!-- catalog-stats:end -->`;
   if (
     !original.includes("<!-- catalog-stats:start -->") ||
     !original.includes("<!-- catalog-stats:end -->")

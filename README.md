@@ -1,54 +1,42 @@
-[![Analogue3DSaves — shared progress for Analogue 3D](web/assets/archive-hero.png)](https://grayhex.github.io/Analogue3DSaves/)
+<p align="center"><a href="https://grayhex.github.io/Analogue3DSaves/"><img src="web/assets/archive-hero.png" alt="Analogue3DSaves — a community archive of shared progress" width="100%"></a></p>
 
-# Analogue3DSaves
+# Find a save. Play. Share your progress.
 
-**Find a save. Play. Share your progress.**
+A community archive for **Analogue 3D** players. Find your game, choose your progress, and download a prepared save for your device. USA (NTSC-U) games first.
 
-A community archive for players of Analogue 3D. Discover completed games, unlocked characters and a head start on your next session. Every save credits its source and shows what you need to use it.
-
-**[Browse the archive →](https://grayhex.github.io/Analogue3DSaves/)** &nbsp; · &nbsp; **[Contribute your save ↗](https://github.com/grayhex/Analogue3DSaves/issues/new?title=Save+submission+%E2%80%94+&body=%23%23+Your+save%0A%0AGame+and+region%3A%0ASave+type+%28Memory+%2F+Controller+Pak+%2F+cartridge+save%29%3A%0AProgress+and+unlocks%3A%0AName+to+credit%3A%0A3DOS+version+and+game-folder+ID%2C+if+known%3A%0AHave+you+restored+it+on+Analogue+3D%3F+What+did+you+check%3F%0A%0A%23%23+Original+file%0A%0AAttach+a+ZIP+with+your+original+save+here.+Keep+the+complete+Memory+PNG+or+controller_pak.img+intact.%0A%0A%23%23+Permission%0A%0A-+%5B+%5D+I+allow+Analogue3DSaves+to+host+and+prepare+this+save+with+credit+to+its+author%2C+and+I+have+the+right+to+grant+this+permission.%0A%0ASource+links+or+other+notes%3A%0A)**
+**[Browse the save shelf →](https://grayhex.github.io/Analogue3DSaves/)** · **[Share Your Memory →](https://github.com/grayhex/Analogue3DSaves/issues/new?template=submit-save.yml)**
 
 <!-- catalog-stats:start -->
-**23 games · 23 saves · 13 SD-card saves · 10 hardware-assisted saves**
+**142 games researched · 0 ready saves · 142 historical sources · 108 strictly normalized**
 
-Console testing is pending for all current saves. Progress descriptions come from their source authors.
+Only approved, prepared files receive download buttons. Console restoration tests are pending. Historical files awaiting permission are listed only in the technical catalog.
 <!-- catalog-stats:end -->
 
 ## Download a save
 
-1. **Find your game** in the [archive](https://grayhex.github.io/Analogue3DSaves/). Check its region, progress and compatibility notes.
-2. **Select Download Save.** Your browser handles preparation. If the source needs a manual download, get the linked original and select it on the site. Your file stays on your device.
-3. **Back up your current progress**, then follow the save's installation steps.
+1. Open the [archive](https://grayhex.github.io/Analogue3DSaves/) and choose your game.
+2. Choose the progress you want. Download using the button for your device:
 
-The labels help you choose a save that fits your setup.
+   | Button | What you receive |
+   | --- | --- |
+   | 🟨 **Analogue 3D Memory** | An original console capture, packaged for the SD card. |
+   | 🟦 **Analogue 3D Controller Pak** | A complete Virtual Controller Pak, packaged for that game. |
+   | 🟩 **SummerCart64** | A cartridge save or a Controller Pak dump, clearly identified. Pak dumps require a physical Controller Pak. |
 
-| Label | What you need |
-| --- | --- |
-| **Ready to copy** | Copy the downloaded file to the matching SD-card folder. |
-| **Prepare in browser** | The site prepares the original archive for you. |
-| **Hardware required** | A SummerCart64 or compatible cartridge programmer. |
-| **Experimental** | Read the notes before trying it. Compatibility assumptions still need investigation. |
+3. Open **How to install** beside that button. Back up your existing save, then follow the short instructions.
 
-For a **Controller Pak**, copy the prepared `controller_pak.img` into your game's existing folder under `Library/N64/Games/` on the SD card. Match the eight-digit game-folder ID shown in the save's details. This replaces the whole virtual pak, so keep a backup.
-
-For an **original Memory**, copy the complete PNG into the matching existing folder under `Memories/N64/`. Keep its filename and match the listed cartridge revision and 3DOS version.
-
-Cartridge saves need equipment before they can be captured as original Memories. Each download panel explains the requirements. **[Installation guide →](https://grayhex.github.io/Analogue3DSaves/guide.html)**
+Only formats actually available for that save have buttons. A game with **0 saves** is waiting for a community contribution. Historical sources awaiting permission or further checks stay in the technical catalog, without public download buttons. A format check does not mean a successful console restore; each save reports its testing status.
 
 ## Share your progress
 
-Finished a game? Unlocked the roster? Your save could make someone's next session.
+Choose **Share Your Memory** on a game's page. Sign in to GitHub, describe your progress, attach a ZIP of your untouched Memory PNG or `controller_pak.img`, and confirm that you have the right to share it. A maintainer handles the checks and adds it to the shelf with your credit.
 
-1. Copy your original Memory PNG or `controller_pak.img` from the SD card and put it in a **ZIP**.
-2. Open **[Contribute Your Save](https://github.com/grayhex/Analogue3DSaves/issues/new?title=Save+submission+%E2%80%94+&body=%23%23+Your+save%0A%0AGame+and+region%3A%0ASave+type+%28Memory+%2F+Controller+Pak+%2F+cartridge+save%29%3A%0AProgress+and+unlocks%3A%0AName+to+credit%3A%0A3DOS+version+and+game-folder+ID%2C+if+known%3A%0AHave+you+restored+it+on+Analogue+3D%3F+What+did+you+check%3F%0A%0A%23%23+Original+file%0A%0AAttach+a+ZIP+with+your+original+save+here.+Keep+the+complete+Memory+PNG+or+controller_pak.img+intact.%0A%0A%23%23+Permission%0A%0A-+%5B+%5D+I+allow+Analogue3DSaves+to+host+and+prepare+this+save+with+credit+to+its+author%2C+and+I+have+the+right+to+grant+this+permission.%0A%0ASource+links+or+other+notes%3A%0A)**, attach the ZIP and tell us what it unlocks.
-3. A maintainer checks the file, credits you and adds it to the archive.
+You do not need Git, Python or a converter. See the [submission guide](docs/submit-save.md) for help finding your file.
 
-The form uses a free GitHub account. You can share without installing Git, using Python or editing JSON. Share files you created or have permission to distribute, and remove personal information through the game first. [More about contributing](CONTRIBUTING.md).
+## About the archive
 
-## Built by the community
+Original authors and source archives are credited. No ROMs are included. Save permissions are tracked individually; the project's MIT license covers its code and documentation, not third-party save files or retail cover art.
 
-Original authors and archives retain credit for their saves. Historical files stay at their source until redistribution permission is established. The site prepares those files locally and verifies them against the catalog. A format check and a documented console test are shown separately.
+The machine-readable [catalog.json](catalog.json) supports future integration with [A3D Manager](https://github.com/TheLeggett/A3D-Manager) and [Analogue3DDesktop](https://github.com/auntiepickle/Analogue3DDesktop). These integrations are not shipped in those applications by this project.
 
-An independent community project, designed for future integration with [A3D Manager](https://github.com/TheLeggett/A3D-Manager) and [Analogue3DDesktop](https://github.com/auntiepickle/Analogue3DDesktop). [Credits](https://grayhex.github.io/Analogue3DSaves/credits.html) · [Report a problem](https://github.com/grayhex/Analogue3DSaves/issues/new).
-
-For archive maintainers, [development, conversion, validation and publishing documentation](docs/maintainers/README.md) lives separately. The versioned [catalog.json](catalog.json) and save layout remain the integration source of truth.
+[Contribute](CONTRIBUTING.md) · [Player help](https://grayhex.github.io/Analogue3DSaves/guide.html) · [Maintainer documentation](docs/maintainers/README.md) · [Historical research and permissions](docs/maintainers/historical-archive.md)

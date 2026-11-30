@@ -4,9 +4,9 @@ Your progress can help another player rediscover a great game. We welcome origin
 
 ## Send a save
 
-1. **Copy the original file from your SD card.** For a Memory, use the complete timestamped PNG in `Memories/N64/`. For a virtual Controller Pak, use `controller_pak.img` in your game's folder inside `Library/N64/Games/`.
+1. **Copy the original file from your SD card.** For a Memory, use the complete timestamped PNG in `Memories/N64/`. For a virtual Controller Pak, use `controller_pak.img` in your game's folder inside `System/Library/N64/Games/`.
 2. **Put it in a ZIP.** This preserves the full file when you attach it. Keep Memory PNGs intact when copying and sharing them.
-3. **[Open the submission form](https://github.com/grayhex/Analogue3DSaves/issues/new?title=Save+submission+%E2%80%94+&body=%23%23+Your+save%0A%0AGame+and+region%3A%0ASave+type+%28Memory+%2F+Controller+Pak+%2F+cartridge+save%29%3A%0AProgress+and+unlocks%3A%0AName+to+credit%3A%0A3DOS+version+and+game-folder+ID%2C+if+known%3A%0AHave+you+restored+it+on+Analogue+3D%3F+What+did+you+check%3F%0A%0A%23%23+Original+file%0A%0AAttach+a+ZIP+with+your+original+save+here.+Keep+the+complete+Memory+PNG+or+controller_pak.img+intact.%0A%0A%23%23+Permission%0A%0A-+%5B+%5D+I+allow+Analogue3DSaves+to+host+and+prepare+this+save+with+credit+to+its+author%2C+and+I+have+the+right+to+grant+this+permission.%0A%0ASource+links+or+other+notes%3A%0A).** Attach the ZIP and tell us the game, region, progress and the name you want credited. For a Memory, include your 3DOS version and game-folder ID if you can find them.
+3. **[Open the submission form](https://github.com/grayhex/Analogue3DSaves/issues/new?template=submit-save.yml).** Attach the ZIP and tell us the game, region, progress and the name you want credited. For a Memory, include your 3DOS version and game-folder ID if you can find them.
 4. **Tell us what you tested.** Loading successfully on your console is different from copying a file to the SD card. If you have not restored it, say so. We welcome untested contributions with that status recorded clearly.
 
 You'll need a free GitHub account to submit the form. A maintainer handles the catalog entry, conversion, checks and publication.

@@ -340,6 +340,84 @@
         "requirements"
       ],
       "additionalProperties": false
+    },
+    "downloads": {
+      "type": "array",
+      "items": {
+        "type": "object",
+        "properties": {
+          "device": {
+            "enum": [
+              "analogue3d-memory",
+              "analogue3d-controller-pak",
+              "summercart64"
+            ]
+          },
+          "media": {
+            "enum": [
+              "memories",
+              "controller-pak",
+              "cartridge-save"
+            ]
+          },
+          "member": {
+            "type": "string",
+            "minLength": 1
+          },
+          "path": {
+            "type": "string",
+            "minLength": 1
+          },
+          "sha256": {
+            "type": "string",
+            "pattern": "^[0-9a-f]{64}$"
+          },
+          "size_bytes": {
+            "type": "integer",
+            "minimum": 1
+          },
+          "steps": {
+            "type": "array",
+            "items": {
+              "type": "string",
+              "minLength": 1
+            },
+            "minItems": 1
+          },
+          "menu_version": {
+            "type": [
+              "string",
+              "null"
+            ]
+          },
+          "menu_source": {
+            "type": [
+              "string",
+              "null"
+            ]
+          },
+          "game_folder": {
+            "type": "string",
+            "minLength": 1
+          },
+          "rom_basename": {
+            "type": "string",
+            "minLength": 1
+          }
+        },
+        "required": [
+          "device",
+          "media",
+          "member",
+          "path",
+          "sha256",
+          "size_bytes",
+          "steps",
+          "menu_version",
+          "menu_source"
+        ],
+        "additionalProperties": false
+      }
     }
   },
   "required": [

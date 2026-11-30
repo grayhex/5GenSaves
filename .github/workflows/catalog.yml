@@ -40,10 +40,14 @@ jobs:
           name: browser-checks
           path: playwright-report/
           if-no-files-found: ignore
+      - uses: actions/upload-artifact@v4
+        with:
+          name: archive-preview
+          path: _site/
       - uses: actions/configure-pages@v5
-        if: github.event_name != 'pull_request'
+        if: github.event_name != 'pull_request' && github.ref == 'refs/heads/main'
       - uses: actions/upload-pages-artifact@v3
-        if: github.event_name != 'pull_request'
+        if: github.event_name != 'pull_request' && github.ref == 'refs/heads/main'
         with:
           path: _site
   update:
@@ -80,7 +84,7 @@ jobs:
             git push origin HEAD:main
           fi
   deploy:
-    if: github.event_name != 'pull_request'
+    if: github.event_name != 'pull_request' && github.ref == 'refs/heads/main'
     needs: validate
     runs-on: ubuntu-24.04
     permissions:

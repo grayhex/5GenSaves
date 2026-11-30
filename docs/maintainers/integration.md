@@ -1,43 +1,50 @@
-# Integration contract v2
+# Integration contract v3
 
-Read `catalog.json` at a pinned Git commit or release to obtain a consistent view of metadata and bundled assets. `schema_version` is the integer API major version, currently 2. `catalog_version` is the content release version, currently `0.2.0`. Consumers should reject unsupported schema majors and tolerate additional fields within a supported version.
+Read `catalog.json` at a pinned Git commit or release together with its packages. `schema_version=3` is the API major; `catalog_version=0.3.0` is this content release. Reject unsupported majors. Version 2 schemas remain in `schema/v2/`; existing save IDs, source hashes, canonical artifact hashes and region/cartridge/type paths are preserved.
 
-Each entry has a stable `id`, exact `cartridge_id`, `region`, nullable `revision`, `type`, `description`, `author`, `source`, `distribution`, `artifact`, `conversion`, `installation` and `compatibility`. Entry syntax is defined in `schema/save.schema.json`. Save IDs are globally unique. Paths are relative to the repository or local materialization root and use `/` separators.
+## Games, saves and ready downloads
 
-## Fetch and materialize
+`games[]` groups entries by region and game code, **for browsing only**. It lists exact `cartridge_ids`, stable `save_ids`, `historical_source_ids` and `ready_save_count`. Revision variants remain separate identities. Never infer that a Memory works with every revision grouped under a game.
 
-1. Match the exact eight-character cartridge ID and region from the user's SD card. Four-character game codes identify notes but cannot establish cartridge revision compatibility.
-2. Display the source author, description, permission state and compatibility status. A `null` revision or 3DOS version means unknown. The progress description remains the author's claim until tested in the game.
-3. For `distribution.mode = external`, direct the user to `source.page_url` to download the original. `source.download_url` identifies the exact indexed archive file. These links can move or become unavailable. Respect source terms, authentication and access restrictions.
-4. Check the original file against `source.size_bytes` and `source.sha256`. Convert using `source.format` and the explicit `conversion` flags. Check output size, SHA-256 and PFS inspection against `artifact` and `inspection`.
-5. Cartridge saves require their declared `memory_type` and exact-size big-endian RAW output. Use `source.format` to select normalization. An explicit `conversion.archive_member` selects a ZIP member after the complete downloaded archive has passed its source hash check.
-6. For `distribution.mode = bundled`, obtain `artifact.path` from the same pinned repository revision. Check size and SHA-256 before use. A bundled entry must have redistribution permission evidence.
-7. Ask the user to back up the existing SD data and select the matching existing title folder before installing. A whole-pak replacement overwrites all notes. Keep installation separate from catalog browsing and conversion.
+`saves[]` retains the v2 contract: identity, author, description, source, canonical artifact, conversion recipe, distribution, compatibility and installation. A canonical external `artifact.path` is a local materialization destination, not a public URL. External saves cannot have ready downloads.
 
-External artifacts have a local output path but no payload in the public checkout. Applications must inspect `distribution.mode` before constructing a repository download URL. The CLI materializer deliberately accepts a user-downloaded local source to avoid silently accepting archive terms on their behalf.
+The new **`saves[].downloads[]`** contains zero or more prepared exports of the same semantic save. Do not count each device export as a separate progress variant. Each export includes:
 
-The initial catalog was verified offline after downloading originals. Routine CI validates metadata and bundled assets without contacting external sources. An optional local `--artifacts` check validates the complete materialized collection. Offline metadata validation cannot establish that an external download is still reachable.
+| Field | Meaning |
+| --- | --- |
+| `device` | `analogue3d-memory`, `analogue3d-controller-pak` or `summercart64` |
+| `media` | `memories`, `controller-pak` or `cartridge-save`; must match the canonical save |
+| `path`, `sha256`, `size_bytes` | Committed ZIP relative to the repository root, verified independently from the canonical artifact |
+| `member` | Exact ZIP member path; its bytes match the canonical artifact hash |
+| `steps` | Short, reviewed installation instructions for this export |
+| `menu_version`, `menu_source` | SummerCart menu profile reviewed; null for Analogue exports |
+| `game_folder` / `rom_basename` | Verified destination name where applicable |
 
-## Compatibility
+On Pages, download URLs are `data/<download.path>` relative to the site's base. On GitHub use the **same pinned commit** as the catalog. Only `downloads` produce player download buttons. Check that the source save is bundled, permission evidence exists, compatibility is validated, and installation is not experimental. Verify ZIP hash, size and contents before installation.
 
-- `unverified` records provenance without a structural validation claim.
-- `structurally-validated` records native pak format checks with game serial and content hashes.
-- `format-validated` records cartridge profile, byte-order, size and hash validation. Game-specific checksums and progress remain unverified.
-- `hardware-verified` requires a test report URL, exact cartridge revision and 3DOS version, with `hardware_tested = true`.
-- `incompatible` records a known failure, explained in `compatibility.notes`.
+Gold targets are original Memories only. Blue targets are native Virtual Controller Paks only. Green targets are native cartridge saves or physical Controller Pak dumps, with distinct instructions. Do not extract EEPROM from a Memory or infer native Memory compatibility from a cartridge file. [Exact release profiles](releases.md).
 
-Only `hardware-verified` establishes observed restoration on Analogue 3D, for the reported cartridge and 3DOS version. A structurally valid Controller Pak can still fail in a game. Preserve this distinction in application interfaces. A3D Manager and Analogue3DDesktop integration remains future work in those projects.
+## Historical sources
 
-The generator sorts entries deterministically and emits no changing timestamp. Changing a save's bytes requires new hashes and renewed validation. Use a new stable save ID for a materially different save. Revision-specific Memory captures should always receive separate IDs and artifacts.
+`historical_sources[]` adds 142 real measured originals and their provenance. `historical_provenance` records the pinned metadata commit, CSV hashes and license boundary. These records are deliberately **not saves ready for download**. They retain original source/mirror URLs, author claims, region/revision metadata, input size/hash, distribution state, curator warnings and strict normalization results.
 
-## Installation and experimental research
+`normalization.status=validated` includes profile, explicit recipe, output hash/size and PFS inspection where applicable. `blocked` includes the reason; do not replace this with invented padding or imply compatibility. Successfully parsing a file does not remove curator revision warnings. The historical manifest's declared original format is human-readable; use `normalization.profile` for reproducible conversion when validated.
 
-The schema major increases because consumers must handle `cartridge-save`, its required `memory_type`, RAW artifact byte order, new normalization recipes and explicit installation metadata. Version 1 consumers must reject version 2 until upgraded. Existing entry IDs and hashes remain stable.
+Sources can duplicate originals already represented in `saves[]`; deduplicate by input SHA-256 when counting unique files. Neither source reachability, completion nor in-game checksums are rechecked by offline CI. [Audit reproduction and permission process](historical-archive.md).
 
-- `installation.category = direct` means the file has a native SD-card installation path, with compatibility reported separately.
-- `hardware-required` means a cartridge programmer or flashcart must load the RAW cartridge save before a console capture can be made.
-- `experimental` means unresolved save conversion, runtime editing or compatibility assumptions require investigation.
+## Compatibility and equipment
 
-Only cartridge entries may declare `memory_type`. Native pak and Memory entries must match their own installation methods. Hardware verification requirements remain independent of installation category.
+- `unverified`: no structural claim.
+- `structurally-validated` or `format-validated`: bounded format checks. Progress and game behavior remain untested.
+- `hardware-verified`: documented successful Analogue 3D restore, with `hardware_tested=true`, exact revision, 3DOS version and public evidence.
+- `incompatible`: observed problem described in notes; never a ready export.
 
-The top-level `experiments` list contains read-only research records, including their historical save references, original capture hashes and observed analysis results. These records are separate from installable save artifacts. Consumers must never offer an experiment record as a downloadable modified Memory. The initial Mario Party 1 experiment records read-only inspection of an owner-provided original, a unique short-signature candidate and `injection_validated = false`.
+A native Memory's `three_dos_version` records the source firmware even when its restoration has not been tested. Firmware metadata is not a hardware-test claim. `installation.category` describes the canonical artifact's equipment needs, while each `downloads` export describes its own installation: a cartridge save may be ready for SummerCart64 while still requiring equipment to create an Analogue 3D Memory.
+
+The top-level `experiments[]` remains read-only research, never a downloadable generated Memory. Mario Party 1 retains `injection_validated=false` and `hardware_tested=false`.
+
+## Generation
+
+Source manifests are under `region/cartridge-id/type/`. Ready package declarations are in `data/downloads.json`; do not put downloads in individual manifests. `scripts/catalog.py` validates and joins all metadata, checks bundled binaries/packages, and sorts output without a volatile timestamp. The Pages build preserves the exact catalog bytes and copies only authorized declared packages.
+
+The player application has no conversion, source-upload or file-selection flow. Legacy conversion reference code remains for maintainer regression checks, excluded from the production bundle. Third-party clients should use prepared exports by default. A3D Manager and Analogue3DDesktop integrations remain future work in those applications.

@@ -1,6 +1,6 @@
 # Contributing saves
 
-The easiest route is to [submit a save through an issue](https://github.com/grayhex/Analogue3DSaves/issues/new?template=submit-save.yml). A maintainer can prepare the manifest and import your file for you. See the [quick submission guide](submit-save.md) for the steps and maintainer intake checklist.
+The easiest route is to [submit a save through an issue](https://github.com/grayhex/Analogue3DSaves/issues/new?template=submit-save.yml). A maintainer can prepare the manifest and import your file for you. See the [quick submission guide](../submit-save.md) for the steps and maintainer intake checklist.
 
 Experienced contributors can use the pull request workflow below. The initial supported region is NTSC-U (USA). Supply your own game progress and give credit for any work by others.
 
@@ -31,11 +31,11 @@ NTSC-U/<cartridge-id>/memories/<save-id>/<original title> - <YYYYMMDDHHMMSS>.png
 NTSC-U/<cartridge-id>/memories/<save-id>.json
 ```
 
-State in the PR that you captured the original on your Analogue 3D. Include the 3DOS version, exact cartridge revision, capture steps, game progress, and permission grant. Verify that the Memory restores on your console before reporting `hardware-verified`. Include the test steps and a public report or evidence link. If restoration was not tested, use `unverified` and explain that in the metadata.
+State in the PR that you captured the original on your Analogue 3D. Include the 3DOS version, exact cartridge revision, capture steps, game progress, and permission grant. Verify that the Memory restores on your console before reporting `hardware-verified`. Include the test steps and a public report or evidence link. If restoration was not tested, use `format-validated` only after the read-only inspector passes, and explain that console testing is pending.
 
 ## Submit a Controller Pak
 
-Copy your original `controller_pak.img` from `Library/N64/Games/<title> <cartridge-id>/`. For historical files, retain the original outside the checkout and use `scripts/convert.py` to inspect and convert it. Document all conversion flags. Preserve the original source SHA-256 and the resulting image SHA-256.
+Copy your original `controller_pak.img` from `System/Library/N64/Games/<title> <cartridge-id>/`. For historical files, retain the original outside the checkout and use `scripts/convert.py` to inspect and convert it. Document all conversion flags. Preserve the original source SHA-256 and the resulting image SHA-256.
 
 A RAW image must contain exactly 32,768 bytes with a valid PFS structure. EEPROM, SRAM, FlashRAM and GameShark cartridge-backup notes need a separately validated import workflow. Native game notes must have the expected USA serial.
 
@@ -70,8 +70,12 @@ Submit internal memory saves under `NTSC-U/<cartridge-id>/cartridge-save/<save-i
 
 Record the explicit source profile and any padding byte, GameShark note slot, Wii save member or ZIP member. `source.sha256` identifies the complete downloaded source, including its ZIP wrapper when used. Input and normalized output hashes are both required. A generic size check does not verify game checksums or completion. Use `format-validated` for that bounded claim.
 
-Cartridge saves use `installation.category = hardware-required` and method `programmer-or-flashcart`, with equipment requirements listed. `experimental` is available where assumptions remain unresolved. Native Controller Pak and original Memory entries use their corresponding SD installation methods. All entries carry this metadata in schema v2.
+Cartridge saves use `installation.category = hardware-required` and method `programmer-or-flashcart`, with equipment requirements listed. `experimental` is available where assumptions remain unresolved. Native Controller Pak and original Memory entries use their corresponding SD installation methods. All entries retain this metadata in schema v3.
 
 Keep source author claims distinct from observed in-game results. A source repository's general focus on unlockables cannot establish every flag in each save. Give uploader credit and identify the original author as uncredited when necessary. The initial THPS 2–3 and Mario Party 3 entries preserve that limitation.
 
 Read-only experiment records belong in `data/experiments/`. Record source identity and hash, actual capture availability, exact owner-reported firmware and limits. Artificial parser fixtures belong only in tests. An experimental Memory writer needs a separate review of game-specific context selection and checksums before any generated artifact can be offered for installation. [Cartridge guide](cartridge-saves.md) · [Memory research](memory-research.md).
+
+## Prepared device exports
+
+After reviewing permission and canonical bytes, follow [release preparation](releases.md). The player shelf lists only saves with approved prepared downloads, not every historical source.

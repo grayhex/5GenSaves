@@ -15,20 +15,20 @@
     <script type="module" src="app.js"></script>
   </head>
   <body>
-    <a class="skip-link" href="#archive">Skip to the saves</a>
+    <a class="skip-link" href="#archive">Skip to the games</a>
     <header class="site-header wrap">
       <a class="brand" href="./" aria-label="Analogue3DSaves home"
         ><span class="brand-mark" aria-hidden="true">a<span>3</span></span
         ><span>Analogue3D<span class="brand-light">Saves</span></span></a
       >
       <nav aria-label="Main navigation">
-        <a href="#archive">Browse saves</a
+        <a href="#archive">Browse games</a
         ><a href="#how-it-works">How it works</a
         ><a
           class="button button-dark small"
-          href="https://github.com/grayhex/Analogue3DSaves/issues/new?title=Save+submission+%E2%80%94+&amp;body=%23%23+Your+save%0A%0AGame+and+region%3A%0ASave+type+%28Memory+%2F+Controller+Pak+%2F+cartridge+save%29%3A%0AProgress+and+unlocks%3A%0AName+to+credit%3A%0A3DOS+version+and+game-folder+ID%2C+if+known%3A%0AHave+you+restored+it+on+Analogue+3D%3F+What+did+you+check%3F%0A%0A%23%23+Original+file%0A%0AAttach+a+ZIP+with+your+original+save+here.+Keep+the+complete+Memory+PNG+or+controller_pak.img+intact.%0A%0A%23%23+Permission%0A%0A-+%5B+%5D+I+allow+Analogue3DSaves+to+host+and+prepare+this+save+with+credit+to+its+author%2C+and+I+have+the+right+to+grant+this+permission.%0A%0ASource+links+or+other+notes%3A%0A"
-          >Contribute your save
-          <span aria-hidden="true" class="arrow-icon"></span
+          href="https://github.com/grayhex/Analogue3DSaves/issues/new?template=submit-save.yml"
+          data-share
+          >Share Your Memory <span aria-hidden="true" class="arrow-icon"></span
         ></a>
       </nav>
     </header>
@@ -72,107 +72,66 @@
             </h2>
           </div>
           <p class="section-note">
-            Original games. Shared progress.<br />Choose a save that fits your
-            setup.
+            Choose your game. Pick your progress.<br />Download for your device.
           </p>
         </div>
         <form
           id="filters"
           class="filters"
           role="search"
-          aria-label="Find a save"
+          aria-label="Find a game"
         >
           <div class="primary-filters">
             <label class="search-box"
               ><span aria-hidden="true" class="search-icon"></span
-              ><span class="sr-only">Search games, progress or authors</span
+              ><span class="sr-only">Search games</span
               ><input
                 id="search"
                 name="q"
                 type="search"
-                placeholder="Search a game, an unlock, a memory…"
+                placeholder="Find your game…"
                 autocomplete="off"
             /></label>
             <label class="select-wrap"
-              ><span class="sr-only">Save type</span
-              ><select id="type-filter" name="type" aria-label="Save type">
-                <option value="">All save types</option>
-                <option value="controller-pak">Controller Pak</option>
-                <option value="cartridge-save">Cartridge saves</option>
-                <option value="memories">Memories</option>
+              ><span class="sr-only">Device</span
+              ><select id="device-filter" name="device" aria-label="Device">
+                <option value="">All devices</option>
+                <option value="analogue3d-memory">Analogue 3D Memory</option>
+                <option value="analogue3d-controller-pak">
+                  Analogue 3D Controller Pak
+                </option>
+                <option value="summercart64">SummerCart64</option>
               </select></label
             >
             <label class="select-wrap"
-              ><span class="sr-only">Installation</span
-              ><select
-                id="delivery-filter"
-                name="delivery"
-                aria-label="Installation"
-              >
-                <option value="">Every setup</option>
-                <option value="ready">Ready to copy</option>
-                <option value="browser">Prepare in browser</option>
-                <option value="hardware">Hardware required</option>
-                <option value="experimental">Experimental</option>
-              </select></label
-            >
-            <button
-              id="more-filters"
-              class="filter-toggle"
-              type="button"
-              aria-expanded="false"
-              aria-controls="extra-filters"
-            >
-              <span aria-hidden="true">☷</span> Filters
-            </button>
-          </div>
-          <div id="extra-filters" class="extra-filters" hidden>
-            <label
-              >Game<select id="game-filter" name="game" aria-label="Game">
-                <option value="">All games</option>
-              </select></label
-            >
-            <label
-              >Region<select
-                id="region-filter"
-                name="region"
-                aria-label="Region"
-              >
+              ><span class="sr-only">Region</span
+              ><select id="region-filter" name="region" aria-label="Region">
                 <option value="">All regions</option>
               </select></label
             >
-            <label
-              >Compatibility<select
-                id="compatibility-filter"
-                name="compatibility"
-                aria-label="Compatibility"
-              >
-                <option value="">All compatibility statuses</option>
-                <option value="hardware">Tested on Analogue 3D</option>
-                <option value="format">Format checked</option>
-                <option value="untested">Console test pending</option>
-                <option value="issues">Known compatibility issues</option>
-              </select></label
-            >
           </div>
+          <label class="ready-toggle"
+            ><input type="checkbox" id="ready-filter" name="ready" /> Ready to
+            download only</label
+          >
         </form>
         <div class="results-bar">
           <p id="results-count" role="status" aria-live="polite">
-            Opening the archive…
+            Opening the games…
           </p>
           <button id="clear-filters" class="text-button" type="button" hidden>
             Clear filters <span aria-hidden="true">×</span>
           </button>
         </div>
-        <div id="save-grid" class="save-grid" aria-busy="true"></div>
+        <div id="game-grid" class="save-grid game-grid" aria-busy="true"></div>
         <div id="empty-state" class="empty-state" hidden>
-          <h3>No saves on this shelf yet.</h3>
+          <h3>No games found.</h3>
           <p>
             Try another game or clear your filters. New contributions are always
             welcome.
           </p>
           <button class="button button-dark" id="empty-clear" type="button">
-            Show all saves
+            Show all games
           </button>
         </div>
         <div id="load-error" class="empty-state" hidden>
@@ -186,8 +145,8 @@
         </div>
         <noscript
           ><p>
-            This archive uses JavaScript to search and prepare saves in your
-            browser. You can also
+            This archive uses JavaScript to browse games and download saves. You
+            can also
             <a href="https://github.com/grayhex/Analogue3DSaves"
               >browse the source archive on GitHub</a
             >.
@@ -204,8 +163,8 @@
           <p class="eyebrow">A little more play time</p>
           <h2 id="how-title">Your next session,<br />already started.</h2>
           <p>
-            Every save shows what it needs before you download. Your files are
-            prepared on your device.
+            Choose a game, choose your progress, and download a ready-to-use
+            file.
           </p>
           <a href="guide.html" class="text-link"
             >Read the installation guide
@@ -216,21 +175,20 @@
           <article>
             <span class="guide-symbol" aria-hidden="true">↓</span>
             <h3>Find your save</h3>
-            <p>
-              Browse by game and progress. Check the region and whether you need
-              an SD card or extra hardware.
-            </p>
+            <p>Pick a game, then a checkpoint or the unlocks you want.</p>
           </article>
           <article>
             <span class="guide-symbol" aria-hidden="true">▤</span>
             <h3>Make room to play</h3>
             <p>
-              Back up your existing save. We prepare the right file and show you
-              where it goes.
+              Choose the button for your device. “How to install” shows the few
+              steps you need.
             </p>
           </article>
           <article>
-            <span class="guide-symbol" aria-hidden="true">↗</span>
+            <span class="guide-symbol" aria-hidden="true"
+              ><span class="arrow-icon"></span
+            ></span>
             <h3>Pass it on</h3>
             <p>
               Reached the end? Unlocked everyone? Share your original save and
@@ -250,9 +208,9 @@
         </div>
         <a
           class="button button-dark"
-          href="https://github.com/grayhex/Analogue3DSaves/issues/new?title=Save+submission+%E2%80%94+&amp;body=%23%23+Your+save%0A%0AGame+and+region%3A%0ASave+type+%28Memory+%2F+Controller+Pak+%2F+cartridge+save%29%3A%0AProgress+and+unlocks%3A%0AName+to+credit%3A%0A3DOS+version+and+game-folder+ID%2C+if+known%3A%0AHave+you+restored+it+on+Analogue+3D%3F+What+did+you+check%3F%0A%0A%23%23+Original+file%0A%0AAttach+a+ZIP+with+your+original+save+here.+Keep+the+complete+Memory+PNG+or+controller_pak.img+intact.%0A%0A%23%23+Permission%0A%0A-+%5B+%5D+I+allow+Analogue3DSaves+to+host+and+prepare+this+save+with+credit+to+its+author%2C+and+I+have+the+right+to+grant+this+permission.%0A%0ASource+links+or+other+notes%3A%0A"
-          >Contribute Your Save
-          <span aria-hidden="true" class="arrow-icon"></span
+          href="https://github.com/grayhex/Analogue3DSaves/issues/new?template=submit-save.yml"
+          data-share
+          >Share Your Memory <span aria-hidden="true" class="arrow-icon"></span
         ></a>
       </section>
     </main>
@@ -266,65 +224,5 @@
         ><a href="data/catalog.json">Catalog</a>
       </div>
     </footer>
-
-    <dialog id="save-dialog" aria-labelledby="dialog-title">
-      <div class="dialog-header">
-        <span class="eyebrow">From one player to another</span
-        ><button
-          type="button"
-          id="close-dialog"
-          class="close-button"
-          aria-label="Close save details"
-        >
-          ×
-        </button>
-      </div>
-      <div id="save-details"></div>
-      <div id="download-section">
-        <div
-          id="download-status"
-          class="download-status"
-          role="status"
-          aria-live="polite"
-        ></div>
-        <div id="original-step" class="original-step">
-          <p>
-            Get the original from its source, then select the downloaded file
-            here. We’ll prepare and verify your save automatically.
-          </p>
-          <a
-            id="original-link"
-            class="button button-dark"
-            target="_blank"
-            rel="noopener noreferrer"
-            >Get original file
-            <span aria-hidden="true" class="arrow-icon"></span></a
-          ><label class="file-picker"
-            ><input type="file" id="original-file" /><span
-              >Select downloaded original</span
-            ><small>Stays on your device</small></label
-          >
-        </div>
-        <button
-          type="button"
-          id="auto-download"
-          class="button button-dark full-width"
-          hidden
-        >
-          Download Save <span aria-hidden="true">↓</span>
-        </button>
-        <a
-          id="result-download"
-          class="button button-green full-width"
-          hidden
-          download
-          >Download Save <span aria-hidden="true">↓</span></a
-        >
-        <div id="installation-help"></div>
-        <p class="privacy-note">
-          Preparation happens in your browser. Your file is never uploaded.
-        </p>
-      </div>
-    </dialog>
   </body>
 </html>

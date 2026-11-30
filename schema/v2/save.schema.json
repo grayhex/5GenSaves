@@ -1,0 +1,362 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "$id": "https://raw.githubusercontent.com/grayhex/Analogue3DSaves/main/schema/v2/save.schema.json",
+  "type": "object",
+  "properties": {
+    "id": {
+      "type": "string",
+      "pattern": "^[a-z0-9][a-z0-9-]+$"
+    },
+    "game": {
+      "type": "string",
+      "minLength": 1
+    },
+    "cartridge_id": {
+      "type": "string",
+      "pattern": "^[0-9a-f]{8}$"
+    },
+    "region": {
+      "type": "string",
+      "minLength": 1
+    },
+    "revision": {
+      "type": [
+        "string",
+        "null"
+      ],
+      "minLength": 1
+    },
+    "type": {
+      "enum": [
+        "controller-pak",
+        "memories",
+        "cartridge-save"
+      ]
+    },
+    "description": {
+      "type": "string",
+      "minLength": 1
+    },
+    "author": {
+      "type": "string",
+      "minLength": 1
+    },
+    "source": {
+      "type": "object",
+      "properties": {
+        "page_url": {
+          "type": "string",
+          "pattern": "^https://[^\\s]+$"
+        },
+        "download_url": {
+          "anyOf": [
+            {
+              "type": "string",
+              "pattern": "^https://[^\\s]+$"
+            },
+            {
+              "type": "null"
+            }
+          ]
+        },
+        "format": {
+          "enum": [
+            "dexdrive",
+            "raw",
+            "multipak",
+            "analogue-memory",
+            "project64",
+            "everdrive",
+            "wii-vc",
+            "wii-vc-export",
+            "retroarch",
+            "retroarch-be",
+            "dexdrive-gameshark"
+          ]
+        },
+        "sha256": {
+          "type": "string",
+          "pattern": "^[0-9a-f]{64}$"
+        },
+        "size_bytes": {
+          "type": "integer",
+          "minimum": 1
+        }
+      },
+      "required": [
+        "page_url",
+        "download_url",
+        "format",
+        "sha256",
+        "size_bytes"
+      ],
+      "additionalProperties": false
+    },
+    "distribution": {
+      "type": "object",
+      "properties": {
+        "mode": {
+          "enum": [
+            "external",
+            "bundled"
+          ]
+        },
+        "permission": {
+          "enum": [
+            "not-established",
+            "author-grant",
+            "licensed"
+          ]
+        },
+        "evidence_url": {
+          "anyOf": [
+            {
+              "type": "string",
+              "pattern": "^https://[^\\s]+$"
+            },
+            {
+              "type": "null"
+            }
+          ]
+        }
+      },
+      "required": [
+        "mode",
+        "permission",
+        "evidence_url"
+      ],
+      "additionalProperties": false
+    },
+    "artifact": {
+      "type": "object",
+      "properties": {
+        "path": {
+          "type": "string",
+          "minLength": 1
+        },
+        "sha256": {
+          "type": "string",
+          "pattern": "^[0-9a-f]{64}$"
+        },
+        "size_bytes": {
+          "type": "integer",
+          "minimum": 1
+        },
+        "byte_order": {
+          "const": "big-endian"
+        }
+      },
+      "required": [
+        "path",
+        "sha256",
+        "size_bytes"
+      ],
+      "additionalProperties": false
+    },
+    "conversion": {
+      "type": "object",
+      "properties": {
+        "repair_dex_checksums": {
+          "type": "boolean"
+        },
+        "pad_free_pages": {
+          "type": "boolean"
+        },
+        "bank": {
+          "type": "integer",
+          "minimum": 0,
+          "maximum": 7
+        },
+        "padding_byte": {
+          "enum": [
+            0,
+            170,
+            255
+          ]
+        },
+        "note_slot": {
+          "type": "integer",
+          "minimum": 0,
+          "maximum": 15
+        },
+        "wii_member": {
+          "type": "string",
+          "pattern": "^(EEP|RAM)_[A-Z0-9]{4}$"
+        },
+        "archive_member": {
+          "type": "string",
+          "minLength": 1
+        }
+      },
+      "required": [
+        "repair_dex_checksums",
+        "pad_free_pages"
+      ],
+      "additionalProperties": false
+    },
+    "compatibility": {
+      "type": "object",
+      "properties": {
+        "status": {
+          "enum": [
+            "unverified",
+            "structurally-validated",
+            "hardware-verified",
+            "incompatible",
+            "format-validated"
+          ]
+        },
+        "hardware_tested": {
+          "type": "boolean"
+        },
+        "three_dos_version": {
+          "type": [
+            "string",
+            "null"
+          ],
+          "minLength": 1
+        },
+        "evidence_url": {
+          "anyOf": [
+            {
+              "type": "string",
+              "pattern": "^https://[^\\s]+$"
+            },
+            {
+              "type": "null"
+            }
+          ]
+        },
+        "notes": {
+          "type": "string",
+          "minLength": 1
+        }
+      },
+      "required": [
+        "status",
+        "hardware_tested",
+        "three_dos_version",
+        "evidence_url",
+        "notes"
+      ],
+      "additionalProperties": false
+    },
+    "inspection": {
+      "type": "object",
+      "properties": {
+        "notes": {
+          "type": "array",
+          "minItems": 1,
+          "items": {
+            "type": "object",
+            "properties": {
+              "slot": {
+                "type": "integer",
+                "minimum": 0,
+                "maximum": 15
+              },
+              "game_code": {
+                "type": "string",
+                "pattern": "^[A-Z0-9]{4}$"
+              },
+              "company_code": {
+                "type": "string",
+                "pattern": "^[A-Z0-9]{2}$"
+              },
+              "pages": {
+                "type": "integer",
+                "minimum": 1,
+                "maximum": 123
+              },
+              "payload_sha256": {
+                "type": "string",
+                "pattern": "^[0-9a-f]{64}$"
+              }
+            },
+            "required": [
+              "slot",
+              "game_code",
+              "company_code",
+              "pages",
+              "payload_sha256"
+            ],
+            "additionalProperties": false
+          }
+        },
+        "used_pages": {
+          "type": "integer",
+          "minimum": 1,
+          "maximum": 123
+        },
+        "valid_id_copies": {
+          "type": "integer",
+          "minimum": 1,
+          "maximum": 4
+        }
+      },
+      "required": [
+        "notes",
+        "used_pages",
+        "valid_id_copies"
+      ],
+      "additionalProperties": false
+    },
+    "memory_type": {
+      "enum": [
+        "eeprom-4k",
+        "eeprom-16k",
+        "sram",
+        "flashram"
+      ]
+    },
+    "installation": {
+      "type": "object",
+      "properties": {
+        "category": {
+          "enum": [
+            "direct",
+            "hardware-required",
+            "experimental"
+          ]
+        },
+        "method": {
+          "enum": [
+            "sd-card-controller-pak",
+            "sd-card-memory",
+            "programmer-or-flashcart"
+          ]
+        },
+        "requirements": {
+          "type": "array",
+          "items": {
+            "type": "string",
+            "minLength": 1
+          }
+        }
+      },
+      "required": [
+        "category",
+        "method",
+        "requirements"
+      ],
+      "additionalProperties": false
+    }
+  },
+  "required": [
+    "id",
+    "game",
+    "cartridge_id",
+    "region",
+    "revision",
+    "type",
+    "description",
+    "author",
+    "source",
+    "distribution",
+    "artifact",
+    "conversion",
+    "compatibility",
+    "installation"
+  ],
+  "additionalProperties": false
+}
