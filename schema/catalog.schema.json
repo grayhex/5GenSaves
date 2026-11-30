@@ -466,6 +466,43 @@
         "audited_on"
       ],
       "additionalProperties": false
+    },
+    "playstation": {
+      "$ref": "playstation.schema.json"
+    },
+    "platforms": {
+      "type": "array",
+      "items": {
+        "type": "object",
+        "properties": {
+          "id": {
+            "type": "string",
+            "minLength": 1
+          },
+          "title": {
+            "type": "string",
+            "minLength": 1
+          },
+          "catalog_pointer": {
+            "type": "string"
+          },
+          "game_count": {
+            "type": "integer"
+          },
+          "save_count": {
+            "type": "integer"
+          }
+        },
+        "required": [
+          "id",
+          "title",
+          "catalog_pointer",
+          "game_count",
+          "save_count"
+        ],
+        "additionalProperties": false
+      },
+      "minItems": 2
     }
   },
   "$id": "https://raw.githubusercontent.com/grayhex/Analogue3DSaves/main/schema/catalog.schema.json"

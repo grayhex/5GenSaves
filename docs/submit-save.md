@@ -2,7 +2,7 @@
 
 **[Submit a save](https://github.com/grayhex/Analogue3DSaves/issues/new?template=submit-save.yml)**
 
-You don't need to install software, write JSON, fork the repository or know Git. A free GitHub account is enough. We welcome all-unlocked saves, completed games and useful checkpoints. The current catalog targets USA (NTSC-U) cartridges.
+You don't need to install software, write JSON, fork the repository or know Git. A free GitHub account is enough. We welcome all-unlocked saves, completed games and useful checkpoints. The N64 catalog targets USA (NTSC-U); PlayStation accepts regional releases identified by their GameID.
 
 ## 1. Find the original file
 
@@ -24,6 +24,10 @@ Copy `controller_pak.img` from `System/Library/N64/Games/<game title> <8-digit c
 **SummerCart64, EverDrive 64 or emulator saves**
 
 Copy the game's existing save file from your SD card or emulator's save folder. We accept cartridge saves (`.eep`, `.sra`, `.srm`, `.fla`, `.sav` or `.bin`) and Controller Pak dumps (`.mpk`) for review, including historical DexDrive saves. Keep the original filename. Tell us which device or emulator created it and its version if you know it. You do not need to identify the memory type or convert anything. A maintainer checks the bytes and prepares the supported downloads. Never upload the game ROM or an emulator save state.
+
+**PlayStation / MemCard PRO**
+
+Copy the original `.mcd` card (128 KiB) and put it in a ZIP. Use the [PlayStation submission form](https://github.com/grayhex/Analogue3DSaves/issues/new?template=submit-ps1-save.yml), also linked from each PS1 game. Tell us the game, region, GameID if known, progress and what you actually tested. A whole card may contain multiple saves: check it for unrelated or personal data. No PS2 cards or emulator states.
 
 ## 2. Submit it
 

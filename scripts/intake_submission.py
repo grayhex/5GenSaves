@@ -14,6 +14,7 @@ import zipfile
 
 from cartridge import normalize
 from inspect_memory import inspect_memory
+from ps1_card import inspect_mcd
 from pak import DEX_SIGNATURE, convert, inspect_pak, sha256
 
 ROOT = Path(__file__).resolve().parents[1]
@@ -22,6 +23,7 @@ MAX_TOTAL = 64 * 1024 * 1024
 MAX_MEMBER = 16 * 1024 * 1024
 MAX_MEMBERS = 1000
 EXTENSIONS = {
+    ".mcd",
     ".png",
     ".img",
     ".mpk",
@@ -87,6 +89,7 @@ def filter_file(name, data):
     if suffix == ".n64" and not data.startswith(DEX_SIGNATURE):
         raise ValueError(".n64 accepted only with a signed DexDrive header")
     sizes = {
+        ".mcd": {131072},
         ".img": {32768},
         ".mpk": {32768, 131072, 262144},
         ".eep": {512, 2048, 4096, 16384},
@@ -109,7 +112,10 @@ def normalize_entry(data, entry):
     """Existing strict converters remain the only conversion implementation."""
     kind, profile = entry["type"], entry["profile"]
     recipe = entry.get("conversion", {})
-    if kind == "controller-pak":
+    if kind == "memory-card" and profile == "ps1-mcd":
+        output = data
+        inspection = inspect_mcd(data)
+    elif kind == "controller-pak":
         output = convert(data, profile, **recipe)
         inspection = inspect_pak(output)
         if any(n["game_code"] != entry["game_code"] for n in inspection["notes"]):

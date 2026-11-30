@@ -1,6 +1,6 @@
 # Share your save
 
-Your progress can help another player rediscover a great game. We welcome original Analogue 3D Memories, Controller Paks, SummerCart64/EverDrive 64 and emulator cartridge saves, compatibility reports and links to historical saves.
+Your progress can help another player rediscover a great game. We welcome original Analogue 3D Memories, Controller Paks, SummerCart64/EverDrive 64 and emulator cartridge saves, PlayStation MCD memory cards, compatibility reports and links to historical saves.
 
 ## Send a save
 
@@ -11,6 +11,10 @@ Your progress can help another player rediscover a great game. We welcome origin
 4. **Tell us what you tested.** Loading successfully on your console is different from copying a file to the SD card. If you have not restored it, say so. We welcome untested contributions with that status recorded clearly.
 
 You'll need a free GitHub account to submit the form. A maintainer handles the catalog entry, conversion, checks and publication.
+
+## PlayStation saves
+
+On a PlayStation game page, choose **Share Your Memory**, or use the [PS1 form](https://github.com/grayhex/Analogue3DSaves/issues/new?template=submit-ps1-save.yml). Put the original 128 KiB MCD in a ZIP. Include the regional GameID when known, describe the progress and say whether you restored it on MemCard PRO / PRO2 or another device. Do not send a PS2 card, an emulator state or your whole SD card. Keep conversion and publication work with the maintainers.
 
 ## Permission and privacy
 

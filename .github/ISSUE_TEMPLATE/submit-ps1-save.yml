@@ -1,0 +1,81 @@
+name: Share a PlayStation save
+description: Share an original MCD for MemCard PRO / PRO2. Maintainers handle checks and publication.
+title: "[PS1 save] "
+body:
+  - type: markdown
+    attributes:
+      value: |
+        Share your PlayStation progress without Git, JSON or a converter.
+        Copy the original .mcd, put it in a ZIP and attach it below. Only save files, never ROMs, disc images or firmware. This issue and its attachment are public.
+  - type: input
+    id: game
+    attributes:
+      label: Game title
+    validations:
+      required: true
+  - type: input
+    id: game_id
+    attributes:
+      label: GameID (if known)
+      description: Keep the prefilled value, or copy the ID your device shows. Leave blank rather than guessing.
+      placeholder: SLUS-00000
+  - type: dropdown
+    id: region
+    attributes:
+      label: Game region
+      options:
+        - USA
+        - Europe
+        - Japan / Asia
+        - Unknown (needs review)
+    validations:
+      required: true
+  - type: textarea
+    id: progress
+    attributes:
+      label: What does this card contain?
+      description: Describe progress, slots, checkpoints and unlocks. If you have not checked them, say Untested. A card may contain several game saves; mention them all.
+    validations:
+      required: true
+  - type: input
+    id: device
+    attributes:
+      label: Source device and version (if known)
+      placeholder: MemCard PRO / MemCard PRO2 / emulator name
+  - type: dropdown
+    id: tested
+    attributes:
+      label: Did you restore and play this exact MCD?
+      options:
+        - Not tested
+        - Yes - MemCard PRO
+        - Yes - MemCard PRO2
+        - Yes - emulator or another device (describe below)
+        - Attempted - problems found
+    validations:
+      required: true
+  - type: textarea
+    id: evidence
+    attributes:
+      label: Test details and evidence
+      description: Include firmware, console, region, selected channel and what you checked. Screenshots or video links are welcome. Copying to SD alone does not verify restoration.
+  - type: textarea
+    id: attachment
+    attributes:
+      label: Attach your original MCD ZIP
+      description: Drag the ZIP here. Preserve the original filename and bytes. RAW PS1 MCDs are 128 KB; PS2 MC2 files, emulator states and disc images are not PS1 cards.
+    validations:
+      required: true
+  - type: input
+    id: credit
+    attributes:
+      label: Credit name and original source (if applicable)
+  - type: checkboxes
+    id: permission
+    attributes:
+      label: Permission and privacy
+      options:
+        - label: I have the right to share this card and permit Analogue3DSaves to host, verify, package and redistribute it with attribution to the extent of my rights. I have included the original author and permission evidence if it is someone else's save.
+          required: true
+        - label: I checked all saves on this card for private or unrelated data. No ROMs, disc images or firmware are included.
+          required: true

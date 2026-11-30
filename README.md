@@ -2,19 +2,21 @@
 
 # Find a save. Play. Share your progress.
 
-A community archive for **Analogue 3D** players. Find your game, choose your progress, and download a prepared save for your device. Download prepared community ZIPs or checked source-archive files; no conversion is needed. USA (NTSC-U) games first.
+A community save archive for **Nintendo 64 and PlayStation** players. Choose your platform, find your game and download your progress for Analogue 3D, SummerCart64, EverDrive 64 or MemCard PRO / PRO2. No converters needed. The N64 collection focuses on NTSC-U; PlayStation includes USA, European and Japanese releases.
 
 **[Browse the save shelf →](https://grayhex.github.io/Analogue3DSaves/)** · **[Share Your Memory →](https://github.com/grayhex/Analogue3DSaves/issues/new?template=submit-save.yml)**
 
 <!-- catalog-stats:start -->
 **139 games with downloads · 0 A3D Memories · 158 C-Pack · 220 SC64 · 220 ED64**
 
-Counts show distinct progress variants for each device. Console restoration tests are pending.
+**PlayStation: 404 games · 521 original MCD cards · 473 structurally checked, nonempty cards**
+
+N64 counts show distinct progress variants for each device. Console restoration tests are pending.
 <!-- catalog-stats:end -->
 
 ## Download a save
 
-1. Open the [archive](https://grayhex.github.io/Analogue3DSaves/) and choose your game.
+1. Open the [archive](https://grayhex.github.io/Analogue3DSaves/), choose **Nintendo 64** or **PlayStation**, then your game.
 2. Choose the progress you want. Download using the button for your device:
 
    | Button | What you receive |
@@ -23,6 +25,7 @@ Counts show distinct progress variants for each device. Console restoration test
    | 🟦 **Analogue 3D Controller Pak** | A complete Virtual Controller Pak, packaged for that game. |
    | 🟩 **SummerCart64** | A cartridge save or a Controller Pak dump, clearly identified. Pak dumps require a physical Controller Pak. |
    | 🟪 **EverDrive 64** | A cartridge save for X5/X7 OS 3.07–3.11, or a physical Controller Pak dump. |
+   | 🟦 **MemCard PRO / PRO2** | An original PlayStation memory card, in a ZIP prepared for your selected model and channel. |
 
 3. Open **How to install** beside that button. Back up your existing save, then follow the short instructions.
 
@@ -32,9 +35,21 @@ Active buttons download an available file. A dimmed Memory button marked “Not 
 
 Use the small corner switch to choose a light or dark theme; your preference is remembered.
 
+## PlayStation and MemCard PRO
+
+[Browse 404 PlayStation games →](https://grayhex.github.io/Analogue3DSaves/?platform=playstation#archive)
+
+Choose **MemCard PRO** or **MemCard PRO2** and your first channel (default **8**). Multiple cards for one GameID use separate channels, wrapping from 8 to 1, so they never overwrite one another inside a download. Each card shows its assigned channel. Download one card, all cards for a game, or the whole collection.
+
+Extract the ZIP to your **MemCard PRO's SD card root**. PRO uses `MemoryCards/<GameID>/`; PRO2 uses `PS1/<GameID>/`. For xStation, match the game's regional GameID and select the displayed channel. These files go on the memory card's SD, not xStation's game SD.
+
+In Chrome or Edge, **Install to SD Card** can copy checked cards directly. Select the SD card root. Existing cards are kept unless you explicitly choose **Back up & replace**; replacement backups are verified first and stored under `Analogue3DSaves-backups/`. ZIP downloads work in other modern browsers.
+
+The imported collection contains **521 original cards** from [Pezz82/MemCard-Pro-Packs, Individual Games](https://github.com/Pezz82/MemCard-Pro-Packs/tree/87f07b48ae0a1ec9835595d219daa44023eadb94/Individual%20Games). **473 pass structural checks**, **34 need review**, and **14 are empty**. The complete download preserves all originals with a warning report; automatic SD installation skips empty or unreviewed cards. Progress descriptions are credited source claims. No PS1 restoration is marked hardware-tested. Original MCDs are fetched from pinned source links, checked and packaged unchanged; they are not mirrored in this repository.
+
 ## Share your progress
 
-Choose **Share Your Memory** on a game's page. Sign in to GitHub, describe your progress and attach a ZIP of your original Memory, Controller Pak, flashcart or emulator save. Confirm that you have the right to share it. A maintainer handles format checks, supported conversions and publication with your credit. Unknown progress is labeled **Untested**.
+Choose **Share Your Memory** on a game's page. Sign in to GitHub, describe your progress and attach a ZIP of your original Memory, Controller Pak, flashcart or emulator save. Confirm that you have the right to share it. A maintainer handles format checks, supported conversions and publication with your credit. Unknown progress is labeled **Untested**. For PlayStation, the game page opens a dedicated form: attach your original **MCD** in a ZIP, with its game, region and progress. The [PS1 submission form](https://github.com/grayhex/Analogue3DSaves/issues/new?template=submit-ps1-save.yml) is also available directly.
 
 You do not need Git, Python or a converter. See the [submission guide](docs/submit-save.md) for help finding your file.
 

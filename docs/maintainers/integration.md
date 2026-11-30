@@ -1,6 +1,6 @@
 # Integration contract v4
 
-Read `catalog.json` at a pinned Git commit or release together with its packages. `schema_version=4` is the API major; `catalog_version=0.5.1` is this content release. Reject unsupported majors. The current schema is maintained under `schema/`; previous versions remain in Git history. Existing save IDs, source hashes, canonical artifact hashes and region/cartridge/type paths are preserved.
+Read `catalog.json` at a pinned Git commit or release together with its packages. `schema_version=4` is the API major; `catalog_version=0.6.0` is this content release. Reject unsupported majors. The current schema is maintained under `schema/`; previous versions remain in Git history. Existing save IDs, source hashes, canonical artifact hashes and region/cartridge/type paths are preserved.
 
 This release adds permission-approved community ZIPs and the additive `distribution.permission=contributor-grant` value, distinguished from an original author's grant or a license. Its evidence URL records the contributor's authorization and provenance; retain it with attribution. `progress_label=Untested` means progress is undocumented, even when structural validation passed. New submissions do not change existing save IDs or external URLs.
 
@@ -62,3 +62,7 @@ The player application has no conversion, source-upload or file-selection flow. 
 Optional `saves[].content_id` identifies audited game content independently of container, target filename or Pak filesystem allocation. The same game/region/medium and all game data must match. Different media always have different identities. Native Memories additionally retain exact cartridge and firmware scope. Clients can group equal identities for browsing while preserving every source record and export. Source IDs, file hashes, permissions and paths are unchanged. The current 239 ready source records represent 220 distinct content variants.
 
 The storefront prefers project-hosted bytes within an equivalent group and may display a source description from another record with the same identity. It never infers equal progress from game title, filename, shared wording or differing media. Optional `progress_evidence_url` records a reviewed player's description report, independently of Analogue hardware verification. [Audit details and report workflow](content-audit.md).
+
+## Optional platform extension (0.6.0)
+
+`platforms[]` discovers Nintendo 64 (`catalog_pointer: /`) and PlayStation (`/playstation`). Existing N64 arrays and payloads retain their contract. `playstation.schema_version=1` introduces an independent PS1 game/card graph with pinned original MCD URLs, SHA-256, source README/author notes, GameIDs, region, inspection and compatibility. Consult [the PlayStation contract and device paths](playstation.md) and `schema/playstation.schema.json`. Never interpret PS1 cards as N64 saves. `format-validated` means a nonempty card passed structural checks; `source-warning` and `empty` are retained archival originals, not automatic SD-install candidates. All initial PS1 hardware-test flags are false.

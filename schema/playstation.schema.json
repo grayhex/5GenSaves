@@ -1,0 +1,480 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "$id": "https://raw.githubusercontent.com/grayhex/Analogue3DSaves/main/schema/playstation.schema.json",
+  "type": "object",
+  "properties": {
+    "schema_version": {
+      "const": 1
+    },
+    "platform": {
+      "const": "playstation"
+    },
+    "source": {
+      "type": "object",
+      "properties": {
+        "repository": {
+          "const": "Pezz82/MemCard-Pro-Packs"
+        },
+        "revision": {
+          "type": "string",
+          "pattern": "^[0-9a-f]{40}$"
+        },
+        "directory": {
+          "const": "Individual Games"
+        },
+        "page_url": {
+          "type": "string",
+          "pattern": "^https://[^\\s]+$"
+        },
+        "license_url": {
+          "type": "string",
+          "pattern": "^https://[^\\s]+$"
+        },
+        "metadata_license": {
+          "const": "MIT"
+        },
+        "save_files_license": {
+          "type": "string",
+          "minLength": 1
+        },
+        "archive_sha256": {
+          "type": "string",
+          "pattern": "^[0-9a-f]{64}$"
+        }
+      },
+      "required": [
+        "repository",
+        "revision",
+        "directory",
+        "page_url",
+        "license_url",
+        "metadata_license",
+        "save_files_license",
+        "archive_sha256"
+      ],
+      "additionalProperties": false
+    },
+    "games": {
+      "type": "array",
+      "items": {
+        "type": "object",
+        "properties": {
+          "id": {
+            "type": "string",
+            "minLength": 1,
+            "pattern": "^ps1-[a-z0-9-]+$"
+          },
+          "title": {
+            "type": "string",
+            "minLength": 1
+          },
+          "platform": {
+            "const": "playstation"
+          },
+          "game_ids": {
+            "type": "array",
+            "items": {
+              "type": "string",
+              "pattern": "^[A-Z]{4}-[0-9]{5}$"
+            },
+            "minItems": 1,
+            "uniqueItems": true
+          },
+          "regions": {
+            "type": "array",
+            "items": {
+              "type": "string",
+              "minLength": 1
+            },
+            "minItems": 1,
+            "uniqueItems": true
+          },
+          "save_ids": {
+            "type": "array",
+            "items": {
+              "type": "string",
+              "minLength": 1
+            },
+            "minItems": 1,
+            "uniqueItems": true
+          },
+          "source_notes": {
+            "type": "array",
+            "items": {
+              "type": "object",
+              "properties": {
+                "game_id": {
+                  "type": "string",
+                  "pattern": "^[A-Z]{4}-[0-9]{5}$"
+                },
+                "text": {
+                  "type": "string",
+                  "minLength": 1
+                },
+                "urls": {
+                  "type": "array",
+                  "items": {
+                    "type": "string",
+                    "pattern": "^https://[^\\s]+$"
+                  },
+                  "minItems": 1
+                }
+              },
+              "required": [
+                "game_id",
+                "text",
+                "urls"
+              ],
+              "additionalProperties": false
+            },
+            "minItems": 0
+          },
+          "cover_name": {
+            "type": "string",
+            "minLength": 1
+          }
+        },
+        "required": [
+          "id",
+          "title",
+          "platform",
+          "game_ids",
+          "regions",
+          "save_ids",
+          "source_notes",
+          "cover_name"
+        ],
+        "additionalProperties": false
+      },
+      "minItems": 1
+    },
+    "saves": {
+      "type": "array",
+      "items": {
+        "type": "object",
+        "properties": {
+          "id": {
+            "type": "string",
+            "minLength": 1,
+            "pattern": "^ps1-[a-z0-9-]+$"
+          },
+          "game_id": {
+            "type": "string",
+            "minLength": 1
+          },
+          "platform": {
+            "const": "playstation"
+          },
+          "type": {
+            "const": "memory-card"
+          },
+          "format": {
+            "const": "ps1-mcd"
+          },
+          "game_ids": {
+            "type": "array",
+            "items": {
+              "type": "string",
+              "pattern": "^[A-Z]{4}-[0-9]{5}$"
+            },
+            "minItems": 1,
+            "uniqueItems": true
+          },
+          "source_game_id": {
+            "type": "string",
+            "pattern": "^[A-Z]{4}-[0-9]{5}$"
+          },
+          "ordinal": {
+            "type": "integer",
+            "minimum": 0,
+            "maximum": 7
+          },
+          "region": {
+            "enum": [
+              "NTSC-U",
+              "NTSC-J",
+              "PAL"
+            ]
+          },
+          "description": {
+            "type": "string",
+            "minLength": 1
+          },
+          "author": {
+            "type": "string",
+            "minLength": 1
+          },
+          "description_scope": {
+            "enum": [
+              "card",
+              "source-order",
+              "game",
+              "inspected-card"
+            ]
+          },
+          "source": {
+            "type": "object",
+            "properties": {
+              "repository": {
+                "type": "string",
+                "minLength": 1
+              },
+              "revision": {
+                "type": "string",
+                "pattern": "^[0-9a-f]{40}$"
+              },
+              "path": {
+                "type": "string",
+                "minLength": 1
+              },
+              "url": {
+                "type": "string",
+                "pattern": "^https://[^\\s]+$"
+              },
+              "page_url": {
+                "type": "string",
+                "pattern": "^https://[^\\s]+$"
+              },
+              "readme_urls": {
+                "type": "array",
+                "items": {
+                  "type": "string",
+                  "pattern": "^https://[^\\s]+$"
+                },
+                "minItems": 0
+              },
+              "sha256": {
+                "type": "string",
+                "pattern": "^[0-9a-f]{64}$"
+              },
+              "git_blob_sha1": {
+                "type": "string",
+                "pattern": "^[0-9a-f]{40}$"
+              },
+              "size_bytes": {
+                "const": 131072
+              }
+            },
+            "required": [
+              "repository",
+              "revision",
+              "path",
+              "url",
+              "page_url",
+              "readme_urls",
+              "sha256",
+              "git_blob_sha1",
+              "size_bytes"
+            ],
+            "additionalProperties": false
+          },
+          "distribution": {
+            "type": "object",
+            "properties": {
+              "mode": {
+                "const": "external"
+              },
+              "permission": {
+                "enum": [
+                  "not-established",
+                  "author-grant",
+                  "licensed"
+                ]
+              },
+              "evidence_url": {
+                "anyOf": [
+                  {
+                    "type": "string",
+                    "pattern": "^https://[^\\s]+$"
+                  },
+                  {
+                    "type": "null"
+                  }
+                ]
+              }
+            },
+            "required": [
+              "mode",
+              "permission"
+            ],
+            "additionalProperties": false
+          },
+          "compatibility": {
+            "type": "object",
+            "properties": {
+              "status": {
+                "enum": [
+                  "format-validated",
+                  "source-warning",
+                  "empty"
+                ]
+              },
+              "hardware_tested": {
+                "const": false
+              },
+              "notes": {
+                "type": "string",
+                "minLength": 1
+              }
+            },
+            "required": [
+              "status",
+              "hardware_tested",
+              "notes"
+            ],
+            "additionalProperties": false
+          },
+          "inspection": {
+            "type": "object",
+            "properties": {
+              "entries": {
+                "type": "array",
+                "items": {
+                  "type": "object",
+                  "properties": {
+                    "first_block": {
+                      "type": "integer",
+                      "minimum": 1,
+                      "maximum": 15
+                    },
+                    "blocks": {
+                      "type": "integer",
+                      "minimum": 1,
+                      "maximum": 15
+                    },
+                    "save_id": {
+                      "type": "string",
+                      "minLength": 1
+                    },
+                    "title": {
+                      "type": "string"
+                    }
+                  },
+                  "required": [
+                    "first_block",
+                    "blocks",
+                    "save_id",
+                    "title"
+                  ],
+                  "additionalProperties": false
+                },
+                "minItems": 0
+              },
+              "used_blocks": {
+                "type": "integer",
+                "minimum": 0,
+                "maximum": 15
+              },
+              "free_blocks": {
+                "type": "integer",
+                "minimum": 0,
+                "maximum": 15
+              },
+              "directory_checksums_valid": {
+                "const": true
+              },
+              "structure_valid": {
+                "type": "boolean"
+              },
+              "warnings": {
+                "type": "array",
+                "items": {
+                  "type": "string",
+                  "minLength": 1
+                },
+                "minItems": 0
+              },
+              "empty": {
+                "type": "boolean"
+              }
+            },
+            "required": [
+              "entries",
+              "used_blocks",
+              "free_blocks",
+              "directory_checksums_valid",
+              "structure_valid",
+              "warnings",
+              "empty"
+            ],
+            "additionalProperties": false
+          },
+          "identity": {
+            "type": "object",
+            "properties": {
+              "game_id": {
+                "type": "string",
+                "pattern": "^[A-Z]{4}-[0-9]{5}$"
+              },
+              "region": {
+                "type": "string",
+                "minLength": 1
+              },
+              "title": {
+                "type": "string",
+                "minLength": 1
+              },
+              "cover_name": {
+                "type": "string",
+                "minLength": 1
+              },
+              "status": {
+                "enum": [
+                  "metadata-cross-checked",
+                  "source-mapped",
+                  "needs-review"
+                ]
+              },
+              "evidence_url": {
+                "type": "string",
+                "pattern": "^https://[^\\s]+$"
+              },
+              "notes": {
+                "type": "string",
+                "minLength": 1
+              }
+            },
+            "required": [
+              "game_id",
+              "region",
+              "title",
+              "cover_name",
+              "status",
+              "evidence_url"
+            ],
+            "additionalProperties": false
+          }
+        },
+        "required": [
+          "id",
+          "game_id",
+          "platform",
+          "type",
+          "format",
+          "game_ids",
+          "source_game_id",
+          "ordinal",
+          "region",
+          "description",
+          "author",
+          "description_scope",
+          "source",
+          "distribution",
+          "compatibility",
+          "inspection",
+          "identity"
+        ],
+        "additionalProperties": false
+      },
+      "minItems": 1
+    }
+  },
+  "required": [
+    "schema_version",
+    "platform",
+    "source",
+    "games",
+    "saves"
+  ],
+  "additionalProperties": false
+}

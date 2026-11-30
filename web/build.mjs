@@ -35,12 +35,15 @@ cpSync(join(root, "web/styles.css"), join(output, "styles.css"));
 cpSync(join(root, "web/assets"), join(output, "assets"), { recursive: true });
 cpSync(join(root, "catalog.json"), join(output, "data/catalog.json"));
 cpSync(join(root, "web/game-art.json"), join(output, "data/game-art.json"));
+cpSync(join(root, "web/ps1-art.json"), join(output, "data/ps1-art.json"));
 writeFileSync(join(output, ".nojekyll"), "");
 mkdirSync(join(output, "licenses"), { recursive: true });
 for (const [source, name] of [
   ["LICENSE", "analogue3dsaves.txt"],
   ["LICENSES/A3D-Manager.txt", "A3D-Manager.txt"],
   ["LICENSES/N64GameSaves-metadata.txt", "N64GameSaves-metadata.txt"],
+  ["LICENSES/MemCard-Pro-Packs.txt", "MemCard-Pro-Packs.txt"],
+  ["LICENSES/fflate.txt", "fflate.txt"],
 ])
   cpSync(join(root, source), join(output, "licenses", name));
 
@@ -53,7 +56,7 @@ const escapeHtml = (value) =>
       ],
   );
 const template = readFileSync(join(root, "web/game.html"), "utf8");
-for (const game of catalog.games) {
+for (const game of [...catalog.games, ...catalog.playstation.games]) {
   if (!/^[a-z0-9-]+$/.test(game.id)) throw new Error("Unsafe game page ID");
   const folder = join(output, "games", game.id);
   mkdirSync(folder, { recursive: true });
@@ -96,6 +99,16 @@ await build({
 });
 
 await build({
+  entryPoints: [join(root, "web/ps1-zip-worker.mjs")],
+  outfile: join(output, "ps1-zip-worker.js"),
+  bundle: true,
+  format: "iife",
+  target: "es2022",
+  minify: true,
+  legalComments: "eof",
+});
+
+await build({
   entryPoints: [join(root, "web/theme.mjs")],
   outfile: join(output, "theme.js"),
   bundle: true,
@@ -107,7 +120,13 @@ await build({
 // A new theme or application build should not reuse an older cached asset.
 const revision = createHash("sha256")
   .update(
-    ["app.js", "theme.js", "styles.css"]
+    [
+      "app.js",
+      "theme.js",
+      "styles.css",
+      "ps1-zip-worker.js",
+      "data/catalog.json",
+    ]
       .map((file) => readFileSync(join(output, file)))
       .join(""),
   )
@@ -117,7 +136,9 @@ for (const file of [
   "index.html",
   "guide.html",
   "credits.html",
-  ...catalog.games.map((game) => `games/${game.id}/index.html`),
+  ...[...catalog.games, ...catalog.playstation.games].map(
+    (game) => `games/${game.id}/index.html`,
+  ),
 ]) {
   const path = join(output, file);
   writeFileSync(
@@ -139,7 +160,7 @@ if (process.argv.includes("--update-readme")) {
   const tested = catalog.saves.filter(
     (save) => save.compatibility.hardware_tested,
   ).length;
-  const statistics = `<!-- catalog-stats:start -->\n**${readyGames} games with downloads · ${counts["analogue3d-memory"]} A3D Memories · ${counts["analogue3d-controller-pak"]} C-Pack · ${counts.summercart64} SC64 · ${counts.everdrive64} ED64**\n\nCounts show distinct progress variants for each device. ${tested ? `${tested} saves have documented console tests.` : "Console restoration tests are pending."}\n<!-- catalog-stats:end -->`;
+  const statistics = `<!-- catalog-stats:start -->\n**${readyGames} games with downloads · ${counts["analogue3d-memory"]} A3D Memories · ${counts["analogue3d-controller-pak"]} C-Pack · ${counts.summercart64} SC64 · ${counts.everdrive64} ED64**\n\n**PlayStation: ${catalog.playstation.games.length} games · ${catalog.playstation.saves.length} original MCD cards · ${catalog.playstation.saves.filter((s) => s.compatibility.status === "format-validated").length} structurally checked, nonempty cards**\n\nN64 counts show distinct progress variants for each device. ${tested ? `${tested} saves have documented console tests.` : "Console restoration tests are pending."}\n<!-- catalog-stats:end -->`;
   if (
     !original.includes("<!-- catalog-stats:start -->") ||
     !original.includes("<!-- catalog-stats:end -->")
@@ -154,5 +175,5 @@ if (process.argv.includes("--update-readme")) {
   );
 }
 console.log(
-  `Built the player archive from ${catalog.saves.length} catalog entries.`,
+  `Built ${catalog.games.length} N64 and ${catalog.playstation.games.length} PlayStation game pages.`,
 );

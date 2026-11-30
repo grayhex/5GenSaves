@@ -49,6 +49,10 @@ Players submit Memories, Paks and flashcart/emulator cartridge saves as original
 
 [Prepared releases](releases.md) · [Historical permission queue](historical-archive.md) · [Detailed contribution workflow](contributions.md) · [Save formats](formats.md) · [Cartridge normalization and hardware capture](cartridge-saves.md) · [Integration contract](integration.md).
 
+## PlayStation
+
+[PlayStation source adapter, device paths, submission review and integration contract](playstation.md) document the independent PS1 collection. The N64 root catalog remains schema version 4. The PS1 site packages unchanged, checksum-verified cards in a ZIP worker; it does not convert them.
+
 ## GitHub Pages
 
 The `catalog.yml` workflow runs Python validation, JavaScript regression tests, the static build and browser-flow tests before deploying. PRs run checks and produce the catalog artifact. Pushes to `main` and manual dispatches on `main` also publish the Pages artifact. Other branches produce a downloadable `archive-preview` artifact. A separate main-branch job refreshes committed catalog/statistics files.
@@ -61,7 +65,7 @@ gh workflow run catalog.yml --ref main
 
 The site uses relative paths and works under `/Analogue3DSaves/`. Its public URL is `https://grayhex.github.io/Analogue3DSaves/`. Public links become available after a successful deployment. Keep the deployment URL and source branch visible in release reports.
 
-Project and source-metadata license notices are copied into the Pages `licenses/` directory. Converter dependencies are development-only and are not shipped with the storefront. Cover art and the original generated banner are credited on the site.
+Project and source-metadata license notices are copied into the Pages `licenses/` directory. Converter dependencies are development-only. The storefront ships fflate for packaging unchanged PS1 cards into ZIPs. Cover art and the original generated banner are credited on the site.
 
 ## Themes and counts
 
