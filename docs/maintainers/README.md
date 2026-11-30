@@ -65,6 +65,6 @@ Project and source-metadata license notices are copied into the Pages `licenses/
 
 ## Themes and counts
 
-`web/theme.mjs` applies the saved light/dark preference before paint and otherwise follows the system theme. The same toggle is available on every page. Dark mode inverts only the hero artwork; retail covers retain their colors and aspect ratios. The shared SVG mark supplies the header logo and favicon.
+`web/theme.mjs` applies the saved light/dark preference before paint and otherwise follows the system theme. The same toggle is available on every page. The hero artwork is light in light mode and dark in dark mode; retail covers retain their colors and aspect ratios. The shared SVG mark supplies the header logo and favicon.
 
 Card and banner labels derive from `readyDownloads` and count distinct save IDs per device, never research-only sources or unavailable placeholders. One save offered on SC64 and ED64 is counted once in each device label. Missing native Memories use a disabled gold button with no download URL.

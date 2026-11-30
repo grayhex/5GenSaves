@@ -333,6 +333,15 @@ test("cards and banner show device counts and NTSC-U, excluding unavailable offe
     "1 ED64",
   );
   await expect(party).not.toContainText("1 save");
+  const numberStyle = await party
+    .locator(".type-count b")
+    .first()
+    .evaluate((el) => ({
+      weight: getComputedStyle(el).fontWeight,
+      background: getComputedStyle(el).backgroundColor,
+    }));
+  expect(Number(numberStyle.weight)).toBeGreaterThanOrEqual(700);
+  expect(numberStyle.background).not.toBe("rgba(0, 0, 0, 0)");
   await party.click();
   const button = page.getByRole("button", { name: "Analogue 3D Memory" });
   await expect(button).toBeDisabled();
@@ -351,9 +360,14 @@ test("theme follows the system and a manual choice persists across every page", 
     await page
       .locator(".hero-image")
       .evaluate((el) => getComputedStyle(el).filter),
-  ).toContain("invert(1)");
+  ).toBe("none");
   await toggle.click();
   await expect(page.locator("html")).toHaveAttribute("data-theme", "light");
+  expect(
+    await page
+      .locator(".hero-image")
+      .evaluate((el) => getComputedStyle(el).filter),
+  ).toContain("invert(1)");
   expect(await page.evaluate(() => localStorage.getItem("a3d-theme"))).toBe(
     "light",
   );

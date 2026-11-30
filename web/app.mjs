@@ -63,7 +63,7 @@ function countLabels(saves) {
   return Object.entries(DEVICE_SHORT_NAMES)
     .map(
       ([device, label]) =>
-        `<span class="type-count type-${device}${counts[device] ? "" : " is-empty"}" data-device-count="${device}" data-count="${counts[device]}" title="${DEVICE_NAMES[device]}"><b>${counts[device]}</b> ${label}</span>`,
+        `<span class="type-count type-${device}${counts[device] ? "" : " is-empty"}" data-device-count="${device}" data-count="${counts[device]}" title="${DEVICE_NAMES[device]}"><b>${counts[device]}</b> <span>${label}</span></span>`,
     )
     .join("");
 }
