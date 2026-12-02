@@ -184,3 +184,31 @@ test("Quake II equivalent sources share one progress row; different Perfect Dark
   copies.push({ ...copies[0], id: "same-game-content-another-source" });
   assert.equal(deviceCounts(copies).summercart64, 1);
 });
+
+test("progress badges stay scoped to an individual save and avoid false completion claims", async () => {
+  const { progressBadges } = await import("../progress-badges.mjs");
+  const labels = (save) => progressBadges(save).map((badge) => badge.label);
+  assert.deepEqual(
+    labels({
+      description:
+        "Starts at the final save point. Everything unlocked. Game 100% complete.",
+    }),
+    ["All Unlockables", "Final Save Point", "100% Completion"],
+  );
+  for (const description of [
+    "100% items identified",
+    "Not 100% complete",
+    "Everything locked except two characters",
+    "50% complete",
+  ]) {
+    assert.deepEqual(labels({ description }), []);
+  }
+  assert.deepEqual(
+    labels({ description: "Everything unlocked", description_scope: "game" }),
+    [],
+  );
+  assert.deepEqual(
+    labels({ description: "Everything unlocked", inspection: { empty: true } }),
+    [],
+  );
+});

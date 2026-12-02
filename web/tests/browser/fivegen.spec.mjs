@@ -49,9 +49,9 @@ test("5GenSaves compact controls stay above the shelf and platform switches stay
   await expect(
     page.locator("#catalog-pagination .ps1-pagination"),
   ).toBeVisible();
-  expect((await page.locator(".ps1-pagination").boundingBox()).y).toBeLessThan(
-    (await page.locator("#game-grid").boundingBox()).y,
-  );
+  expect(
+    (await page.locator("#catalog-pagination .ps1-pagination").boundingBox()).y,
+  ).toBeLessThan((await page.locator("#game-grid").boundingBox()).y);
 });
 test("both platforms fit FullHD with one selected save; Untested labels are unique and tabs support keyboard/deep links", async ({
   page,
@@ -227,7 +227,7 @@ test("compact responsive layout and new banner work in both themes", async ({
       await page
         .locator(".hero-image")
         .evaluate((e) => getComputedStyle(e).backgroundImage),
-    ).toContain("archive-hero.png");
+    ).toContain("archive-hero.webp");
     await page.getByRole("button", { name: "Switch to light theme" }).click();
     await expect(page.locator("html")).toHaveAttribute("data-theme", "light");
     expect(

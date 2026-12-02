@@ -1,3 +1,4 @@
+import { progressBadges } from "./progress-badges.mjs";
 import { repositoryUrl } from "./site.mjs";
 export const DEVICE_NAMES = {
   "analogue3d-memory": "Analogue 3D Memory",
@@ -107,11 +108,12 @@ export function flashcartOffer(save) {
   return null;
 }
 export function savesForGame(catalog, game, device = "") {
-  return catalog.saves
-    .filter(
-      (s) =>
-        game.save_ids.includes(s.id) &&
-        readyDownloads(s).some((d) => !device || d.device === device),
+  const items = catalog.savesById
+    ? game.save_ids.map((id) => catalog.savesById.get(id)).filter(Boolean)
+    : catalog.saves.filter((s) => game.save_ids.includes(s.id));
+  return items
+    .filter((s) =>
+      readyDownloads(s).some((d) => !device || d.device === device),
     )
     .sort(
       (a, b) =>
@@ -122,7 +124,10 @@ export function savesForGame(catalog, game, device = "") {
 export function progressVariants(catalog, game) {
   const groups = new Map();
   for (const save of savesForGame(catalog, game)) {
-    const key = `${save.type}/${save.content_id || save.id}`;
+    // A native snapshot is a separate contribution with its own progress.
+    const identity =
+      save.type === "memories" ? save.id : save.content_id || save.id;
+    const key = `${save.type}/${identity}`;
     if (!groups.has(key)) groups.set(key, []);
     groups.get(key).push(save);
   }
@@ -159,12 +164,13 @@ export function mediumLabel(save) {
       ? "Cartridge save"
       : "Analogue 3D Memory";
 }
-export function testReportUrl(save) {
+export function testReportUrl(save, game) {
+  const title = gameTitle(game || save);
   const params = new URLSearchParams({
     template: "report-save.yml",
-    title: `[Test report] ${gameTitle(save)}`,
+    title: `[Test report] ${title}`,
     save_id: save.id,
-    game: gameTitle(save),
+    game: title,
   });
   return `${repositoryUrl}/issues/new?${params}`;
 }
@@ -182,13 +188,9 @@ export function matchesGame(catalog, game, filters = {}) {
 }
 export function progressTitle(save) {
   if (save.progress_label) return save.progress_label;
-  if (/100\s*%/.test(save.description)) return "100% Completion";
-  if (
-    /all .*unlock|everything .*unlock|everything unlocked/i.test(
-      save.description,
-    )
-  )
-    return "All Unlockables";
+  const badges = progressBadges(save);
+  const primary = badges.find((b) => b.id === "complete") || badges[0];
+  if (primary) return primary.label;
   if (save.type === "memories") return "Checkpoint";
   return "Shared Progress";
 }

@@ -42,6 +42,19 @@ for (const file of ["index.html", "guide.html", "credits.html"])
 cpSync(join(root, "web/styles.css"), join(output, "styles.css"));
 cpSync(join(root, "web/assets"), join(output, "assets"), { recursive: true });
 cpSync(join(root, "catalog.json"), join(output, "data/catalog.json"));
+// Keep the complete integration API while sending each storefront its own data.
+for (const [platform, data] of [
+  [
+    "nintendo-64",
+    { games: catalog.games, saves: catalog.saves, regions: catalog.regions },
+  ],
+  ["playstation", { playstation: catalog.playstation }],
+]) {
+  writeFileSync(
+    join(output, `data/browse-${platform}.json`),
+    JSON.stringify({ schema_version: catalog.schema_version, ...data }),
+  );
+}
 cpSync(join(root, "web/game-art.json"), join(output, "data/game-art.json"));
 cpSync(join(root, "web/ps1-art.json"), join(output, "data/ps1-art.json"));
 writeFileSync(join(output, ".nojekyll"), "");
@@ -135,7 +148,7 @@ const revision = createHash("sha256")
       "styles.css",
       "ps1-zip-worker.js",
       "data/catalog.json",
-      "assets/archive-hero.png",
+      "assets/archive-hero.webp",
     ]
       .map((file) => readFileSync(join(output, file)))
       .join(""),
@@ -146,8 +159,8 @@ const stylesPath = join(output, "styles.css");
 writeFileSync(
   stylesPath,
   readFileSync(stylesPath, "utf8").replaceAll(
-    'url("assets/archive-hero.png")',
-    `url("assets/archive-hero.png?v=${revision}")`,
+    'url("assets/archive-hero.webp")',
+    `url("assets/archive-hero.webp?v=${revision}")`,
   ),
 );
 for (const file of [

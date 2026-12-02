@@ -65,7 +65,7 @@ Choose **Share Your Memory** on a game's page. Sign in to GitHub, describe your 
 
 You do not need Git, Python or a converter. See the [submission guide](docs/submit-save.md) for help finding your file.
 
-**Played an Untested save?** Select **Tested this save? Add progress details** beneath its downloads. Describe the checkpoint, unlocks or slots you actually checked and which device you used. A maintainer reviews the report and updates that save's description; no new upload is needed.
+**Tried a save on your setup?** Select **Tested this save? Add progress details** beneath its downloads. Report a working restore, mismatched progress or a loading problem. Include your device, firmware or menu version and the progress you observed. A maintainer reviews the report and updates that save's description; no new upload is needed.
 
 ## About the archive
 

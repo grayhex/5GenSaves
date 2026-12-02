@@ -266,7 +266,7 @@ p[hidden] {
   inset: 0;
   background-image:
     linear-gradient(90deg, rgba(19, 23, 20, 0.7), transparent 75%),
-    url("assets/archive-hero.png");
+    url("assets/archive-hero.webp");
   background-size: cover;
   background-position: center;
   pointer-events: none;
@@ -828,7 +828,7 @@ dialog::backdrop {
     background-position: 50% center;
     background-image:
       linear-gradient(90deg, rgba(19, 23, 20, 0.9), rgba(19, 23, 20, 0.3)),
-      url("assets/archive-hero.png");
+      url("assets/archive-hero.webp");
   }
 
   .hero-copy {
@@ -2509,7 +2509,12 @@ button:disabled {
   gap: 4px;
 }
 .device-downloads .device-button {
-  min-height: 46px;
+  min-height: 64px;
+}
+.device-downloads .device-button > .button-icon {
+  width: 48px;
+  height: 48px;
+  flex-basis: 48px;
 }
 .device-downloads .text-button {
   padding: 3px 0;
@@ -2534,6 +2539,7 @@ button:disabled {
   margin-top: 10px;
 }
 .game-page ~ .site-footer {
+  min-height: 86px;
   margin-top: 8px;
   padding-top: 18px;
   padding-bottom: 18px;
@@ -2727,4 +2733,88 @@ body[data-platform="playstation"] .catalog-controls .search-box {
 }
 :root[data-platform="playstation"] :is(button, a, input, select):focus-visible {
   outline-color: var(--platform-accent);
+}
+
+.progress-badges {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 6px;
+  margin: 0 0 8px;
+}
+.progress-badge {
+  display: inline-flex;
+  align-items: center;
+  gap: 5px;
+  padding: 3px 8px;
+  font-size: 11px;
+  font-weight: 650;
+  border-radius: 5px;
+}
+.progress-heading-icon {
+  display: flex;
+  align-items: center;
+  gap: 8px;
+}
+.progress-badge svg,
+.progress-heading-icon svg {
+  width: 16px;
+  height: 16px;
+  flex: none;
+}
+.progress-heading-icon svg {
+  width: 22px;
+  height: 22px;
+}
+.badge-unlocks {
+  background: var(--mem-bg);
+  color: var(--mem-ink);
+}
+.badge-final {
+  background: var(--pak-bg);
+  color: var(--pak-ink);
+}
+.badge-complete {
+  background: var(--sc-bg);
+  color: var(--sc-ink);
+}
+.progress-heading-icon {
+  background: transparent;
+  color: var(--ink);
+}
+.progress-heading-icon.badge-unlocks svg {
+  color: var(--mem-ink);
+}
+.progress-heading-icon.badge-final svg {
+  color: var(--pak-ink);
+}
+.progress-heading-icon.badge-complete svg {
+  color: var(--sc-ink);
+}
+.memory-invite {
+  color: var(--muted);
+  font-size: 13px;
+  margin: 16px 0 0;
+}
+.memory-invite a {
+  color: var(--ink);
+  font-weight: 650;
+}
+.description-scope {
+  font-weight: 650;
+}
+@media (prefers-reduced-motion: no-preference) {
+  .progress-card[role="tabpanel"]:not([hidden]),
+  dialog[open] {
+    animation: reveal-panel 160ms ease-out both;
+  }
+  @keyframes reveal-panel {
+    from {
+      opacity: 0;
+      transform: translateY(4px);
+    }
+    to {
+      opacity: 1;
+      transform: translateY(0);
+    }
+  }
 }

@@ -5,7 +5,7 @@ body:
   - type: markdown
     attributes:
       value: |
-        Tested an Untested save? Help everyone choose their progress.
+        Tested a downloaded save? Help everyone choose their progress.
         Tell us what you actually observed. A maintainer updates the existing entry after reviewing your report; you do not need to upload the save again or edit the repository.
         This report is public. Do not attach ROMs, firmware or private information.
   - type: input
@@ -32,6 +32,8 @@ body:
         - SummerCart64 - cartridge save
         - EverDrive 64 - physical Controller Pak
         - EverDrive 64 - cartridge save
+        - MemCard PRO - PlayStation
+        - MemCard PRO2 - PlayStation
         - Emulator (include name and version below)
     validations:
       required: true
@@ -57,7 +59,7 @@ body:
     id: setup
     attributes:
       label: Device and game details
-      description: Include your menu/emulator version and matching game region/revision if known. For Analogue 3D, include the 3DOS version and eight-digit game-folder ID. Say what you know; do not guess.
+      description: Include your menu/emulator version and matching game region/revision if known. For Analogue 3D, include the 3DOS version and eight-digit game-folder ID. For PlayStation, include the GameID and channel when known. Say what you know; do not guess.
     validations:
       required: true
   - type: textarea

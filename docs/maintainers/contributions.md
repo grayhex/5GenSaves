@@ -24,6 +24,8 @@ Memories require an exact revision and source 3DOS version. Controller Pak entri
 
 Use the console's Memories feature to capture the desired progress. Locate the original timestamped PNG in `Memories/N64/<title> <cartridge-id>/` on the SD card. Copy the entire file without opening it in an image editor or optimizing it.
 
+Create a new save ID and manifest for the capture, with the progress visible in that exact capture. The storefront displays each approved native Memory in its own tab. Reuse an existing entry only to correct its metadata, such as a reviewed test report about the same file.
+
 Place the file under the following path and add a sibling manifest.
 
 ```text
