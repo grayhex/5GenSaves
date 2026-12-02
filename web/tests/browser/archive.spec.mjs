@@ -81,7 +81,7 @@ test("ready device download needs no source, file selection or conversion", asyn
   };
   game.save_ids = [save.id];
   game.ready_save_count = 1;
-  await page.route("**/data/catalog.json", (route) =>
+  await page.route("**/data/browse-nintendo-64.json", (route) =>
     route.fulfill({ json: { ...catalog, games: [game], saves: [save] } }),
   );
   // Chromium's native download request bypasses Playwright routing. Serve
@@ -239,7 +239,7 @@ test("one progress variant can offer blue and green Pak exports without offering
   ];
   game.save_ids = [save.id];
   game.ready_save_count = 1;
-  await page.route("**/data/catalog.json", (route) =>
+  await page.route("**/data/browse-nintendo-64.json", (route) =>
     route.fulfill({ json: { ...catalog, games: [game], saves: [save] } }),
   );
   await page.goto(`/games/${game.id}/`);
@@ -486,50 +486,75 @@ test("theme and responsive controls work without browser storage", async ({
   }
 });
 
-test("an available native Memory replaces the disabled placeholder and increments only its type", async ({
+test("new native Memory keeps its own progress and download apart from a completed Pak", async ({
   page,
 }) => {
   const game = structuredClone(
     catalog.games.find((g) => g.game_code === "CLBE"),
   );
-  const save = structuredClone(catalog.saves[0]);
-  save.id = "artificial-memory-test";
-  save.type = "memories";
-  save.installation.category = "direct";
-  save.distribution = {
-    mode: "bundled",
-    permission: "author-grant",
-    evidence_url: "https://example.org/test",
-  };
-  save.downloads = [
-    {
-      device: "analogue3d-memory",
-      media: "memories",
-      path: "unused-test-memory.zip",
+  const pak = structuredClone(
+    catalog.saves.find((s) =>
+      s.downloads.some((d) => d.device === "analogue3d-controller-pak"),
+    ),
+  );
+  pak.description =
+    "Game 100% completed. Everything unlocked. Starts at the final save point.";
+  pak.progress_label = "100% Completion";
+  const memory = {
+    ...pak,
+    id: "artificial-memory-test",
+    type: "memories",
+    progress_label: "Checkpoint",
+    description: "50% complete. Starts halfway through this capture.",
+    installation: { category: "direct" },
+    distribution: {
+      mode: "bundled",
+      permission: "author-grant",
+      evidence_url: "https://example.org/test",
     },
-  ];
-  game.save_ids = [save.id];
-  game.ready_save_count = 1;
-  await page.route("**/data/catalog.json", (route) =>
-    route.fulfill({ json: { ...catalog, games: [game], saves: [save] } }),
+    downloads: [
+      {
+        device: "analogue3d-memory",
+        media: "memories",
+        path: "unused-test-memory.zip",
+      },
+    ],
+  };
+  game.save_ids = [pak.id, memory.id];
+  game.ready_save_count = 2;
+  await page.route("**/data/browse-nintendo-64.json", (route) =>
+    route.fulfill({
+      json: { ...catalog, games: [game], saves: [pak, memory] },
+    }),
   );
   await page.goto("/");
   await expect(
     page.locator('.game-card [data-device-count="analogue3d-memory"]'),
   ).toHaveText("1 A3D Mem");
-  await expect(
-    page.locator('.game-card [data-device-count="summercart64"]'),
-  ).toHaveText("0 SC64");
   await page.locator(".game-card").click();
+  await expect(page.getByRole("tab")).toHaveCount(2);
+  const visible = page.locator(".progress-card:visible");
+  await expect(visible.locator(".badge-complete svg")).toBeVisible();
+  await expect(visible.locator(".progress-badges")).toHaveText(
+    /All Unlockables.*Final Save Point/,
+  );
   await expect(
-    page.getByRole("link", { name: "Analogue 3D Memory" }),
-  ).toHaveCount(1);
-  await expect(
-    page.getByRole("button", { name: "Analogue 3D Memory" }),
+    visible.getByRole("link", { name: "Analogue 3D Memory" }),
   ).toHaveCount(0);
   await expect(
-    page.getByText("Not available yet", { exact: true }),
-  ).toHaveCount(2);
+    visible.getByRole("button", { name: "Analogue 3D Memory" }),
+  ).toBeDisabled();
+  await page.getByRole("tab", { name: "Checkpoint", exact: true }).click();
+  await expect(visible).toContainText("50% complete");
+  await expect(
+    visible.getByRole("link", { name: "Analogue 3D Memory" }),
+  ).toBeVisible();
+  await expect(
+    visible.getByRole("button", { name: "Analogue 3D Controller Pak" }),
+  ).toBeDisabled();
+  await expect(
+    visible.locator(".progress-badges,.progress-heading-icon"),
+  ).toHaveCount(0);
 });
 
 test("fixed download slots, progress scope and prefilled player reports", async ({

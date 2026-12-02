@@ -44,7 +44,7 @@ async function artificialCollection(page, { empty = false } = {}) {
     })),
   );
   game.save_ids = saves.map((s) => s.id);
-  await page.route("**/data/catalog.json", (r) =>
+  await page.route("**/data/browse-playstation.json", (r) =>
     r.fulfill({
       json: {
         ...catalog,
@@ -78,8 +78,23 @@ test("platform switch keeps N64 intact and PS1 is a compact paged searchable lis
   await expect(page.locator("#results-count")).toContainText(
     `of ${collection.games.length} games`,
   );
-  await page.getByRole("button", { name: "Next →", exact: true }).click();
+  await page
+    .getByRole("navigation", { name: "PlayStation game pages (top)" })
+    .getByRole("button", { name: "Next →", exact: true })
+    .click();
   await expect(page).toHaveURL(/page=2/);
+  const top = page.getByRole("navigation", {
+    name: "PlayStation game pages (top)",
+  });
+  const bottom = page.getByRole("navigation", {
+    name: "PlayStation game pages (bottom)",
+  });
+  await expect(bottom).toContainText("Page 2 of");
+  await bottom.getByRole("button", { name: "Next →", exact: true }).click();
+  await expect(page).toHaveURL(/page=3/);
+  await expect(top).toContainText("Page 3 of");
+  await expect(page.locator(".ps1-game-row").first()).toBeFocused();
+
   await expect(page.locator(".game-card")).toHaveCount(24);
   await page.getByRole("searchbox").fill("Quake II");
   await expect(page.locator(".game-card")).toHaveCount(1);
@@ -90,6 +105,16 @@ test("platform switch keeps N64 intact and PS1 is a compact paged searchable lis
   );
   expect(share.searchParams.get("template")).toBe("submit-ps1-save.yml");
   expect(share.searchParams.get("game")).toBe("Quake II");
+  const report = new URL(
+    await page
+      .locator(".progress-card:visible .report-save-link")
+      .getAttribute("href"),
+  );
+  expect(report.searchParams.get("game")).toBe("Quake II");
+  expect(report.searchParams.get("save_id")).toBe(
+    await page.locator(".progress-card:visible").getAttribute("data-save-id"),
+  );
+
   await page
     .getByRole("navigation", { name: "Platform", exact: true })
     .getByRole("link", { name: "Nintendo 64", exact: true })

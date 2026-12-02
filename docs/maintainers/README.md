@@ -94,3 +94,5 @@ N64 Virtual Paks are resolved against existing `System/Library/N64/Games` or `Li
 Tests cover real bundled export profiles, damaged/extra-member packages, both Analogue layouts and cartridge revisions, nested/renamed game filenames, menu layouts, native Memory paths and preflight/backup/cancel/conflict handling with in-memory SD handles. Browser tests exercise native-Pak and both flashcart installs, not physical hardware.
 
 The theme bootstrap selects platform colors before first paint: Nintendo 64 keeps warm green surfaces, PlayStation uses cool blue surfaces in both light and dark modes. Device/status colors keep their meaning.
+
+The build emits compact `data/browse-nintendo-64.json` and `data/browse-playstation.json` from the same catalog for the storefront. `data/catalog.json` retains the complete integration data. The banner uses WebP in the storefront and PNG in the README and social previews.
