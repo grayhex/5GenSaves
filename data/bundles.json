@@ -3190,5 +3190,29 @@
     "path": "NTSC-U/fb847357/controller-pak/community-nrie-3d3bceea5b1a/flashcarts.zip",
     "sha256": "ed2719d5f1e6cc37febcca8681727a832c32e5fbe05b6605ba83fe2b0879b9d1",
     "size_bytes": 888
+  },
+  {
+    "save_id": "community-issue-14",
+    "members": {
+      "summercart64": "SummerCart64/saves/Bomberman 64 - The Second Attack! (USA).sav",
+      "everdrive64": "EverDrive64/ED64/gamedata/Bomberman 64 - The Second Attack! (USA).eep"
+    },
+    "steps": {
+      "summercart64": [
+        "Back up your existing save and switch the console off.",
+        "Open SummerCart64 inside the downloaded ZIP. Copy its contents into the folder containing your matching game file, keeping Use Saves Folder enabled (the default).",
+        "The game filename must be Bomberman 64 - The Second Attack! (USA).z64 (or .n64/.v64). If yours has another name, rename the SAV to match it. With Use Saves Folder off, put the SAV beside the game instead.",
+        "Use only your device's folder; the save data in both folders is identical."
+      ],
+      "everdrive64": [
+        "Back up your existing save and Controller Pak. Return to the EverDrive menu before powering off.",
+        "Open EverDrive64 inside the downloaded ZIP. Copy its contents to your device's SD card root. ED64/gamedata is for X5/X7 OS 3.07–3.11; older menus may use ED64/save.",
+        "Match the save basename to your USA game filename. Start the game; on X5, reset back to the menu after playing before powering off.",
+        "Use only your device's folder; the save data in both folders is identical."
+      ]
+    },
+    "path": "NTSC-U/3897882c/cartridge-save/community-issue-14/flashcarts.zip",
+    "sha256": "ace1d8369aa735b72337c896dcc232121bd4e138e22f75a17e485b2054037c66",
+    "size_bytes": 658
   }
 ]

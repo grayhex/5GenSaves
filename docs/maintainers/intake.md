@@ -44,3 +44,15 @@ A reviewed plan is a JSON list of selections with `member`, `type`, `profile`, `
 In GitHub Actions, run **Review a community save ZIP** with the public GitHub ZIP attachment URL from the issue. With no plan, it returns an inspection report. A reviewed plan on the selected branch also produces normalized candidates. This maintainer-only workflow has read-only repository permissions, bounds the download, allows redirects only to GitHub storage and uploads a 14-day review artifact. It never posts comments, commits binaries, publishes a download or modifies Pages. Review artifacts are accessible to signed-in repository readers; attachments in submission issues are already public.
 
 The [November community intake](community-saves-2026-11.md) provides a real reproducible example. A `contributor-grant` records a contributor's explicit authorization and the extent of their rights without pretending they are the original author or relicensing historical sources. Preserve attribution and evidence; unresolved third-party permissions still belong in the external research catalog.
+
+## Publish a reviewed N64 issue without a manual PR
+
+Open **Actions → Publish community save → Run workflow**, select `main`, enter the issue number and run it. The maintainer launching the action reviews the source, progress description and redistribution grant first. The ordinary path needs only the issue number. The action fetches the original ZIP, identifies a unique NTSC-U registry game, validates or normalizes one supported member, creates device packages and content receipts, runs the checks, commits the result to main and deploys Pages.
+
+Standard single-file N64 cartridge saves, native Controller Paks and original Memories are supported. A Memory still needs its exact game-folder ID, registered cartridge revision and source 3DOS in the issue. Native Pak downloads for Analogue 3D need the verified game folder; when it is omitted, only the physical-Pak flashcart exports are prepared. PlayStation contributions continue through the PS1 maintainer workflow.
+
+Use the optional cartridge ID, source profile, memory type or ZIP-member inputs when automatic selection is ambiguous. Source profiles that need additional repair/padding/bank recipes require the existing reviewed intake tools. The action stops before publication when these details cannot be established.
+
+An unchanged issue can be retried safely. A different file on an already published issue requires a new submission, preserving the existing progress. Failed validation rolls back local prepared data and prevents a push. If the branch changes concurrently and cannot be rebased, retry from the latest main. A workflow run from another branch does not publish. No issue comments or hardware verification are generated automatically.
+
+Issue #14 is the first published example. See [its source, hashes and reported restore details](submission-14.md).

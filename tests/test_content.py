@@ -43,7 +43,8 @@ class ContentTests(unittest.TestCase):
                 for d in r["downloads"]
             )
         )
-        self.assertEqual(len({s["content_id"] for s in ready}), 220)
+        duplicates = sum(len(group) - 1 for group in report["equivalent_sources"])
+        self.assertEqual(len({s["content_id"] for s in ready}), len(ready) - duplicates)
         carts = {
             (c["region"], c["cartridge_id"]): c
             for c in load(ROOT / "data/cartridges.json")["cartridges"]

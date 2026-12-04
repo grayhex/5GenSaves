@@ -15,6 +15,7 @@ from urllib.request import urlopen
 import zipfile
 
 from catalog import ROOT, build
+from intake_submission import read_archive
 from linked import BASE, equivalent_paks
 from pak import inspect_pak, sha256
 from transform import transform
@@ -25,6 +26,13 @@ def main():
     parser = argparse.ArgumentParser(description=__doc__)
     parser.add_argument("--cache", type=Path, required=True)
     parser.add_argument("--community-archive", type=Path, required=True)
+    parser.add_argument(
+        "--source-archive",
+        type=Path,
+        action="append",
+        default=[],
+        help="Additional submitted source ZIP; repeat for each contribution",
+    )
     parser.add_argument("--refresh", action="store_true")
     parser.add_argument("--checked-on", required=True)
     args = parser.parse_args()
@@ -33,7 +41,14 @@ def main():
         parser.error("cache must stay outside checkout")
     cache.mkdir(parents=True, exist_ok=True)
     catalog = build(skip_content_audit=True)
-    community = args.community_archive.read_bytes()
+    source_archives = [args.community_archive, *args.source_archive]
+    submitted = {}
+    for path in source_archives:
+        data = path.read_bytes()
+        submitted[sha256(data)] = data
+        if data.startswith(b"PK\x03\x04"):
+            for member in read_archive(data).values():
+                submitted[sha256(member)] = member
     originals = {
         s["source"]["sha256"]: s["source"]["mirror_url"]
         for s in catalog["historical_sources"]
@@ -68,7 +83,13 @@ def main():
     for save in ready:
         if save["distribution"]["mode"] == "bundled":
             canonical = (ROOT / save["artifact"]["path"]).read_bytes()
-            original = community
+            original = submitted.get(save["source"]["sha256"])
+            if original is None:
+                parser.error(
+                    "Missing original ZIP for "
+                    + save["id"]
+                    + "; supply --source-archive"
+                )
         else:
             original = downloaded[originals[save["source"]["sha256"]]]
             canonical = transform(save, original)

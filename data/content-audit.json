@@ -67,6 +67,39 @@
       "bundle_sha256": "03f3c31fa25ed3e0ad50b516efacb45ca17eadf0451de31cd6389696fdc4d45c"
     },
     {
+      "save_id": "community-issue-14",
+      "source_sha256": "ede5927ab6da23b789595c456dfb9bee25108dceffa8f6b7807d63b8aa052e8e",
+      "normalization_profile": "everdrive-native",
+      "conversion": {
+        "repair_dex_checksums": false,
+        "pad_free_pages": false,
+        "archive_member": "Bomberman 64 - The Second Attack! (USA).eep"
+      },
+      "type": "cartridge-save",
+      "game_code": "NBVE",
+      "canonical_sha256": "a1ffa0dc5e0b23d9d25dfe61d7f6787c728a1f3b8e0b1d42ef5fbc55e9667879",
+      "content_digest": "a1ffa0dc5e0b23d9d25dfe61d7f6787c728a1f3b8e0b1d42ef5fbc55e9667879",
+      "downloads": [
+        {
+          "device": "summercart64",
+          "location": "NTSC-U/3897882c/cartridge-save/community-issue-14/summercart64.zip",
+          "sha256": "8f7a2d841d28f5bf5bb73a8ba01780a95c907a01b41e820f35755c216bc573ca",
+          "payload_sha256": "a1ffa0dc5e0b23d9d25dfe61d7f6787c728a1f3b8e0b1d42ef5fbc55e9667879",
+          "same_game_content": true
+        },
+        {
+          "device": "everdrive64",
+          "location": "NTSC-U/3897882c/cartridge-save/community-issue-14/everdrive64.zip",
+          "sha256": "8a0697fc40a640668b4f6161be8ae609fab348e677e99d3ee51fdb97dbfc968f",
+          "payload_sha256": "a1ffa0dc5e0b23d9d25dfe61d7f6787c728a1f3b8e0b1d42ef5fbc55e9667879",
+          "same_game_content": true
+        }
+      ],
+      "checked_on": "2026-12-04",
+      "content_id": "38a1f1b516d0eff6e7b5b71a3a3ea954cde2194b0b160db63f87e0be014a851e",
+      "bundle_sha256": "ace1d8369aa735b72337c896dcc232121bd4e138e22f75a17e485b2054037c66"
+    },
+    {
       "save_id": "community-n3te-79ace3daa0ea",
       "source_sha256": "ff910a7a2c5ca7d67409cfba25a7bd4b8b1b39a2a3bb2f0e548bdc6cc001c02f",
       "normalization_profile": "multipak",
