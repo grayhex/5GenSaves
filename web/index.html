@@ -97,28 +97,35 @@
     <main>
       <section class="catalog-top wrap" aria-label="Find your next save">
         <section class="hero" aria-labelledby="hero-title">
-          <div class="hero-image" aria-hidden="true"></div>
-          <div class="hero-copy">
-            <p class="eyebrow light">
-              <span class="live-dot" aria-hidden="true"></span> A community
-              archive for Nintendo 64
-            </p>
-            <h1 id="hero-title">Find a save.<br /><span>Play.</span></h1>
-            <p class="hero-description">
-              Your next checkpoint. Shared by players.
-            </p>
-            <a class="button button-cream" href="#archive"
-              >Explore the archive
-              <span aria-hidden="true" class="arrow-icon arrow-back"></span
-            ></a>
+          <div class="hero-main">
+            <div class="hero-copy">
+              <p class="eyebrow">
+                <span class="live-dot" aria-hidden="true"></span> Nintendo 64
+                community archive
+              </p>
+              <h1 id="hero-title">Find a save. <span>Play.</span></h1>
+              <p class="hero-description">
+                Your next checkpoint. Shared by players.
+              </p>
+              <a class="button button-cream" href="#archive"
+                >Explore the archive
+                <span aria-hidden="true" class="arrow-icon"></span
+              ></a>
+            </div>
+            <div class="hero-art">
+              <img
+                class="hero-image"
+                src="assets/archive-hero.webp"
+                width="1200"
+                height="630"
+                alt=""
+                decoding="async"
+                fetchpriority="high"
+              />
+            </div>
           </div>
-          <div class="hero-bottom">
-            <span
-              id="hero-stats"
-              class="hero-type-counts"
-              aria-label="Available saves by device"
-              >Loading the archive…</span
-            >
+          <div id="hero-stats" class="hero-type-counts" aria-label="Available saves by device">
+            Loading the archive…
           </div>
         </section>
 

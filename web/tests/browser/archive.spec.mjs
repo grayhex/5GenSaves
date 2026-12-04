@@ -423,18 +423,15 @@ test("dark is the default even on a light system and a manual choice persists ac
   await expect(page.locator("html")).toHaveAttribute("data-theme", "dark");
   const toggle = page.getByRole("button", { name: "Switch to light theme" });
   await expect(toggle).toHaveAttribute("aria-pressed", "true");
-  expect(
-    await page
-      .locator(".hero-image")
-      .evaluate((el) => getComputedStyle(el).filter),
-  ).toBe("none");
+  const banner = page.locator(".hero");
+  const darkSurface = await banner.evaluate(
+    (el) => getComputedStyle(el).backgroundColor,
+  );
   await toggle.click();
   await expect(page.locator("html")).toHaveAttribute("data-theme", "light");
   expect(
-    await page
-      .locator(".hero-image")
-      .evaluate((el) => getComputedStyle(el).filter),
-  ).toContain("invert(1)");
+    await banner.evaluate((el) => getComputedStyle(el).backgroundColor),
+  ).not.toBe(darkSurface);
   expect(
     await page.evaluate(() => localStorage.getItem("5gensaves-theme")),
   ).toBe("light");

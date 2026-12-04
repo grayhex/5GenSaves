@@ -223,18 +223,19 @@ test("compact responsive layout and new banner work in both themes", async ({
         () => document.documentElement.scrollWidth > innerWidth,
       ),
     ).toBe(false);
-    expect(
-      await page
-        .locator(".hero-image")
-        .evaluate((e) => getComputedStyle(e).backgroundImage),
-    ).toContain("archive-hero.webp");
+    const artwork = page.locator(".hero-art");
+    const image = artwork.locator("img");
+    await expect(image).toHaveAttribute("src", /archive-hero\.webp\?v=/);
+    await image.evaluate((img) => img.decode());
     await page.getByRole("button", { name: "Switch to light theme" }).click();
     await expect(page.locator("html")).toHaveAttribute("data-theme", "light");
-    expect(
-      await page
-        .locator(".hero-image")
-        .evaluate((e) => getComputedStyle(e).filter),
-    ).toContain("invert(1)");
+    const art = await artwork.boundingBox();
+    const copy = await page.locator(".hero-copy").boundingBox();
+    const stats = await page.locator("#hero-stats").boundingBox();
+    expect(copy.x + copy.width <= art.x || copy.y + copy.height <= art.y).toBe(
+      true,
+    );
+    expect(art.y + art.height).toBeLessThanOrEqual(stats.y);
     await page.getByRole("button", { name: "Switch to dark theme" }).click();
   }
 });
