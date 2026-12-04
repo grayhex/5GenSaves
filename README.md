@@ -9,7 +9,7 @@ A community save archive for **Nintendo 64 and PlayStation** players. Choose you
 **[Browse the save shelf →](https://grayhex.github.io/5GenSaves/)** · **[Share Your Memory →](https://github.com/grayhex/5GenSaves/issues/new?template=submit-save.yml)**
 
 <!-- catalog-stats:start -->
-**139 games with downloads · 0 A3D Memories · 158 C-Pack · 220 SC64 · 220 ED64**
+**139 games with downloads · 0 A3D Memories · 158 C-Pack · 221 SC64 · 221 ED64**
 
 **PlayStation: 404 games · 521 original MCD cards · 473 structurally checked, nonempty cards**
 

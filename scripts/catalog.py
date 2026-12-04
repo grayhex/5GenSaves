@@ -331,7 +331,7 @@ def build(root=ROOT, artifact_root=None, *, skip_content_audit=False):
         "experiments": [],  # Reserved v4 field; retired research is in Git history.
         **library,
         "schema_version": 4,
-        "catalog_version": "0.7.0",
+        "catalog_version": "0.7.1",
         "regions": sorted(REGIONS),
         "saves": sorted(
             saves, key=lambda s: (s["region"], s["cartridge_id"], s["type"], s["id"])

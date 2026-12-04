@@ -43844,7 +43844,7 @@
       "title": "Nintendo 64",
       "catalog_pointer": "",
       "game_count": 166,
-      "save_count": 249
+      "save_count": 250
     },
     {
       "id": "playstation",
@@ -44117,12 +44117,13 @@
         "3897882c"
       ],
       "save_ids": [
+        "community-issue-14",
         "historical-nbve-cart"
       ],
       "historical_source_ids": [
         "historical-nbve-cart"
       ],
-      "ready_save_count": 1
+      "ready_save_count": 2
     },
     {
       "id": "ntsc-u-nbde",
@@ -54180,7 +54181,7 @@
     "audited_on": "2026-11-29"
   },
   "schema_version": 4,
-  "catalog_version": "0.7.0",
+  "catalog_version": "0.7.1",
   "regions": [
     "NTSC-U"
   ],
@@ -59351,6 +59352,114 @@
         "size_bytes": 17074
       },
       "content_id": "f7dfe0f1cdd6b298959e4c47ef234b9bf13d2449c3d14d0d52565848b535c41b"
+    },
+    {
+      "id": "community-issue-14",
+      "game": "Bomberman 64 - The Second Attack! (USA)",
+      "cartridge_id": "3897882c",
+      "region": "NTSC-U",
+      "revision": "0",
+      "type": "cartridge-save",
+      "progress_label": "All Unlockables",
+      "description": "This file contains save data with all content unlocked:\n\nAll custom parts obtained.\nAll Guardian Armor pieces collected.\nAll elemental stones collected.\nBoth endings attained (\"Normal\" and \"Good\").\nAll Battle Mode maps unlocked.\nAll Battle Mode challenges complete (allowing players to use COM characters in Battle Mode).\n\nIn File 1, Pommy has been reverted to his starting form.",
+      "author": "lex-joy",
+      "source": {
+        "page_url": "https://github.com/grayhex/5GenSaves/issues/14",
+        "download_url": "https://github.com/user-attachments/files/35849837/Bomberman.64.-.The.Second.Attack.USA.zip",
+        "format": "everdrive-native",
+        "sha256": "ede5927ab6da23b789595c456dfb9bee25108dceffa8f6b7807d63b8aa052e8e",
+        "size_bytes": 295
+      },
+      "distribution": {
+        "mode": "bundled",
+        "permission": "contributor-grant",
+        "evidence_url": "https://github.com/grayhex/5GenSaves/issues/14"
+      },
+      "artifact": {
+        "path": "NTSC-U/3897882c/cartridge-save/community-issue-14/save.eep",
+        "sha256": "a1ffa0dc5e0b23d9d25dfe61d7f6787c728a1f3b8e0b1d42ef5fbc55e9667879",
+        "size_bytes": 512,
+        "byte_order": "big-endian"
+      },
+      "conversion": {
+        "repair_dex_checksums": false,
+        "pad_free_pages": false,
+        "archive_member": "Bomberman 64 - The Second Attack! (USA).eep"
+      },
+      "compatibility": {
+        "status": "format-validated",
+        "hardware_tested": false,
+        "three_dos_version": null,
+        "evidence_url": "https://github.com/grayhex/5GenSaves/issues/14",
+        "notes": "Contributor restore report: Yes, successfully. Source device: EverDrive 64 X5 / X7. This file was obtained using an Analog 3D and an Everdrive 64 X7. Input and export bytes were format-checked. The registry revision is a metadata target; device-specific hardware verification requires reviewed firmware and restore evidence."
+      },
+      "installation": {
+        "category": "hardware-required",
+        "method": "programmer-or-flashcart",
+        "requirements": [
+          "Back up the existing save",
+          "Matching NTSC-U game"
+        ]
+      },
+      "memory_type": "eeprom-4k",
+      "downloads": [
+        {
+          "device": "everdrive64",
+          "media": "cartridge-save",
+          "member": "ED64/gamedata/Bomberman 64 - The Second Attack! (USA).eep",
+          "steps": [
+            "Back up your existing save and Controller Pak. Return to the EverDrive menu before powering off.",
+            "Extract this ZIP to the SD card root. ED64/gamedata is used by X5/X7 OS 3.07–3.11; older menus may use ED64/save.",
+            "Match the save basename to your USA game filename. Start the game; on X5, reset back to the menu after playing before powering off."
+          ],
+          "menu_version": "EverDrive 64 X5/X7 OS 3.11",
+          "menu_source": "https://krikzz.com/pub/support/everdrive-64/x-series/OS/changelist.txt",
+          "path": "NTSC-U/3897882c/cartridge-save/community-issue-14/everdrive64.zip",
+          "sha256": "8a0697fc40a640668b4f6161be8ae609fab348e677e99d3ee51fdb97dbfc968f",
+          "size_bytes": 323,
+          "rom_basename": "Bomberman 64 - The Second Attack! (USA)"
+        },
+        {
+          "device": "summercart64",
+          "media": "cartridge-save",
+          "member": "saves/Bomberman 64 - The Second Attack! (USA).sav",
+          "steps": [
+            "Back up your existing save and switch the console off.",
+            "Extract this ZIP into the folder containing your matching USA game file. Keep Use Saves Folder enabled in N64FlashcartMenu (the default).",
+            "The game filename must be Bomberman 64 - The Second Attack! (USA).z64 (or .n64/.v64). If yours has another name, rename the SAV to match it. With Use Saves Folder off, put the SAV beside the game instead."
+          ],
+          "menu_version": "V0.3.10",
+          "menu_source": "https://github.com/n64brew/N64FlashcartMenu/tree/V0.3.10",
+          "path": "NTSC-U/3897882c/cartridge-save/community-issue-14/summercart64.zip",
+          "sha256": "8f7a2d841d28f5bf5bb73a8ba01780a95c907a01b41e820f35755c216bc573ca",
+          "size_bytes": 307,
+          "rom_basename": "Bomberman 64 - The Second Attack! (USA)"
+        }
+      ],
+      "flashcart_bundle": {
+        "members": {
+          "summercart64": "SummerCart64/saves/Bomberman 64 - The Second Attack! (USA).sav",
+          "everdrive64": "EverDrive64/ED64/gamedata/Bomberman 64 - The Second Attack! (USA).eep"
+        },
+        "steps": {
+          "summercart64": [
+            "Back up your existing save and switch the console off.",
+            "Open SummerCart64 inside the downloaded ZIP. Copy its contents into the folder containing your matching game file, keeping Use Saves Folder enabled (the default).",
+            "The game filename must be Bomberman 64 - The Second Attack! (USA).z64 (or .n64/.v64). If yours has another name, rename the SAV to match it. With Use Saves Folder off, put the SAV beside the game instead.",
+            "Use only your device's folder; the save data in both folders is identical."
+          ],
+          "everdrive64": [
+            "Back up your existing save and Controller Pak. Return to the EverDrive menu before powering off.",
+            "Open EverDrive64 inside the downloaded ZIP. Copy its contents to your device's SD card root. ED64/gamedata is for X5/X7 OS 3.07–3.11; older menus may use ED64/save.",
+            "Match the save basename to your USA game filename. Start the game; on X5, reset back to the menu after playing before powering off.",
+            "Use only your device's folder; the save data in both folders is identical."
+          ]
+        },
+        "path": "NTSC-U/3897882c/cartridge-save/community-issue-14/flashcarts.zip",
+        "sha256": "ace1d8369aa735b72337c896dcc232121bd4e138e22f75a17e485b2054037c66",
+        "size_bytes": 658
+      },
+      "content_id": "38a1f1b516d0eff6e7b5b71a3a3ea954cde2194b0b160db63f87e0be014a851e"
     },
     {
       "id": "historical-nbve-cart",

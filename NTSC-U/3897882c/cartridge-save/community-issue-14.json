@@ -1,0 +1,50 @@
+{
+  "id": "community-issue-14",
+  "game": "Bomberman 64 - The Second Attack! (USA)",
+  "cartridge_id": "3897882c",
+  "region": "NTSC-U",
+  "revision": "0",
+  "type": "cartridge-save",
+  "progress_label": "All Unlockables",
+  "description": "This file contains save data with all content unlocked:\n\nAll custom parts obtained.\nAll Guardian Armor pieces collected.\nAll elemental stones collected.\nBoth endings attained (\"Normal\" and \"Good\").\nAll Battle Mode maps unlocked.\nAll Battle Mode challenges complete (allowing players to use COM characters in Battle Mode).\n\nIn File 1, Pommy has been reverted to his starting form.",
+  "author": "lex-joy",
+  "source": {
+    "page_url": "https://github.com/grayhex/5GenSaves/issues/14",
+    "download_url": "https://github.com/user-attachments/files/35849837/Bomberman.64.-.The.Second.Attack.USA.zip",
+    "format": "everdrive-native",
+    "sha256": "ede5927ab6da23b789595c456dfb9bee25108dceffa8f6b7807d63b8aa052e8e",
+    "size_bytes": 295
+  },
+  "distribution": {
+    "mode": "bundled",
+    "permission": "contributor-grant",
+    "evidence_url": "https://github.com/grayhex/5GenSaves/issues/14"
+  },
+  "artifact": {
+    "path": "NTSC-U/3897882c/cartridge-save/community-issue-14/save.eep",
+    "sha256": "a1ffa0dc5e0b23d9d25dfe61d7f6787c728a1f3b8e0b1d42ef5fbc55e9667879",
+    "size_bytes": 512,
+    "byte_order": "big-endian"
+  },
+  "conversion": {
+    "repair_dex_checksums": false,
+    "pad_free_pages": false,
+    "archive_member": "Bomberman 64 - The Second Attack! (USA).eep"
+  },
+  "compatibility": {
+    "status": "format-validated",
+    "hardware_tested": false,
+    "three_dos_version": null,
+    "evidence_url": "https://github.com/grayhex/5GenSaves/issues/14",
+    "notes": "Contributor restore report: Yes, successfully. Source device: EverDrive 64 X5 / X7. This file was obtained using an Analog 3D and an Everdrive 64 X7. Input and export bytes were format-checked. The registry revision is a metadata target; device-specific hardware verification requires reviewed firmware and restore evidence."
+  },
+  "installation": {
+    "category": "hardware-required",
+    "method": "programmer-or-flashcart",
+    "requirements": [
+      "Back up the existing save",
+      "Matching NTSC-U game"
+    ]
+  },
+  "memory_type": "eeprom-4k"
+}
