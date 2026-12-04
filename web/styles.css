@@ -2060,8 +2060,7 @@ button:disabled {
   position: relative;
   /* Frame only the margins of the 1200 × 630 image, leaving every device visible. */
   aspect-ratio: 1136 / 506;
-  overflow: hidden;
-  border-radius: 6px;
+  filter: drop-shadow(0 5px 5px rgb(0 0 0 / 24%));
 }
 .hero-image {
   position: absolute;
@@ -2070,10 +2069,10 @@ button:disabled {
   max-width: none;
   height: auto;
   transform: translate(-2.6667%, -12.6984%);
+  mask: url("assets/archive-hero-mask.svg") center / 100% 100% no-repeat;
 }
-/* Let the black backdrop blend into each platform's dark surface. */
-[data-theme="dark"] .hero-art {
-  mix-blend-mode: screen;
+[data-theme="dark"] .hero-image {
+  filter: brightness(1.17);
 }
 .hero .eyebrow {
   margin: 0 0 10px;

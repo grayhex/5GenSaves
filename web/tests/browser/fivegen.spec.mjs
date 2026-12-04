@@ -216,7 +216,11 @@ test("compact responsive layout and new banner work in both themes", async ({
 }) => {
   for (const width of [1920, 390, 320]) {
     await page.setViewportSize({ width, height: 1080 });
+    const mask = page.waitForResponse((response) =>
+      new URL(response.url()).pathname.endsWith("/archive-hero-mask.svg"),
+    );
     await page.goto("/?platform=playstation");
+    expect((await mask).ok()).toBe(true);
     await page.locator(".game-card").first().waitFor();
     expect(
       await page.evaluate(
