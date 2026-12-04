@@ -335,7 +335,7 @@ export function initPlayStation(data, artwork) {
 }
 export function browsePlayStation() {
   $(".hero-copy .eyebrow").innerHTML =
-    '<span class="live-dot" aria-hidden="true"></span> A community archive for PlayStation';
+    '<span class="live-dot" aria-hidden="true"></span> PlayStation community archive';
   const params = new URLSearchParams(location.search);
   $("#search").value = params.get("q") || "";
   $("#region-filter").replaceChildren(

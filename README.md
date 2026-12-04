@@ -1,4 +1,4 @@
-<p align="center"><a href="https://grayhex.github.io/5GenSaves/"><img src="web/assets/archive-hero.png?v=89c5ff1d77d1" alt="5GenSaves — a community archive of shared progress" width="100%"></a></p>
+<p align="center"><a href="https://grayhex.github.io/5GenSaves/"><img src="web/assets/archive-hero.png?v=286258b416da" alt="5GenSaves — a community archive of shared progress" width="100%"></a></p>
 
 # 5GenSaves
 

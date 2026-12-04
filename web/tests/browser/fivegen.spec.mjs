@@ -223,18 +223,28 @@ test("compact responsive layout and new banner work in both themes", async ({
         () => document.documentElement.scrollWidth > innerWidth,
       ),
     ).toBe(false);
+    const artwork = page.locator(".hero-art");
+    const image = artwork.locator("img");
+    await expect(image).toHaveAttribute("src", /archive-hero\.webp\?v=/);
     expect(
-      await page
-        .locator(".hero-image")
-        .evaluate((e) => getComputedStyle(e).backgroundImage),
-    ).toContain("archive-hero.webp");
+      await image.evaluate(async (img) => {
+        await img.decode();
+        const canvas = document.createElement("canvas");
+        canvas.width = canvas.height = 1;
+        const pixels = canvas.getContext("2d");
+        pixels.drawImage(img, 0, 0);
+        return pixels.getImageData(0, 0, 1, 1).data[3];
+      }),
+    ).toBe(0);
     await page.getByRole("button", { name: "Switch to light theme" }).click();
     await expect(page.locator("html")).toHaveAttribute("data-theme", "light");
-    expect(
-      await page
-        .locator(".hero-image")
-        .evaluate((e) => getComputedStyle(e).filter),
-    ).toContain("invert(1)");
+    const art = await artwork.boundingBox();
+    const copy = await page.locator(".hero-copy").boundingBox();
+    const stats = await page.locator("#hero-stats").boundingBox();
+    expect(copy.x + copy.width <= art.x || copy.y + copy.height <= art.y).toBe(
+      true,
+    );
+    expect(art.y + art.height).toBeLessThanOrEqual(stats.y);
     await page.getByRole("button", { name: "Switch to dark theme" }).click();
   }
 });

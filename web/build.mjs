@@ -155,14 +155,6 @@ const revision = createHash("sha256")
   )
   .digest("hex")
   .slice(0, 12);
-const stylesPath = join(output, "styles.css");
-writeFileSync(
-  stylesPath,
-  readFileSync(stylesPath, "utf8").replaceAll(
-    'url("assets/archive-hero.webp")',
-    `url("assets/archive-hero.webp?v=${revision}")`,
-  ),
-);
 for (const file of [
   "index.html",
   "guide.html",
@@ -175,7 +167,7 @@ for (const file of [
   writeFileSync(
     path,
     readFileSync(path, "utf8").replace(
-      /(src|href)="(app\.js|theme\.js|styles\.css|assets\/brand-mark\.svg)"/g,
+      /(src|href)="(app\.js|theme\.js|styles\.css|assets\/brand-mark\.svg|assets\/archive-hero\.webp)"/g,
       `$1="$2?v=${revision}"`,
     ),
   );
