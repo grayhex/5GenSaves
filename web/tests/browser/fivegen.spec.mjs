@@ -216,11 +216,7 @@ test("compact responsive layout and new banner work in both themes", async ({
 }) => {
   for (const width of [1920, 390, 320]) {
     await page.setViewportSize({ width, height: 1080 });
-    const mask = page.waitForResponse((response) =>
-      new URL(response.url()).pathname.endsWith("/archive-hero-mask.svg"),
-    );
     await page.goto("/?platform=playstation");
-    expect((await mask).ok()).toBe(true);
     await page.locator(".game-card").first().waitFor();
     expect(
       await page.evaluate(
@@ -230,7 +226,16 @@ test("compact responsive layout and new banner work in both themes", async ({
     const artwork = page.locator(".hero-art");
     const image = artwork.locator("img");
     await expect(image).toHaveAttribute("src", /archive-hero\.webp\?v=/);
-    await image.evaluate((img) => img.decode());
+    expect(
+      await image.evaluate(async (img) => {
+        await img.decode();
+        const canvas = document.createElement("canvas");
+        canvas.width = canvas.height = 1;
+        const pixels = canvas.getContext("2d");
+        pixels.drawImage(img, 0, 0);
+        return pixels.getImageData(0, 0, 1, 1).data[3];
+      }),
+    ).toBe(0);
     await page.getByRole("button", { name: "Switch to light theme" }).click();
     await expect(page.locator("html")).toHaveAttribute("data-theme", "light");
     const art = await artwork.boundingBox();

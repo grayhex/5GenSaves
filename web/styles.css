@@ -2058,21 +2058,17 @@ button:disabled {
 }
 .hero-art {
   position: relative;
-  /* Frame only the margins of the 1200 × 630 image, leaving every device visible. */
-  aspect-ratio: 1136 / 506;
+  /* Trim the transparent margins above and below the artwork. */
+  aspect-ratio: 1774 / 795;
   filter: drop-shadow(0 5px 5px rgb(0 0 0 / 24%));
 }
 .hero-image {
   position: absolute;
-  inset: 0 auto auto 0;
-  width: 105.6338%;
-  max-width: none;
-  height: auto;
-  transform: translate(-2.6667%, -12.6984%);
-  mask: url("assets/archive-hero-mask.svg") center / 100% 100% no-repeat;
-}
-[data-theme="dark"] .hero-image {
-  filter: brightness(1.17);
+  inset: 0;
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+  object-position: center 78%;
 }
 .hero .eyebrow {
   margin: 0 0 10px;

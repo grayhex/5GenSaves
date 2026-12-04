@@ -149,21 +149,12 @@ const revision = createHash("sha256")
       "ps1-zip-worker.js",
       "data/catalog.json",
       "assets/archive-hero.webp",
-      "assets/archive-hero-mask.svg",
     ]
       .map((file) => readFileSync(join(output, file)))
       .join(""),
   )
   .digest("hex")
   .slice(0, 12);
-const stylesPath = join(output, "styles.css");
-writeFileSync(
-  stylesPath,
-  readFileSync(stylesPath, "utf8").replace(
-    'url("assets/archive-hero-mask.svg")',
-    `url("assets/archive-hero-mask.svg?v=${revision}")`,
-  ),
-);
 for (const file of [
   "index.html",
   "guide.html",
