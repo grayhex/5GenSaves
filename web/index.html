@@ -35,171 +35,33 @@
   </head>
   <body>
     <a class="skip-link" href="#archive">Skip to the games</a>
-    <header class="site-header wrap">
-      <a class="brand" href="./" aria-label="5GenSaves home"
-        >__BRAND_MARK__<span
-          >5Gen<span class="brand-light">Saves</span></span
-        ></a
-      >
-      <nav aria-label="Main navigation">
-        <a href="#archive">Browse games</a
-        ><a href="#how-it-works">How it works</a
-        ><a
-          class="button button-dark small"
-          href="https://github.com/grayhex/5GenSaves/issues/new?template=submit-save.yml"
-          data-share
-          >Share Your Memory <span aria-hidden="true" class="arrow-icon"></span
-        ></a>
-        <button
-          class="theme-toggle"
-          data-theme-toggle
-          type="button"
-          aria-label="Switch to light theme"
-          aria-pressed="true"
-        >
-          <svg
-            class="theme-moon"
-            viewBox="0 0 24 24"
-            fill="none"
-            stroke="currentColor"
-            stroke-width="1.6"
-            aria-hidden="true"
-          >
-            <path
-              d="M20 15.4A8.5 8.5 0 0 1 8.6 4a8.5 8.5 0 1 0 11.4 11.4Z"
-            /></svg
-          ><svg
-            class="theme-sun"
-            viewBox="0 0 24 24"
-            fill="none"
-            stroke="currentColor"
-            stroke-width="1.6"
-            stroke-linecap="round"
-            aria-hidden="true"
-          >
-            <circle cx="12" cy="12" r="3.8" />
-            <path
-              d="M12 2v2m0 16v2M2 12h2m16 0h2M5 5l1.5 1.5m11 11L19 19M5 19l1.5-1.5m11-11L19 5"
-            />
-          </svg>
-        </button>
-      </nav>
-    </header>
-    <nav class="platform-switch wrap" aria-label="Platform">
-      <a data-platform="nintendo-64" href="./?platform=nintendo-64"
-        >Nintendo 64</a
-      >
-      <a data-platform="playstation" href="./?platform=playstation"
-        >PlayStation</a
-      >
-    </nav>
+    __SITE_HEADER__
 
-    <main>
-      <section class="catalog-top wrap" aria-label="Find your next save">
-        <section class="hero" aria-labelledby="hero-title">
-          <div class="hero-main">
-            <div class="hero-copy">
-              <p class="eyebrow">
-                <span class="live-dot" aria-hidden="true"></span> Nintendo 64
-                community archive
-              </p>
-              <h1 id="hero-title">Find a save. <span>Play.</span></h1>
-              <p class="hero-description">
-                Your next checkpoint. Shared by players.
-              </p>
-              <a class="button button-cream" href="#archive"
-                >Explore the archive
-                <span aria-hidden="true" class="arrow-icon"></span
-              ></a>
-            </div>
-            <div class="hero-art">
-              <img
-                class="hero-image"
-                src="assets/archive-hero.webp"
-                width="1774"
-                height="887"
-                alt=""
-                decoding="async"
-                fetchpriority="high"
-              />
-            </div>
-          </div>
-          <div id="hero-stats" class="hero-type-counts" aria-label="Available saves by device">
-            Loading the archive…
-          </div>
-        </section>
-
-        <div class="catalog-controls">
-          <div class="section-heading">
-            <div>
-              <p class="eyebrow">Pick up where someone left off</p>
-              <h2 id="archive-title">
-                The save shelf<span class="heading-dot">.</span>
-              </h2>
-            </div>
-            <p class="section-note">
-              Choose your game. Pick your progress.<br />Download for your
-              device.
-            </p>
-          </div>
-          <form
-            id="filters"
-            class="filters"
-            role="search"
-            aria-label="Find a game"
-          >
-            <div class="primary-filters">
-              <label class="search-box"
-                ><span aria-hidden="true" class="search-icon"></span
-                ><span class="sr-only">Search games</span
-                ><input
-                  id="search"
-                  name="q"
-                  type="search"
-                  placeholder="Find your game…"
-                  autocomplete="off"
-              /></label>
-              <label class="select-wrap"
-                ><span class="sr-only">Device</span
-                ><select id="device-filter" name="device" aria-label="Device">
-                  <option value="">All devices</option>
-                  <option value="analogue3d-memory">Analogue 3D Memory</option>
-                  <option value="analogue3d-controller-pak">
-                    Analogue 3D Controller Pak
-                  </option>
-                  <option value="summercart64">SummerCart64</option>
-                  <option value="everdrive64">EverDrive 64</option>
-                </select></label
-              >
-              <label class="select-wrap"
-                ><span class="sr-only">Region</span
-                ><select id="region-filter" name="region" aria-label="Region">
-                  <option value="">All regions</option>
-                </select></label
-              >
-            </div>
-            <label class="ready-toggle"
-              ><input type="checkbox" id="ready-filter" name="ready" /> Ready to
-              download only</label
-            >
-          </form>
-          <div class="results-bar">
-            <p id="results-count" role="status" aria-live="polite">
-              Opening the games…
-            </p>
-            <button id="clear-filters" class="text-button" type="button" hidden>
-              Clear filters <span aria-hidden="true">×</span>
-            </button>
-          </div>
-          <div id="platform-tools"></div>
-          <div id="catalog-pagination"></div>
+    <main class="storefront wrap">
+      <section class="store-hero" aria-labelledby="hero-title">
+        <div class="hero-copy">
+          <p class="eyebrow" id="hero-platform">Nintendo 64 community archive</p>
+          <h1 id="hero-title" data-msg="heroTitle">Find a save. Play.</h1>
+          <p data-msg="heroIntro">Community saves and a built-in SD installer.</p>
+          <small id="hero-summary"></small>
         </div>
+        <div class="hero-art"><img class="hero-image" src="assets/storefront-hardware.webp" width="1200" height="675" alt="" decoding="async" fetchpriority="high" /></div>
       </section>
-      <section
-        id="archive"
-        class="archive wrap"
-        aria-labelledby="archive-title"
-      >
+      <section id="archive" aria-labelledby="archive-title">
+        <h2 class="sr-only" id="archive-title" data-msg="catalog">Save catalog</h2>
+        <div class="shelf-toolbar">
+          <div class="device-filters" id="device-filters" role="group" aria-label="Device"></div>
+          <label class="shelf-region"><span class="sr-only" data-msg="region">Region</span><select id="region-filter"></select></label>
+          <label class="shelf-ready"><input type="checkbox" id="ready-filter" role="switch" /><span data-msg="ready">Ready for SD</span></label>
+          <button type="button" class="text-button" id="clear-filters" data-msg="clear" hidden>Clear filters</button>
+          <div class="shelf-view" role="group" aria-label="Layout">
+            <button type="button" data-view="grid" aria-pressed="true" title="Grid" aria-label="Grid">▦</button>
+            <button type="button" data-view="list" aria-pressed="false" title="List" aria-label="List">☰</button>
+          </div>
+          <p id="results-count" role="status" data-msg="loading">Opening the games…</p>
+        </div>
+        <div id="platform-tools"></div>
+        <div id="catalog-pagination"></div>
         <div id="game-grid" class="save-grid game-grid" aria-busy="true"></div>
         <div id="empty-state" class="empty-state" hidden>
           <h3>No games found.</h3>
@@ -231,65 +93,6 @@
         >
       </section>
 
-      <section
-        id="how-it-works"
-        class="how-section wrap"
-        aria-labelledby="how-title"
-      >
-        <div class="how-intro">
-          <p class="eyebrow">A little more play time</p>
-          <h2 id="how-title">Your next session,<br />already started.</h2>
-          <p>
-            Choose a game, choose your progress, and download a ready-to-use
-            file.
-          </p>
-          <a href="guide.html" class="text-link"
-            >Read the installation guide
-            <span aria-hidden="true" class="arrow-icon"></span
-          ></a>
-        </div>
-        <div class="how-cards">
-          <article>
-            <span class="guide-symbol" aria-hidden="true">↓</span>
-            <h3>Find your save</h3>
-            <p>Pick a game, then a checkpoint or the unlocks you want.</p>
-          </article>
-          <article>
-            <span class="guide-symbol" aria-hidden="true">▤</span>
-            <h3>Make room to play</h3>
-            <p>
-              Choose the button for your device. “How to install” shows the few
-              steps you need.
-            </p>
-          </article>
-          <article>
-            <span class="guide-symbol" aria-hidden="true"
-              ><span class="arrow-icon"></span
-            ></span>
-            <h3>Pass it on</h3>
-            <p>
-              Reached the end? Unlocked everyone? Share your original save and
-              help the next player.
-            </p>
-          </article>
-        </div>
-      </section>
-      <section
-        class="contribute-section wrap"
-        aria-labelledby="contribute-title"
-      >
-        <div>
-          <p class="eyebrow">Built by the people who play</p>
-          <h2 id="contribute-title">Share your progress.</h2>
-          <p>A great save can give an old game a whole new life.</p>
-        </div>
-        <a
-          class="button button-dark"
-          href="https://github.com/grayhex/5GenSaves/issues/new?template=submit-save.yml"
-          data-share
-          >Share Your Memory <span aria-hidden="true" class="arrow-icon"></span
-        ></a>
-      </section>
     </main>
     <footer class="site-footer wrap">
       <a class="brand footer-brand" href="./">5GenSaves</a>

@@ -68,7 +68,7 @@ test("platform switch keeps N64 intact and PS1 is a compact paged searchable lis
   page,
 }) => {
   await page.goto("/");
-  await expect(page.locator(".game-card")).toHaveCount(catalog.games.length);
+  await expect(page.locator(".game-card")).toHaveCount(8);
   await page
     .getByRole("navigation", { name: "Platform", exact: true })
     .getByRole("link", { name: "PlayStation", exact: true })
@@ -76,7 +76,7 @@ test("platform switch keeps N64 intact and PS1 is a compact paged searchable lis
   await expect(page).toHaveURL(/platform=playstation/);
   await expect(page.locator(".game-card")).toHaveCount(24);
   await expect(page.locator("#results-count")).toContainText(
-    `of ${collection.games.length} games`,
+    `${collection.games.length} games`,
   );
   await page
     .getByRole("navigation", { name: "PlayStation game pages (top)" })
@@ -119,7 +119,7 @@ test("platform switch keeps N64 intact and PS1 is a compact paged searchable lis
     .getByRole("navigation", { name: "Platform", exact: true })
     .getByRole("link", { name: "Nintendo 64", exact: true })
     .click();
-  await expect(page.locator(".game-card")).toHaveCount(catalog.games.length);
+  await expect(page.locator(".game-card")).toHaveCount(8);
 });
 test("real ZIP worker gives each variant its own channel and preserves exact card bytes", async ({
   page,
@@ -141,7 +141,7 @@ test("real ZIP worker gives each variant its own channel and preserves exact car
   for (let i = 0; i < plan.length; i++)
     expect(await digest(files[plan[i].path])).toBe(await digest(bytes[i]));
   expect(Object.keys(files).filter((n) => n.endsWith(".mcd"))).toHaveLength(2);
-  await expect(page.getByRole("status")).toContainText("2 cards downloaded");
+  await expect(page.getByRole("dialog").getByRole("status")).toContainText("2 cards downloaded");
   await page
     .getByRole("dialog")
     .getByRole("button", { name: "Close", exact: true })
@@ -164,6 +164,7 @@ test("entire source collection remains available while empty and warning cards a
   page,
 }) => {
   await page.goto("/?platform=playstation");
+  await page.locator(".shelf-collection summary").click();
   await page
     .getByRole("button", { name: "Download collection", exact: true })
     .click();
@@ -234,7 +235,7 @@ test("browser SD flow preserves existing cards until explicit backup-and-replace
   await page
     .getByRole("button", { name: "Keep existing cards", exact: true })
     .click();
-  await expect(page.getByRole("status")).toContainText("0 installed, 1 kept");
+  await expect(page.getByRole("dialog").getByRole("status")).toContainText("0 installed, 1 kept");
   expect(
     await page.evaluate(
       async (path) => (await window.testSdRoot.read(path))[8292],
@@ -249,7 +250,7 @@ test("browser SD flow preserves existing cards until explicit backup-and-replace
   await page
     .getByRole("button", { name: "Back up & replace 1 cards", exact: true })
     .click();
-  await expect(page.getByRole("status")).toContainText("1 installed");
+  await expect(page.getByRole("dialog").getByRole("status")).toContainText("1 installed");
   expect(
     await page.evaluate(
       async (path) => (await window.testSdRoot.read(path))[8292],

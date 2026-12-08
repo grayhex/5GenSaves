@@ -1,0 +1,86 @@
+<header class="unified-header">
+  <div class="header-inner wrap">
+    <div class="header-start">
+      <a class="brand" href="./" aria-label="5GenSaves home"
+        >__BRAND_MARK__<span>5GenSaves</span></a
+      >
+      <nav class="platform-switch" aria-label="Platform">
+        <a data-platform="nintendo-64" href="./?platform=nintendo-64"
+          >Nintendo 64</a
+        >
+        <a data-platform="playstation" href="./?platform=playstation"
+          >PlayStation</a
+        >
+      </nav>
+    </div>
+    <a class="mobile-guide" href="guide.html" data-msg="guide">Guide</a>
+    <form class="command-bar" id="search-form" action="./" role="search">
+      <input type="hidden" name="platform" />
+      <span class="search-icon" aria-hidden="true"></span>
+      <label class="sr-only" for="search" data-msg="search">Search games</label>
+      <input
+        id="search"
+        name="q"
+        type="search"
+        placeholder="Search games…"
+        autocomplete="off"
+        aria-keyshortcuts="Meta+K Control+K"
+      />
+      <kbd aria-hidden="true">⌘K</kbd>
+    </form>
+    <nav class="header-actions" aria-label="Main navigation">
+      <a class="header-guide" href="guide.html" data-msg="guide">Guide</a>
+      <button type="button" class="header-button queue-toggle" data-open-queue>
+        <span class="queue-dot" aria-hidden="true"></span
+        ><span data-queue-count>SD Queue (0)</span>
+      </button>
+      <a
+        class="header-button header-share"
+        href="https://github.com/grayhex/5GenSaves/issues/new?template=submit-save.yml"
+        data-share
+        ><span data-msg="share">Share Save</span>
+        <span class="arrow-icon" aria-hidden="true"></span
+      ></a>
+      <button
+        type="button"
+        class="language-toggle"
+        data-language-toggle
+        aria-label="Language: Russian"
+      >
+        RU
+      </button>
+      <button
+        type="button"
+        class="theme-toggle"
+        data-theme-toggle
+        aria-label="Switch to light theme"
+        aria-pressed="true"
+      >
+        <svg
+          class="theme-moon"
+          viewBox="0 0 24 24"
+          fill="none"
+          stroke="currentColor"
+          stroke-width="1.6"
+          aria-hidden="true"
+        >
+          <path d="M20 15.4A8.5 8.5 0 0 1 8.6 4a8.5 8.5 0 1 0 11.4 11.4Z" />
+        </svg>
+        <svg
+          class="theme-sun"
+          viewBox="0 0 24 24"
+          fill="none"
+          stroke="currentColor"
+          stroke-width="1.6"
+          stroke-linecap="round"
+          aria-hidden="true"
+        >
+          <circle cx="12" cy="12" r="3.8" />
+          <path
+            d="M12 2v2m0 16v2M2 12h2m16 0h2M5 5l1.5 1.5m11 11L19 19M5 19l1.5-1.5m11-11L19 5"
+          />
+        </svg>
+      </button>
+    </nav>
+  </div>
+</header>

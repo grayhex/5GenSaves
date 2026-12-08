@@ -17,7 +17,8 @@ test("simple game cards, search, device filters and game-specific contribution",
   page,
 }) => {
   await page.goto("/");
-  await expect(page.locator(".game-card")).toHaveCount(catalog.games.length);
+  await expect(page.locator(".game-card")).toHaveCount(8);
+  await expect(page.locator("#results-count")).toHaveText(`${catalog.games.filter((g) => g.ready_save_count).length} games`);
   await expect(page.locator("input[type=file]")).toHaveCount(0);
   await expect(
     page.getByText("Prepare in browser", { exact: true }),
@@ -33,7 +34,8 @@ test("simple game cards, search, device filters and game-specific contribution",
   expect(
     new URL(await share.getAttribute("href")).searchParams.get("game"),
   ).toBe("Mario Party");
-  await page.goto("/?device=summercart64");
+  await page.goto("/");
+  await page.locator("#device-filters [data-device=summercart64]").click();
   const count = catalog.games.filter((g) =>
     g.save_ids.some((id) =>
       catalog.saves
@@ -41,9 +43,10 @@ test("simple game cards, search, device filters and game-specific contribution",
         ?.downloads.some((d) => d.device === "summercart64"),
     ),
   ).length;
-  await expect(page.locator(".game-card")).toHaveCount(count);
+  await expect(page.locator("#results-count")).toHaveText(`${count} games`);
   await page.getByRole("button", { name: "Clear filters" }).click();
-  await expect(page.locator(".game-card")).toHaveCount(catalog.games.length);
+  await expect(page.locator(".game-card")).toHaveCount(8);
+  await expect(page.locator("#results-count")).toHaveText(`${catalog.games.filter((g) => g.ready_save_count).length} games`);
 });
 
 test("ready device download needs no source, file selection or conversion", async ({
@@ -258,15 +261,8 @@ test("prepared archive files have direct device links and EverDrive installation
   page,
 }) => {
   await page.goto("/?device=everdrive64");
-  await expect(page.locator(".game-card")).toHaveCount(
-    catalog.games.filter((g) =>
-      g.save_ids.some((id) =>
-        catalog.saves
-          .find((s) => s.id === id)
-          ?.downloads.some((d) => d.device === "everdrive64"),
-      ),
-    ).length,
-  );
+  await expect(page.locator("#device-filters [data-device=everdrive64]")).toHaveAttribute("aria-pressed", "true");
+  await expect(page.locator(".game-card")).toHaveCount(8);
   const save = catalog.saves.find(
     (s) =>
       s.memory_type === "sram" &&
@@ -298,7 +294,7 @@ test("prepared archive files have direct device links and EverDrive installation
   await expect(dialog).toContainText("N64FlashcartMenu");
 });
 
-test("all four count labels stay on one line at every card breakpoint", async ({
+test("available device labels fit inside cards at every breakpoint", async ({
   page,
 }) => {
   for (const width of [1440, 1100, 900, 780, 600, 430, 390, 320]) {
@@ -320,7 +316,6 @@ test("all four count labels stay on one line at every card breakpoint", async ({
       }),
     );
     for (const card of cards) {
-      expect(new Set(card.tops).size).toBe(1);
       expect(card.inside).toBe(true);
     }
   }
@@ -377,38 +372,16 @@ test("cards and banner show device counts and NTSC-U, excluding unavailable offe
   page,
 }) => {
   await page.goto("/?q=Mario+Party");
-  for (const device of [
-    "analogue3d-memory",
-    "analogue3d-controller-pak",
-    "summercart64",
-    "everdrive64",
-  ]) {
-    const count = deviceCounts(catalog.saves)[device];
-    await expect(
-      page.locator(`#hero-stats [data-device-count="${device}"]`),
-    ).toHaveAttribute("data-count", String(count));
+  for (const [device, count] of Object.entries(deviceCounts(catalog.saves))) {
+    const chip = page.locator(`#device-filters [data-device="${device}"]`);
+    if (count) await expect(chip).toContainText(`· ${count}`);
+    else await expect(chip).toHaveCount(0);
   }
   const party = page.locator('.game-card[data-game-id="ntsc-u-clbe"]');
   await expect(party.locator(".region-tag")).toHaveText("NTSC-U");
-  await expect(
-    party.locator('[data-device-count="analogue3d-memory"]'),
-  ).toHaveText("0 A3D Mem");
-  await expect(party.locator('[data-device-count="summercart64"]')).toHaveText(
-    "1 SC64",
-  );
-  await expect(party.locator('[data-device-count="everdrive64"]')).toHaveText(
-    "1 ED64",
-  );
-  await expect(party).not.toContainText("1 save");
-  const numberStyle = await party
-    .locator(".type-count b")
-    .first()
-    .evaluate((el) => ({
-      weight: getComputedStyle(el).fontWeight,
-      background: getComputedStyle(el).backgroundColor,
-    }));
-  expect(Number(numberStyle.weight)).toBeGreaterThanOrEqual(700);
-  expect(numberStyle.background).not.toBe("rgba(0, 0, 0, 0)");
+  await expect(party.locator('[data-device-count="analogue3d-memory"]')).toHaveCount(0);
+  await expect(party.locator('[data-device-count="summercart64"]')).toHaveAttribute("data-count", "1");
+  await expect(party.locator('[data-device-count="everdrive64"]')).toHaveAttribute("data-count", "1");
   await party.click();
   const button = page.getByRole("button", { name: "Analogue 3D Memory" });
   await expect(button).toBeDisabled();
@@ -423,14 +396,14 @@ test("dark is the default even on a light system and a manual choice persists ac
   await expect(page.locator("html")).toHaveAttribute("data-theme", "dark");
   const toggle = page.getByRole("button", { name: "Switch to light theme" });
   await expect(toggle).toHaveAttribute("aria-pressed", "true");
-  const banner = page.locator(".hero");
+  const banner = page.locator(".store-hero");
   const darkSurface = await banner.evaluate(
-    (el) => getComputedStyle(el).backgroundColor,
+    (el) => getComputedStyle(el).backgroundImage,
   );
   await toggle.click();
   await expect(page.locator("html")).toHaveAttribute("data-theme", "light");
   expect(
-    await banner.evaluate((el) => getComputedStyle(el).backgroundColor),
+    await banner.evaluate((el) => getComputedStyle(el).backgroundImage),
   ).not.toBe(darkSurface);
   expect(
     await page.evaluate(() => localStorage.getItem("5gensaves-theme")),
@@ -441,9 +414,9 @@ test("dark is the default even on a light system and a manual choice persists ac
     await expect(
       page.getByRole("button", { name: "Switch to dark theme" }),
     ).toHaveAttribute("aria-pressed", "false");
-    await expect(page.locator(".site-header svg.brand-mark")).toBeVisible();
+    await expect(page.locator(".unified-header svg.brand-mark")).toBeVisible();
     const logo = await page
-      .locator(".site-header svg.brand-mark")
+      .locator(".unified-header svg.brand-mark")
       .boundingBox();
     expect(logo.width).toBeGreaterThanOrEqual(27);
     expect(logo.width).toBe(logo.height);
@@ -475,9 +448,8 @@ test("theme and responsive controls work without browser storage", async ({
         () => document.documentElement.scrollWidth <= innerWidth,
       ),
     ).toBe(true);
-    const cta = await page.locator(".hero-copy .button").boundingBox();
-    const stats = await page.locator("#hero-stats").boundingBox();
-    expect(stats.y).toBeGreaterThanOrEqual(cta.y + cta.height);
+    await expect(page.getByRole("searchbox")).toBeVisible();
+    await expect(page.locator(".store-hero")).toBeVisible();
     await page.getByRole("button", { name: "Switch to light theme" }).click();
     await expect(page.locator("html")).toHaveAttribute("data-theme", "light");
   }
@@ -527,7 +499,7 @@ test("new native Memory keeps its own progress and download apart from a complet
   await page.goto("/");
   await expect(
     page.locator('.game-card [data-device-count="analogue3d-memory"]'),
-  ).toHaveText("1 A3D Mem");
+  ).toHaveText("A3D Mem");
   await page.locator(".game-card").click();
   await expect(page.getByRole("tab")).toHaveCount(2);
   const visible = page.locator(".progress-card:visible");

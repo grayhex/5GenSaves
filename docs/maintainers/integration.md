@@ -66,3 +66,7 @@ The storefront prefers project-hosted bytes within an equivalent group and may d
 ## Optional platform extension (0.6.0)
 
 `platforms[]` discovers Nintendo 64 (`catalog_pointer: ""`, the RFC 6901 root pointer) and PlayStation (`/playstation`). Existing N64 arrays and payloads retain their contract. `playstation.schema_version=1` introduces an independent PS1 game/card graph with pinned original MCD URLs, SHA-256, source README/author notes, GameIDs, region, inspection and compatibility. Consult [the PlayStation contract and device paths](playstation.md) and `schema/playstation.schema.json`. Never interpret PS1 cards as N64 saves. `format-validated` means a nonempty card passed structural checks; `source-warning` and `empty` are retained archival originals, not automatic SD-install candidates. All initial PS1 hardware-test flags are false.
+
+### Pages manifest
+
+`data/manifest.json` is a small discovery document generated with every site build. `schemaVersion` describes the adjacent `catalog.json`, `generatedAt` is the build time in UTC, and `catalogSha256` is the lowercase SHA-256 of the exact published catalog bytes. `counts` summarizes the Nintendo 64 and PlayStation records independently; Nintendo 64 also exposes the count of games with ready downloads and distinct progress variants by device. Clients can fetch the manifest first, keep the previously verified catalog when its hash is unchanged, and verify the downloaded bytes before replacing a local copy.

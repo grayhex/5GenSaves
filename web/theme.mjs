@@ -14,6 +14,13 @@ try {
   /* Optional preference. */
 }
 if (!["light", "dark"].includes(preference)) preference = null;
+function themeLabel(dark) {
+  const explicit = new URLSearchParams(location.search).get("lang");
+  let language = explicit;
+  try { language ||= localStorage.getItem("5gensaves-language"); } catch {}
+  if (language === "ru") return dark ? "Включить светлую тему" : "Включить тёмную тему";
+  return `Switch to ${dark ? "light" : "dark"} theme`;
+}
 function apply(theme) {
   document.documentElement.dataset.theme = theme;
   document.querySelectorAll("[data-theme-toggle]").forEach((button) => {
@@ -21,9 +28,9 @@ function apply(theme) {
     button.setAttribute("aria-pressed", String(dark));
     button.setAttribute(
       "aria-label",
-      `Switch to ${dark ? "light" : "dark"} theme`,
+      themeLabel(dark),
     );
-    button.title = `Switch to ${dark ? "light" : "dark"} theme`;
+    button.title = themeLabel(dark);
   });
 }
 apply(preference || "dark");

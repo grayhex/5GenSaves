@@ -1,22 +1,22 @@
 import { unzipSync } from "fflate";
-import { digest } from "./integrity.mjs";
+import { digest, sourceBytes } from "./integrity.mjs";
 import { readyDownloads, downloadUrl } from "./model.mjs";
 const MAX = 32 * 1024 * 1024;
 export async function loadN64Download(
   save,
   download,
   base,
-  { fetcher = fetch, signal } = {},
+  { fetcher = fetch, signal, file } = {},
 ) {
   if (!readyDownloads(save).includes(download))
     throw new Error("This download is not available for installation.");
-  const response = await fetcher(downloadUrl(download, base), {
-    credentials: "omit",
+  const bytes = await sourceBytes(downloadUrl(download, base), {
+    fetcher,
     signal,
+    file,
+    size: download.size_bytes,
+    external: download.delivery === "external",
   });
-  if (!response.ok)
-    throw new Error("The save could not be downloaded. Please retry.");
-  const bytes = new Uint8Array(await response.arrayBuffer());
   if (
     bytes.length > MAX ||
     bytes.length !== download.size_bytes ||

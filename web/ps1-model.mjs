@@ -1,5 +1,5 @@
 import { repositoryUrl } from "./site.mjs";
-import { digest } from "./integrity.mjs";
+import { digest, sourceBytes } from "./integrity.mjs";
 export { digest } from "./integrity.mjs";
 export const PS1_PROFILES = {
   "memcard-pro": { name: "MemCard PRO", directory: "MemoryCards" },
@@ -86,7 +86,7 @@ export function validateMcd(bytes, strict = false) {
       throw new Error("Card has orphaned allocated blocks.");
 }
 const cardCache = new Map();
-export async function loadCard(save, { signal, fetcher = fetch } = {}) {
+export async function loadCard(save, { signal, fetcher = fetch, file } = {}) {
   if (signal?.aborted) throw new DOMException("Cancelled", "AbortError");
   const url = save.source.url;
   if (
@@ -96,15 +96,15 @@ export async function loadCard(save, { signal, fetcher = fetch } = {}) {
   )
     throw new Error("Unapproved card source.");
   const key = url + "/" + save.source.sha256;
-  if (cardCache.has(key)) return cardCache.get(key);
-  const response = await fetcher(url, {
+  if (!file && cardCache.has(key)) return cardCache.get(key);
+  const data = await sourceBytes(url, {
+    fetcher,
     signal,
-    credentials: "omit",
+    file,
+    size: save.source.size_bytes,
+    external: true,
     cache: "force-cache",
   });
-  if (!response.ok)
-    throw new Error("The source card could not be downloaded. Please retry.");
-  const data = new Uint8Array(await response.arrayBuffer());
   if (
     data.length !== save.source.size_bytes ||
     (await digest(data)) !== save.source.sha256

@@ -1,3 +1,8 @@
+import { withFileFallback } from "./file-fallback.mjs";
+import { renderShelf } from "./storefront.mjs";
+import { chooseQueue, ps1QueueOptions } from "./queue-ui.mjs";
+import { showSavePreview } from "./preview-ui.mjs";
+import { t, translate, translatePage } from "./i18n.mjs";
 import { progressBadges, badgesHtml } from "./progress-badges.mjs";
 import { testReportUrl } from "./model.mjs";
 import { progressTabs } from "./progress-tabs.mjs";
@@ -102,12 +107,13 @@ function dialogContent(title, body) {
   const dialog = ensureDialog();
   dialog.innerHTML = `<div class="dialog-header"><h2 id="ps1-dialog-title">${esc(title)}</h2><button class="close-button" data-ps1-close type="button" aria-label="Close">×</button></div>${body}`;
   dialog.querySelector("[data-ps1-close]").onclick = () => dialog.close();
+  translatePage(dialog);
   if (!dialog.open) dialog.showModal();
   return dialog;
 }
 function status(text) {
   const node = $("#ps1-operation-status");
-  if (node) node.textContent = text;
+  if (node) node.textContent = translate(text);
 }
 function setBusy(value) {
   busy = value;
@@ -238,6 +244,7 @@ function conflictChoice(prepared, signal) {
       `${prepared.conflicts.length} channels already contain different cards.`,
     );
     node.innerHTML = `<p>Choose whether to keep them or replace them. Every replaced file will first receive a verified backup on this SD card.</p><ul class="conflict-list">${prepared.conflicts.map((p) => `<li>${esc(p.path)}</li>`).join("")}</ul><div class="dialog-actions"><button class="button button-dark" data-conflict="skip">Keep existing cards</button><button class="button device-memcard-pro" data-conflict="replace">Back up &amp; replace ${prepared.conflicts.length} cards</button></div>`;
+    translatePage(node);
     const cancel = () => resolve(null);
     signal.addEventListener("abort", cancel, { once: true });
     node.querySelectorAll("[data-conflict]").forEach(
@@ -263,11 +270,13 @@ function runInstall(saves) {
   });
   return operation("Install to SD Card", async (signal) => {
     const root = await rootTask;
-    await loadPlan(plan, signal);
+    if (plan.length > 8) await loadPlan(plan, signal);
     const prepared = await prepareInstall(
       root,
       plan,
-      (save) => loadCard(save, { signal }),
+      (save) => plan.length > 8 ? loadCard(save, { signal }) : withFileFallback(
+        (file) => loadCard(save, { signal, file }), $("#ps1-operation-details"), signal,
+      ),
       (n, total) => status(`Checking card ${n} of ${total} before writing…`),
     );
     if (signal.aborted) throw new DOMException("Cancelled", "AbortError");
@@ -334,118 +343,25 @@ export function initPlayStation(data, artwork) {
   document.body.dataset.platform = "playstation";
 }
 export function browsePlayStation() {
-  $(".hero-copy .eyebrow").innerHTML =
-    '<span class="live-dot" aria-hidden="true"></span> PlayStation community archive';
-  const params = new URLSearchParams(location.search);
-  $("#search").value = params.get("q") || "";
-  $("#region-filter").replaceChildren(
-    new Option("All regions", ""),
-    ...Object.entries(PS1_REGIONS).map(([id, label]) => new Option(label, id)),
-  );
-  $("#region-filter").value = params.get("region") || "";
-  $("#device-filter").replaceChildren(new Option("MemCard PRO / PRO2", ""));
-  $("#ready-filter").checked = params.get("ready") === "1";
-  $("#ready-filter").parentElement.lastChild.textContent = " Ready for SD only";
-  $("#hero-stats").innerHTML =
-    `<span class="type-count type-memcard-pro"><b>${collection.games.length}</b> games</span><span class="type-count type-memcard-pro"><b>${collection.saves.length}</b> original cards</span>`;
-  const tools = document.createElement("section");
-  tools.className = "ps1-collection-tools";
-  tools.innerHTML = `${settingsHtml()}<div class="ps1-collection-actions"><button type="button" class="button device-memcard-pro ps1-action" data-enabled="true" id="download-ps1-collection">${icon}<span>Download collection</span></button><button type="button" class="text-button ps1-action" data-enabled="${Boolean(window.showDirectoryPicker)}" id="install-ps1-collection"${window.showDirectoryPicker ? "" : " disabled"}>Install collection to SD Card</button><small>${window.showDirectoryPicker ? "Checks conflicts and backs up replaced cards." : "SD installation is available in Chrome and Edge. ZIP downloads work in other browsers."}</small></div>`;
+  const tools = document.createElement("details");
+  tools.className = "shelf-collection";
+  tools.innerHTML = `<summary>${translate("PlayStation collection & device settings")}</summary><section class="ps1-collection-tools">${settingsHtml()}<div class="ps1-collection-actions"><button type="button" class="button device-memcard-pro ps1-action" data-enabled="true" id="download-ps1-collection">${icon}<span>${translate("Download collection")}</span></button><button type="button" class="text-button ps1-action" data-enabled="${Boolean(window.showDirectoryPicker)}" id="install-ps1-collection"${window.showDirectoryPicker ? "" : " disabled"}>${translate("Install collection to SD Card")}</button></div></section>`;
   $("#platform-tools").append(tools);
-  $("#game-grid").classList.add("ps1-list");
-  const pagers = ["top", "bottom"].map((position) => {
-    const nav = document.createElement("nav");
-    nav.className = "ps1-pagination";
-    nav.setAttribute("aria-label", `PlayStation game pages (${position})`);
-    if (position === "top") $("#catalog-pagination").append(nav);
-    else $("#game-grid").after(nav);
-    return nav;
+  const byId = new Map(collection.saves.map((save) => [save.id, save]));
+  const readyGames = new Set(collection.saves.filter(installable).map((save) => save.game_id));
+  shareLinks();
+  renderShelf({
+    platform: "playstation", games: [...collection.games].sort((a, b) => a.title.localeCompare(b.title)),
+    regions: Object.entries(PS1_REGIONS), readyCount: readyGames.size,
+    chips: [{ id: "memcard-pro", label: "MemCard PRO", count: collection.saves.filter(installable).length }],
+    matches: (game, filters) => matchesPs1(collection, game, { ...filters, ready: false }) && (!(filters.ready || filters.device) || readyGames.has(game.id)),
+    queueOptions: (game) => ps1QueueOptions(game.save_ids.map((id) => byId.get(id)), profile, channel),
+    gameCard: (game) => `<a class="game-card ps1-game-row" href="${asset(`games/${game.id}/`)}" data-game-id="${esc(game.id)}"><div class="game-art">${cover(game)}</div><div class="game-card-copy"><h3 data-source-text>${esc(game.title)}</h3><div class="game-card-meta"><span class="region-tag">${esc(game.regions.map((r) => PS1_REGIONS[r]).join(" / "))}</span></div><span class="type-count type-memcard-pro"><b>${game.save_ids.length}</b> MCD</span></div></a>`,
   });
-  const requestedPage = Number(params.get("page"));
-  let current =
-    Number.isSafeInteger(requestedPage) && requestedPage > 0
-      ? requestedPage
-      : 1;
-  const size = 24;
-  const ordered = [...collection.games].sort((a, b) =>
-    a.title.localeCompare(b.title),
-  );
-  const readyGames = new Set(
-    collection.saves.filter(installable).map((save) => save.game_id),
-  );
-  function render() {
-    const filters = {
-      q: $("#search").value,
-      region: $("#region-filter").value,
-      ready: $("#ready-filter").checked,
-    };
-    const games = ordered.filter(
-      (game) =>
-        matchesPs1(collection, game, { ...filters, ready: false }) &&
-        (!filters.ready || readyGames.has(game.id)),
-    );
-    const pages = Math.max(1, Math.ceil(games.length / size));
-    current = Math.min(current, pages);
-    $("#game-grid").innerHTML = games
-      .slice((current - 1) * size, current * size)
-      .map(
-        (game) =>
-          `<a class="game-card ps1-game-row" href="${asset(`games/${game.id}/`)}" data-game-id="${esc(game.id)}"><div class="game-art">${cover(game)}</div><div class="game-card-copy"><h3>${esc(game.title)}</h3><span class="region-tag">${game.regions.map((r) => PS1_REGIONS[r]).join(" / ")}</span><span class="type-count type-memcard-pro"><b>${game.save_ids.length}</b> ${game.save_ids.length === 1 ? "card" : "cards"}</span></div><span class="row-arrow" aria-hidden="true">→</span></a>`,
-      )
-      .join("");
-    $("#game-grid").setAttribute("aria-busy", "false");
-    $("#empty-state").hidden = games.length !== 0;
-    $("#results-count").textContent = games.length
-      ? `${(current - 1) * size + 1}–${Math.min(current * size, games.length)} of ${games.length} games`
-      : "No games found";
-    $("#clear-filters").hidden = !Object.values(filters).some(Boolean);
-    pagers.forEach((pager, index) => {
-      pager.hidden = pages === 1;
-      pager.innerHTML = `<button type="button" class="text-button" data-page="prev"${current === 1 ? " disabled" : ""}>← Previous</button><span aria-live="polite">Page ${current} of ${pages}</span><button type="button" class="text-button" data-page="next"${current === pages ? " disabled" : ""}>Next →</button>`;
-      pager.querySelectorAll("[data-page]").forEach((button) => {
-        button.onclick = () => {
-          const direction = button.dataset.page;
-          current += direction === "next" ? 1 : -1;
-          render();
-          if (index === 1) {
-            const firstGame = $("#game-grid .game-card");
-            firstGame?.focus({ preventScroll: true });
-            firstGame?.scrollIntoView({ block: "start", behavior: "instant" });
-          } else {
-            (
-              pager.querySelector(`[data-page="${direction}"]:enabled`) ||
-              pager.querySelector("[data-page]:enabled")
-            )?.focus({ preventScroll: true });
-          }
-        };
-      });
-    });
-    const url = new URL(location.href);
-    url.search = "";
-    url.searchParams.set("platform", "playstation");
-    for (const [k, v] of Object.entries(filters))
-      if (v) url.searchParams.set(k, v === true ? "1" : v);
-    if (current > 1) url.searchParams.set("page", current);
-    history.replaceState(null, "", url);
-  }
-  $("#filters").addEventListener("submit", (e) => e.preventDefault());
-  $("#filters").addEventListener("input", () => {
-    current = 1;
-    render();
-  });
-  const clear = () => {
-    $("#filters").reset();
-    current = 1;
-    render();
-  };
-  $("#clear-filters").onclick = clear;
-  $("#empty-clear").onclick = clear;
-  $("#download-ps1-collection").onclick = () =>
-    collectionChoice(collection.saves, "PlayStation-collection");
+  $("#download-ps1-collection").onclick = () => collectionChoice(collection.saves, "PlayStation-collection");
   $("#install-ps1-collection").onclick = () => runInstall(collection.saves);
   bindSettings(() => {});
-  shareLinks();
-  render();
+  translatePage(tools);
 }
 export function playStationGame(id) {
   const game = collection.games.find((g) => g.id === id);
@@ -459,7 +375,7 @@ export function playStationGame(id) {
         .map((save, i) => {
           const p = byId.get(save.id),
             ready = installable(save);
-          return `<article class="progress-card" data-save-id="${save.id}"><div class="progress-copy"><p class="save-medium">PlayStation memory card · Channel ${p.channel}</p><h3>${save.inspection.empty ? "Empty card" : `Card ${i + 1}`}${save.compatibility.status === "source-warning" ? '<span class="source-warning">Needs review</span>' : ""}</h3>${badgesHtml(progressBadges(save))}<p class="ps1-description">${save.description_scope === "game" && game.save_ids.length > 1 && !save.inspection.empty ? '<span class="description-scope">Collection notes:</span> ' : ""}${esc(save.description)}</p><p class="save-credit">Shared by ${esc(save.author)} · Console restore not yet tested</p></div><div class="ps1-downloads"><button type="button" class="button device-memcard-pro ps1-action" data-zip="${save.id}" data-enabled="true">${icon}<span>${PS1_PROFILES[profile].name}</span></button><button type="button" class="button button-outline ps1-action" data-sd="${save.id}" data-enabled="${ready && Boolean(window.showDirectoryPicker)}"${ready && window.showDirectoryPicker ? "" : " disabled"}>Install to SD Card</button><button type="button" class="text-button" data-ps1-help="${save.id}">How to install</button></div>${!ready ? `<p class="availability-note">${save.inspection.empty ? "This is an empty original card, not a progress save." : "Source-format warnings: download for manual review; automatic installation is disabled."}</p>` : !window.showDirectoryPicker ? '<p class="availability-note">For direct SD installation, use Chrome or Edge. You can download the ZIP in this browser.</p>' : ""}${!save.inspection.empty ? `<a class="report-save-link text-link" href="${esc(testReportUrl(save, game))}">Tested this save? Add progress details <span aria-hidden="true" class="arrow-icon"></span></a>` : ""}<details class="save-advanced"><summary>About this card</summary><p>${esc(save.compatibility.notes)}</p><p>GameID ${esc(save.game_ids.join(", "))} · ${save.inspection.used_blocks} of 15 blocks used. ${save.description_scope === "source-order" ? "Description follows upstream README card order." : save.description_scope === "game" ? "These source notes describe the game collection, not an individually mapped save slot." : ""}</p>${save.inspection.warnings.length ? `<p>${esc(save.inspection.warnings.join("; "))}</p>` : ""}<a href="${esc(save.source.page_url)}" target="_blank" rel="noopener noreferrer">Original card &amp; source</a>${save.source.readme_urls.map((u) => ` · <a href="${esc(u)}" target="_blank" rel="noopener noreferrer">Author notes</a>`).join("")}</details></article>`;
+          return `<article class="progress-card" data-save-id="${save.id}"><div class="progress-copy"><p class="save-medium">PlayStation memory card · Channel ${p.channel}</p><h3>${save.inspection.empty ? "Empty card" : `Card ${i + 1}`}${save.compatibility.status === "source-warning" ? '<span class="source-warning">Needs review</span>' : ""}</h3>${badgesHtml(progressBadges(save))}<p class="ps1-description">${save.description_scope === "game" && game.save_ids.length > 1 && !save.inspection.empty ? '<span class="description-scope">Collection notes:</span> ' : ""}${esc(save.description)}</p><p class="save-credit">Shared by ${esc(save.author)} · Console restore not yet tested</p></div><div class="ps1-downloads"><button type="button" class="button device-memcard-pro ps1-action" data-zip="${save.id}" data-enabled="true">${icon}<span>${PS1_PROFILES[profile].name}</span></button><button type="button" class="button button-outline ps1-action" data-sd="${save.id}" data-enabled="${ready && Boolean(window.showDirectoryPicker)}"${ready && window.showDirectoryPicker ? "" : " disabled"}>Install to SD Card</button><button type="button" class="text-button" data-ps1-help="${save.id}">How to install</button><button type="button" class="text-button" data-mcd-preview="${save.id}">${t("preview")}</button>${ready ? `<button type="button" class="text-button" data-ps1-queue="${save.id}">${t("queueAdd")}</button>` : ""}</div>${!ready ? `<p class="availability-note">${save.inspection.empty ? "This is an empty original card, not a progress save." : "Source-format warnings: download for manual review; automatic installation is disabled."}</p>` : !window.showDirectoryPicker ? '<p class="availability-note">For direct SD installation, use Chrome or Edge. You can download the ZIP in this browser.</p>' : ""}${!save.inspection.empty ? `<a class="report-save-link text-link" href="${esc(testReportUrl(save, game))}">Tested this save? Add progress details <span aria-hidden="true" class="arrow-icon"></span></a>` : ""}<details class="save-advanced"><summary>About this card</summary><p>${esc(save.compatibility.notes)}</p><p>GameID ${esc(save.game_ids.join(", "))} · ${save.inspection.used_blocks} of 15 blocks used. ${save.description_scope === "source-order" ? "Description follows upstream README card order." : save.description_scope === "game" ? "These source notes describe the game collection, not an individually mapped save slot." : ""}</p>${save.inspection.warnings.length ? `<p>${esc(save.inspection.warnings.join("; "))}</p>` : ""}<a href="${esc(save.source.page_url)}" target="_blank" rel="noopener noreferrer">Original card &amp; source</a>${save.source.readme_urls.map((u) => ` · <a href="${esc(u)}" target="_blank" rel="noopener noreferrer">Author notes</a>`).join("")}</details></article>`;
         })
         .join(
           "",
@@ -472,6 +388,15 @@ export function playStationGame(id) {
         s.inspection.empty ? `Empty card #${i + 1}` : `Card ${i + 1}`,
       ),
     );
+    translatePage($("#game-content"));
+    document.querySelectorAll("[data-mcd-preview]").forEach((button) => {
+      const save = saves.find((item) => item.id === button.dataset.mcdPreview);
+      button.onclick = () => showSavePreview("mcd", (options) => loadCard(save, options));
+    });
+    document.querySelectorAll("[data-ps1-queue]").forEach((button) => {
+      const save = saves.find((item) => item.id === button.dataset.ps1Queue);
+      button.onclick = () => chooseQueue(game.title, ps1QueueOptions([save], profile, channel));
+    });
     bindSettings(render);
     document
       .querySelectorAll("[data-zip]")
