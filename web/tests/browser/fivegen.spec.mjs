@@ -25,11 +25,11 @@ test("5GenSaves compact controls stay above the shelf and platform switches stay
   await page.setViewportSize({ width: 1920, height: 1080 });
   await page.goto("/");
   await expect(page).toHaveTitle(/5GenSaves/);
-  await expect(page.locator(".site-header .brand")).toHaveText("5GenSaves");
-  const before = await page.locator(".hero").boundingBox();
-  expect(before.height).toBeLessThan(300);
-  const controls = await page.locator(".catalog-controls").boundingBox();
-  expect(controls.x).toBeGreaterThan(before.x + before.width);
+  await expect(page.locator(".unified-header .brand")).toHaveText("5GenSaves");
+  const before = await page.locator(".store-hero").boundingBox();
+  expect(before.height).toBeLessThanOrEqual(1080 * 0.2);
+  const controls = await page.locator(".shelf-toolbar").boundingBox();
+  expect(controls.y).toBeGreaterThan(before.y + before.height);
   for (const platform of ["PlayStation", "Nintendo 64"]) {
     await page
       .getByRole("navigation", { name: "Platform", exact: true })
@@ -214,7 +214,7 @@ test("SummerCart64 and EverDrive installation use the selected game name, preser
 test("compact responsive layout and new banner work in both themes", async ({
   page,
 }) => {
-  for (const width of [1920, 390, 320]) {
+  for (const width of [1920, 780, 390, 320]) {
     await page.setViewportSize({ width, height: 1080 });
     await page.goto("/?platform=playstation");
     await page.locator(".game-card").first().waitFor();
@@ -223,28 +223,24 @@ test("compact responsive layout and new banner work in both themes", async ({
         () => document.documentElement.scrollWidth > innerWidth,
       ),
     ).toBe(false);
-    const artwork = page.locator(".hero-art");
-    const image = artwork.locator("img");
-    await expect(image).toHaveAttribute("src", /archive-hero\.webp\?v=/);
-    expect(
-      await image.evaluate(async (img) => {
-        await img.decode();
-        const canvas = document.createElement("canvas");
-        canvas.width = canvas.height = 1;
-        const pixels = canvas.getContext("2d");
-        pixels.drawImage(img, 0, 0);
-        return pixels.getImageData(0, 0, 1, 1).data[3];
-      }),
-    ).toBe(0);
+    const image = page.locator(".store-hero .hero-image");
+    await expect(image).toHaveAttribute("src", /storefront-hardware\.webp\?v=/);
+    const frame = await image.evaluate(async (img) => {
+      await img.decode();
+      const frame = img.getBoundingClientRect();
+      const banner = img.closest(".store-hero").getBoundingClientRect();
+      const scale = frame.width / img.naturalWidth;
+      // Equipment bounds within the supplied 1200 × 675 photo.
+      return {
+        top: frame.top + 148 * scale - banner.top,
+        bottom: banner.bottom - (frame.top + 552 * scale),
+        left: frame.left + 78 * scale - banner.left,
+        right: banner.right - (frame.left + 1129 * scale),
+      };
+    });
+    expect(Math.min(...Object.values(frame))).toBeGreaterThanOrEqual(-1);
     await page.getByRole("button", { name: "Switch to light theme" }).click();
     await expect(page.locator("html")).toHaveAttribute("data-theme", "light");
-    const art = await artwork.boundingBox();
-    const copy = await page.locator(".hero-copy").boundingBox();
-    const stats = await page.locator("#hero-stats").boundingBox();
-    expect(copy.x + copy.width <= art.x || copy.y + copy.height <= art.y).toBe(
-      true,
-    );
-    expect(art.y + art.height).toBeLessThanOrEqual(stats.y);
     await page.getByRole("button", { name: "Switch to dark theme" }).click();
   }
 });

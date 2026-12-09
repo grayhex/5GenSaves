@@ -22,7 +22,8 @@ const brandLinks = (text) =>
     /https:\/\/github\.com\/grayhex\/(?:Analogue3DSaves|5GenSaves)/g,
     `https://github.com/${repository}`,
   );
-const catalog = JSON.parse(readFileSync(join(root, "catalog.json"), "utf8"));
+const catalogBytes = readFileSync(join(root, "catalog.json"));
+const catalog = JSON.parse(catalogBytes);
 if (catalog.schema_version !== 4)
   throw new Error("The player archive requires catalog schema v4.");
 rmSync(output, { recursive: true, force: true });
@@ -31,17 +32,27 @@ const brand = readFileSync(
   join(root, "web/assets/brand-mark.svg"),
   "utf8",
 ).replace("<svg ", '<svg class="brand-mark" aria-hidden="true" ');
+const header = readFileSync(join(root, "web/header.html"), "utf8").replaceAll("__BRAND_MARK__", brand);
 for (const file of ["index.html", "guide.html", "credits.html"])
   writeFileSync(
     join(output, file),
     brandLinks(readFileSync(join(root, "web", file), "utf8")).replaceAll(
-      "__BRAND_MARK__",
-      brand,
+      "__SITE_HEADER__",
+      brandLinks(header),
     ),
   );
 cpSync(join(root, "web/styles.css"), join(output, "styles.css"));
 cpSync(join(root, "web/assets"), join(output, "assets"), { recursive: true });
-cpSync(join(root, "catalog.json"), join(output, "data/catalog.json"));
+writeFileSync(join(output, "data/catalog.json"), catalogBytes);
+writeFileSync(join(output, "data/manifest.json"), JSON.stringify({
+  schemaVersion: catalog.schema_version,
+  generatedAt: new Date().toISOString(),
+  catalogSha256: createHash("sha256").update(catalogBytes).digest("hex"),
+  counts: {
+    "nintendo-64": { games: catalog.games.length, saves: catalog.saves.length, readyGames: catalog.games.filter((game) => game.ready_save_count > 0).length, devices: deviceCounts(catalog.saves) },
+    playstation: { games: catalog.playstation.games.length, saves: catalog.playstation.saves.length },
+  },
+}, null, 2) + "\n");
 // Keep the complete integration API while sending each storefront its own data.
 for (const [platform, data] of [
   [
@@ -84,7 +95,7 @@ for (const game of [...catalog.games, ...catalog.playstation.games]) {
   writeFileSync(
     join(folder, "index.html"),
     brandLinks(template)
-      .replaceAll("__BRAND_MARK__", brand)
+      .replaceAll("__SITE_HEADER__", brandLinks(header))
       .replaceAll("__GAME_TITLE__", escapeHtml(game.title))
       .replaceAll("__GAME_ID__", game.id),
   );
@@ -110,9 +121,11 @@ for (const save of catalog.saves) {
   }
 }
 await build({
-  entryPoints: [join(root, "web/app.mjs")],
+  entryPoints: [join(root, "web/app.mjs"), join(root, "web/site-shell.mjs")],
   define: { __FIVEGEN_REPOSITORY__: JSON.stringify(repository) },
-  outfile: join(output, "app.js"),
+  outdir: output,
+  chunkNames: "chunks/[name]-[hash]",
+  splitting: true,
   bundle: true,
   format: "esm",
   target: "es2022",
@@ -148,7 +161,8 @@ const revision = createHash("sha256")
       "styles.css",
       "ps1-zip-worker.js",
       "data/catalog.json",
-      "assets/archive-hero.webp",
+      "assets/storefront-hardware.webp",
+      "site-shell.js",
     ]
       .map((file) => readFileSync(join(output, file)))
       .join(""),
@@ -167,7 +181,7 @@ for (const file of [
   writeFileSync(
     path,
     readFileSync(path, "utf8").replace(
-      /(src|href)="(app\.js|theme\.js|styles\.css|assets\/brand-mark\.svg|assets\/archive-hero\.webp)"/g,
+      /(src|href)="(app\.js|theme\.js|site-shell\.js|styles\.css|assets\/brand-mark\.svg|assets\/storefront-hardware\.webp)"/g,
       `$1="$2?v=${revision}"`,
     ),
   );

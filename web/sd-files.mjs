@@ -84,6 +84,7 @@ export async function installPrepared(
       crypto.randomUUID(),
     onProgress = () => {},
     signal,
+    continueOnError = false,
   } = {},
 ) {
   if (!["skip", "replace"].includes(policy))
@@ -98,6 +99,8 @@ export async function installPrepared(
     copied: 0,
     skipped: 0,
     backups: 0,
+    errors: [],
+    completed: [],
     backup_folder: `5GenSaves-backups/${session}`,
   };
   try {
@@ -107,37 +110,85 @@ export async function installPrepared(
           "Installation stopped after the last completed card.",
           "AbortError",
         );
-      if (item.identical || (item.oldHash && policy === "skip")) {
-        result.skipped++;
-        continue;
-      }
-      const current = await existing(prepared.root, item.path),
-        currentHash = current ? await digest(current.bytes) : null;
-      if (currentHash !== item.oldHash)
-        throw new Error(
-          "A destination changed after the preview. Start again so it can be checked safely.",
-        );
-      if (item.oldHash) {
-        const backup = `${result.backup_folder}/${item.path}`;
-        if (await existing(prepared.root, backup))
+      try {
+        if (item.identical || (item.oldHash && policy === "skip")) {
+          result.skipped++;
+          if (item.identical) result.completed.push(item.path);
+          continue;
+        }
+        const current = await existing(prepared.root, item.path),
+          currentHash = current ? await digest(current.bytes) : null;
+        if (currentHash !== item.oldHash)
           throw new Error(
-            "A backup with this name already exists. Nothing was overwritten.",
+            "A destination changed after the preview. Start again so it can be checked safely.",
           );
-        await writeVerified(prepared.root, backup, item.oldBytes);
-        result.backups++;
+        if (item.oldHash) {
+          const backup = `${result.backup_folder}/${item.path}`;
+          if (await existing(prepared.root, backup))
+            throw new Error(
+              "A backup with this name already exists. Nothing was overwritten.",
+            );
+          await writeVerified(prepared.root, backup, item.oldBytes);
+          result.backups++;
+        }
+        const latest = await existing(prepared.root, item.path);
+        if ((latest ? await digest(latest.bytes) : null) !== item.oldHash)
+          throw new Error(
+            "A destination changed while preparing its backup. Nothing replaced it.",
+          );
+        await writeVerified(prepared.root, item.path, item.bytes);
+        result.copied++;
+        result.completed.push(item.path);
+        onProgress(i + 1, prepared.entries.length);
+      } catch (error) {
+        if (!continueOnError) throw error;
+        result.errors.push({ path: item.path, message: error.message });
       }
-      const latest = await existing(prepared.root, item.path);
-      if ((latest ? await digest(latest.bytes) : null) !== item.oldHash)
-        throw new Error(
-          "A destination changed while preparing its backup. Nothing replaced it.",
-        );
-      await writeVerified(prepared.root, item.path, item.bytes);
-      result.copied++;
-      onProgress(i + 1, prepared.entries.length);
     }
   } catch (error) {
     error.partial = result;
     throw error;
   }
   return result;
+}
+
+// Persist only catalog identities. Destination paths and bytes are planned anew
+// against the selected SD root and current catalog for every installation.
+export function createSdQueue(initial = [], onChange = () => {}) {
+  const entries = new Map();
+  const snapshot = () => [...entries.values()].map((item) => ({ ...item }));
+  const key = (saveId, device) => `${device}/${saveId}`;
+  function insert(saveId, device, channel) {
+    if (
+      typeof saveId !== "string" ||
+      !/^[a-z0-9][a-z0-9._-]{0,159}$/i.test(saveId) ||
+      typeof device !== "string" ||
+      !/^[a-z0-9-]+$/.test(device) ||
+      !Number.isInteger(channel) ||
+      channel < 1 ||
+      channel > 8
+    )
+      return false;
+    const id = key(saveId, device);
+    if (entries.has(id) || entries.size >= 64) return false;
+    entries.set(id, { saveId, device, channel });
+    return true;
+  }
+  if (Array.isArray(initial)) {
+    for (const item of initial.slice(0, 64)) {
+      if (item && typeof item === "object")
+        insert(item.saveId, item.device, item.channel ?? 8);
+    }
+  }
+  return {
+    entries: snapshot,
+    addToQueue(saveId, device, { channel = 8 } = {}) {
+      if (!insert(saveId, device, channel)) return false;
+      onChange(snapshot());
+      return true;
+    },
+    remove(saveId, device) {
+      if (entries.delete(key(saveId, device))) onChange(snapshot());
+    },
+  };
 }
